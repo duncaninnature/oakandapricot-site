@@ -65,6 +65,7 @@ h2{font-size:24px;margin-bottom:8px}
 .prof dt{color:var(--mute)}.prof dd{margin:0}
 .xlink{display:block;margin:8px 0;padding:10px 12px;border-radius:10px;background:var(--accent);color:#18211a;font-weight:700;text-decoration:none}
 .msg .xlink{margin:8px 0 0;background:#fff}
+.xlink.nl{background:var(--card);border:1px solid var(--line);color:var(--ink)}
 .msg{padding:12px 14px;border-radius:12px;margin-bottom:10px;font-weight:500}
 .msg.one{background:var(--accent);color:#18211a}.msg.none{background:var(--acorn);color:#fff}
 details.pick{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:0 12px}
@@ -1061,7 +1062,8 @@ const sec=q=>(OVR[S.genus]||{})[q[0]]||SECMAP[q[1]]||q[1];
 const KEY='plantid.v1';
 // ---- Links to other O&A pages, from the shared /plants.json
 let XL={};
-const xl=(s,cls)=>{const e=XL[S.genus+'|'+s];return e?`<a class="xlink" href="/ethnobotany/${esc(e.page)}/">Edible ${esc(e.label)}: see the South Bay Ethnobotany profile →</a>`:''};
+let XN={};
+const xl=s=>{const k=S.genus+'|'+s,e=XL[k],n=XN[k];return (n?`<a class="xlink nl" href="/nature/${esc(n)}/">Species page in Nature of Santa Clara County →</a>`:'')+(e?`<a class="xlink" href="/ethnobotany/${esc(e.page)}/">Edible ${esc(e.label)}: see the South Bay Ethnobotany profile →</a>`:'')};
 let fShow=false;
 let S={genus:'Quercus',ans:{},off:{},order:'part',open:null,v3:1};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&G[s.genus])S={...S,...s}}catch(e){}
@@ -1144,7 +1146,7 @@ function refLinks(ep){const t=taxon(ep),q=encodeURIComponent(t),p=q.replace(/%20
   history.replaceState(null,'',location.pathname);
   if(S.open)setTimeout(()=>{const b=document.querySelector(`#spList button[data-sp="${S.open}"]`);if(b)b.scrollIntoView({block:'center'})},50)}}
 render();
-fetch('/plants.json').then(r=>r.json()).then(j=>{j.plants.forEach(p=>{if(p.key&&p.eth)XL[p.key.g+'|'+p.key.sp]=p.eth});render()}).catch(()=>{});
+fetch('/plants.json').then(r=>r.json()).then(j=>{j.plants.forEach(p=>{if(!p.key)return;const k=p.key.g+'|'+p.key.sp;if(p.eth)XL[k]=p.eth;if(p.slug&&p.page!==false)XN[k]=p.slug});render()}).catch(()=>{});
 }
 </script>
 </body>

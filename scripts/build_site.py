@@ -1,0 +1,263 @@
+"""Build the cross-linked parts of oakandapricot.com from plants.json.
+
+- /nature/<slug>/   one page per species (entries without "page": false)
+- /nature/          the A-Z index of Nature of Santa Clara County
+- ethnobotany profiles: "Key it out" button and links to species pages
+The Tree ID Field Guide reads plants.json itself when it loads.
+Run from anywhere: python3 scripts/build_site.py
+"""
+import json, re, html, pathlib, collections, urllib.parse
+root = pathlib.Path(__file__).resolve().parent.parent
+data = json.loads((root / "plants.json").read_text())
+plants = data["plants"]
+pages = [p for p in plants if p.get("page", True)]
+by_slug = {p["slug"]: p for p in pages}
+E = html.escape
+
+# Look-alikes worth linking beyond the same genus (both directions).
+LOOKALIKES = [("chinese-hackberry", "chinese-elm"), ("european-hackberry", "chinese-elm"), ("common-hackberry", "siberian-elm"),
+              ("apple", "callery-pear"), ("california-bay", "sweet-bay"), ("california-blackberry", "himalayan-blackberry"),
+              ("catalina-cherry", "cherry-laurel"), ("hollyleaf-cherry", "toyon"), ("coast-live-oak", "holm-oak"),
+              ("strawberry-tree", "manzanita"), ("italian-stone-pine", "aleppo-pine"), ("box-elder", "oregon-ash"),
+              ("london-plane", "california-sycamore"), ("monterey-cypress", "leyland-cypress"), ("cherry-plum", "blireiana-plum"),
+              ("white-alder", "italian-alder"), ("coast-redwood", "giant-sequoia"), ("coast-redwood", "dawn-redwood")]
+look = collections.defaultdict(list)
+for a, b in LOOKALIKES:
+    if a in by_slug and b in by_slug:
+        look[a].append(b); look[b].append(a)
+
+HOME = ('<a class="homebtn" href="/"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" '
+        'stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>')
+HOMECSS = ".homebtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:10px;background:#fffdf8;border:1px solid #ddd4c4;color:#1f3f2a;font:600 16px/1 Arial,Helvetica,sans-serif;text-decoration:none;box-sizing:border-box}"
+CSS = """
+    :root { --oak:#1f3f2a; --cream:#f4efe6; --card:#fffdf8; --text:#2f4636; --muted:#5b6b5f; --line:#ddd4c4; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--cream); color:var(--text); font-family:Arial, Helvetica, sans-serif; font-size:17px; line-height:1.55; }
+    .wrap { max-width:720px; margin:0 auto; padding:1rem 1rem 3rem; }
+    .crumbs { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1rem; }
+    .crumbs a:not(.homebtn) { display:inline-flex; align-items:center; min-height:44px; padding:0 0.9rem; border-radius:10px; background:var(--card); border:1px solid var(--line); color:var(--oak); font-weight:600; text-decoration:none; }
+    h1 { color:var(--oak); font-size:1.9rem; line-height:1.15; margin:0.25rem 0; }
+    .sci { color:var(--muted); margin:0; }
+    .tag { display:inline-block; font-size:0.9rem; font-weight:700; padding:0.25rem 0.7rem; border-radius:999px; background:#e7e1d4; color:var(--text); }
+    .tag.native { background:#d7e8d4; color:#1f4a26; } .tag.planted { background:#dce4ee; color:#26405e; }
+    .tag.naturalized { background:#efe1c6; color:#5e4515; } .tag.invasive { background:#f3d3cc; color:#7a2316; }
+    .facts { margin:0.75rem 0 1rem; }
+    .photo { margin:0 0 1rem; border-radius:12px; overflow:hidden; }
+    .photo img { display:block; width:100%; height:auto; }
+    .photo.empty { border:2px dashed var(--line); color:var(--muted); min-height:140px; display:flex; align-items:center; justify-content:center; font-style:italic; }
+    .summary { font-size:1.08rem; }
+    h2 { color:var(--oak); font-size:1.3rem; margin:1.75rem 0 0.6rem; border-bottom:2px solid var(--oak); padding-bottom:0.3rem; }
+    .card { display:block; background:var(--oak); color:#fff; text-decoration:none; border-radius:12px; padding:0.85rem 1rem; margin:0 0 0.6rem; }
+    .card b { display:block; font-size:1.08rem; } .card span { font-size:0.95rem; opacity:0.9; }
+    ul.rel { list-style:none; padding:0; margin:0; }
+    ul.rel li { margin:0 0 0.5rem; } ul.rel a { color:var(--oak); font-weight:700; } ul.rel i, ul.rel small { color:var(--muted); }
+    .refs a { color:var(--oak); }
+    footer { margin-top:2.5rem; color:var(--muted); font-size:0.9rem; text-align:center; } footer a { color:var(--oak); }
+"""
+
+
+def genus(sci):
+    return sci.split()[0]
+
+
+def fmt_sci(sci):
+    out = []
+    for w in re.split(r"(\s+|,)", sci):
+        if not w.strip() or w == "," or w in ("subsp.", "var.", "spp.", "and", "×") or w.startswith("'") or w.endswith("'"):
+            out.append(E(w))
+        else:
+            out.append(f"<i>{E(w)}</i>")
+    return "".join(out).replace("</i> <i>", " ")
+
+
+def taxon(sci):
+    t = sci.split(",")[0]
+    t = re.sub(r"'[^']*'", "", t).replace("spp.", "")
+    if " × " in t:
+        t = t.split()[0]
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def keyurl(k):
+    return "/treeid/?g=" + urllib.parse.quote(k["g"]) + "&amp;sp=" + k["sp"]
+
+
+def page(title, desc, body, extra_css=""):
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{E(title)}</title>
+  <meta name="description" content="{E(desc)}" />
+  <style>{CSS}{extra_css}
+{HOMECSS}
+</style>
+</head>
+<body>
+  <div class="wrap">
+{body}
+    <footer><a href="/">Oak &amp; Apricot</a> · A local nature resource for Santa Clara County</footer>
+  </div>
+</body>
+</html>
+"""
+
+
+def rel_item(q, why=""):
+    extra = f" <small>({why})</small>" if why else ""
+    return f'<li><a href="/nature/{q["slug"]}/">{E(q["common"])}</a> · {fmt_sci(q["sci"])}{extra}</li>'
+
+
+nat = root / "nature"
+nat.mkdir(exist_ok=True)
+for p in pages:
+    d = nat / p["slug"]
+    d.mkdir(exist_ok=True)
+    photo = (f'<div class="photo"><img src="photo.jpg" alt="{E(p["common"])}"></div>' if (d / "photo.jpg").exists()
+             else '<div class="photo empty">Photo to come</div>')
+    cards = []
+    if p.get("key"):
+        cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in the Tree ID Field Guide</span></a>')
+    if p.get("eth"):
+        e = p["eth"]
+        cards.append(f'<a class="card" href="/ethnobotany/{e["page"]}/"><b>Edible {E(e["label"])} →</b><span>History, harvest and recipes in the South Bay Ethnobotany guide</span></a>')
+    same = sorted((q for q in pages if q is not p and genus(q["sci"]) == genus(p["sci"])), key=lambda q: q["common"])
+    looks = [by_slug[s] for s in look.get(p["slug"], []) if by_slug[s] not in same]
+    rel = "".join(rel_item(q) for q in same) + "".join(rel_item(q, "look-alike") for q in looks)
+    tx = taxon(p["sci"])
+    q = urllib.parse.quote(tx)
+    qp = q.replace("%20", "+")
+    refs = [("Jepson eFlora", "https://ucjeps.berkeley.edu/eflora/search_eflora.php?name=" + qp),
+            ("Calflora", "https://www.calflora.org/entry/wgh.html#srch=t&taxon=" + q),
+            ("iNaturalist", "https://www.inaturalist.org/taxa/search?q=" + q),
+            ("CalPhotos", "https://calphotos.berkeley.edu/cgi/img_query?where-taxon=" + qp)]
+    body = f"""    <nav class="crumbs" aria-label="Back">
+      {HOME}
+      <a href="/nature/">← Nature of Santa Clara County</a>
+    </nav>
+    <h1>{E(p["common"])}</h1>
+    <p class="sci">{fmt_sci(p["sci"])} · {E(p["family"])}</p>
+    <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span></p>
+    {photo}
+    <p class="summary">{E(p["summary"])}</p>
+"""
+    if cards:
+        body += f"""
+    <h2>On Oak &amp; Apricot</h2>
+    {"".join(cards)}
+"""
+    if rel:
+        body += f"""
+    <h2>Related</h2>
+    <ul class="rel">{rel}</ul>
+"""
+    body += f"""
+    <h2>Check it</h2>
+    <p class="refs">{" · ".join(f'<a href="{E(u)}" target="_blank" rel="noopener">{n}</a>' for n, u in refs)}</p>"""
+    (d / "index.html").write_text(page(f'{p["common"]} ({tx or p["sci"]}) | Nature of Santa Clara County | Oak & Apricot',
+                                       f'{p["common"]} in Santa Clara County. {p["summary"][:140]}', body))
+
+# remove pages for species no longer listed (keep any folder holding a photo)
+for d in nat.iterdir():
+    if d.is_dir() and d.name not in by_slug and not any(d.glob("photo.*")):
+        for f in d.iterdir():
+            f.unlink()
+        d.rmdir()
+
+# ---- A-Z index
+rows = sorted(pages, key=lambda p: p["common"].lower())
+groups = collections.OrderedDict()
+for p in rows:
+    groups.setdefault(p["common"][0].upper(), []).append(p)
+lis = ""
+for L, ps in groups.items():
+    lis += f'    <h3 class="letter">{L}</h3>\n    <ul class="az">\n'
+    for p in ps:
+        hay = E((p["common"] + " " + p["sci"] + " " + p["family"]).lower())
+        lis += (f'      <li data-o="{p["origin"]}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
+                f'<span class="az-sci">{fmt_sci(p["sci"])}</span></a><span class="tag {p["origin"]}">{E(p["origin"].capitalize())}</span></li>\n')
+    lis += "    </ul>\n"
+counts = collections.Counter(p["origin"] for p in pages)
+idx_css = """
+    .lede { margin:0.25rem 0 1rem; }
+    .branches { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1rem; }
+    .branches span { padding:0.45rem 0.9rem; border-radius:10px; font-weight:700; }
+    .branches .on { background:var(--oak); color:#fff; } .branches .off { border:1px dashed var(--line); color:var(--muted); font-weight:400; }
+    input[type=search] { width:100%; font:inherit; min-height:48px; padding:0 0.9rem; border-radius:10px; border:1px solid var(--line); background:var(--card); }
+    .filter { display:flex; flex-wrap:wrap; gap:0.4rem; margin:0.75rem 0 0.5rem; }
+    .filter button { font:inherit; font-size:0.95rem; font-weight:700; min-height:40px; padding:0 0.85rem; border-radius:999px; border:2px solid var(--oak); background:var(--card); color:var(--oak); cursor:pointer; }
+    .filter button[aria-pressed="true"] { background:var(--oak); color:#fff; }
+    .shown { color:var(--muted); margin:0 0 0.5rem; }
+    h3.letter { color:var(--oak); margin:1.2rem 0 0.4rem; font-size:1.1rem; }
+    ul.az { list-style:none; padding:0; margin:0; }
+    ul.az li { display:flex; align-items:center; gap:0.5rem; background:var(--card); border:1px solid var(--line); border-radius:10px; margin:0 0 0.4rem; padding:0.55rem 0.8rem; }
+    ul.az a { flex:1; color:var(--oak); text-decoration:none; } ul.az b { display:block; } .az-sci { display:block; color:var(--muted); font-size:0.92rem; }
+    ul.az .tag { font-size:0.8rem; padding:0.15rem 0.55rem; }
+    .hide { display:none !important; }
+"""
+n = len(pages)
+idx_body = f"""    <nav class="crumbs" aria-label="Back">
+      {HOME}
+    </nav>
+    <h1>Nature of Santa Clara County</h1>
+    <p class="lede">Every plant on Oak &amp; Apricot in one place: what it is, where it comes from, and links to key it out, eat it or learn more. Wild, naturalized and planted species from the Valley floor to the hills.</p>
+    <div class="branches" aria-label="Branches"><span class="on">Plants · {n}</span><span class="off">Fungi · later</span><span class="off">Animals · later</span></div>
+    <input type="search" id="q" placeholder="Search by common or scientific name" aria-label="Search species">
+    <div class="filter" role="group" aria-label="Filter by origin">
+      <button type="button" data-o="all" aria-pressed="true">All</button>
+      <button type="button" data-o="native" aria-pressed="false">Native {counts["native"]}</button>
+      <button type="button" data-o="naturalized" aria-pressed="false">Naturalized {counts["naturalized"]}</button>
+      <button type="button" data-o="invasive" aria-pressed="false">Invasive {counts["invasive"]}</button>
+      <button type="button" data-o="planted" aria-pressed="false">Planted {counts["planted"]}</button>
+    </div>
+    <p class="shown" id="shown"></p>
+{lis}    <script>
+      const picked = new Set(), q = document.getElementById("q");
+      function apply() {{
+        const t = q.value.trim().toLowerCase(); let n = 0;
+        document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
+        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)); li.classList.toggle("hide", !ok); if (ok) n++; }});
+        document.querySelectorAll("ul.az").forEach(ul => {{ const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); }});
+        document.getElementById("shown").textContent = n + " of {n} species";
+      }}
+      document.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => {{ const o = b.dataset.o; if (o === "all") picked.clear(); else picked.has(o) ? picked.delete(o) : picked.add(o); apply(); }}));
+      q.addEventListener("input", apply); apply();
+    </script>"""
+(nat / "index.html").write_text(page("Nature of Santa Clara County | Oak & Apricot",
+    "Wild, naturalized and planted species of Santa Clara County, linked to Oak & Apricot's tree key and ethnobotany guide.", idx_body, idx_css))
+
+# ---- ethnobotany profiles: key-it-out button and species-page links
+KEYCSS = ".keylink { display:flex; align-items:center; justify-content:center; min-height:48px; margin:0.9rem 0 0; padding:0 1rem; border-radius:10px; border:2px solid var(--oak); color:var(--oak); font-weight:700; text-decoration:none; text-align:center; }"
+keys, specs = collections.defaultdict(list), collections.defaultdict(list)
+for p in plants:
+    e = p.get("eth")
+    if not e:
+        continue
+    if p.get("key"):
+        if e.get("primary"):
+            keys[e["page"]].insert(0, p["key"])
+        else:
+            keys[e["page"]].append(p["key"])
+    if p.get("page", True):
+        specs[e["page"]].append(p)
+for f in sorted((root / "ethnobotany").glob("*/index.html")):
+    pg, t = f.parent.name, f.read_text()
+    t = re.sub(r"\n?    <!-- key-link -->.*?<!-- /key-link -->", "", t, flags=re.S)
+    t = re.sub(r"\n*    <!-- nature-link -->.*?<!-- /nature-link -->", "", t, flags=re.S)
+    k = keys.get(pg)
+    if k:
+        primary = any(p["eth"].get("primary") for p in plants if p.get("eth", {}).get("page") == pg)
+        qs = "g=" + urllib.parse.quote(k[0]["g"]) + (f"&amp;sp={k[0]['sp']}" if len(k) == 1 or primary else "")
+        t = t.replace("\n\n    <h2>History and uses</h2>",
+                      f'\n    <!-- key-link --><a class="keylink" href="/treeid/?{qs}">Not sure? Key it out in the Tree ID Field Guide →</a><!-- /key-link -->\n\n    <h2>History and uses</h2>', 1)
+        if ".keylink {" not in t:
+            t = t.replace("  </style>", "    " + KEYCSS + "\n  </style>", 1)
+    s = specs.get(pg)
+    if s:
+        links = " · ".join(f'<a href="/nature/{p["slug"]}/">{E(p["common"])}</a>' for p in sorted(s, key=lambda p: p["common"]))
+        lab = "Species page" if len(s) == 1 else "Species pages"
+        t = t.replace("\n\n    <h2>Sources</h2>",
+                      f'\n\n    <!-- nature-link --><h2>Nature of Santa Clara County</h2>\n    <p>{lab}: {links}</p><!-- /nature-link -->\n\n    <h2>Sources</h2>', 1)
+    f.write_text(t)
+print(len(pages), "species pages")

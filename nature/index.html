@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nature of Santa Clara County | Oak &amp; Apricot</title>
+  <meta name="description" content="Wild, naturalized and planted species of Santa Clara County, linked to Oak &amp; Apricot&#x27;s tree key and ethnobotany guide." />
+  <style>
+    :root { --oak:#1f3f2a; --cream:#f4efe6; --card:#fffdf8; --text:#2f4636; --muted:#5b6b5f; --line:#ddd4c4; }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--cream); color:var(--text); font-family:Arial, Helvetica, sans-serif; font-size:17px; line-height:1.55; }
+    .wrap { max-width:720px; margin:0 auto; padding:1rem 1rem 3rem; }
+    .crumbs { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1rem; }
+    .crumbs a:not(.homebtn) { display:inline-flex; align-items:center; min-height:44px; padding:0 0.9rem; border-radius:10px; background:var(--card); border:1px solid var(--line); color:var(--oak); font-weight:600; text-decoration:none; }
+    h1 { color:var(--oak); font-size:1.9rem; line-height:1.15; margin:0.25rem 0; }
+    .sci { color:var(--muted); margin:0; }
+    .tag { display:inline-block; font-size:0.9rem; font-weight:700; padding:0.25rem 0.7rem; border-radius:999px; background:#e7e1d4; color:var(--text); }
+    .tag.native { background:#d7e8d4; color:#1f4a26; } .tag.planted { background:#dce4ee; color:#26405e; }
+    .tag.naturalized { background:#efe1c6; color:#5e4515; } .tag.invasive { background:#f3d3cc; color:#7a2316; }
+    .facts { margin:0.75rem 0 1rem; }
+    .photo { margin:0 0 1rem; border-radius:12px; overflow:hidden; }
+    .photo img { display:block; width:100%; height:auto; }
+    .photo.empty { border:2px dashed var(--line); color:var(--muted); min-height:140px; display:flex; align-items:center; justify-content:center; font-style:italic; }
+    .summary { font-size:1.08rem; }
+    h2 { color:var(--oak); font-size:1.3rem; margin:1.75rem 0 0.6rem; border-bottom:2px solid var(--oak); padding-bottom:0.3rem; }
+    .card { display:block; background:var(--oak); color:#fff; text-decoration:none; border-radius:12px; padding:0.85rem 1rem; margin:0 0 0.6rem; }
+    .card b { display:block; font-size:1.08rem; } .card span { font-size:0.95rem; opacity:0.9; }
+    ul.rel { list-style:none; padding:0; margin:0; }
+    ul.rel li { margin:0 0 0.5rem; } ul.rel a { color:var(--oak); font-weight:700; } ul.rel i, ul.rel small { color:var(--muted); }
+    .refs a { color:var(--oak); }
+    footer { margin-top:2.5rem; color:var(--muted); font-size:0.9rem; text-align:center; } footer a { color:var(--oak); }
+
+    .lede { margin:0.25rem 0 1rem; }
+    .branches { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1rem; }
+    .branches span { padding:0.45rem 0.9rem; border-radius:10px; font-weight:700; }
+    .branches .on { background:var(--oak); color:#fff; } .branches .off { border:1px dashed var(--line); color:var(--muted); font-weight:400; }
+    input[type=search] { width:100%; font:inherit; min-height:48px; padding:0 0.9rem; border-radius:10px; border:1px solid var(--line); background:var(--card); }
+    .filter { display:flex; flex-wrap:wrap; gap:0.4rem; margin:0.75rem 0 0.5rem; }
+    .filter button { font:inherit; font-size:0.95rem; font-weight:700; min-height:40px; padding:0 0.85rem; border-radius:999px; border:2px solid var(--oak); background:var(--card); color:var(--oak); cursor:pointer; }
+    .filter button[aria-pressed="true"] { background:var(--oak); color:#fff; }
+    .shown { color:var(--muted); margin:0 0 0.5rem; }
+    h3.letter { color:var(--oak); margin:1.2rem 0 0.4rem; font-size:1.1rem; }
+    ul.az { list-style:none; padding:0; margin:0; }
+    ul.az li { display:flex; align-items:center; gap:0.5rem; background:var(--card); border:1px solid var(--line); border-radius:10px; margin:0 0 0.4rem; padding:0.55rem 0.8rem; }
+    ul.az a { flex:1; color:var(--oak); text-decoration:none; } ul.az b { display:block; } .az-sci { display:block; color:var(--muted); font-size:0.92rem; }
+    ul.az .tag { font-size:0.8rem; padding:0.15rem 0.55rem; }
+    .hide { display:none !important; }
+
+.homebtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:10px;background:#fffdf8;border:1px solid #ddd4c4;color:#1f3f2a;font:600 16px/1 Arial,Helvetica,sans-serif;text-decoration:none;box-sizing:border-box}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Back">
+      <a class="homebtn" href="/"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
+    </nav>
+    <h1>Nature of Santa Clara County</h1>
+    <p class="lede">Every plant on Oak &amp; Apricot in one place: what it is, where it comes from, and links to key it out, eat it or learn more. Wild, naturalized and planted species from the Valley floor to the hills.</p>
+    <div class="branches" aria-label="Branches"><span class="on">Plants · 161</span><span class="off">Fungi · later</span><span class="off">Animals · later</span></div>
+    <input type="search" id="q" placeholder="Search by common or scientific name" aria-label="Search species">
+    <div class="filter" role="group" aria-label="Filter by origin">
+      <button type="button" data-o="all" aria-pressed="true">All</button>
+      <button type="button" data-o="native" aria-pressed="false">Native 42</button>
+      <button type="button" data-o="naturalized" aria-pressed="false">Naturalized 15</button>
+      <button type="button" data-o="invasive" aria-pressed="false">Invasive 5</button>
+      <button type="button" data-o="planted" aria-pressed="false">Planted 99</button>
+    </div>
+    <p class="shown" id="shown"></p>
+    <h3 class="letter">A</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="afghan pine pinus brutia var. eldarica pine family (pinaceae)"><a href="/nature/afghan-pine/"><b>Afghan pine</b><span class="az-sci"><i>Pinus brutia</i> var. <i>eldarica</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="aleppo pine pinus halepensis pine family (pinaceae)"><a href="/nature/aleppo-pine/"><b>Aleppo pine</b><span class="az-sci"><i>Pinus halepensis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="almond prunus dulcis rose family (rosaceae)"><a href="/nature/almond/"><b>Almond</b><span class="az-sci"><i>Prunus dulcis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="american elm ulmus americana elm family (ulmaceae)"><a href="/nature/american-elm/"><b>American elm</b><span class="az-sci"><i>Ulmus americana</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="apple malus domestica rose family (rosaceae)"><a href="/nature/apple/"><b>Apple</b><span class="az-sci"><i>Malus domestica</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="apricot prunus armeniaca rose family (rosaceae)"><a href="/nature/apricot/"><b>Apricot</b><span class="az-sci"><i>Prunus armeniaca</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="argyle apple eucalyptus cinerea myrtle family (myrtaceae)"><a href="/nature/argyle-apple/"><b>Argyle apple</b><span class="az-sci"><i>Eucalyptus cinerea</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="arizona cypress hesperocyparis arizonica cypress family (cupressaceae)"><a href="/nature/arizona-cypress/"><b>Arizona cypress</b><span class="az-sci"><i>Hesperocyparis arizonica</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="arroyo willow salix lasiolepis willow family (salicaceae)"><a href="/nature/arroyo-willow/"><b>Arroyo willow</b><span class="az-sci"><i>Salix lasiolepis</i></span></a><span class="tag native">Native</span></li>
+    </ul>
+    <h3 class="letter">B</h3>
+    <ul class="az">
+      <li data-o="invasive" data-s="bermuda buttercup oxalis pes-caprae wood sorrel family (oxalidaceae)"><a href="/nature/bermuda-buttercup/"><b>Bermuda buttercup</b><span class="az-sci"><i>Oxalis pes-caprae</i></span></a><span class="tag invasive">Invasive</span></li>
+      <li data-o="native" data-s="bigleaf maple acer macrophyllum soapberry family (sapindaceae)"><a href="/nature/bigleaf-maple/"><b>Bigleaf maple</b><span class="az-sci"><i>Acer macrophyllum</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="black cottonwood populus trichocarpa willow family (salicaceae)"><a href="/nature/black-cottonwood/"><b>Black cottonwood</b><span class="az-sci"><i>Populus trichocarpa</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="invasive" data-s="black mustard brassica nigra mustard family (brassicaceae)"><a href="/nature/black-mustard/"><b>Black mustard</b><span class="az-sci"><i>Brassica nigra</i></span></a><span class="tag invasive">Invasive</span></li>
+      <li data-o="native" data-s="black sage salvia mellifera mint family (lamiaceae)"><a href="/nature/black-sage/"><b>Black sage</b><span class="az-sci"><i>Salvia mellifera</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="blireiana plum prunus ×blireiana rose family (rosaceae)"><a href="/nature/blireiana-plum/"><b>Blireiana plum</b><span class="az-sci"><i>Prunus ×blireiana</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="blue elderberry sambucus nigra subsp. caerulea muskroot family (adoxaceae)"><a href="/nature/blue-elderberry/"><b>Blue elderberry</b><span class="az-sci"><i>Sambucus nigra</i> subsp. <i>caerulea</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="blue oak quercus douglasii beech family (fagaceae)"><a href="/nature/blue-oak/"><b>Blue oak</b><span class="az-sci"><i>Quercus douglasii</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="box elder acer negundo soapberry family (sapindaceae)"><a href="/nature/box-elder/"><b>Box elder</b><span class="az-sci"><i>Acer negundo</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="bushy yate eucalyptus conferruminata myrtle family (myrtaceae)"><a href="/nature/bushy-yate/"><b>Bushy yate</b><span class="az-sci"><i>Eucalyptus conferruminata</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">C</h3>
+    <ul class="az">
+      <li data-o="native" data-s="california ash fraxinus dipetala olive family (oleaceae)"><a href="/nature/california-ash/"><b>California ash</b><span class="az-sci"><i>Fraxinus dipetala</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="california bay umbellularia californica laurel family (lauraceae)"><a href="/nature/california-bay/"><b>California bay</b><span class="az-sci"><i>Umbellularia californica</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="california black oak quercus kelloggii beech family (fagaceae)"><a href="/nature/california-black-oak/"><b>California black oak</b><span class="az-sci"><i>Quercus kelloggii</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="california black walnut juglans hindsii walnut family (juglandaceae)"><a href="/nature/black-walnut/"><b>California black walnut</b><span class="az-sci"><i>Juglans hindsii</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="california blackberry rubus ursinus rose family (rosaceae)"><a href="/nature/california-blackberry/"><b>California blackberry</b><span class="az-sci"><i>Rubus ursinus</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="california sycamore platanus racemosa plane-tree family (platanaceae)"><a href="/nature/california-sycamore/"><b>California sycamore</b><span class="az-sci"><i>Platanus racemosa</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="california wild rose rosa californica rose family (rosaceae)"><a href="/nature/california-wild-rose/"><b>California wild rose</b><span class="az-sci"><i>Rosa californica</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="callery pear pyrus calleryana rose family (rosaceae)"><a href="/nature/callery-pear/"><b>Callery pear</b><span class="az-sci"><i>Pyrus calleryana</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="canary island pine pinus canariensis pine family (pinaceae)"><a href="/nature/canary-island-pine/"><b>Canary Island pine</b><span class="az-sci"><i>Pinus canariensis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="canyon live oak quercus chrysolepis beech family (fagaceae)"><a href="/nature/canyon-live-oak/"><b>Canyon live oak</b><span class="az-sci"><i>Quercus chrysolepis</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="carob ceratonia siliqua pea family (fabaceae)"><a href="/nature/carob/"><b>Carob</b><span class="az-sci"><i>Ceratonia siliqua</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="carolina laurel cherry prunus caroliniana rose family (rosaceae)"><a href="/nature/carolina-laurel-cherry/"><b>Carolina laurel cherry</b><span class="az-sci"><i>Prunus caroliniana</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="catalina cherry prunus ilicifolia subsp. lyonii rose family (rosaceae)"><a href="/nature/catalina-cherry/"><b>Catalina cherry</b><span class="az-sci"><i>Prunus ilicifolia</i> subsp. <i>lyonii</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="cattail typha spp. cattail family (typhaceae)"><a href="/nature/cattail/"><b>Cattail</b><span class="az-sci"><i>Typha</i> spp.</span></a><span class="tag native">Native</span></li>
+      <li data-o="naturalized" data-s="cheeseweed mallow malva parviflora mallow family (malvaceae)"><a href="/nature/cheeseweed-mallow/"><b>Cheeseweed mallow</b><span class="az-sci"><i>Malva parviflora</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="naturalized" data-s="cherry laurel prunus laurocerasus rose family (rosaceae)"><a href="/nature/cherry-laurel/"><b>Cherry laurel</b><span class="az-sci"><i>Prunus laurocerasus</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="naturalized" data-s="cherry plum prunus cerasifera rose family (rosaceae)"><a href="/nature/cherry-plum/"><b>Cherry plum</b><span class="az-sci"><i>Prunus cerasifera</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="native" data-s="chia salvia columbariae mint family (lamiaceae)"><a href="/nature/chia/"><b>Chia</b><span class="az-sci"><i>Salvia columbariae</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="naturalized" data-s="chickweed stellaria media pink family (caryophyllaceae)"><a href="/nature/chickweed/"><b>Chickweed</b><span class="az-sci"><i>Stellaria media</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="planted" data-s="chinese elm ulmus parvifolia elm family (ulmaceae)"><a href="/nature/chinese-elm/"><b>Chinese elm</b><span class="az-sci"><i>Ulmus parvifolia</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="chinese hackberry celtis sinensis hemp family (cannabaceae)"><a href="/nature/chinese-hackberry/"><b>Chinese hackberry</b><span class="az-sci"><i>Celtis sinensis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="citrus citrus spp. rue family (rutaceae)"><a href="/nature/citrus/"><b>Citrus</b><span class="az-sci"><i>Citrus</i> spp.</span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="coast live oak quercus agrifolia beech family (fagaceae)"><a href="/nature/coast-live-oak/"><b>Coast live oak</b><span class="az-sci"><i>Quercus agrifolia</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="coast redwood sequoia sempervirens cypress family (cupressaceae)"><a href="/nature/coast-redwood/"><b>Coast redwood</b><span class="az-sci"><i>Sequoia sempervirens</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="common hackberry celtis occidentalis hemp family (cannabaceae)"><a href="/nature/common-hackberry/"><b>Common hackberry</b><span class="az-sci"><i>Celtis occidentalis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="coolibah eucalyptus microtheca myrtle family (myrtaceae)"><a href="/nature/coolibah/"><b>Coolibah</b><span class="az-sci"><i>Eucalyptus microtheca</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="coral gum eucalyptus torquata myrtle family (myrtaceae)"><a href="/nature/coral-gum/"><b>Coral gum</b><span class="az-sci"><i>Eucalyptus torquata</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="cork oak quercus suber beech family (fagaceae)"><a href="/nature/cork-oak/"><b>Cork oak</b><span class="az-sci"><i>Quercus suber</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="corkscrew willow salix matsudana &#x27;tortuosa&#x27; willow family (salicaceae)"><a href="/nature/corkscrew-willow/"><b>Corkscrew willow</b><span class="az-sci"><i>Salix matsudana</i> &#x27;Tortuosa&#x27;</span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="coulter pine pinus coulteri pine family (pinaceae)"><a href="/nature/coulter-pine/"><b>Coulter pine</b><span class="az-sci"><i>Pinus coulteri</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="naturalized" data-s="curly dock rumex crispus buckwheat family (polygonaceae)"><a href="/nature/curly-dock/"><b>Curly dock</b><span class="az-sci"><i>Rumex crispus</i></span></a><span class="tag naturalized">Naturalized</span></li>
+    </ul>
+    <h3 class="letter">D</h3>
+    <ul class="az">
+      <li data-o="naturalized" data-s="dandelion taraxacum officinale sunflower family (asteraceae)"><a href="/nature/dandelion/"><b>Dandelion</b><span class="az-sci"><i>Taraxacum officinale</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="planted" data-s="dawn redwood metasequoia glyptostroboides cypress family (cupressaceae)"><a href="/nature/dawn-redwood/"><b>Dawn redwood</b><span class="az-sci"><i>Metasequoia glyptostroboides</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="daylily hemerocallis spp. asphodel family (asphodelaceae)"><a href="/nature/daylily/"><b>Daylily</b><span class="az-sci"><i>Hemerocallis</i> spp.</span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="douglas-fir pseudotsuga menziesii pine family (pinaceae)"><a href="/nature/douglas-fir/"><b>Douglas-fir</b><span class="az-sci"><i>Pseudotsuga menziesii</i></span></a><span class="tag native">Native</span></li>
+    </ul>
+    <h3 class="letter">E</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="eastern redbud cercis canadensis pea family (fabaceae)"><a href="/nature/eastern-redbud/"><b>Eastern redbud</b><span class="az-sci"><i>Cercis canadensis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="english oak quercus robur beech family (fagaceae)"><a href="/nature/english-oak/"><b>English oak</b><span class="az-sci"><i>Quercus robur</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="european hackberry celtis australis hemp family (cannabaceae)"><a href="/nature/european-hackberry/"><b>European hackberry</b><span class="az-sci"><i>Celtis australis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="european plum and prune prunus domestica rose family (rosaceae)"><a href="/nature/european-plum/"><b>European plum and prune</b><span class="az-sci"><i>Prunus domestica</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">F</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="fig ficus carica fig family (moraceae)"><a href="/nature/fig/"><b>Fig</b><span class="az-sci"><i>Ficus carica</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="forest red gum eucalyptus tereticornis myrtle family (myrtaceae)"><a href="/nature/forest-red-gum/"><b>Forest red gum</b><span class="az-sci"><i>Eucalyptus tereticornis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="freeman maple acer ×freemanii soapberry family (sapindaceae)"><a href="/nature/freeman-maple/"><b>Freeman maple</b><span class="az-sci"><i>Acer ×freemanii</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="fremont cottonwood populus fremontii willow family (salicaceae)"><a href="/nature/fremont-cottonwood/"><b>Fremont cottonwood</b><span class="az-sci"><i>Populus fremontii</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="fuchsia fuchsia spp. evening primrose family (onagraceae)"><a href="/nature/fuchsia/"><b>Fuchsia</b><span class="az-sci"><i>Fuchsia</i> spp.</span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">G</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="garden roses rosa spp. rose family (rosaceae)"><a href="/nature/garden-roses/"><b>Garden roses</b><span class="az-sci"><i>Rosa</i> spp.</span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="giant sequoia sequoiadendron giganteum cypress family (cupressaceae)"><a href="/nature/giant-sequoia/"><b>Giant sequoia</b><span class="az-sci"><i>Sequoiadendron giganteum</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="ginkgo ginkgo biloba ginkgo family (ginkgoaceae)"><a href="/nature/ginkgo/"><b>Ginkgo</b><span class="az-sci"><i>Ginkgo biloba</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="gray pine pinus sabiniana pine family (pinaceae)"><a href="/nature/gray-pine/"><b>Gray pine</b><span class="az-sci"><i>Pinus sabiniana</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="green ash fraxinus pennsylvanica olive family (oleaceae)"><a href="/nature/green-ash/"><b>Green ash</b><span class="az-sci"><i>Fraxinus pennsylvanica</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">H</h3>
+    <ul class="az">
+      <li data-o="invasive" data-s="himalayan blackberry rubus armeniacus rose family (rosaceae)"><a href="/nature/himalayan-blackberry/"><b>Himalayan blackberry</b><span class="az-sci"><i>Rubus armeniacus</i></span></a><span class="tag invasive">Invasive</span></li>
+      <li data-o="native" data-s="hollyleaf cherry prunus ilicifolia rose family (rosaceae)"><a href="/nature/hollyleaf-cherry/"><b>Hollyleaf cherry</b><span class="az-sci"><i>Prunus ilicifolia</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="holm oak quercus ilex beech family (fagaceae)"><a href="/nature/holm-oak/"><b>Holm oak</b><span class="az-sci"><i>Quercus ilex</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="hungarian oak quercus frainetto beech family (fagaceae)"><a href="/nature/hungarian-oak/"><b>Hungarian oak</b><span class="az-sci"><i>Quercus frainetto</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">I</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="incense cedar calocedrus decurrens cypress family (cupressaceae)"><a href="/nature/incense-cedar/"><b>Incense cedar</b><span class="az-sci"><i>Calocedrus decurrens</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="interior live oak quercus wislizeni beech family (fagaceae)"><a href="/nature/interior-live-oak/"><b>Interior live oak</b><span class="az-sci"><i>Quercus wislizeni</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="italian alder alnus cordata birch family (betulaceae)"><a href="/nature/italian-alder/"><b>Italian alder</b><span class="az-sci"><i>Alnus cordata</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="italian cypress cupressus sempervirens cypress family (cupressaceae)"><a href="/nature/italian-cypress/"><b>Italian cypress</b><span class="az-sci"><i>Cupressus sempervirens</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="italian stone pine pinus pinea pine family (pinaceae)"><a href="/nature/italian-stone-pine/"><b>Italian stone pine</b><span class="az-sci"><i>Pinus pinea</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">J</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="japanese black pine pinus thunbergii pine family (pinaceae)"><a href="/nature/japanese-black-pine/"><b>Japanese black pine</b><span class="az-sci"><i>Pinus thunbergii</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="japanese flowering cherry prunus serrulata rose family (rosaceae)"><a href="/nature/japanese-flowering-cherry/"><b>Japanese flowering cherry</b><span class="az-sci"><i>Prunus serrulata</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="japanese flowering crabapple malus ×floribunda rose family (rosaceae)"><a href="/nature/japanese-flowering-crabapple/"><b>Japanese flowering crabapple</b><span class="az-sci"><i>Malus ×floribunda</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="japanese maple acer palmatum soapberry family (sapindaceae)"><a href="/nature/japanese-maple/"><b>Japanese maple</b><span class="az-sci"><i>Acer palmatum</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="japanese plum prunus salicina rose family (rosaceae)"><a href="/nature/japanese-plum/"><b>Japanese plum</b><span class="az-sci"><i>Prunus salicina</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="jujube ziziphus jujuba buckthorn family (rhamnaceae)"><a href="/nature/jujube/"><b>Jujube</b><span class="az-sci"><i>Ziziphus jujuba</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">K</h3>
+    <ul class="az">
+      <li data-o="native" data-s="knobcone pine pinus attenuata pine family (pinaceae)"><a href="/nature/knobcone-pine/"><b>Knobcone pine</b><span class="az-sci"><i>Pinus attenuata</i></span></a><span class="tag native">Native</span></li>
+    </ul>
+    <h3 class="letter">L</h3>
+    <ul class="az">
+      <li data-o="naturalized" data-s="lamb&#x27;s quarters chenopodium album amaranth family (amaranthaceae)"><a href="/nature/lambs-quarters/"><b>Lamb&#x27;s quarters</b><span class="az-sci"><i>Chenopodium album</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="planted" data-s="lavender lavandula spp. mint family (lamiaceae)"><a href="/nature/lavender/"><b>Lavender</b><span class="az-sci"><i>Lavandula</i> spp.</span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="leather oak quercus durata beech family (fagaceae)"><a href="/nature/leather-oak/"><b>Leather oak</b><span class="az-sci"><i>Quercus durata</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="lemon-scented gum corymbia citriodora myrtle family (myrtaceae)"><a href="/nature/lemon-scented-gum/"><b>Lemon-scented gum</b><span class="az-sci"><i>Corymbia citriodora</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="leyland cypress ×cuprocyparis leylandii cypress family (cupressaceae)"><a href="/nature/leyland-cypress/"><b>Leyland cypress</b><span class="az-sci"><i>×Cuprocyparis leylandii</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="linden tilia spp. mallow family (malvaceae)"><a href="/nature/linden/"><b>Linden</b><span class="az-sci"><i>Tilia</i> spp.</span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="lombardy poplar populus nigra &#x27;italica&#x27; willow family (salicaceae)"><a href="/nature/lombardy-poplar/"><b>Lombardy poplar</b><span class="az-sci"><i>Populus nigra</i> &#x27;Italica&#x27;</span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="london plane platanus ×hispanica plane-tree family (platanaceae)"><a href="/nature/london-plane/"><b>London plane</b><span class="az-sci"><i>Platanus ×hispanica</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="loquat eriobotrya japonica rose family (rosaceae)"><a href="/nature/loquat/"><b>Loquat</b><span class="az-sci"><i>Eriobotrya japonica</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">M</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="manna gum eucalyptus viminalis myrtle family (myrtaceae)"><a href="/nature/manna-gum/"><b>Manna gum</b><span class="az-sci"><i>Eucalyptus viminalis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="manzanita arctostaphylos spp. heath family (ericaceae)"><a href="/nature/manzanita/"><b>Manzanita</b><span class="az-sci"><i>Arctostaphylos</i> spp.</span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="miner&#x27;s lettuce claytonia perfoliata miner&#x27;s lettuce family (montiaceae)"><a href="/nature/miners-lettuce/"><b>Miner&#x27;s lettuce</b><span class="az-sci"><i>Claytonia perfoliata</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="monterey cypress hesperocyparis macrocarpa cypress family (cupressaceae)"><a href="/nature/monterey-cypress/"><b>Monterey cypress</b><span class="az-sci"><i>Hesperocyparis macrocarpa</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="monterey pine pinus radiata pine family (pinaceae)"><a href="/nature/monterey-pine/"><b>Monterey pine</b><span class="az-sci"><i>Pinus radiata</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="mulberry morus alba, m. nigra mulberry family (moraceae)"><a href="/nature/mulberry/"><b>Mulberry</b><span class="az-sci"><i>Morus alba</i>, <i>M. nigra</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">N</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="narrow-leaved black peppermint eucalyptus nicholii myrtle family (myrtaceae)"><a href="/nature/narrow-leaved-black-peppermint/"><b>Narrow-leaved black peppermint</b><span class="az-sci"><i>Eucalyptus nicholii</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="narrowleaf willow salix exigua willow family (salicaceae)"><a href="/nature/narrowleaf-willow/"><b>Narrowleaf willow</b><span class="az-sci"><i>Salix exigua</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="invasive" data-s="nasturtium tropaeolum majus nasturtium family (tropaeolaceae)"><a href="/nature/nasturtium/"><b>Nasturtium</b><span class="az-sci"><i>Tropaeolum majus</i></span></a><span class="tag invasive">Invasive</span></li>
+      <li data-o="planted" data-s="natal plum carissa macrocarpa dogbane family (apocynaceae)"><a href="/nature/natal-plum/"><b>Natal plum</b><span class="az-sci"><i>Carissa macrocarpa</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="northern red oak quercus rubra beech family (fagaceae)"><a href="/nature/northern-red-oak/"><b>Northern red oak</b><span class="az-sci"><i>Quercus rubra</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">O</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="olive olea europaea olive family (oleaceae)"><a href="/nature/olive/"><b>Olive</b><span class="az-sci"><i>Olea europaea</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="oregon ash fraxinus latifolia olive family (oleaceae)"><a href="/nature/oregon-ash/"><b>Oregon ash</b><span class="az-sci"><i>Fraxinus latifolia</i></span></a><span class="tag native">Native</span></li>
+    </ul>
+    <h3 class="letter">P</h3>
+    <ul class="az">
+      <li data-o="native" data-s="pacific willow salix lasiandra willow family (salicaceae)"><a href="/nature/pacific-willow/"><b>Pacific willow</b><span class="az-sci"><i>Salix lasiandra</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="peach and nectarine prunus persica rose family (rosaceae)"><a href="/nature/peach/"><b>Peach and nectarine</b><span class="az-sci"><i>Prunus persica</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="persimmon diospyros kaki ebony family (ebenaceae)"><a href="/nature/persimmon/"><b>Persimmon</b><span class="az-sci"><i>Diospyros kaki</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="peruvian pepper tree schinus molle cashew family (anacardiaceae)"><a href="/nature/peruvian-pepper-tree/"><b>Peruvian pepper tree</b><span class="az-sci"><i>Schinus molle</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="pin oak quercus palustris beech family (fagaceae)"><a href="/nature/pin-oak/"><b>Pin oak</b><span class="az-sci"><i>Quercus palustris</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="pineapple guava acca sellowiana myrtle family (myrtaceae)"><a href="/nature/pineapple-guava/"><b>Pineapple guava</b><span class="az-sci"><i>Acca sellowiana</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="pineapple sage salvia elegans mint family (lamiaceae)"><a href="/nature/pineapple-sage/"><b>Pineapple sage</b><span class="az-sci"><i>Salvia elegans</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="pineapple weed matricaria discoidea sunflower family (asteraceae)"><a href="/nature/pineapple-weed/"><b>Pineapple weed</b><span class="az-sci"><i>Matricaria discoidea</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="pomegranate punica granatum loosestrife family (lythraceae)"><a href="/nature/pomegranate/"><b>Pomegranate</b><span class="az-sci"><i>Punica granatum</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="portugal laurel prunus lusitanica rose family (rosaceae)"><a href="/nature/portugal-laurel/"><b>Portugal laurel</b><span class="az-sci"><i>Prunus lusitanica</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="naturalized" data-s="prickly pear opuntia ficus-indica cactus family (cactaceae)"><a href="/nature/prickly-pear/"><b>Prickly pear</b><span class="az-sci"><i>Opuntia ficus-indica</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="planted" data-s="purple crabapple malus ×purpurea rose family (rosaceae)"><a href="/nature/purple-crabapple/"><b>Purple crabapple</b><span class="az-sci"><i>Malus ×purpurea</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="naturalized" data-s="purslane portulaca oleracea purslane family (portulacaceae)"><a href="/nature/purslane/"><b>Purslane</b><span class="az-sci"><i>Portulaca oleracea</i></span></a><span class="tag naturalized">Naturalized</span></li>
+    </ul>
+    <h3 class="letter">R</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="raywood ash fraxinus angustifolia &#x27;raywood&#x27; olive family (oleaceae)"><a href="/nature/raywood-ash/"><b>Raywood ash</b><span class="az-sci"><i>Fraxinus angustifolia</i> &#x27;Raywood&#x27;</span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="red ironbark eucalyptus sideroxylon myrtle family (myrtaceae)"><a href="/nature/red-ironbark/"><b>Red ironbark</b><span class="az-sci"><i>Eucalyptus sideroxylon</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="red maple acer rubrum soapberry family (sapindaceae)"><a href="/nature/red-maple/"><b>Red maple</b><span class="az-sci"><i>Acer rubrum</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="red willow salix laevigata willow family (salicaceae)"><a href="/nature/red-willow/"><b>Red willow</b><span class="az-sci"><i>Salix laevigata</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="red-flowering gum corymbia ficifolia myrtle family (myrtaceae)"><a href="/nature/red-flowering-gum/"><b>Red-flowering gum</b><span class="az-sci"><i>Corymbia ficifolia</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="naturalized" data-s="river red gum eucalyptus camaldulensis myrtle family (myrtaceae)"><a href="/nature/river-red-gum/"><b>River red gum</b><span class="az-sci"><i>Eucalyptus camaldulensis</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="planted" data-s="rosemary salvia rosmarinus mint family (lamiaceae)"><a href="/nature/rosemary/"><b>Rosemary</b><span class="az-sci"><i>Salvia rosmarinus</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">S</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="scarlet oak quercus coccinea beech family (fagaceae)"><a href="/nature/scarlet-oak/"><b>Scarlet oak</b><span class="az-sci"><i>Quercus coccinea</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="scrub oak quercus berberidifolia beech family (fagaceae)"><a href="/nature/scrub-oak/"><b>Scrub oak</b><span class="az-sci"><i>Quercus berberidifolia</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="shamel ash fraxinus uhdei olive family (oleaceae)"><a href="/nature/shamel-ash/"><b>Shamel ash</b><span class="az-sci"><i>Fraxinus uhdei</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="shumard oak quercus shumardii beech family (fagaceae)"><a href="/nature/shumard-oak/"><b>Shumard oak</b><span class="az-sci"><i>Quercus shumardii</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="naturalized" data-s="siberian elm ulmus pumila elm family (ulmaceae)"><a href="/nature/siberian-elm/"><b>Siberian elm</b><span class="az-sci"><i>Ulmus pumila</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="planted" data-s="silver dollar gum eucalyptus polyanthemos myrtle family (myrtaceae)"><a href="/nature/silver-dollar-gum/"><b>Silver dollar gum</b><span class="az-sci"><i>Eucalyptus polyanthemos</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="silver maple acer saccharinum soapberry family (sapindaceae)"><a href="/nature/silver-maple/"><b>Silver maple</b><span class="az-sci"><i>Acer saccharinum</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="society garlic tulbaghia violacea amaryllis family (amaryllidaceae)"><a href="/nature/society-garlic/"><b>Society garlic</b><span class="az-sci"><i>Tulbaghia violacea</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="southern live oak quercus virginiana beech family (fagaceae)"><a href="/nature/southern-live-oak/"><b>Southern live oak</b><span class="az-sci"><i>Quercus virginiana</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="naturalized" data-s="sow thistle sonchus oleraceus sunflower family (asteraceae)"><a href="/nature/sow-thistle/"><b>Sow thistle</b><span class="az-sci"><i>Sonchus oleraceus</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="naturalized" data-s="spearmint mentha spicata mint family (lamiaceae)"><a href="/nature/spearmint/"><b>Spearmint</b><span class="az-sci"><i>Mentha spicata</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="planted" data-s="spotted gum corymbia maculata myrtle family (myrtaceae)"><a href="/nature/spotted-gum/"><b>Spotted gum</b><span class="az-sci"><i>Corymbia maculata</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="stinging nettle urtica dioica nettle family (urticaceae)"><a href="/nature/stinging-nettle/"><b>Stinging nettle</b><span class="az-sci"><i>Urtica dioica</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="strawberry guava psidium cattleianum myrtle family (myrtaceae)"><a href="/nature/strawberry-guava/"><b>Strawberry guava</b><span class="az-sci"><i>Psidium cattleianum</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="strawberry tree arbutus unedo heath family (ericaceae)"><a href="/nature/strawberry-tree/"><b>Strawberry tree</b><span class="az-sci"><i>Arbutus unedo</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="sugar gum eucalyptus cladocalyx myrtle family (myrtaceae)"><a href="/nature/sugar-gum/"><b>Sugar gum</b><span class="az-sci"><i>Eucalyptus cladocalyx</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="swamp mahogany eucalyptus robusta myrtle family (myrtaceae)"><a href="/nature/swamp-mahogany/"><b>Swamp mahogany</b><span class="az-sci"><i>Eucalyptus robusta</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="sweet bay laurus nobilis laurel family (lauraceae)"><a href="/nature/sweet-bay/"><b>Sweet bay</b><span class="az-sci"><i>Laurus nobilis</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-s="sweet cherry prunus avium rose family (rosaceae)"><a href="/nature/sweet-cherry/"><b>Sweet cherry</b><span class="az-sci"><i>Prunus avium</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">T</h3>
+    <ul class="az">
+      <li data-o="naturalized" data-s="tasmanian blue gum eucalyptus globulus myrtle family (myrtaceae)"><a href="/nature/tasmanian-blue-gum/"><b>Tasmanian blue gum</b><span class="az-sci"><i>Eucalyptus globulus</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="planted" data-s="torrey pine pinus torreyana pine family (pinaceae)"><a href="/nature/torrey-pine/"><b>Torrey pine</b><span class="az-sci"><i>Pinus torreyana</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="toyon heteromeles arbutifolia rose family (rosaceae)"><a href="/nature/toyon/"><b>Toyon</b><span class="az-sci"><i>Heteromeles arbutifolia</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="trident maple acer buergerianum soapberry family (sapindaceae)"><a href="/nature/trident-maple/"><b>Trident maple</b><span class="az-sci"><i>Acer buergerianum</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">V</h3>
+    <ul class="az">
+      <li data-o="native" data-s="valley oak quercus lobata beech family (fagaceae)"><a href="/nature/valley-oak/"><b>Valley oak</b><span class="az-sci"><i>Quercus lobata</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="velvet ash fraxinus velutina olive family (oleaceae)"><a href="/nature/velvet-ash/"><b>Velvet ash</b><span class="az-sci"><i>Fraxinus velutina</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">W</h3>
+    <ul class="az">
+      <li data-o="planted" data-s="weeping willow salix babylonica willow family (salicaceae)"><a href="/nature/weeping-willow/"><b>Weeping willow</b><span class="az-sci"><i>Salix babylonica</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-s="western chokecherry prunus virginiana var. demissa rose family (rosaceae)"><a href="/nature/western-chokecherry/"><b>Western chokecherry</b><span class="az-sci"><i>Prunus virginiana</i> var. <i>demissa</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="western redbud cercis occidentalis pea family (fabaceae)"><a href="/nature/western-redbud/"><b>Western redbud</b><span class="az-sci"><i>Cercis occidentalis</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="native" data-s="white alder alnus rhombifolia birch family (betulaceae)"><a href="/nature/white-alder/"><b>White alder</b><span class="az-sci"><i>Alnus rhombifolia</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="white ironbark eucalyptus leucoxylon myrtle family (myrtaceae)"><a href="/nature/white-ironbark/"><b>White ironbark</b><span class="az-sci"><i>Eucalyptus leucoxylon</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="naturalized" data-s="white poplar populus alba willow family (salicaceae)"><a href="/nature/white-poplar/"><b>White poplar</b><span class="az-sci"><i>Populus alba</i></span></a><span class="tag naturalized">Naturalized</span></li>
+      <li data-o="invasive" data-s="wild radish raphanus sativus × r. raphanistrum mustard family (brassicaceae)"><a href="/nature/wild-radish/"><b>Wild radish</b><span class="az-sci"><i>Raphanus sativus</i> × <i>R. raphanistrum</i></span></a><span class="tag invasive">Invasive</span></li>
+      <li data-o="planted" data-s="willow oak quercus phellos beech family (fagaceae)"><a href="/nature/willow-oak/"><b>Willow oak</b><span class="az-sci"><i>Quercus phellos</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <h3 class="letter">Y</h3>
+    <ul class="az">
+      <li data-o="native" data-s="yerba buena clinopodium douglasii mint family (lamiaceae)"><a href="/nature/yerba-buena/"><b>Yerba buena</b><span class="az-sci"><i>Clinopodium douglasii</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="planted" data-s="yoshino cherry prunus ×yedoensis rose family (rosaceae)"><a href="/nature/yoshino-cherry/"><b>Yoshino cherry</b><span class="az-sci"><i>Prunus ×yedoensis</i></span></a><span class="tag planted">Planted</span></li>
+    </ul>
+    <script>
+      const picked = new Set(), q = document.getElementById("q");
+      function apply() {
+        const t = q.value.trim().toLowerCase(); let n = 0;
+        document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
+        document.querySelectorAll("ul.az li").forEach(li => { const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)); li.classList.toggle("hide", !ok); if (ok) n++; });
+        document.querySelectorAll("ul.az").forEach(ul => { const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); });
+        document.getElementById("shown").textContent = n + " of 161 species";
+      }
+      document.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => { const o = b.dataset.o; if (o === "all") picked.clear(); else picked.has(o) ? picked.delete(o) : picked.add(o); apply(); }));
+      q.addEventListener("input", apply); apply();
+    </script>
+    <footer><a href="/">Oak &amp; Apricot</a> · A local nature resource for Santa Clara County</footer>
+  </div>
+</body>
+</html>

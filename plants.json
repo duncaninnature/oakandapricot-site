@@ -1,331 +1,2429 @@
 {
-  "about": "Shared plant list for oakandapricot.com. One entry per species; each says which O&A pages cover it. Run scripts/build_links.py after editing.",
-  "plants": [
-    {
-      "sci": "Quercus agrifolia",
-      "common": "Coast live oak",
-      "key": {
-        "g": "Quercus",
-        "sp": "ag"
-      },
-      "eth": {
-        "page": "acorns",
-        "label": "acorns"
-      }
-    },
-    {
-      "sci": "Quercus lobata",
-      "common": "Valley oak",
-      "key": {
-        "g": "Quercus",
-        "sp": "lo"
-      },
-      "eth": {
-        "page": "acorns",
-        "label": "acorns"
-      }
-    },
-    {
-      "sci": "Quercus douglasii",
-      "common": "Blue oak",
-      "key": {
-        "g": "Quercus",
-        "sp": "do"
-      },
-      "eth": {
-        "page": "acorns",
-        "label": "acorns"
-      }
-    },
-    {
-      "sci": "Quercus kelloggii",
-      "common": "California black oak",
-      "key": {
-        "g": "Quercus",
-        "sp": "ke"
-      },
-      "eth": {
-        "page": "acorns",
-        "label": "acorns"
-      }
-    },
-    {
-      "sci": "Prunus ilicifolia",
-      "common": "Hollyleaf cherry",
-      "key": {
-        "g": "Prunus",
-        "sp": "il"
-      },
-      "eth": {
-        "page": "catalina-cherry",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Prunus ilicifolia subsp. lyonii",
-      "common": "Catalina cherry",
-      "key": {
-        "g": "Prunus",
-        "sp": "ly"
-      },
-      "eth": {
-        "page": "catalina-cherry",
-        "label": "fruit",
-        "primary": true
-      }
-    },
-    {
-      "sci": "Prunus cerasifera",
-      "common": "Cherry plum",
-      "key": {
-        "g": "Prunus",
-        "sp": "cf"
-      },
-      "eth": {
-        "page": "cherry-plum",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Prunus domestica",
-      "common": "European plum, prune",
-      "key": {
-        "g": "Prunus",
-        "sp": "do"
-      },
-      "eth": {
-        "page": "european-plum",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Prunus salicina",
-      "common": "Japanese plum",
-      "key": {
-        "g": "Prunus",
-        "sp": "sl"
-      },
-      "eth": {
-        "page": "japanese-plum",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Prunus avium",
-      "common": "Sweet cherry",
-      "key": {
-        "g": "Prunus",
-        "sp": "av"
-      },
-      "eth": {
-        "page": "sweet-cherry",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Prunus armeniaca",
-      "common": "Apricot",
-      "key": {
-        "g": "Prunus",
-        "sp": "ar"
-      },
-      "eth": {
-        "page": "apricot",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Prunus persica",
-      "common": "Peach, nectarine",
-      "key": {
-        "g": "Prunus",
-        "sp": "pe"
-      },
-      "eth": {
-        "page": "peach",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Prunus dulcis",
-      "common": "Almond",
-      "key": {
-        "g": "Prunus",
-        "sp": "du"
-      },
-      "eth": {
-        "page": "almond",
-        "label": "nuts"
-      }
-    },
-    {
-      "sci": "Pinus pinea",
-      "common": "Italian stone pine",
-      "key": {
-        "g": "Pines",
-        "sp": "pn"
-      },
-      "eth": {
-        "page": "stone-pine",
-        "label": "pine nuts"
-      }
-    },
-    {
-      "sci": "Ginkgo biloba",
-      "common": "Ginkgo",
-      "key": {
-        "g": "Conifers",
-        "sp": "gi"
-      },
-      "eth": {
-        "page": "ginkgo",
-        "label": "seeds, with care"
-      }
-    },
-    {
-      "sci": "Celtis sinensis",
-      "common": "Chinese hackberry",
-      "key": {
-        "g": "Celtis",
-        "sp": "si"
-      },
-      "eth": {
-        "page": "hackberry",
-        "label": "berries"
-      }
-    },
-    {
-      "sci": "Celtis australis",
-      "common": "European hackberry",
-      "key": {
-        "g": "Celtis",
-        "sp": "au"
-      },
-      "eth": {
-        "page": "hackberry",
-        "label": "berries"
-      }
-    },
-    {
-      "sci": "Celtis occidentalis",
-      "common": "Common hackberry",
-      "key": {
-        "g": "Celtis",
-        "sp": "oc"
-      },
-      "eth": {
-        "page": "hackberry",
-        "label": "berries"
-      }
-    },
-    {
-      "sci": "Celtis laevigata",
-      "common": "Sugarberry",
-      "key": {
-        "g": "Celtis",
-        "sp": "la"
-      },
-      "eth": {
-        "page": "hackberry",
-        "label": "berries"
-      }
-    },
-    {
-      "sci": "Celtis reticulata",
-      "common": "Netleaf hackberry",
-      "key": {
-        "g": "Celtis",
-        "sp": "re"
-      },
-      "eth": {
-        "page": "hackberry",
-        "label": "berries"
-      }
-    },
-    {
-      "sci": "Malus domestica",
-      "common": "Apple",
-      "key": {
-        "g": "Malus",
-        "sp": "do"
-      },
-      "eth": {
-        "page": "apple",
-        "label": "fruit",
-        "primary": true
-      }
-    },
-    {
-      "sci": "Malus sylvestris",
-      "common": "European crabapple",
-      "key": {
-        "g": "Malus",
-        "sp": "sy"
-      },
-      "eth": {
-        "page": "apple",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Malus ×floribunda",
-      "common": "Japanese flowering crabapple",
-      "key": {
-        "g": "Malus",
-        "sp": "fl"
-      },
-      "eth": {
-        "page": "apple",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Malus baccata",
-      "common": "Siberian crabapple",
-      "key": {
-        "g": "Malus",
-        "sp": "ba"
-      },
-      "eth": {
-        "page": "apple",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Malus ×zumi",
-      "common": "Zumi crabapple",
-      "key": {
-        "g": "Malus",
-        "sp": "zu"
-      },
-      "eth": {
-        "page": "apple",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Malus ×purpurea",
-      "common": "Purple crabapple",
-      "key": {
-        "g": "Malus",
-        "sp": "pu"
-      },
-      "eth": {
-        "page": "apple",
-        "label": "fruit"
-      }
-    },
-    {
-      "sci": "Malus fusca",
-      "common": "Oregon crabapple",
-      "key": {
-        "g": "Malus",
-        "sp": "fu"
-      },
-      "eth": {
-        "page": "apple",
-        "label": "fruit"
-      }
-    }
-  ]
+ "about": "Shared species list for oakandapricot.com (Nature of Santa Clara County). One entry per species: what it is and which O&A pages cover it. Entries with \"page\": false are linked between guides but get no species page. Run scripts/build_site.py after editing.",
+ "plants": [
+  {
+   "slug": "coast-live-oak",
+   "sci": "Quercus agrifolia",
+   "common": "Coast live oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The evergreen oak of the Valley floor and foothills, with cupped, holly-like leaves and a broad, dark crown. It is the most common native tree in the county and the heart of its remaining oak woodland.",
+   "key": {
+    "g": "Quercus",
+    "sp": "ag"
+   },
+   "eth": {
+    "page": "acorns",
+    "label": "acorns"
+   }
+  },
+  {
+   "slug": "valley-oak",
+   "sci": "Quercus lobata",
+   "common": "Valley oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "California's largest oak, a deciduous giant with deeply lobed leaves and long, slender acorns. It once spread across the Valley floor as savanna; old survivors still stand in parks, yards and along creeks.",
+   "key": {
+    "g": "Quercus",
+    "sp": "lo"
+   },
+   "eth": {
+    "page": "acorns",
+    "label": "acorns"
+   }
+  },
+  {
+   "slug": "blue-oak",
+   "sci": "Quercus douglasii",
+   "common": "Blue oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A drought-hardy deciduous oak with blue-green leaves, scattered across the dry, grassy foothills on the east and south sides of the county.",
+   "key": {
+    "g": "Quercus",
+    "sp": "do"
+   },
+   "eth": {
+    "page": "acorns",
+    "label": "acorns"
+   }
+  },
+  {
+   "slug": "california-black-oak",
+   "sci": "Quercus kelloggii",
+   "common": "California black oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A deciduous oak with large, deeply cut, bristle-tipped leaves, on cooler upper slopes of the Santa Cruz Mountains and the Mount Hamilton Range. Its acorns were among the most prized.",
+   "key": {
+    "g": "Quercus",
+    "sp": "ke"
+   },
+   "eth": {
+    "page": "acorns",
+    "label": "acorns"
+   }
+  },
+  {
+   "slug": "interior-live-oak",
+   "sci": "Quercus wislizeni",
+   "common": "Interior live oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "An evergreen oak of foothill woodland and chaparral. It looks like coast live oak but has flat, hairless leaves.",
+   "key": {
+    "g": "Quercus",
+    "sp": "wi"
+   }
+  },
+  {
+   "slug": "canyon-live-oak",
+   "sci": "Quercus chrysolepis",
+   "common": "Canyon live oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "An evergreen oak of steep, shaded canyons, with golden-fuzzy leaf undersides and thick, turban-like acorn cups.",
+   "key": {
+    "g": "Quercus",
+    "sp": "ch"
+   }
+  },
+  {
+   "slug": "scrub-oak",
+   "sci": "Quercus berberidifolia",
+   "common": "Scrub oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A shrubby evergreen oak of chaparral, with small, stiff, holly-like leaves.",
+   "key": {
+    "g": "Quercus",
+    "sp": "be"
+   }
+  },
+  {
+   "slug": "leather-oak",
+   "sci": "Quercus durata",
+   "common": "Leather oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A low, shrubby oak with stiff, curled, gray-green leaves, found almost only on serpentine soils, which crop out across the county's hills.",
+   "key": {
+    "g": "Quercus",
+    "sp": "du"
+   }
+  },
+  {
+   "slug": "cork-oak",
+   "sci": "Quercus suber",
+   "common": "Cork oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A Mediterranean evergreen oak with thick, spongy bark, the source of commercial cork. Planted in parks, campuses and on older streets.",
+   "key": {
+    "g": "Quercus",
+    "sp": "su"
+   }
+  },
+  {
+   "slug": "holm-oak",
+   "sci": "Quercus ilex",
+   "common": "Holm oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A dense, dark evergreen oak from the Mediterranean, used as a street and park tree.",
+   "key": {
+    "g": "Quercus",
+    "sp": "il"
+   }
+  },
+  {
+   "slug": "southern-live-oak",
+   "sci": "Quercus virginiana",
+   "common": "Southern live oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern US)",
+   "summary": "An evergreen oak from the southeastern US, increasingly planted as a tough street tree.",
+   "key": {
+    "g": "Quercus",
+    "sp": "vi"
+   }
+  },
+  {
+   "slug": "northern-red-oak",
+   "sci": "Quercus rubra",
+   "common": "Northern red oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "A fast-growing eastern oak with large, pointed-lobed leaves that turn red to brown in fall. Planted on streets and in parks.",
+   "key": {
+    "g": "Quercus",
+    "sp": "ru"
+   }
+  },
+  {
+   "slug": "scarlet-oak",
+   "sci": "Quercus coccinea",
+   "common": "Scarlet oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "An eastern oak with deeply cut, glossy leaves and bright red fall color, planted as a street tree.",
+   "key": {
+    "g": "Quercus",
+    "sp": "co"
+   }
+  },
+  {
+   "slug": "pin-oak",
+   "sci": "Quercus palustris",
+   "common": "Pin oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "An eastern oak with a pyramid shape, drooping lower branches and deeply cut leaves. A common older street tree.",
+   "key": {
+    "g": "Quercus",
+    "sp": "pa"
+   }
+  },
+  {
+   "slug": "shumard-oak",
+   "sci": "Quercus shumardii",
+   "common": "Shumard oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (south-central US)",
+   "summary": "A south-central US red oak with deeply cut leaves, valued as a heat- and drought-tolerant street tree.",
+   "key": {
+    "g": "Quercus",
+    "sp": "sh"
+   }
+  },
+  {
+   "slug": "willow-oak",
+   "sci": "Quercus phellos",
+   "common": "Willow oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "An eastern oak with narrow, willow-like leaves, planted on streets for its fine texture.",
+   "key": {
+    "g": "Quercus",
+    "sp": "ph"
+   }
+  },
+  {
+   "slug": "english-oak",
+   "sci": "Quercus robur",
+   "common": "English oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "The classic oak of Europe, with short-stalked, round-lobed leaves and long-stalked acorns. Planted in parks and yards.",
+   "key": {
+    "g": "Quercus",
+    "sp": "ro"
+   }
+  },
+  {
+   "slug": "hungarian-oak",
+   "sci": "Quercus frainetto",
+   "common": "Hungarian oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern Europe)",
+   "summary": "A southeastern European oak with large, deeply lobed leaves, a newer choice for street planting.",
+   "key": {
+    "g": "Quercus",
+    "sp": "fr"
+   }
+  },
+  {
+   "slug": "tasmanian-blue-gum",
+   "sci": "Eucalyptus globulus",
+   "common": "Tasmanian blue gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized (Australia)",
+   "summary": "The towering eucalyptus of old windbreaks and groves, planted across California from the 1870s for timber that proved poor. It seeds on its own and drops heavy bark and limbs.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "gl"
+   }
+  },
+  {
+   "slug": "river-red-gum",
+   "sci": "Eucalyptus camaldulensis",
+   "common": "River red gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized (Australia)",
+   "summary": "A widespread Australian gum with smooth, mottled bark, planted along roads and naturalized along some creeks.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "ca"
+   }
+  },
+  {
+   "slug": "manna-gum",
+   "sci": "Eucalyptus viminalis",
+   "common": "Manna gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A tall gum with long ribbons of shedding bark and a smooth white upper trunk, planted in older windbreaks.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "vi"
+   }
+  },
+  {
+   "slug": "red-ironbark",
+   "sci": "Eucalyptus sideroxylon",
+   "common": "Red ironbark",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "An Australian gum with deeply furrowed, nearly black bark and pink to red flowers. A common street and median tree.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "si"
+   }
+  },
+  {
+   "slug": "silver-dollar-gum",
+   "sci": "Eucalyptus polyanthemos",
+   "common": "Silver dollar gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A medium-sized gum with round, silvery juvenile leaves, planted on streets and in parks.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "po"
+   }
+  },
+  {
+   "slug": "sugar-gum",
+   "sci": "Eucalyptus cladocalyx",
+   "common": "Sugar gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A drought-hardy gum with patchy cream-and-gray bark, planted in windbreaks.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "cl"
+   }
+  },
+  {
+   "slug": "bushy-yate",
+   "sci": "Eucalyptus conferruminata",
+   "common": "Bushy yate",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A small, bushy gum with fused, finger-like flower buds, planted on medians and in parking lots.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "cf"
+   }
+  },
+  {
+   "slug": "white-ironbark",
+   "sci": "Eucalyptus leucoxylon",
+   "common": "White ironbark",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A small to medium gum with a smooth, pale upper trunk and white to pink flowers, planted as a street tree.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "le"
+   }
+  },
+  {
+   "slug": "narrow-leaved-black-peppermint",
+   "sci": "Eucalyptus nicholii",
+   "common": "Narrow-leaved black peppermint",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A fine-textured gum with narrow, willow-like leaves and fibrous bark, common in parking lots and street plantings.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "ni"
+   }
+  },
+  {
+   "slug": "coolibah",
+   "sci": "Eucalyptus microtheca",
+   "common": "Coolibah",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A drought-tolerant gum from inland Australia, planted in hot, dry sites.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "mi"
+   }
+  },
+  {
+   "slug": "forest-red-gum",
+   "sci": "Eucalyptus tereticornis",
+   "common": "Forest red gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A tall gum with smooth, patchy bark and horn-shaped flower buds, planted in older windbreaks.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "te"
+   }
+  },
+  {
+   "slug": "swamp-mahogany",
+   "sci": "Eucalyptus robusta",
+   "common": "Swamp mahogany",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A gum with thick, spongy, red-brown bark that tolerates wet soils.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "ro"
+   }
+  },
+  {
+   "slug": "argyle-apple",
+   "sci": "Eucalyptus cinerea",
+   "common": "Argyle apple",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A small gum with round, silver-blue leaves, the eucalyptus of florists' bouquets.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "ci"
+   }
+  },
+  {
+   "slug": "coral-gum",
+   "sci": "Eucalyptus torquata",
+   "common": "Coral gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A small gum with coral-red flowers and ribbed buds, planted in yards and medians.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "to"
+   }
+  },
+  {
+   "slug": "lemon-scented-gum",
+   "sci": "Corymbia citriodora",
+   "common": "Lemon-scented gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A tall, slender tree with smooth, powdery white bark and lemon-scented leaves.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "cc"
+   }
+  },
+  {
+   "slug": "spotted-gum",
+   "sci": "Corymbia maculata",
+   "common": "Spotted gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A tall gum whose bark sheds in patches, leaving a spotted trunk.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "cm"
+   }
+  },
+  {
+   "slug": "red-flowering-gum",
+   "sci": "Corymbia ficifolia",
+   "common": "Red-flowering gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A small tree with showy red, orange or pink flowers in summer, planted on streets and in yards.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "cx"
+   }
+  },
+  {
+   "slug": "arroyo-willow",
+   "sci": "Salix lasiolepis",
+   "common": "Arroyo willow",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The common willow of Valley creeks and seeps, a shrubby tree with leaves whitish underneath. A key streamside native.",
+   "key": {
+    "g": "Willows",
+    "sp": "lp"
+   }
+  },
+  {
+   "slug": "red-willow",
+   "sci": "Salix laevigata",
+   "common": "Red willow",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tree willow of creek banks with glossy leaves and often reddish twigs, common along Valley streams.",
+   "key": {
+    "g": "Willows",
+    "sp": "lv"
+   }
+  },
+  {
+   "slug": "pacific-willow",
+   "sci": "Salix lasiandra",
+   "common": "Pacific willow",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tree willow with shiny, long-pointed leaves and glands on the leaf stalks, along creeks and ponds.",
+   "key": {
+    "g": "Willows",
+    "sp": "la"
+   }
+  },
+  {
+   "slug": "narrowleaf-willow",
+   "sci": "Salix exigua",
+   "common": "Narrowleaf willow",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A thicket-forming willow with very narrow, gray leaves, on sandy and gravelly creek bars.",
+   "key": {
+    "g": "Willows",
+    "sp": "ex"
+   }
+  },
+  {
+   "slug": "weeping-willow",
+   "sci": "Salix babylonica",
+   "common": "Weeping willow",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "The classic weeping willow, planted beside ponds and in yards.",
+   "key": {
+    "g": "Willows",
+    "sp": "ba"
+   }
+  },
+  {
+   "slug": "corkscrew-willow",
+   "sci": "Salix matsudana 'Tortuosa'",
+   "common": "Corkscrew willow",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A willow grown for its twisted, curling branches, planted in yards.",
+   "key": {
+    "g": "Willows",
+    "sp": "mt"
+   }
+  },
+  {
+   "slug": "coulter-pine",
+   "sci": "Pinus coulteri",
+   "common": "Coulter pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A pine with the heaviest cones of any pine, on dry ridges of the Mount Hamilton Range.",
+   "key": {
+    "g": "Pines",
+    "sp": "co"
+   }
+  },
+  {
+   "slug": "gray-pine",
+   "sci": "Pinus sabiniana",
+   "common": "Gray pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A gaunt, gray-green pine of hot foothill slopes, often leaning, with heavy cones and large edible seeds.",
+   "key": {
+    "g": "Pines",
+    "sp": "sa"
+   }
+  },
+  {
+   "slug": "knobcone-pine",
+   "sci": "Pinus attenuata",
+   "common": "Knobcone pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small, fire-adapted pine whose cones stay closed on the branches for years, on poor soils in the Santa Cruz Mountains.",
+   "key": {
+    "g": "Pines",
+    "sp": "at"
+   }
+  },
+  {
+   "slug": "monterey-pine",
+   "sci": "Pinus radiata",
+   "common": "Monterey pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (California coast)",
+   "summary": "A fast-growing pine native to just a few coastal sites, planted widely here in parks and yards.",
+   "key": {
+    "g": "Pines",
+    "sp": "ra"
+   }
+  },
+  {
+   "slug": "torrey-pine",
+   "sci": "Pinus torreyana",
+   "common": "Torrey pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern California)",
+   "summary": "One of the rarest pines, native only near San Diego and on Santa Rosa Island, sometimes planted in parks.",
+   "key": {
+    "g": "Pines",
+    "sp": "to"
+   }
+  },
+  {
+   "slug": "italian-stone-pine",
+   "sci": "Pinus pinea",
+   "common": "Italian stone pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "The flat-topped umbrella pine of older parks, campuses and boulevards. It is the source of the classic Mediterranean pine nut, and fallen cones release nuts through the winter.",
+   "key": {
+    "g": "Pines",
+    "sp": "pn"
+   },
+   "eth": {
+    "page": "stone-pine",
+    "label": "pine nuts"
+   }
+  },
+  {
+   "slug": "canary-island-pine",
+   "sci": "Pinus canariensis",
+   "common": "Canary Island pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (Canary Islands)",
+   "summary": "A tall pine with long needles in threes, a common street and park tree.",
+   "key": {
+    "g": "Pines",
+    "sp": "ca"
+   }
+  },
+  {
+   "slug": "aleppo-pine",
+   "sci": "Pinus halepensis",
+   "common": "Aleppo pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A drought-tolerant Mediterranean pine with an open, irregular crown, planted in parks and along freeways.",
+   "key": {
+    "g": "Pines",
+    "sp": "ha"
+   }
+  },
+  {
+   "slug": "afghan-pine",
+   "sci": "Pinus brutia var. eldarica",
+   "common": "Afghan pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (western Asia)",
+   "summary": "A dense, upright pine from western Asia, used for screens and as a Christmas tree.",
+   "key": {
+    "g": "Pines",
+    "sp": "br"
+   }
+  },
+  {
+   "slug": "japanese-black-pine",
+   "sci": "Pinus thunbergii",
+   "common": "Japanese black pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "A coastal Japanese pine with stiff, dark needles and white buds, used in gardens and for bonsai.",
+   "key": {
+    "g": "Pines",
+    "sp": "th"
+   }
+  },
+  {
+   "slug": "oregon-ash",
+   "sci": "Fraxinus latifolia",
+   "common": "Oregon ash",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native ash of creek banks and floodplains, with large compound leaves.",
+   "key": {
+    "g": "Ashes",
+    "sp": "la"
+   }
+  },
+  {
+   "slug": "california-ash",
+   "sci": "Fraxinus dipetala",
+   "common": "California ash",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A shrubby native ash with showy clusters of white flowers in spring, on dry slopes.",
+   "key": {
+    "g": "Ashes",
+    "sp": "dp"
+   }
+  },
+  {
+   "slug": "velvet-ash",
+   "sci": "Fraxinus velutina",
+   "common": "Velvet ash",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (Southwest)",
+   "summary": "A Southwest native ash; its 'Modesto' form was planted widely on Valley streets in the mid-20th century.",
+   "key": {
+    "g": "Ashes",
+    "sp": "ve"
+   }
+  },
+  {
+   "slug": "shamel-ash",
+   "sci": "Fraxinus uhdei",
+   "common": "Shamel ash",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "A fast-growing, nearly evergreen Mexican ash on older streets, known for roots that lift sidewalks.",
+   "key": {
+    "g": "Ashes",
+    "sp": "uh"
+   }
+  },
+  {
+   "slug": "raywood-ash",
+   "sci": "Fraxinus angustifolia 'Raywood'",
+   "common": "Raywood ash",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A narrow-leaved ash grown for its claret-red fall color, common in parking lots and on streets.",
+   "key": {
+    "g": "Ashes",
+    "sp": "ag"
+   }
+  },
+  {
+   "slug": "green-ash",
+   "sci": "Fraxinus pennsylvanica",
+   "common": "Green ash",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "An eastern ash planted as a street tree.",
+   "key": {
+    "g": "Ashes",
+    "sp": "pe"
+   }
+  },
+  {
+   "slug": "bigleaf-maple",
+   "sci": "Acer macrophyllum",
+   "common": "Bigleaf maple",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The native maple with the largest leaves of any maple, along shaded creeks and canyons.",
+   "key": {
+    "g": "Maples",
+    "sp": "ma"
+   }
+  },
+  {
+   "slug": "box-elder",
+   "sci": "Acer negundo",
+   "common": "Box elder",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native maple with compound leaves, common along Valley creeks.",
+   "key": {
+    "g": "Maples",
+    "sp": "ne"
+   }
+  },
+  {
+   "slug": "red-maple",
+   "sci": "Acer rubrum",
+   "common": "Red maple",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "An eastern maple grown for its red flowers, seeds and fall color, planted on streets and in yards.",
+   "key": {
+    "g": "Maples",
+    "sp": "ru"
+   }
+  },
+  {
+   "slug": "silver-maple",
+   "sci": "Acer saccharinum",
+   "common": "Silver maple",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "A fast-growing eastern maple with deeply cut leaves, silvery underneath, on older streets.",
+   "key": {
+    "g": "Maples",
+    "sp": "sc"
+   }
+  },
+  {
+   "slug": "japanese-maple",
+   "sci": "Acer palmatum",
+   "common": "Japanese maple",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan, Korea)",
+   "summary": "A small, graceful maple with finely cut leaves, a staple of shady gardens.",
+   "key": {
+    "g": "Maples",
+    "sp": "pa"
+   }
+  },
+  {
+   "slug": "trident-maple",
+   "sci": "Acer buergerianum",
+   "common": "Trident maple",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A tough, small maple with three-lobed leaves, planted as a street tree.",
+   "key": {
+    "g": "Maples",
+    "sp": "bu"
+   }
+  },
+  {
+   "slug": "freeman-maple",
+   "sci": "Acer ×freemanii",
+   "common": "Freeman maple",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A red-silver maple hybrid such as 'Autumn Blaze', planted for fast growth and fall color.",
+   "key": {
+    "g": "Maples",
+    "sp": "fr"
+   }
+  },
+  {
+   "slug": "hollyleaf-cherry",
+   "sci": "Prunus ilicifolia",
+   "common": "Hollyleaf cherry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native evergreen shrub or small tree of chaparral and foothill woodland, with spiny, holly-like leaves and dark red cherries.",
+   "key": {
+    "g": "Prunus",
+    "sp": "il"
+   },
+   "eth": {
+    "page": "catalina-cherry",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "western-chokecherry",
+   "sci": "Prunus virginiana var. demissa",
+   "common": "Western chokecherry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native shrub of moist foothill slopes and canyons with long clusters of white flowers and astringent dark cherries.",
+   "key": {
+    "g": "Prunus",
+    "sp": "vd"
+   }
+  },
+  {
+   "slug": "catalina-cherry",
+   "sci": "Prunus ilicifolia subsp. lyonii",
+   "common": "Catalina cherry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Channel Islands native); hollyleaf cherry native here",
+   "summary": "A tough, evergreen native cherry with glossy leaves. Catalina cherry, from the Channel Islands, is planted in parks and campuses; its cousin hollyleaf cherry grows wild in the foothills. Both bear dark cherries with a thin, sweet layer of pulp.",
+   "key": {
+    "g": "Prunus",
+    "sp": "ly"
+   },
+   "eth": {
+    "page": "catalina-cherry",
+    "label": "fruit",
+    "primary": true
+   }
+  },
+  {
+   "slug": "cherry-plum",
+   "sci": "Prunus cerasifera",
+   "common": "Cherry plum",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "The first tree to bloom in the valley each winter. Purple-leaved cultivars line countless streets, and green-leaved wild trees run along creeks and old orchards. Both drop small, tart-sweet plums in early summer.",
+   "key": {
+    "g": "Prunus",
+    "sp": "cf"
+   },
+   "eth": {
+    "page": "cherry-plum",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "european-plum",
+   "sci": "Prunus domestica",
+   "common": "European plum and prune",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "The prune was the valley's biggest crop. Its story begins in San José in 1856, when a French nurseryman grafted cuttings of the 'Petite d'Agen' plum from his homeland.",
+   "key": {
+    "g": "Prunus",
+    "sp": "do"
+   },
+   "eth": {
+    "page": "european-plum",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "japanese-plum",
+   "sci": "Prunus salicina",
+   "common": "Japanese plum",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "The juicy red and yellow plums of backyard trees. Many of the best-known varieties, including 'Santa Rosa', were bred in California by Luther Burbank.",
+   "key": {
+    "g": "Prunus",
+    "sp": "sl"
+   },
+   "eth": {
+    "page": "japanese-plum",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "sweet-cherry",
+   "sci": "Prunus avium",
+   "common": "Sweet cherry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "The cherry orchards of Cupertino and Sunnyvale are mostly gone, but backyard trees and orchard remnants still bloom white each March and fruit in late spring, if you beat the birds.",
+   "key": {
+    "g": "Prunus",
+    "sp": "av"
+   },
+   "eth": {
+    "page": "sweet-cherry",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "apricot",
+   "sci": "Prunus armeniaca",
+   "common": "Apricot",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "The signature fruit of the Valley of Heart's Delight. Before Silicon Valley, the valley was one of the world's leading apricot regions, famous for the sweet-tart 'Blenheim' dried on wooden trays in the summer sun.",
+   "key": {
+    "g": "Prunus",
+    "sp": "ar"
+   },
+   "eth": {
+    "page": "apricot",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "peach",
+   "sci": "Prunus persica",
+   "common": "Peach and nectarine",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "Backyard peaches and nectarines fruit through the summer, and seedling trees grow wild along creeks from tossed pits. A nectarine is simply a peach with smooth skin.",
+   "key": {
+    "g": "Prunus",
+    "sp": "pe"
+   },
+   "eth": {
+    "page": "peach",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "almond",
+   "sci": "Prunus dulcis",
+   "common": "Almond",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "One of the first trees to bloom pink-white in February. Old yard trees and rural foothill orchards still drop nuts in late summer, when the fuzzy green hulls split open.",
+   "key": {
+    "g": "Prunus",
+    "sp": "du"
+   },
+   "eth": {
+    "page": "almond",
+    "label": "nuts"
+   }
+  },
+  {
+   "slug": "japanese-flowering-cherry",
+   "sci": "Prunus serrulata",
+   "common": "Japanese flowering cherry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "The double pink 'Kwanzan' cherry of spring streets and yards.",
+   "key": {
+    "g": "Prunus",
+    "sp": "sr"
+   }
+  },
+  {
+   "slug": "yoshino-cherry",
+   "sci": "Prunus ×yedoensis",
+   "common": "Yoshino cherry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "The single, pale pink cherry of Japanese cherry festivals, planted in parks and yards.",
+   "key": {
+    "g": "Prunus",
+    "sp": "ye"
+   }
+  },
+  {
+   "slug": "blireiana-plum",
+   "sci": "Prunus ×blireiana",
+   "common": "Blireiana plum",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A small purple-leaved flowering plum with double pink spring flowers.",
+   "key": {
+    "g": "Prunus",
+    "sp": "bl"
+   }
+  },
+  {
+   "slug": "cherry-laurel",
+   "sci": "Prunus laurocerasus",
+   "common": "Cherry laurel",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "naturalized",
+   "originText": "Planted (Europe), naturalizing",
+   "summary": "An evergreen hedge shrub with cyanogenic leaves and seeds, naturalizing in some shady creeks. Not edible.",
+   "key": {
+    "g": "Prunus",
+    "sp": "la"
+   }
+  },
+  {
+   "slug": "portugal-laurel",
+   "sci": "Prunus lusitanica",
+   "common": "Portugal laurel",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Iberia)",
+   "summary": "An evergreen hedge shrub or small tree with red leaf stalks and long spikes of white flowers. Not edible.",
+   "key": {
+    "g": "Prunus",
+    "sp": "lu"
+   }
+  },
+  {
+   "slug": "carolina-laurel-cherry",
+   "sci": "Prunus caroliniana",
+   "common": "Carolina laurel cherry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern US)",
+   "summary": "An evergreen shrub or small tree used for hedges and screens. Not edible.",
+   "key": {
+    "g": "Prunus",
+    "sp": "cr"
+   }
+  },
+  {
+   "slug": "apple",
+   "sci": "Malus domestica",
+   "common": "Apple",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central Asia)",
+   "summary": "Backyard and old homestead apples, seedlings along creeks and roads, and flowering crabapples in parking lots and medians. The apples go fresh or into sauce. The small, tart crabapples are full of pectin and make some of the best jelly there is.",
+   "key": {
+    "g": "Malus",
+    "sp": "do"
+   },
+   "eth": {
+    "page": "apple",
+    "label": "fruit",
+    "primary": true
+   }
+  },
+  {
+   "slug": "japanese-flowering-crabapple",
+   "sci": "Malus ×floribunda",
+   "common": "Japanese flowering crabapple",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "A spreading crabapple with deep pink buds opening white, and small yellow-red fruit.",
+   "key": {
+    "g": "Malus",
+    "sp": "fl"
+   },
+   "eth": {
+    "page": "apple",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "purple-crabapple",
+   "sci": "Malus ×purpurea",
+   "common": "Purple crabapple",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "Purple-leaved crabapples with deep pink flowers and dark red fruit, common on streets and in parking lots.",
+   "key": {
+    "g": "Malus",
+    "sp": "pu"
+   },
+   "eth": {
+    "page": "apple",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "chinese-hackberry",
+   "sci": "Celtis sinensis",
+   "common": "Chinese hackberry",
+   "kingdom": "Plants",
+   "family": "Hemp family (Cannabaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A tough, drought-tolerant shade tree from East Asia, common on San José streets, with orange-brown fall berries.",
+   "key": {
+    "g": "Celtis",
+    "sp": "si"
+   },
+   "eth": {
+    "page": "hackberry",
+    "label": "berries"
+   }
+  },
+  {
+   "slug": "european-hackberry",
+   "sci": "Celtis australis",
+   "common": "European hackberry",
+   "kingdom": "Plants",
+   "family": "Hemp family (Cannabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A Mediterranean shade tree with smooth gray bark and dark purple berries, planted on streets and in parks.",
+   "key": {
+    "g": "Celtis",
+    "sp": "au"
+   },
+   "eth": {
+    "page": "hackberry",
+    "label": "berries"
+   }
+  },
+  {
+   "slug": "common-hackberry",
+   "sci": "Celtis occidentalis",
+   "common": "Common hackberry",
+   "kingdom": "Plants",
+   "family": "Hemp family (Cannabaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "An eastern hackberry with warty, corky bark, planted as a street tree.",
+   "key": {
+    "g": "Celtis",
+    "sp": "oc"
+   },
+   "eth": {
+    "page": "hackberry",
+    "label": "berries"
+   }
+  },
+  {
+   "slug": "coast-redwood",
+   "sci": "Sequoia sempervirens",
+   "common": "Coast redwood",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The world's tallest tree, native to the cool canyons of the Santa Cruz Mountains and planted throughout the Valley.",
+   "key": {
+    "g": "Conifers",
+    "sp": "sq"
+   }
+  },
+  {
+   "slug": "giant-sequoia",
+   "sci": "Sequoiadendron giganteum",
+   "common": "Giant sequoia",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (Sierra Nevada)",
+   "summary": "The massive sequoia of the Sierra Nevada, planted in parks and yards, where it often struggles with heat and drought.",
+   "key": {
+    "g": "Conifers",
+    "sp": "sd"
+   }
+  },
+  {
+   "slug": "dawn-redwood",
+   "sci": "Metasequoia glyptostroboides",
+   "common": "Dawn redwood",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A deciduous conifer known only from fossils until living trees were found in China in the 1940s. Planted in parks and on campuses.",
+   "key": {
+    "g": "Conifers",
+    "sp": "me"
+   }
+  },
+  {
+   "slug": "douglas-fir",
+   "sci": "Pseudotsuga menziesii",
+   "common": "Douglas-fir",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall native conifer of the Santa Cruz Mountains, with hanging cones marked by three-pointed bracts.",
+   "key": {
+    "g": "Conifers",
+    "sp": "ps"
+   }
+  },
+  {
+   "slug": "incense-cedar",
+   "sci": "Calocedrus decurrens",
+   "common": "Incense cedar",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (Sierra Nevada)",
+   "summary": "A Sierra conifer with flat sprays of scale leaves and cinnamon-red bark, planted as a tall screen and street tree.",
+   "key": {
+    "g": "Conifers",
+    "sp": "ca"
+   }
+  },
+  {
+   "slug": "ginkgo",
+   "sci": "Ginkgo biloba",
+   "common": "Ginkgo",
+   "kingdom": "Plants",
+   "family": "Ginkgo family (Ginkgoaceae)",
+   "origin": "planted",
+   "originText": "Planted (China), female trees only",
+   "summary": "The fan-leaved \"living fossil\" that turns brilliant gold in fall. Female trees drop smelly, apricot-colored seeds whose inner kernels are a prized roasted delicacy in East Asia, eaten a few at a time.",
+   "key": {
+    "g": "Conifers",
+    "sp": "gi"
+   },
+   "eth": {
+    "page": "ginkgo",
+    "label": "seeds, with care"
+   }
+  },
+  {
+   "slug": "fremont-cottonwood",
+   "sci": "Populus fremontii",
+   "common": "Fremont cottonwood",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The big native cottonwood of Valley creeks and floodplains, with triangular leaves and drifts of cottony seed in spring.",
+   "key": {
+    "g": "Populus",
+    "sp": "fr"
+   }
+  },
+  {
+   "slug": "black-cottonwood",
+   "sci": "Populus trichocarpa",
+   "common": "Black cottonwood",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall native cottonwood of creeks, with leaves pale underneath and fragrant, resinous buds.",
+   "key": {
+    "g": "Populus",
+    "sp": "tc"
+   }
+  },
+  {
+   "slug": "white-poplar",
+   "sci": "Populus alba",
+   "common": "White poplar",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized (Europe, Asia)",
+   "summary": "A poplar with white-felted leaf undersides that spreads by root suckers along creeks and around old homesites.",
+   "key": {
+    "g": "Populus",
+    "sp": "al"
+   }
+  },
+  {
+   "slug": "lombardy-poplar",
+   "sci": "Populus nigra 'Italica'",
+   "common": "Lombardy poplar",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "The narrow, column-shaped poplar of old farm windbreaks and roadsides.",
+   "key": {
+    "g": "Populus",
+    "sp": "it"
+   }
+  },
+  {
+   "slug": "white-alder",
+   "sci": "Alnus rhombifolia",
+   "common": "White alder",
+   "kingdom": "Plants",
+   "family": "Birch family (Betulaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The native alder of Valley creeks, with toothed leaves and small woody cones.",
+   "key": {
+    "g": "Alnus",
+    "sp": "rh"
+   }
+  },
+  {
+   "slug": "italian-alder",
+   "sci": "Alnus cordata",
+   "common": "Italian alder",
+   "kingdom": "Plants",
+   "family": "Birch family (Betulaceae)",
+   "origin": "planted",
+   "originText": "Planted (Italy)",
+   "summary": "A fast-growing alder with glossy, heart-shaped leaves, common as a street and parking-lot tree.",
+   "key": {
+    "g": "Alnus",
+    "sp": "co"
+   }
+  },
+  {
+   "slug": "california-sycamore",
+   "sci": "Platanus racemosa",
+   "common": "California sycamore",
+   "kingdom": "Plants",
+   "family": "Plane-tree family (Platanaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The native sycamore of Valley creeks, with white, peeling bark and deeply lobed leaves.",
+   "key": {
+    "g": "Platanus",
+    "sp": "rc"
+   }
+  },
+  {
+   "slug": "london-plane",
+   "sci": "Platanus ×hispanica",
+   "common": "London plane",
+   "kingdom": "Plants",
+   "family": "Plane-tree family (Platanaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "The hybrid plane tree lining many San José streets, with camouflage-patterned bark and spiky seed balls.",
+   "key": {
+    "g": "Platanus",
+    "sp": "hi"
+   }
+  },
+  {
+   "slug": "monterey-cypress",
+   "sci": "Hesperocyparis macrocarpa",
+   "common": "Monterey cypress",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (California coast)",
+   "summary": "A cypress native only to two groves near Monterey, planted widely here for windbreaks and hedges.",
+   "key": {
+    "g": "Cypresses",
+    "sp": "mc"
+   }
+  },
+  {
+   "slug": "italian-cypress",
+   "sci": "Cupressus sempervirens",
+   "common": "Italian cypress",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "The tall, pencil-thin cypress of Mediterranean-style yards and entries.",
+   "key": {
+    "g": "Cypresses",
+    "sp": "se"
+   }
+  },
+  {
+   "slug": "leyland-cypress",
+   "sci": "×Cuprocyparis leylandii",
+   "common": "Leyland cypress",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A fast-growing hybrid cypress planted for tall hedges and screens.",
+   "key": {
+    "g": "Cypresses",
+    "sp": "ly"
+   }
+  },
+  {
+   "slug": "arizona-cypress",
+   "sci": "Hesperocyparis arizonica",
+   "common": "Arizona cypress",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (Southwest)",
+   "summary": "A drought-tolerant cypress with blue-gray foliage and smooth, peeling red bark, planted for screens.",
+   "key": {
+    "g": "Cypresses",
+    "sp": "az"
+   }
+  },
+  {
+   "slug": "chinese-elm",
+   "sci": "Ulmus parvifolia",
+   "common": "Chinese elm",
+   "kingdom": "Plants",
+   "family": "Elm family (Ulmaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A tough East Asian elm with patchy, lacy bark and small leaves, a common street tree.",
+   "key": {
+    "g": "Ulmus",
+    "sp": "pv"
+   }
+  },
+  {
+   "slug": "siberian-elm",
+   "sci": "Ulmus pumila",
+   "common": "Siberian elm",
+   "kingdom": "Plants",
+   "family": "Elm family (Ulmaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized (Asia)",
+   "summary": "A weedy Asian elm that seeds itself into vacant lots and creek banks.",
+   "key": {
+    "g": "Ulmus",
+    "sp": "pu"
+   }
+  },
+  {
+   "slug": "american-elm",
+   "sci": "Ulmus americana",
+   "common": "American elm",
+   "kingdom": "Plants",
+   "family": "Elm family (Ulmaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "The classic vase-shaped street elm of the eastern US, planted in older neighborhoods.",
+   "key": {
+    "g": "Ulmus",
+    "sp": "am"
+   }
+  },
+  {
+   "sci": "Celtis laevigata",
+   "common": "Sugarberry",
+   "kingdom": "Plants",
+   "key": {
+    "g": "Celtis",
+    "sp": "la"
+   },
+   "eth": {
+    "page": "hackberry",
+    "label": "berries"
+   },
+   "page": false
+  },
+  {
+   "sci": "Celtis reticulata",
+   "common": "Netleaf hackberry",
+   "kingdom": "Plants",
+   "key": {
+    "g": "Celtis",
+    "sp": "re"
+   },
+   "eth": {
+    "page": "hackberry",
+    "label": "berries"
+   },
+   "page": false
+  },
+  {
+   "sci": "Malus sylvestris",
+   "common": "European crabapple",
+   "kingdom": "Plants",
+   "key": {
+    "g": "Malus",
+    "sp": "sy"
+   },
+   "eth": {
+    "page": "apple",
+    "label": "fruit"
+   },
+   "page": false
+  },
+  {
+   "sci": "Malus baccata",
+   "common": "Siberian crabapple",
+   "kingdom": "Plants",
+   "key": {
+    "g": "Malus",
+    "sp": "ba"
+   },
+   "eth": {
+    "page": "apple",
+    "label": "fruit"
+   },
+   "page": false
+  },
+  {
+   "sci": "Malus ×zumi",
+   "common": "Zumi crabapple",
+   "kingdom": "Plants",
+   "key": {
+    "g": "Malus",
+    "sp": "zu"
+   },
+   "eth": {
+    "page": "apple",
+    "label": "fruit"
+   },
+   "page": false
+  },
+  {
+   "sci": "Malus fusca",
+   "common": "Oregon crabapple",
+   "kingdom": "Plants",
+   "key": {
+    "g": "Malus",
+    "sp": "fu"
+   },
+   "eth": {
+    "page": "apple",
+    "label": "fruit"
+   },
+   "page": false
+  },
+  {
+   "slug": "bermuda-buttercup",
+   "sci": "Oxalis pes-caprae",
+   "common": "Bermuda buttercup",
+   "kingdom": "Plants",
+   "family": "Wood sorrel family (Oxalidaceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "The yellow-flowered \"sourgrass\" that carpets valley yards, orchards and roadsides in late winter. Generations of kids have chewed its lemony stems; despite the name, it is neither from Bermuda nor a buttercup.",
+   "eth": {
+    "page": "bermuda-buttercup",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "black-mustard",
+   "sci": "Brassica nigra",
+   "common": "Black mustard",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "The tall plant that turns the foothills bright yellow in early spring. Its greens, flower buds and seeds all taste of mustard, and a well-known legend says the mission padres sowed it to mark El Camino Real.",
+   "eth": {
+    "page": "black-mustard",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "black-sage",
+   "sci": "Salvia mellifera",
+   "common": "Black sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The most common native sage of the foothill scrub, filling dry south-facing slopes with its resinous smell. Its leaves make a strong tea and seasoning, and its pale blue flowers feed more bees than almost any other plant in the hills.",
+   "eth": {
+    "page": "black-sage",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "black-walnut",
+   "sci": "Juglans hindsii",
+   "common": "California black walnut",
+   "kingdom": "Plants",
+   "family": "Walnut family (Juglandaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall native walnut planted across the valley as rootstock for English walnut orchards; old trees and their seedlings still line creeks and roads. The thick-shelled nuts hold small, rich, smoky kernels.",
+   "eth": {
+    "page": "black-walnut",
+    "label": "nuts and seeds"
+   }
+  },
+  {
+   "slug": "california-bay",
+   "sci": "Umbellularia californica",
+   "common": "California bay",
+   "kingdom": "Plants",
+   "family": "Laurel family (Lauraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The pungent evergreen of every shady canyon and creek in the foothills. Its leaves are a powerful seasoning, and its olive-like fruits hold nuts that California peoples roasted into a rich, coffee-like food.",
+   "eth": {
+    "page": "california-bay",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "california-blackberry",
+   "sci": "Rubus ursinus",
+   "common": "California blackberry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The native trailing blackberry of creek banks and woodland edges. Its berries are smaller than the invasive Himalayan kind but sweeter and more intense, and they ripen a month or two earlier.",
+   "eth": {
+    "page": "california-blackberry",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "california-wild-rose",
+   "sci": "Rosa californica",
+   "common": "California wild rose",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The common wild rose of valley creeks, forming prickly thickets that bloom pink all summer and hold bright red hips into winter.",
+   "eth": {
+    "page": "california-rose",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "callery-pear",
+   "sci": "Pyrus calleryana",
+   "common": "Callery pear",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted, naturalizing",
+   "summary": "The white-blossomed street tree that floods valley streets in late winter with a famously unpleasant smell. Its tiny hard pears soften after cold nights into a sweet, mealy snack.",
+   "eth": {
+    "page": "callery-pear",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "carob",
+   "sci": "Ceratonia siliqua",
+   "common": "Carob",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A dense, dark evergreen planted on older streets and in parks. Female trees drop long brown pods with a sweet, chocolate-like pulp that can be chewed or ground into flour and syrup.",
+   "eth": {
+    "page": "carob",
+    "label": "nuts and seeds"
+   }
+  },
+  {
+   "slug": "cattail",
+   "sci": "Typha spp.",
+   "common": "Cattail",
+   "kingdom": "Plants",
+   "family": "Cattail family (Typhaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The tall reed of every valley pond, ditch and creek edge. Nearly every part feeds someone in some season: tender shoot cores in spring, green flower spikes and golden pollen in early summer, and starchy roots in winter. Its leaves and fluff were mats, thatch and bedding.",
+   "eth": {
+    "page": "cattail",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "cheeseweed-mallow",
+   "sci": "Malva parviflora",
+   "common": "Cheeseweed mallow",
+   "kingdom": "Plants",
+   "family": "Mallow family (Malvaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A tough, round-leaved weed of vacant lots, field edges and yards. Its leaves cook up silky like spinach and okra, and its little green fruits, the \"cheeses,\" are a classic snack.",
+   "eth": {
+    "page": "cheeseweed-mallow",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "chia",
+   "sci": "Salvia columbariae",
+   "common": "Chia",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small native sage of dry, open slopes whose tiny seeds were a staple of California peoples, toasted and ground into pinole or stirred into water for a cooling drink.",
+   "eth": {
+    "page": "chia",
+    "label": "nuts and seeds"
+   }
+  },
+  {
+   "slug": "chickweed",
+   "sci": "Stellaria media",
+   "common": "Chickweed",
+   "kingdom": "Plants",
+   "family": "Pink family (Caryophyllaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A soft, sprawling weed of moist gardens and lawn edges that tastes like fresh corn silk or pea shoots. It is one of the first greens of winter and one of the easiest to gather in quantity.",
+   "eth": {
+    "page": "chickweed",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "curly-dock",
+   "sci": "Rumex crispus",
+   "common": "Curly dock",
+   "kingdom": "Plants",
+   "family": "Buckwheat family (Polygonaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A tough, tap-rooted weed of wet pastures and ditches with long, wavy-edged leaves. The young leaves are a lemony potherb, and the rusty seed stalks that stand all summer give a buckwheat-like grain.",
+   "eth": {
+    "page": "curly-dock",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "dandelion",
+   "sci": "Taraxacum officinale",
+   "common": "Dandelion",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "The world's best-known weed. Every part is edible: bitter spring greens, sweet flowers, and roots roasted into a coffee substitute.",
+   "eth": {
+    "page": "dandelion",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "daylily",
+   "sci": "Hemerocallis spp.",
+   "common": "Daylily",
+   "kingdom": "Plants",
+   "family": "Asphodel family (Asphodelaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "The tough, strap-leaved perennial of medians and office parks. Each trumpet flower lasts one day; buds and flowers are a classic vegetable of Chinese cooking.",
+   "eth": {
+    "page": "daylily",
+    "label": "flowers"
+   }
+  },
+  {
+   "slug": "blue-elderberry",
+   "sci": "Sambucus nigra subsp. caerulea",
+   "common": "Blue elderberry",
+   "kingdom": "Plants",
+   "family": "Muskroot family (Adoxaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A large native shrub of creek terraces and valley edges. Its flat cream flower clusters make a fragrant tea and cordial, and its dusty-blue berries, always cooked, become syrup and pie.",
+   "eth": {
+    "page": "elderberry",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "fig",
+   "sci": "Ficus carica",
+   "common": "Fig",
+   "kingdom": "Plants",
+   "family": "Fig family (Moraceae)",
+   "origin": "planted",
+   "originText": "Planted, naturalized along creeks",
+   "summary": "The broad-leaved tree of old homesteads, backyards and creek banks. Many trees give two crops: a few early brebas in June and the main crop from late summer into fall.",
+   "eth": {
+    "page": "fig",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "fuchsia",
+   "sci": "Fuchsia spp.",
+   "common": "Fuchsia",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "Every fuchsia's dangling flowers are followed by berries, and all of them are edible. Some are bland, some peppery-sweet like a kiwi or fig. It's a garden snack hiding in plain sight.",
+   "eth": {
+    "page": "fuchsia",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "garden-roses",
+   "sci": "Rosa spp.",
+   "common": "Garden roses",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "Fragrant garden and rugosa roses give two harvests: perfumed petals all summer for syrups and teas, and big, vitamin-rich hips in fall.",
+   "eth": {
+    "page": "garden-roses",
+    "label": "flowers"
+   }
+  },
+  {
+   "slug": "himalayan-blackberry",
+   "sci": "Rubus armeniacus",
+   "common": "Himalayan blackberry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "The giant thorny bramble that walls off valley creeks, vacant lots and fencerows. It smothers native streamside plants, so pick its big, juicy berries as freely as you like.",
+   "eth": {
+    "page": "himalayan-blackberry",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "lambs-quarters",
+   "sci": "Chenopodium album",
+   "common": "Lamb's quarters",
+   "kingdom": "Plants",
+   "family": "Amaranth family (Amaranthaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A common garden and field weed that tastes better than the spinach it resembles. A close cousin of quinoa, it also gives a crop of small seeds.",
+   "eth": {
+    "page": "lambs-quarters",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "lavender",
+   "sci": "Lavandula spp.",
+   "common": "Lavender",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "The purple-spiked shrub of medians, office parks and sunny yards. A light hand with the buds perfumes teas, lemonade and shortbread.",
+   "eth": {
+    "page": "lavender",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "linden",
+   "sci": "Tilia spp.",
+   "common": "Linden",
+   "kingdom": "Plants",
+   "family": "Mallow family (Malvaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "Street and park trees whose small creamy flowers fill early summer evenings with a honey scent. Dried with their papery bracts, they make the classic French calming tea, tilleul.",
+   "eth": {
+    "page": "linden",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "loquat",
+   "sci": "Eriobotrya japonica",
+   "common": "Loquat",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A common yard and street tree with big, crinkled leaves that blooms in winter and drops golden fruit in spring, the first tree fruit of the year in the valley.",
+   "eth": {
+    "page": "loquat",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "manzanita",
+   "sci": "Arctostaphylos spp.",
+   "common": "Manzanita",
+   "kingdom": "Plants",
+   "family": "Heath family (Ericaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The red-barked shrubs of the chaparral on ridges around the valley. Their sweet-tart berries, the \"little apples\" of their Spanish name, were made into cider and meal by California peoples.",
+   "eth": {
+    "page": "manzanita",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "miners-lettuce",
+   "sci": "Claytonia perfoliata",
+   "common": "Miner's lettuce",
+   "kingdom": "Plants",
+   "family": "Miner's lettuce family (Montiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The best wild salad green in California: mild, juicy and tender, carpeting shady oak woodland and creek banks after the winter rains.",
+   "eth": {
+    "page": "miners-lettuce",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "mulberry",
+   "sci": "Morus alba, M. nigra",
+   "common": "Mulberry",
+   "kingdom": "Plants",
+   "family": "Mulberry family (Moraceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "Fruiting mulberries in older yards and parks drop sweet, blackberry-like fruit in early summer. Most street mulberries are fruitless males planted for shade.",
+   "eth": {
+    "page": "mulberry",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "nasturtium",
+   "sci": "Tropaeolum majus",
+   "common": "Nasturtium",
+   "kingdom": "Plants",
+   "family": "Nasturtium family (Tropaeolaceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "A garden escape that runs wild through shady creeks and coastal slopes in the cool season. Its round leaves, bright flowers and green seeds all have a peppery, watercress-like bite.",
+   "eth": {
+    "page": "nasturtium",
+    "label": "flowers"
+   }
+  },
+  {
+   "slug": "natal-plum",
+   "sci": "Carissa macrocarpa",
+   "common": "Natal plum",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A thorny, glossy hedge shrub with jasmine-scented white flowers and bright red fruit that tastes like a mix of cranberry and raspberry. Only the ripe fruit is edible.",
+   "eth": {
+    "page": "natal-plum",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "olive",
+   "sci": "Olea europaea",
+   "common": "Olive",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean), naturalizing",
+   "summary": "The silvery, gnarled tree of mission gardens, old streets and parks. Its fruit is inedibly bitter off the tree but becomes table olives after weeks of curing, a craft the valley's missions brought in the 1700s.",
+   "eth": {
+    "page": "olive",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "pineapple-guava",
+   "sci": "Acca sellowiana",
+   "common": "Pineapple guava",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A silver-leaved hedge and street shrub that gives two harvests: sweet, fleshy flower petals in late spring and perfumed green fruit that drops in fall.",
+   "eth": {
+    "page": "pineapple-guava",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "pineapple-sage",
+   "sci": "Salvia elegans",
+   "common": "Pineapple sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "A hummingbird favorite of valley gardens, blooming scarlet just as fall begins. Its leaves smell like ripe pineapple, and both leaves and flowers can be eaten.",
+   "eth": {
+    "page": "pineapple-sage",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "pineapple-weed",
+   "sci": "Matricaria discoidea",
+   "common": "Pineapple weed",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small, tough native that thrives in packed dirt along trails and driveways. Its little green cone-shaped flower heads smell like pineapple and make a mild, chamomile-like tea.",
+   "eth": {
+    "page": "pineapple-weed",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "peruvian-pepper-tree",
+   "sci": "Schinus molle",
+   "common": "Peruvian pepper tree",
+   "kingdom": "Plants",
+   "family": "Cashew family (Anacardiaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America), naturalizing",
+   "summary": "The graceful, weeping pepper tree of old streets, parks and mission grounds. Its rosy berries are the pink peppercorns of the spice shelf: sweet, piney and only mildly hot.",
+   "eth": {
+    "page": "pink-peppercorn",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "prickly-pear",
+   "sci": "Opuntia ficus-indica",
+   "common": "Prickly pear",
+   "kingdom": "Plants",
+   "family": "Cactus family (Cactaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "The big paddle cactus of old mission and ranch sites. Its young pads are nopales, a staple vegetable of Mexican cooking, and its sweet fruits, called tunas, ripen red, orange or green in late summer.",
+   "eth": {
+    "page": "prickly-pear",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "purslane",
+   "sci": "Portulaca oleracea",
+   "common": "Purslane",
+   "kingdom": "Plants",
+   "family": "Purslane family (Portulacaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A juicy, succulent weed that thrives in irrigated gardens and sidewalk cracks through the hot months. It is the valley's best summer green, crisp and lemony, and rich in omega-3 fats.",
+   "eth": {
+    "page": "purslane",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "western-redbud",
+   "sci": "Cercis occidentalis",
+   "common": "Western redbud",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native shrub or small tree of dry foothill slopes, covered in magenta flowers in early spring before the leaves come out.",
+   "eth": {
+    "page": "redbud",
+    "label": "flowers"
+   }
+  },
+  {
+   "slug": "eastern-redbud",
+   "sci": "Cercis canadensis",
+   "common": "Eastern redbud",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "An eastern US redbud with heart-shaped leaves and pink spring flowers, often grown in purple-leaved forms such as ‘Forest Pansy’.",
+   "eth": {
+    "page": "redbud",
+    "label": "flowers"
+   }
+  },
+  {
+   "slug": "rosemary",
+   "sci": "Salvia rosmarinus",
+   "common": "Rosemary",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "The tough, fragrant shrub of medians, hedges and groundcover all over the valley. It's the most useful street herb there is: snip a sprig any day of the year.",
+   "eth": {
+    "page": "rosemary",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "society-garlic",
+   "sci": "Tulbaghia violacea",
+   "common": "Society garlic",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A tough, grassy perennial with lavender star flowers that lines medians and commercial landscapes. Its leaves and flowers taste like mild garlic chives.",
+   "eth": {
+    "page": "society-garlic",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "sow-thistle",
+   "sci": "Sonchus oleraceus",
+   "common": "Sow thistle",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A tall, soft weed of gardens, sidewalk cracks and fields with yellow dandelion-like flowers. Its young leaves are a mild potherb eaten from Greece to New Zealand.",
+   "eth": {
+    "page": "sow-thistle",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "spearmint",
+   "sci": "Mentha spicata",
+   "common": "Spearmint",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "The familiar garden mint, escaped and spreading along valley creeks and wet ditches. It makes the best summer tea in the guide and goes into sauces, salads and drinks.",
+   "eth": {
+    "page": "spearmint",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "stinging-nettle",
+   "sci": "Urtica dioica",
+   "common": "Stinging nettle",
+   "kingdom": "Plants",
+   "family": "Nettle family (Urticaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall, stinging perennial of shady creek banks that comes up with the winter rains. Cooked or dried, its young tops are one of the most nutritious wild greens in the valley, and its stems once gave strong fiber for cordage.",
+   "eth": {
+    "page": "stinging-nettle",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "strawberry-guava",
+   "sci": "Psidium cattleianum",
+   "common": "Strawberry guava",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Brazil)",
+   "summary": "A handsome yard shrub with smooth, mottled bark and glossy leaves, bearing small red or yellow guavas with a strawberry-tropical flavor in late summer and fall.",
+   "eth": {
+    "page": "strawberry-guava",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "strawberry-tree",
+   "sci": "Arbutus unedo",
+   "common": "Strawberry tree",
+   "kingdom": "Plants",
+   "family": "Heath family (Ericaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A tough Mediterranean evergreen planted in medians, parking lots and campuses across the valley. Its bumpy red fruit ripens in late fall, right beside the next year's flowers.",
+   "eth": {
+    "page": "strawberry-tree",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "sweet-bay",
+   "sci": "Laurus nobilis",
+   "common": "Sweet bay",
+   "kingdom": "Plants",
+   "family": "Laurel family (Lauraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "The bay leaf of the spice jar, grown as hedges and clipped standards in older yards. It is gentler than our native California bay and seasons soups, stews and custards.",
+   "eth": {
+    "page": "sweet-bay",
+    "label": "tea and seasoning"
+   }
+  },
+  {
+   "slug": "toyon",
+   "sci": "Heteromeles arbutifolia",
+   "common": "Toyon",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The red-berried shrub of winter chaparral and oak woodland, and California's official native plant. Its berries were parched or cooked by California peoples, and by tradition its likeness to holly gave Hollywood its name.",
+   "eth": {
+    "page": "toyon",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "wild-radish",
+   "sci": "Raphanus sativus × R. raphanistrum",
+   "common": "Wild radish",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "The pale pink-and-purple flowers filling valley fields and roadsides in spring. California's wild radish is a hybrid of the garden radish and a European weed, and every part above ground has a peppery radish bite.",
+   "eth": {
+    "page": "wild-radish",
+    "label": "greens"
+   }
+  },
+  {
+   "slug": "persimmon",
+   "sci": "Diospyros kaki",
+   "common": "Persimmon",
+   "kingdom": "Plants",
+   "family": "Ebony family (Ebenaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Fuyu and Hachiya persimmons ripen orange in late fall in many Valley yards, often hanging on bare branches into winter.",
+   "eth": {
+    "page": "yard-fruits",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "pomegranate",
+   "sci": "Punica granatum",
+   "common": "Pomegranate",
+   "kingdom": "Plants",
+   "family": "Loosestrife family (Lythraceae)",
+   "origin": "planted",
+   "originText": "Planted (Iran to India)",
+   "summary": "A drought-hardy shrub or small tree with red flowers and leathery fruit full of juicy seeds, ripe in fall.",
+   "eth": {
+    "page": "yard-fruits",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "jujube",
+   "sci": "Ziziphus jujuba",
+   "common": "Jujube",
+   "kingdom": "Plants",
+   "family": "Buckthorn family (Rhamnaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A thorny, drought-tolerant tree whose small fruits ripen from crisp and apple-like to wrinkled and date-like in fall.",
+   "eth": {
+    "page": "yard-fruits",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "citrus",
+   "sci": "Citrus spp.",
+   "common": "Citrus",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "Lemons, oranges, mandarins and limes grow in yards across the Valley thanks to its mild winters.",
+   "eth": {
+    "page": "yard-fruits",
+    "label": "fruit"
+   }
+  },
+  {
+   "slug": "yerba-buena",
+   "sci": "Clinopodium douglasii",
+   "common": "Yerba buena",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A low, trailing native mint of shady foothill and coastal woods. Its leaves make a mild, sweet mint tea, and its Spanish name, \"good herb,\" was the first name of San Francisco.",
+   "eth": {
+    "page": "yerba-buena",
+    "label": "tea and seasoning"
+   }
+  }
+ ]
 }
