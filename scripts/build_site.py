@@ -160,6 +160,7 @@ def nursery_line(src):
     if named and "wt" in src: return "Listed by " + " and ".join(named) + ", and sold in the regional wholesale nursery trade (December 2026)."
     if named: return "Listed by " + " and ".join(named) + " (December 2026)."
     return "Sold in the regional wholesale nursery trade (December 2026)."
+PAL = json.loads((root / "data" / "palette.json").read_text())
 MG_VEG_EXIST = {"artichoke", "fennel", "rosemary", "thyme", "sweet-bay", "lavender", "lemon-verbena", "spearmint"}
 SJ_TAG = ' <span class="tag sj">{n:,} San José street trees</span>'
 nat = root / "nature"
@@ -180,6 +181,8 @@ for p in pages:
         cards.append('<a class="card" href="/sjtrees/"><b>San José Street Tree Project →</b><span>Street tree survival and replacement in San José District 10</span></a>')
     if p.get("wf"):
         cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Seasonal Wildflowers key</span></a>')
+    if p["slug"] in PAL:
+        cards.append(f'<a class="card" href="/palette/?add={p["slug"]}"><b>Build a palette with it →</b><span>See plants that share its sun and water in the Plant Palette Builder</span></a>')
     if p.get("eth"):
         e = p["eth"]
         cards.append(f'<a class="card" href="/ethnobotany/{e["page"]}/"><b>Edible {E(e["label"])} →</b><span>History, harvest and recipes in the South Bay Ethnobotany guide</span></a>')
@@ -398,6 +401,16 @@ for s in wfd:
 wt = wfp.read_text()
 wt = re.sub(r"/\*WF\*/.*?/\*END WF\*/", lambda m: "/*WF*/" + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + "/*END WF*/", wt, flags=re.S)
 wfp.write_text(wt)
+# ---- Plant Palette Builder: inject traits merged with names from plants.json
+palp = root / "palette" / "index.html"
+pal_rows = []
+for s, v in PAL.items():
+    p = allp[s]
+    pal_rows.append({"s": s, "n": p["common"], "i": p["sci"], "o": {"native": "n", "naturalized": "z"}.get(p["origin"], "p"), "t": v["t"], "u": v["sun"], "w": v["w"],
+                     "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": len(p.get("cultivars", [])) + len(p.get("varieties", []))})
+pt = palp.read_text()
+pt = re.sub(r"/\*PAL\*/.*?/\*END PAL\*/", lambda m: "/*PAL*/" + json.dumps(pal_rows, ensure_ascii=False, separators=(",", ":")) + "/*END PAL*/", pt, flags=re.S)
+palp.write_text(pt)
 # ---- San José Street Tree Project: link each study taxon to its species page
 sjp = root / "sjtrees" / "index.html"
 st = re.sub(r'<a class="sp" href="/nature/[^"]*/">(.*?)</a>', r"\1", sjp.read_text())

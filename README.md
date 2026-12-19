@@ -39,3 +39,7 @@ Perennials, grasses and vines from the same list carry `"habit"` (`perennial`, `
 Vegetables and herbs carry `"habit"` (`vegetable` or `herb`), `"plant"` (when to plant), `"mg"` (the UC Master Gardeners of Santa Clara County page the entry draws on) and `"varieties"` (their recommended and plant-sale varieties). Summaries are Oak & Apricot's own.
 The ethnobotany guide covers only native, naturalized and invasive plants (December 2026). Planted-only species have species pages but no profile; removed profiles remain in the git history before this change.
 Garden annuals carry `"habit": "annual"` plus `"season"` (cool or warm), `"sun"`, `"ht"` and `"bloom"`, shown as an at-a-glance line; these fields are the start of a plant-selection index. Annuals with `"mg"` come from the UC Master Gardeners of Santa Clara County ornamental trial and plant-sale lists.
+
+## Plant Palette Builder
+
+`/palette/` suggests plants for a spot by sun and summer water, grouped into layers, with a bloom-season tally. Traits live in `data/palette.json` (per slug: `t` type, `sun`, `w` water 1–4, `h` height in feet, `b` bloom seasons from w/s/u/f, `c` native communities, `e` edible) and are injected by `scripts/build_site.py`. A species appears in the builder only if it is in that file; invasive plants are left out. Traits are unchecked first drafts.
