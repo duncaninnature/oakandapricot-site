@@ -47,7 +47,7 @@
     }
     .count { font-size: 1rem; font-weight: 400; color: var(--muted); }
     .intro { color: var(--muted); margin: 0.5rem 0 0.75rem; }
-    details.plant {
+    details.plant { scroll-margin-top: 0.75rem;
       background: var(--card); border: 1px solid var(--line);
       border-radius: 12px; margin: 0 0 0.6rem;
     }
@@ -107,7 +107,7 @@
     <section id="greens">
       <h2>Greens <span class="count">14</span></h2>
       <p class="intro">Most greens follow the winter rains: they flush two to three weeks after a soaking storm and turn tough or bitter as the soil dries.</p>
-      <details class="plant">
+      <details class="plant" id="miners-lettuce">
         <summary><span class="name">Miner&#x27;s lettuce</span><span class="season">Feb–Apr</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Claytonia perfoliata</i></span></p>
@@ -116,7 +116,7 @@
           <p><b>Prep:</b> raw; pick leaves, leave roots.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="chickweed">
         <summary><span class="name">Chickweed</span><span class="season">Dec–Apr</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Stellaria media</i></span></p>
@@ -125,7 +125,7 @@
           <p><b>Prep:</b> raw; tender tips only.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="cheeseweed-mallow">
         <summary><span class="name">Cheeseweed mallow</span><span class="season">Nov–May</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Malva parviflora</i></span></p>
@@ -134,7 +134,7 @@
           <p><b>Prep:</b> young leaves and green fruits; avoid fertilized ground (nitrates).</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="stinging-nettle">
         <summary><span class="name">Stinging nettle</span><span class="season">Jan–Apr</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Urtica dioica</i></span></p>
@@ -143,7 +143,7 @@
           <p><b>Prep:</b> cook or dry first to kill the sting; wear gloves to pick.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="wild-radish">
         <summary><span class="name">Wild radish</span><span class="season">Jan–May</span></summary>
         <div class="body">
           <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Raphanus sativus</i> and hybrids</span></p>
@@ -152,7 +152,7 @@
           <p><b>Prep:</b> young leaves; pods before they turn woody.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="black-mustard">
         <summary><span class="name">Black mustard</span><span class="season">Jan–Apr</span></summary>
         <div class="body">
           <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Brassica nigra</i></span></p>
@@ -161,7 +161,7 @@
           <p><b>Prep:</b> young leaves. Dense stands crowd out native wildflowers.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="curly-dock">
         <summary><span class="name">Curly dock</span><span class="season">Jan–Apr</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Rumex crispus</i></span></p>
@@ -170,7 +170,7 @@
           <p><b>Prep:</b> young leaves, cooked; high in oxalate.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="sow-thistle">
         <summary><span class="name">Sow thistle</span><span class="season">Jan–May</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Sonchus oleraceus</i></span></p>
@@ -179,7 +179,7 @@
           <p><b>Prep:</b> young leaves raw or cooked; the milky sap is bitter.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="dandelion">
         <summary><span class="name">Dandelion</span><span class="season">Feb–May</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Taraxacum officinale</i></span></p>
@@ -188,7 +188,7 @@
           <p><b>Prep:</b> leaves before flowering; dig roots in fall or winter.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="nasturtium">
         <summary><span class="name">Nasturtium</span><span class="season">Jan–Jun</span></summary>
         <div class="body">
           <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Tropaeolum majus</i></span></p>
@@ -197,7 +197,7 @@
           <p><b>Prep:</b> raw; frost kills it back.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="bermuda-buttercup">
         <summary><span class="name">Bermuda buttercup</span><span class="season">Dec–Apr</span></summary>
         <div class="body">
           <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Oxalis pes-caprae</i></span></p>
@@ -206,7 +206,7 @@
           <p><b>Prep:</b> small amounts only; oxalate.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="prickly-pear-pads">
         <summary><span class="name">Prickly pear pads</span><span class="season">Apr–Jun</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Opuntia ficus-indica</i></span></p>
@@ -215,7 +215,7 @@
           <p><b>Prep:</b> burn or scrape off spines and fine glochids; young pads.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="lambs-quarters">
         <summary><span class="name">Lamb&#x27;s quarters</span><span class="season">Apr–Jul</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Chenopodium album</i></span></p>
@@ -224,7 +224,7 @@
           <p><b>Prep:</b> cook; holds oxalates and nitrates.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="purslane">
         <summary><span class="name">Purslane</span><span class="season">Jun–Sep</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Portulaca oleracea</i></span></p>
@@ -238,7 +238,7 @@
     <section id="teas">
       <h2>Teas and seasonings <span class="count">7</span></h2>
       <p class="intro">The native mints and sages are the backbone here; stinging nettle and dandelion (under Greens) also make good teas.</p>
-      <details class="plant">
+      <details class="plant" id="yerba-buena">
         <summary><span class="name">Yerba buena</span><span class="season">Mar–Sep</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Clinopodium douglasii</i></span></p>
@@ -247,7 +247,7 @@
           <p><b>Prep:</b> steep fresh or dried leaves; pick lightly, it spreads slowly.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="black-sage">
         <summary><span class="name">Black sage</span><span class="season">Mar–Jul</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Salvia mellifera</i></span></p>
@@ -256,7 +256,7 @@
           <p><b>Prep:</b> strong; a few leaves per cup.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="pineapple-weed">
         <summary><span class="name">Pineapple weed</span><span class="season">Mar–Jun</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Matricaria discoidea</i></span></p>
@@ -265,7 +265,7 @@
           <p><b>Prep:</b> steep flower heads; avoid if allergic to ragweed or chamomile.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="spearmint">
         <summary><span class="name">Spearmint</span><span class="season">May–Oct</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Mentha spicata</i></span></p>
@@ -274,7 +274,7 @@
           <p><b>Prep:</b> steep leaves; rinse streamside plants well, they can carry runoff.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="elderflower">
         <summary><span class="name">Elderflower</span><span class="season">Apr–Jun</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Sambucus nigra</i> subsp. <i>caerulea</i></span></p>
@@ -283,7 +283,7 @@
           <p><b>Prep:</b> flowers only; strip the green stems.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="california-rose-hips">
         <summary><span class="name">California rose hips</span><span class="season">Sep–Dec</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Rosa californica</i></span></p>
@@ -293,7 +293,7 @@
           <a class="more" href="/ethnobotany/california-rose/">Full profile, history and recipes →</a>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="california-bay-leaf">
         <summary><span class="name">California bay leaf</span><span class="season">year-round</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Umbellularia californica</i></span></p>
@@ -307,7 +307,7 @@
     <section id="fruits">
       <h2>Wild fruits <span class="count">7</span></h2>
       <p class="intro">Wild fruits run through the dry season, from native blackberries in late spring to toyon in winter.</p>
-      <details class="plant">
+      <details class="plant" id="california-blackberry">
         <summary><span class="name">California blackberry</span><span class="season">May–Jul</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Rubus ursinus</i></span></p>
@@ -316,7 +316,7 @@
           <p><b>Prep:</b> raw; smaller and sweeter than the invasive.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="cherry-plum">
         <summary><span class="name">Cherry plum</span><span class="season">Jun–Jul</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Prunus cerasifera</i></span></p>
@@ -325,7 +325,7 @@
           <p><b>Prep:</b> raw or cooked; never crack the pits (cyanogenic kernels).</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="manzanita">
         <summary><span class="name">Manzanita</span><span class="season">Jun–Aug</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Arctostaphylos</i> spp.</span></p>
@@ -334,7 +334,7 @@
           <p><b>Prep:</b> steep crushed berries in cool water; do not boil.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="himalayan-blackberry">
         <summary><span class="name">Himalayan blackberry</span><span class="season">Jul–Sep</span></summary>
         <div class="body">
           <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Rubus armeniacus</i></span></p>
@@ -343,7 +343,7 @@
           <p><b>Prep:</b> raw; pick freely, it smothers creekside natives.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="elderberry">
         <summary><span class="name">Elderberry</span><span class="season">Jul–Sep</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Sambucus nigra</i> subsp. <i>caerulea</i></span></p>
@@ -352,7 +352,7 @@
           <p><b>Prep:</b> cook ripe blue berries only; raw berries, stems and leaves cause nausea.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="prickly-pear-fruit">
         <summary><span class="name">Prickly pear fruit</span><span class="season">Aug–Oct</span></summary>
         <div class="body">
           <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Opuntia ficus-indica</i></span></p>
@@ -361,7 +361,7 @@
           <p><b>Prep:</b> roll in sand or singe to remove glochids; peel.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="toyon">
         <summary><span class="name">Toyon</span><span class="season">Nov–Jan</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Heteromeles arbutifolia</i></span></p>
@@ -376,7 +376,7 @@
     <section id="nuts">
       <h2>Nuts and seeds <span class="count">4</span></h2>
       <p class="intro">Acorns were the staple food of the valley; the other nuts and seeds rounded out the stored winter diet.</p>
-      <details class="plant">
+      <details class="plant" id="chia">
         <summary><span class="name">Chia</span><span class="season">May–Jun</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Salvia columbariae</i></span></p>
@@ -385,7 +385,7 @@
           <p><b>Prep:</b> collect seed heads when dry; take little, stands are local.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="acorns">
         <summary><span class="name">Acorns</span><span class="season">Sep–Nov</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin">coast live, valley and black oak</span></p>
@@ -394,7 +394,7 @@
           <p><b>Prep:</b> shell, grind, then leach in cold water until no longer bitter.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="california-black-walnut">
         <summary><span class="name">California black walnut</span><span class="season">Sep–Oct</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Juglans hindsii</i></span></p>
@@ -403,7 +403,7 @@
           <p><b>Prep:</b> hull wearing gloves (stains); dry before cracking.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="california-bay-nuts">
         <summary><span class="name">California bay nuts</span><span class="season">Oct–Dec</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Umbellularia californica</i></span></p>
@@ -417,7 +417,7 @@
     <section id="street">
       <h2>Street trees <span class="count">14</span></h2>
       <p class="intro">Street and park trees fruit through fall and winter, when native food is scarcest. Pick only from public strips or with the owner's permission, and skip trees beside heavy traffic.</p>
-      <details class="plant">
+      <details class="plant" id="strawberry-tree">
         <summary><span class="name">Strawberry tree</span><span class="season">Oct–Jan</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Arbutus unedo</i></span></p>
@@ -427,7 +427,7 @@
           <a class="more" href="/ethnobotany/strawberry-tree/">Full profile, history and recipes →</a>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="loquat">
         <summary><span class="name">Loquat</span><span class="season">Apr–Jun</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (China)</span><span class="latin"><i>Eriobotrya japonica</i></span></p>
@@ -436,7 +436,7 @@
           <p><b>Prep:</b> seeds are cyanogenic, discard them.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="pineapple-guava">
         <summary><span class="name">Pineapple guava</span><span class="season">petals May–Jun, fruit Oct–Dec</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (South America)</span><span class="latin"><i>Acca sellowiana</i></span></p>
@@ -445,7 +445,7 @@
           <p><b>Prep:</b> eat petals without harming the flower; collect fruit when it drops.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="olive">
         <summary><span class="name">Olive</span><span class="season">Oct–Jan</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Mediterranean), naturalizing</span><span class="latin"><i>Olea europaea</i></span></p>
@@ -454,7 +454,7 @@
           <p><b>Prep:</b> inedibly bitter raw; cure in brine, water or lye for weeks.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="carob">
         <summary><span class="name">Carob</span><span class="season">Aug–Oct</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Ceratonia siliqua</i></span></p>
@@ -463,7 +463,7 @@
           <p><b>Prep:</b> only dry brown pods; discard the seeds.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="italian-stone-pine-nuts">
         <summary><span class="name">Italian stone pine nuts</span><span class="season">Oct–Feb</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Pinus pinea</i></span></p>
@@ -473,7 +473,7 @@
           <a class="more" href="/ethnobotany/stone-pine/">Full profile, history and recipes →</a>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="ginkgo-seeds">
         <summary><span class="name">Ginkgo seeds</span><span class="season">Oct–Dec</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (China), female trees only</span><span class="latin"><i>Ginkgo biloba</i></span></p>
@@ -482,7 +482,7 @@
           <p><b>Prep:</b> gloves, the fruit pulp irritates skin. Cook seeds and eat only a few; raw or many can cause seizures.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="pink-peppercorns">
         <summary><span class="name">Pink peppercorns</span><span class="season">Oct–Feb</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (South America), naturalizing</span><span class="latin">Peruvian pepper tree, <i>Schinus molle</i></span></p>
@@ -491,7 +491,7 @@
           <p><b>Prep:</b> small amounts; related to cashew and mango, avoid with those allergies.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="mulberry">
         <summary><span class="name">Mulberry</span><span class="season">May–Jul</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Asia)</span><span class="latin">fruiting <i>Morus alba</i> and <i>M. nigra</i></span></p>
@@ -500,7 +500,7 @@
           <p><b>Prep:</b> ripe dark fruit only; unripe fruit upsets the stomach.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="linden-flowers">
         <summary><span class="name">Linden flowers</span><span class="season">Jun–Jul</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Tilia</i> spp.</span></p>
@@ -509,7 +509,7 @@
           <p><b>Prep:</b> dry flowers with their bracts; use moderately.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="redbud">
         <summary><span class="name">Redbud</span><span class="season">flowers Mar–Apr, pods Apr–May</span></summary>
         <div class="body">
           <p class="meta"><span class="tag native">Native (western) and planted (eastern)</span><span class="latin"><i>Cercis</i> spp.</span></p>
@@ -518,7 +518,7 @@
           <p><b>Prep:</b> young pods only.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="catalina-cherry">
         <summary><span class="name">Catalina cherry</span><span class="season">Jul–Sep</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Channel Islands native)</span><span class="latin"><i>Prunus ilicifolia</i> subsp. <i>lyonii</i></span></p>
@@ -527,7 +527,7 @@
           <p><b>Prep:</b> pulp only; raw kernels are cyanogenic.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="persimmon-pomegranate-jujube-citrus">
         <summary><span class="name">Persimmon, pomegranate, jujube, citrus</span><span class="season">Sep–Apr</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span></p>
@@ -536,7 +536,7 @@
           <p><b>Prep:</b> astringent persimmons ('Hachiya') only when fully soft.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="callery-pear">
         <summary><span class="name">Callery pear</span><span class="season">Nov–Jan</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted, naturalizing</span><span class="latin"><i>Pyrus calleryana</i></span></p>
@@ -550,7 +550,7 @@
     <section id="garden">
       <h2>Garden plants <span class="count">10</span></h2>
       <p class="intro">Shrubs and herbs from medians, office parks and yards. Use unsprayed plants away from curbs.</p>
-      <details class="plant">
+      <details class="plant" id="rosemary">
         <summary><span class="name">Rosemary</span><span class="season">year-round</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Salvia rosmarinus</i></span></p>
@@ -559,7 +559,7 @@
           <p><b>Prep:</b> sprig tips; skip plantings at curbs where dogs pass.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="sweet-bay">
         <summary><span class="name">Sweet bay</span><span class="season">year-round</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Laurus nobilis</i></span></p>
@@ -568,7 +568,7 @@
           <p><b>Prep:</b> milder than California bay; use whole leaves.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="lavender">
         <summary><span class="name">Lavender</span><span class="season">Jun–Aug</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Lavandula</i> spp.</span></p>
@@ -577,7 +577,7 @@
           <p><b>Prep:</b> a light hand; English lavender tastes least soapy.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="pineapple-sage">
         <summary><span class="name">Pineapple sage</span><span class="season">Sep–Dec</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Mexico)</span><span class="latin"><i>Salvia elegans</i></span></p>
@@ -586,7 +586,7 @@
           <p><b>Prep:</b> raw.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="society-garlic">
         <summary><span class="name">Society garlic</span><span class="season">year-round</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (South Africa)</span><span class="latin"><i>Tulbaghia violacea</i></span></p>
@@ -595,7 +595,7 @@
           <p><b>Prep:</b> small amounts.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="natal-plum">
         <summary><span class="name">Natal plum</span><span class="season">most of the year</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (South Africa)</span><span class="latin"><i>Carissa macrocarpa</i></span></p>
@@ -604,7 +604,7 @@
           <p><b>Prep:</b> fully red ripe fruit only; the rest of the plant is not edible.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="strawberry-guava">
         <summary><span class="name">Strawberry guava</span><span class="season">Aug–Nov</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted (Brazil)</span><span class="latin"><i>Psidium cattleianum</i></span></p>
@@ -613,7 +613,7 @@
           <p><b>Prep:</b> raw.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="fuchsia-berries">
         <summary><span class="name">Fuchsia berries</span><span class="season">Jul–Oct</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Fuchsia</i> spp.</span></p>
@@ -622,7 +622,7 @@
           <p><b>Prep:</b> raw; taste one before picking more.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="daylily">
         <summary><span class="name">Daylily</span><span class="season">May–Aug</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Hemerocallis</i> spp.</span></p>
@@ -631,7 +631,7 @@
           <p><b>Prep:</b> cook; some people react, so try a small amount first.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="garden-roses">
         <summary><span class="name">Garden roses</span><span class="season">petals Apr–Oct, hips Sep–Dec</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin">rugosa and garden roses, <i>Rosa</i> spp.</span></p>
@@ -645,7 +645,7 @@
     <section id="orchard">
       <h2>Orchard fruits <span class="count">7</span></h2>
       <p class="intro">Until the 1960s this was the Valley of Heart's Delight, one of the world's great orchard regions for prunes, apricots and cherries. Remnant orchard trees, backyard survivors and their seedlings still fruit across the valley.</p>
-      <details class="plant">
+      <details class="plant" id="sweet-cherry">
         <summary><span class="name">Sweet cherry</span><span class="season">May–Jun</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus avium</i></span></p>
@@ -654,7 +654,7 @@
           <p><b>Prep:</b> raw; never crack the pits.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="apricot">
         <summary><span class="name">Apricot</span><span class="season">Jun–Jul</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus armeniaca</i></span></p>
@@ -663,7 +663,7 @@
           <p><b>Prep:</b> raw or dried; kernels are cyanogenic, do not eat them.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="japanese-plum">
         <summary><span class="name">Japanese plum</span><span class="season">Jun–Aug</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus salicina</i></span></p>
@@ -672,7 +672,7 @@
           <p><b>Prep:</b> raw.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="peach-and-nectarine">
         <summary><span class="name">Peach and nectarine</span><span class="season">Jun–Sep</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus persica</i></span></p>
@@ -681,7 +681,7 @@
           <p><b>Prep:</b> raw.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="european-plum-and-prune">
         <summary><span class="name">European plum and prune</span><span class="season">Jul–Sep</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus domestica</i></span></p>
@@ -690,7 +690,7 @@
           <p><b>Prep:</b> raw or sun-dried.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="almond">
         <summary><span class="name">Almond</span><span class="season">Aug–Sep</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus dulcis</i></span></p>
@@ -699,7 +699,7 @@
           <p><b>Prep:</b> sweet-almond trees only; bitter almonds from seedlings are cyanogenic.</p>
         </div>
       </details>
-      <details class="plant">
+      <details class="plant" id="fig">
         <summary><span class="name">Fig</span><span class="season">Jun, Aug–Oct</span></summary>
         <div class="body">
           <p class="meta"><span class="tag planted">Planted, naturalized along creeks</span><span class="latin"><i>Ficus carica</i></span></p>
@@ -745,5 +745,18 @@
 
     <footer>Oak &amp; Apricot · Santa Clara Valley</footer>
   </div>
+  <script>
+    // A link to #plant opens that plant, or its full profile page when there is one.
+    const PROFILES = {"toyon": "toyon", "strawberry-tree": "strawberry-tree", "california-rose-hips": "california-rose", "italian-stone-pine-nuts": "stone-pine"};
+    function openPlant() {
+      const id = decodeURIComponent(location.hash.slice(1));
+      if (!id) return;
+      if (PROFILES[id]) { location.replace("/ethnobotany/" + PROFILES[id] + "/"); return; }
+      const el = document.getElementById(id);
+      if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView({ block: "start" }); }
+    }
+    openPlant();
+    window.addEventListener("hashchange", openPlant);
+  </script>
 </body>
 </html>
