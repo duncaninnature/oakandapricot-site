@@ -41,6 +41,7 @@ CSS = """
     .tag { display:inline-block; font-size:0.9rem; font-weight:700; padding:0.25rem 0.7rem; border-radius:999px; background:#e7e1d4; color:var(--text); }
     .tag.native { background:#d7e8d4; color:#1f4a26; } .tag.planted { background:#dce4ee; color:#26405e; }
     .tag.naturalized { background:#efe1c6; color:#5e4515; } .tag.invasive { background:#f3d3cc; color:#7a2316; }
+    .tag.seen { background:#1f3f2a; color:#fff; }
     .facts { margin:0.75rem 0 1rem; }
     .photo { margin:0 0 1rem; border-radius:12px; overflow:hidden; }
     .photo img { display:block; width:100%; height:auto; }
@@ -114,6 +115,8 @@ def rel_item(q, why=""):
     return f'<li><a href="/nature/{q["slug"]}/">{E(q["common"])}</a> · {fmt_sci(q["sci"])}{extra}</li>'
 
 
+SEEN_TAG = ' <span class="tag seen">Seen by Duncan in the county</span>'
+
 nat = root / "nature"
 nat.mkdir(exist_ok=True)
 for p in pages:
@@ -146,7 +149,7 @@ for p in pages:
     </nav>
     <h1>{E(p["common"])}</h1>
     <p class="sci">{fmt_sci(p["sci"])} · {E(p["family"])}</p>
-    <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span></p>
+    <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SEEN_TAG if p.get("seen") else ""}</p>
     {photo}
     <p class="summary">{E(p["summary"])}</p>
 """
@@ -183,7 +186,7 @@ for L, ps in groups.items():
     lis += f'    <h3 class="letter">{L}</h3>\n    <ul class="az">\n'
     for p in ps:
         hay = E((p["common"] + " " + p["sci"] + " " + p["family"]).lower())
-        lis += (f'      <li data-o="{p["origin"]}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
+        lis += (f'      <li data-o="{p["origin"]}" data-seen="{1 if p.get("seen") else 0}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
                 f'<span class="az-sci">{fmt_sci(p["sci"])}</span></a><span class="tag {p["origin"]}">{E(p["origin"].capitalize())}</span></li>\n')
     lis += "    </ul>\n"
 counts = collections.Counter(p["origin"] for p in pages)
@@ -203,8 +206,12 @@ idx_css = """
     ul.az a { flex:1; color:var(--oak); text-decoration:none; } ul.az b { display:block; } .az-sci { display:block; color:var(--muted); font-size:0.92rem; }
     ul.az .tag { font-size:0.8rem; padding:0.15rem 0.55rem; }
     .hide { display:none !important; }
+    .seenbox { display:flex; align-items:center; gap:0.5rem; min-height:44px; font-weight:700; color:var(--oak); }
+    .seenbox input { width:20px; height:20px; accent-color:var(--oak); }
 """
 n = len(pages)
+nseen = sum(1 for p in pages if p.get("seen"))
+SEEN_CHIP = (f'    <label class="seenbox"><input type="checkbox" id="seen"> Only plants I\'ve seen in the county ({nseen})</label>\n' if nseen else "")
 idx_body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
     </nav>
@@ -219,13 +226,16 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
       <button type="button" data-o="invasive" aria-pressed="false">Invasive {counts["invasive"]}</button>
       <button type="button" data-o="planted" aria-pressed="false">Planted {counts["planted"]}</button>
     </div>
+{SEEN_CHIP}
     <p class="shown" id="shown"></p>
 {lis}    <script>
-      const picked = new Set(), q = document.getElementById("q");
+      const picked = new Set(), q = document.getElementById("q"), sb = document.getElementById("seen");
+      const seenOnly = () => !!(sb && sb.checked);
+      if (sb) sb.addEventListener("change", () => apply());
       function apply() {{
         const t = q.value.trim().toLowerCase(); let n = 0;
         document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
-        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)); li.classList.toggle("hide", !ok); if (ok) n++; }});
+        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!seenOnly() || li.dataset.seen === "1"); li.classList.toggle("hide", !ok); if (ok) n++; }});
         document.querySelectorAll("ul.az").forEach(ul => {{ const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); }});
         document.getElementById("shown").textContent = n + " of {n} species";
       }}
