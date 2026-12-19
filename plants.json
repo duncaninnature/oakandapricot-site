@@ -1993,8 +1993,8 @@
     "label": "tea and seasoning"
    },
    "seen": true,
-   "nursery": ["ocf"],
-   "cultivars": [{"name": "'Shirley's Creeper'", "note": "low, spreading groundcover form"}]
+   "nursery": ["ocf", "wt"],
+   "cultivars": [{"name": "'Shirley's Creeper'", "note": "low, spreading groundcover form"}, {"name": "'Terra Seca'"}]
   },
   {
    "slug": "black-walnut",
@@ -2043,7 +2043,8 @@
     "page": "california-blackberry",
     "label": "fruit"
    },
-   "seen": false
+   "seen": false,
+   "nursery": ["wt"]
   },
   {
    "slug": "california-wild-rose",
@@ -2200,7 +2201,9 @@
     "page": "daylily",
     "label": "flowers"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"],
+   "cultivars": [{"name": "'Astolat'"}, {"name": "'Baja'"}, {"name": "'Bell Orange'"}, {"name": "'Bitsy'"}, {"name": "'Cranberry Baby'"}, {"name": "'Evergreen Orange'"}, {"name": "'Evergreen Red'"}, {"name": "'Evergreen Yellow'"}, {"name": "'George Caleb Bingham'"}, {"name": "'Grapette'"}, {"name": "'Happy Returns'"}, {"name": "'Hyperion'"}, {"name": "'Lemon Ice'"}, {"name": "'Lemon Yellow'"}, {"name": "'Little Business'"}, {"name": "'Little Grapette'"}, {"name": "'Little Miss Sunshine'"}, {"name": "'Purple Rain'"}, {"name": "'Purple de Oro'"}, {"name": "'Russian Rhapsody'"}, {"name": "'Stella de Oro'"}, {"name": "Double Yellow"}]
   },
   {
    "slug": "blue-elderberry",
@@ -2316,8 +2319,8 @@
     "label": "tea and seasoning"
    },
    "seen": true,
-   "nursery": ["ocf", "sw"],
-   "cultivars": [{"name": "Lavandula angustifolia", "note": "English lavender"}, {"name": "L. dentata", "note": "French lavender, toothed leaves, blooms nearly all year"}, {"name": "L. stoechas 'Silver Anouk'", "note": "Spanish lavender, silver leaves"}]
+   "nursery": ["ocf", "sw", "wt"],
+   "cultivars": [{"name": "Lavandula angustifolia", "note": "English lavender"}, {"name": "L. dentata", "note": "French lavender, toothed leaves, blooms nearly all year"}, {"name": "L. stoechas 'Silver Anouk'", "note": "Spanish lavender, silver leaves"}, {"name": "L. allardii 'Meerlo'"}, {"name": "L. angustifolia 'Ellagance Purple'"}, {"name": "L. angustifolia 'Hidcote Blue'"}, {"name": "L. angustifolia 'Munstead'"}, {"name": "L. angustifolia 'SuperBlue'"}, {"name": "L. angustifolia 'Thumbelina Leigh'"}, {"name": "L. angustifolia Platinum Blonde™"}, {"name": "L. dentata 'La Diva Imperial'"}, {"name": "L. dentata var. candicans"}, {"name": "L. ginginsii 'Goodwin Creek Grey'"}, {"name": "L. heterophylla"}, {"name": "L. intermedia 'Alba'"}, {"name": "L. intermedia 'Edelweiss'"}, {"name": "L. intermedia 'Grosso'"}, {"name": "L. intermedia 'Hidcote Giant'"}, {"name": "L. intermedia 'Provence'"}, {"name": "L. intermedia Phenomenal"}, {"name": "L. pinnata"}, {"name": "L. stoechas 'Anouk'"}, {"name": "L. stoechas 'Ghostly Princess'"}, {"name": "L. stoechas 'Madrid Purple'"}, {"name": "L. stoechas 'Otto Quast'"}, {"name": "L. stoechas 'Winter Bee'"}, {"name": "L. stoechas Dedication"}, {"name": "L. stoechas Javelin Deep Purple"}, {"name": "L. stoechas Javelin White Blush"}, {"name": "L. stoechas Pretty Polly"}, {"name": "L. stoechas Primavera"}, {"name": "L. stoechas 'Pretty in Pink'"}]
   },
   {
    "slug": "linden",
@@ -2485,7 +2488,8 @@
     "page": "pineapple-sage",
     "label": "tea and seasoning"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"]
   },
   {
    "slug": "pineapple-weed",
@@ -2615,7 +2619,9 @@
     "page": "society-garlic",
     "label": "greens"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"],
+   "cultivars": [{"name": "'Silver Lace'"}, {"name": "'Variegata'"}, {"name": "Purpleicious®"}]
   },
   {
    "slug": "sow-thistle",
@@ -2832,7 +2838,8 @@
     "page": "yerba-buena",
     "label": "tea and seasoning"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"]
   },
   {
    "slug": "water-gum",
@@ -3172,7 +3179,9 @@
    "originText": "Native",
    "summary": "The state flower, blazing orange across hillsides and roadsides from late winter into summer. It grows as an annual or a short-lived perennial, and its petals close every evening and on cloudy days.",
    "wf": true,
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"],
+   "cultivars": [{"name": "'Carmine King'"}, {"name": "'Purple Gleam'"}]
   },
   {
    "slug": "cream-cups",
@@ -3833,7 +3842,9 @@
    "originText": "Native",
    "summary": "A small native iris of grassland with blue-purple, yellow-eyed flowers on flat, grassy stems.",
    "wf": true,
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"],
+   "cultivars": [{"name": "'Arroyo De La Cruz'"}, {"name": "'Rocky Point'"}]
   },
   {
    "slug": "yarrow",
@@ -3845,7 +3856,9 @@
    "originText": "Native",
    "summary": "A tough native perennial with flat white flower clusters and feathery, pungent leaves, found from grassland to roadsides.",
    "wf": true,
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"],
+   "cultivars": [{"name": "'Alba'"}, {"name": "'Appleblossom'"}, {"name": "'Black Butte'"}, {"name": "'Fireland'"}, {"name": "'Island Pink'"}, {"name": "'Lake County'"}, {"name": "'Paprika'"}, {"name": "'Pomegranate'"}, {"name": "'Red Velvet'"}, {"name": "'Rosa Maria'"}, {"name": "'Salmon Beauty'"}, {"name": "'Sonoma Coast'"}, {"name": "'Summerwine'"}, {"name": "'Sunbeam'"}, {"name": "'Terracotta'"}, {"name": "Little Moonshine"}, {"name": "New Vintage™ Red"}, {"name": "New Vintage™ Violet"}, {"name": "New Vintage™ White"}, {"name": "Pink Shades"}, {"name": "Skysail Fire"}]
   },
   {
    "slug": "naked-buckwheat",
@@ -3868,7 +3881,9 @@
    "originText": "Native",
    "summary": "The scarlet trumpet of dry rocky slopes at the end of summer, when hummingbirds depend on it.",
    "wf": true,
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"],
+   "cultivars": [{"name": "'Bowman's #1'"}, {"name": "'Calistoga'"}, {"name": "'Carman's Grey'"}, {"name": "'Hurricane Point'"}, {"name": "'Schieffelin's Choice'"}, {"name": "'Sierra Salmon'"}, {"name": "'U.C. Hybrid'"}, {"name": "'Everett's Choice'"}]
   },
   {
    "slug": "narrowleaf-milkweed",
@@ -3880,7 +3895,8 @@
    "originText": "Native",
    "summary": "The native milkweed of the valley, a host plant for monarch butterflies, with pinkish-white flower clusters and narrow whorled leaves.",
    "wf": true,
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"]
   },
   {
    "slug": "great-valley-gumplant",
@@ -3913,7 +3929,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A yellow monkeyflower of seeps, springs and creek banks, blooming as long as the ground stays wet.",
-   "wf": true
+   "wf": true,
+   "nursery": ["wt"]
   },
   {
    "slug": "coast-paintbrush",
@@ -4024,7 +4041,9 @@
    "originText": "Native",
    "summary": "A native mint of dry slopes with lavender flower heads and leaves that make a fragrant tea.",
    "wf": true,
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"],
+   "cultivars": [{"name": "'Russian River'"}]
   },
   {
    "slug": "foothill-penstemon",
@@ -4036,7 +4055,9 @@
    "originText": "Native",
    "summary": "A native penstemon of dry slopes with tubular flowers in a striking blue.",
    "wf": true,
-   "seen": true
+   "seen": true,
+   "nursery": ["wt"],
+   "cultivars": [{"name": "'Blue Springs'"}, {"name": "'Catherine de la Mare'"}, {"name": "'Electric Blue'"}, {"name": "'Margarita BOP'"}]
   },
   {
    "slug": "chicory",
@@ -4129,7 +4150,8 @@
    "origin": "invasive",
    "originText": "Invasive",
    "summary": "A garden groundcover gone wild, carpeting shady creek banks with glossy leaves and blue-violet pinwheel flowers.",
-   "wf": true
+   "wf": true,
+   "nursery": ["wt"]
   },
   {
    "slug": "sunshine-elm",
@@ -5663,9 +5685,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "The soft, gray-green, thread-leaved shrub that gives coastal scrub its smell. It drops many leaves in summer drought and greens up with the rains.",
-   "nursery": [
-    "ocf"
-   ]
+   "nursery": ["ocf", "wt"],
+   "cultivars": [{"name": "'Canyon Gray'"}]
   },
   {
    "slug": "quailbush",
@@ -5700,9 +5721,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small shrub of dry banks and chaparral edges with sticky, dark green leaves and soft orange, two-lipped flowers from spring into summer.",
-   "nursery": [
-    "ocf"
-   ]
+   "nursery": ["ocf", "wt"],
+   "cultivars": [{"name": "'Changeling'"}, {"name": "'Eleanor'"}, {"name": "Jelly Bean Dark Pink"}, {"name": "Jelly Bean Fiesta Marigold"}, {"name": "Jelly Bean Gold"}, {"name": "Jelly Bean Lemon"}, {"name": "Jelly Bean Red"}, {"name": "D. bifidus 'Alba'"}]
   },
   {
    "slug": "california-buckwheat",
@@ -5713,10 +5733,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A tough, low shrub with bundles of tiny needle-like leaves and flat clusters of white-pink flowers that age to rust-brown. One of the best native bee and butterfly plants.",
-   "nursery": [
-    "ocf",
-    "sw"
-   ]
+   "nursery": ["ocf", "sw", "wt"],
+   "cultivars": [{"name": "'Theodore Payne'"}, {"name": "'Warriner Lytle'"}]
   },
   {
    "slug": "st-catherines-lace",
@@ -5851,10 +5869,9 @@
    "origin": "planted",
    "originText": "Planted (Southern California native)",
    "summary": "A shrub with broad, white-felted, strongly aromatic leaves and tall wands of white flowers. It is sacred to many Southern California peoples, and wild plants are threatened by poaching for smudge bundles, so buy nursery-grown plants.",
-   "nursery": [
-    "ocf"
-   ],
-   "eth": {"page": "white-sage", "label": "leaves"}
+   "nursery": ["ocf", "wt"],
+   "eth": {"page": "white-sage", "label": "leaves"},
+   "cultivars": [{"name": "'Compacta'"}]
   },
   {
    "slug": "cleveland-sage",
@@ -5865,24 +5882,8 @@
    "origin": "planted",
    "originText": "Planted (Southern California native)",
    "summary": "A gray-green shrub with one of the best fragrances of any California plant, and whorls of blue-violet flowers in early summer.",
-   "nursery": [
-    "ocf",
-    "sw"
-   ],
-   "cultivars": [
-    {
-     "name": "'Allen Chickering'",
-     "note": "vigorous hybrid, whorls of lavender-blue"
-    },
-    {
-     "name": "'Celestial Blue'",
-     "note": "hybrid, deep blue-purple"
-    },
-    {
-     "name": "'Bee's Bliss'",
-     "note": "gray, wide-spreading groundcover hybrid"
-    }
-   ],
+   "nursery": ["ocf", "sw", "wt"],
+   "cultivars": [{"name": "'Allen Chickering'", "note": "vigorous hybrid, whorls of lavender-blue"}, {"name": "'Celestial Blue'", "note": "hybrid, deep blue-purple"}, {"name": "'Bee's Bliss'", "note": "gray, wide-spreading groundcover hybrid"}, {"name": "'Pozo Blue'"}, {"name": "'Japatul'"}, {"name": "'Winnifred Gilman'"}],
    "eth": {"page": "cleveland-sage", "label": "leaves"}
   },
   {
@@ -5894,19 +5895,8 @@
    "origin": "planted",
    "originText": "Planted (Central and Southern California native)",
    "summary": "A silvery-leaved shrub sage with whorls of pinkish-lavender flowers in spring.",
-   "nursery": [
-    "ocf"
-   ],
-   "cultivars": [
-    {
-     "name": "'Point Sal'",
-     "note": "low and spreading"
-    },
-    {
-     "name": "'Amethyst Bluff'",
-     "note": "large, mounding"
-    }
-   ]
+   "nursery": ["ocf", "wt"],
+   "cultivars": [{"name": "'Point Sal'", "note": "low and spreading"}, {"name": "'Amethyst Bluff'", "note": "large, mounding"}]
   },
   {
    "slug": "brandegee-sage",
@@ -5996,9 +5986,8 @@
    "origin": "planted",
    "originText": "Planted (Texas and Mexico)",
    "summary": "Small, twiggy shrub sages with tiny leaves and red, pink, white or two-toned flowers from spring to frost, constantly visited by hummingbirds.",
-   "nursery": [
-    "ocf"
-   ]
+   "nursery": ["ocf", "wt"],
+   "cultivars": [{"name": "Heatwave™ Blaze"}, {"name": "Heatwave™ Glimmer"}, {"name": "S. greggii 'Amethyst Lips'"}, {"name": "S. greggii 'Christine Yeo'"}, {"name": "S. greggii 'Fancy Dancer'"}, {"name": "S. greggii 'Lipstick'"}, {"name": "S. greggii 'Mesa Azure'"}, {"name": "S. greggii 'Moonlight'"}, {"name": "S. greggii 'Navajo Purple'"}, {"name": "S. greggii 'Nuevo Leon'"}, {"name": "S. greggii 'Royal Bumble'"}, {"name": "S. greggii 'Smokin' Lavender'"}, {"name": "S. greggii 'Violet'"}, {"name": "S. greggii 'White Snow'"}, {"name": "S. greggii 'White'"}, {"name": "S. greggii Mirage™ Cherry Red"}, {"name": "S. greggii Mirage™ Deep Purple"}, {"name": "S. greggii Mirage™ Violet"}, {"name": "S. greggii Mirage™ White"}, {"name": "S. jamensis 'Elk Blue Note'"}, {"name": "S. jamensis 'Golden Girl'"}, {"name": "S. microphylla 'Blue Velvet'"}, {"name": "S. microphylla 'Cerro Potosi'"}, {"name": "S. microphylla 'Hot Lips'"}, {"name": "S. microphylla 'Killer Cranberry'"}]
   },
   {
    "slug": "mexican-bush-sage",
@@ -6009,9 +5998,8 @@
    "origin": "planted",
    "originText": "Planted (Mexico)",
    "summary": "A big, arching sage with gray-green leaves and long, velvety purple-and-white flower spikes in late summer and fall.",
-   "nursery": [
-    "ocf"
-   ]
+   "nursery": ["ocf", "wt"],
+   "cultivars": [{"name": "'Midnight'"}, {"name": "'Santa Barbara'"}, {"name": "'White Mischief'"}, {"name": "Danielle's Dream"}]
   },
   {
    "slug": "glossy-abelia",
@@ -9274,6 +9262,5963 @@
     },
     {
      "name": "'Variegata'"
+    }
+   ]
+  },
+  {
+   "slug": "bears-breeches",
+   "sci": "Acanthus mollis and A. spinosus",
+   "common": "Bear's breeches",
+   "kingdom": "Plants",
+   "family": "Acanthus family (Acanthaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Bold shade perennials with huge, glossy, deeply cut leaves and tall spikes of white flowers under purple hoods. They go dormant in summer drought and are nearly impossible to remove once established.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "A. mollis"
+    },
+    {
+     "name": "A. mollis 'Whitewater'"
+    },
+    {
+     "name": "A. spinosus"
+    }
+   ]
+  },
+  {
+   "slug": "garden-yarrows",
+   "sci": "Achillea hybrids and species",
+   "common": "Garden yarrows",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and western Asia)",
+   "summary": "Yellow-flowered and mat-forming yarrows from the Old World, grown for flat flower heads over gray, ferny leaves in dry, sunny beds.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Moonshine'"
+    },
+    {
+     "name": "A. tomentosa"
+    },
+    {
+     "name": "A. filipendulina 'Coronation Gold'"
+    },
+    {
+     "name": "A. kellereri"
+    }
+   ]
+  },
+  {
+   "slug": "japanese-sweet-flag",
+   "sci": "Acorus gramineus",
+   "common": "Japanese sweet flag",
+   "kingdom": "Plants",
+   "family": "Sweet flag family (Acoraceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A small, grass-like evergreen for wet soil and pond edges, most often sold in its gold-striped form.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Ogon'"
+    }
+   ]
+  },
+  {
+   "slug": "agapanthus",
+   "sci": "Agapanthus praecox and hybrids",
+   "common": "Lily of the Nile",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "Strap-leaved clumps topped in summer by round heads of blue or white flowers. It is one of the most planted perennials in California, in medians, parking lots and front yards.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Black Pantha'"
+    },
+    {
+     "name": "'Brilliant Blue'"
+    },
+    {
+     "name": "'Elaine'"
+    },
+    {
+     "name": "'Getty White'"
+    },
+    {
+     "name": "'Peter Pan Alba'"
+    },
+    {
+     "name": "'Peter Pan'"
+    },
+    {
+     "name": "'Queen Anne'"
+    },
+    {
+     "name": "'Queen of the Nile'"
+    },
+    {
+     "name": "'Rancho White'"
+    },
+    {
+     "name": "'Silver Streak'"
+    },
+    {
+     "name": "'Storm Cloud'"
+    },
+    {
+     "name": "'Tinkerbell'"
+    },
+    {
+     "name": "Baby Pete™"
+    },
+    {
+     "name": "Bridal Veil®"
+    },
+    {
+     "name": "Ever Amethyst™"
+    },
+    {
+     "name": "Ever Sapphire™"
+    },
+    {
+     "name": "Indigo Frost™"
+    },
+    {
+     "name": "Little Blue Fountain™"
+    },
+    {
+     "name": "Midknight Blue®"
+    },
+    {
+     "name": "Pacific Sunset™"
+    },
+    {
+     "name": "Summer Gold™"
+    },
+    {
+     "name": "Twister"
+    },
+    {
+     "name": "'Albus'"
+    }
+   ]
+  },
+  {
+   "slug": "hummingbird-mint",
+   "sci": "Agastache hybrids",
+   "common": "Hummingbird mint",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (southwestern US and Mexico)",
+   "summary": "Upright, licorice-scented perennials with long-blooming spikes of tubular flowers in orange, pink and blue, heavily visited by hummingbirds and bees.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Peach Pearl'"
+    },
+    {
+     "name": "Kudos™ Silver Blue"
+    },
+    {
+     "name": "Sunrise™ Orange"
+    },
+    {
+     "name": "Sunrise™ Sky Blue"
+    },
+    {
+     "name": "Sunrise™ Yellow"
+    },
+    {
+     "name": "'Blue Fortune'"
+    },
+    {
+     "name": "Summerlong™ Lemon"
+    },
+    {
+     "name": "Summerlong™ Peach"
+    }
+   ]
+  },
+  {
+   "slug": "carpet-bugle",
+   "sci": "Ajuga reptans",
+   "common": "Carpet bugle",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A low, spreading groundcover for shade, with dark, often bronze or purple leaves and short spikes of blue flowers in spring.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Black Scallop'"
+    },
+    {
+     "name": "'Bronze Beauty'"
+    },
+    {
+     "name": "'Catlin's Giant'"
+    },
+    {
+     "name": "'Chocolate Chip'"
+    },
+    {
+     "name": "'Golden Glow'"
+    }
+   ]
+  },
+  {
+   "slug": "chocolate-vine",
+   "sci": "Akebia quinata",
+   "common": "Chocolate vine",
+   "kingdom": "Plants",
+   "family": "Lardizabala family (Lardizabalaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A twining, semi-evergreen vine with leaves of five rounded leaflets and small, spicy-scented flowers in spring.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Alba'"
+    }
+   ]
+  },
+  {
+   "slug": "ladys-mantle",
+   "sci": "Alchemilla mollis",
+   "common": "Lady's mantle",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern Europe and western Asia)",
+   "summary": "A soft, mounding shade perennial with pleated, scalloped leaves that hold beads of water, and a froth of chartreuse flowers.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Thriller'"
+    }
+   ]
+  },
+  {
+   "slug": "ornamental-onion",
+   "sci": "Allium 'Millenium' and relatives",
+   "common": "Ornamental onion",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A clumping, summer-blooming onion with glossy leaves and rose-purple globes of flowers that bees work heavily.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Millenium"
+    }
+   ]
+  },
+  {
+   "slug": "shell-ginger",
+   "sci": "Alpinia zerumbet",
+   "common": "Shell ginger",
+   "kingdom": "Plants",
+   "family": "Ginger family (Zingiberaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A tall, cane-forming tropical perennial, usually sold in its yellow-striped form for sheltered, frost-free corners.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Variegata'"
+    }
+   ]
+  },
+  {
+   "slug": "peruvian-lily",
+   "sci": "Alstroemeria hybrids",
+   "common": "Peruvian lily",
+   "kingdom": "Plants",
+   "family": "Alstroemeria family (Alstroemeriaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "Long-blooming clumps of streaked and freckled lily-like flowers, the same ones sold as cut flowers. Pull the spent stems instead of cutting them.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Little Miss Gina'"
+    },
+    {
+     "name": "'Little Miss Tara'"
+    },
+    {
+     "name": "'Little Miss Zoe'"
+    },
+    {
+     "name": "'The Third Harmonic'"
+    },
+    {
+     "name": "Colorita Princess Fabiana"
+    },
+    {
+     "name": "Colorita® Amina®"
+    },
+    {
+     "name": "Colorita® Claire®"
+    },
+    {
+     "name": "Colorita® Katiana®"
+    },
+    {
+     "name": "Colorita® Princess Kate"
+    },
+    {
+     "name": "Colorita® Princess Letizia"
+    },
+    {
+     "name": "Colorita® Princess Theresa"
+    },
+    {
+     "name": "Colorita® Tamara®"
+    },
+    {
+     "name": "Inca Holland®"
+    },
+    {
+     "name": "Princess Camilla"
+    }
+   ]
+  },
+  {
+   "slug": "japanese-anemone",
+   "sci": "Anemone ×hybrida and relatives",
+   "common": "Japanese anemone",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Tall, wiry-stemmed perennials for part shade that open pink or white flowers in late summer and fall, when little else is in bloom.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Honorine Jobert'"
+    },
+    {
+     "name": "'Pamina'"
+    },
+    {
+     "name": "'September Charm'"
+    },
+    {
+     "name": "'Whirlwind'"
+    },
+    {
+     "name": "A. sylvestris"
+    },
+    {
+     "name": "A. tomentosa 'Robustissima'"
+    }
+   ]
+  },
+  {
+   "slug": "kangaroo-paw",
+   "sci": "Anigozanthos hybrids",
+   "common": "Kangaroo paw",
+   "kingdom": "Plants",
+   "family": "Bloodwort family (Haemodoraceae)",
+   "origin": "planted",
+   "originText": "Planted (Western Australia)",
+   "summary": "Fans of sword-shaped leaves send up branched stalks of fuzzy, tubular flowers in red, orange, yellow and pink. A favorite of hummingbirds and of modern dry gardens.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Amber Velvet'"
+    },
+    {
+     "name": "'Big Red'"
+    },
+    {
+     "name": "'Big Roo Red'"
+    },
+    {
+     "name": "'Bush Ballad'"
+    },
+    {
+     "name": "'Bush Dawn'"
+    },
+    {
+     "name": "'Bush Gold'"
+    },
+    {
+     "name": "'Bush Pizzazz'"
+    },
+    {
+     "name": "'Bush Ranger'"
+    },
+    {
+     "name": "'Bush Sunset'"
+    },
+    {
+     "name": "'Bush Tango'"
+    },
+    {
+     "name": "'Bush Zest'"
+    },
+    {
+     "name": "'Gold Velvet'"
+    },
+    {
+     "name": "'Harmony'"
+    },
+    {
+     "name": "'Kanga Cherry'"
+    },
+    {
+     "name": "'Kanga Red'"
+    },
+    {
+     "name": "'Kanga Yellow'"
+    },
+    {
+     "name": "'Landscape Lilac'"
+    },
+    {
+     "name": "'Orange Cross'"
+    },
+    {
+     "name": "'Pink Beauty'"
+    },
+    {
+     "name": "'Regal Velvet'"
+    },
+    {
+     "name": "'Ruby Velvet'"
+    },
+    {
+     "name": "'Tequila Sunrise'"
+    },
+    {
+     "name": "'Yellow Gem'"
+    },
+    {
+     "name": "Bush Glow"
+    },
+    {
+     "name": "Bush Tenacity"
+    },
+    {
+     "name": "Celebrations™ Fireworks"
+    },
+    {
+     "name": "Joe Joe™ Red"
+    },
+    {
+     "name": "Landscape Scarlet"
+    },
+    {
+     "name": "Backdraft"
+    }
+   ]
+  },
+  {
+   "slug": "columbines",
+   "sci": "Aquilegia formosa and A. caerulea",
+   "common": "Columbines",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "native",
+   "originText": "Native (western columbine); others planted",
+   "summary": "Western columbine is the red-and-yellow spurred wildflower of shaded creek banks in the county. Rocky Mountain columbine, blue and white, is sold alongside it.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "A. caerulea",
+     "note": "Rocky Mountain columbine"
+    },
+    {
+     "name": "A. formosa",
+     "note": "western columbine, the county native"
+    }
+   ]
+  },
+  {
+   "slug": "arctotis",
+   "sci": "Arctotis hybrids",
+   "common": "African daisy (Arctotis)",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "Spreading, gray-leaved perennials with large daisies in orange, red, pink and purple, at their best in the cool months.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Pumpkin Pie'"
+    },
+    {
+     "name": "'Vulcan'"
+    },
+    {
+     "name": "Majec Red Orange"
+    },
+    {
+     "name": "Majec Red Yellow"
+    },
+    {
+     "name": "'Pink Sugar'"
+    }
+   ]
+  },
+  {
+   "slug": "marguerite",
+   "sci": "Argyranthemum frutescens",
+   "common": "Marguerite daisy",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Canary Islands)",
+   "summary": "A fast, short-lived shrubby daisy that covers itself in white, yellow or pink flowers through the mild months.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Madeira™ Crested Violet"
+    },
+    {
+     "name": "'Meteor Red'"
+    },
+    {
+     "name": "'Silver Single'"
+    },
+    {
+     "name": "'Single White'"
+    },
+    {
+     "name": "'Sunny Spring'"
+    }
+   ]
+  },
+  {
+   "slug": "aristea",
+   "sci": "Aristea ecklonii",
+   "common": "Blue stars",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Africa)",
+   "summary": "Evergreen, iris-like clumps with sprays of small, intensely blue flowers that open in the morning.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "purple-three-awn",
+   "sci": "Aristida purpurea",
+   "common": "Purple three-awn",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (California native)",
+   "summary": "A fine, knee-high bunchgrass of dry slopes whose purplish, three-bristled seed heads catch the light. The sharp seeds work into socks and pet fur.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "sea-thrift",
+   "sci": "Armeria maritima and hybrids",
+   "common": "Sea thrift",
+   "kingdom": "Plants",
+   "family": "Leadwort family (Plumbaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (northern coasts, including California)",
+   "summary": "Tight, grassy cushions with round heads of pink or white flowers on bare stalks. It grows wild on coastal bluffs and is used as an edging plant inland.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Dreameria® 'Daydream'"
+    },
+    {
+     "name": "Dreameria® 'Dream Clouds'"
+    },
+    {
+     "name": "Dreameria® 'Dreamland'"
+    },
+    {
+     "name": "Dreameria® 'Hypnotic Dreams'"
+    },
+    {
+     "name": "Dreameria® 'Sweet Dreams'"
+    },
+    {
+     "name": "Dreameria® 'Vivid Dreams'"
+    },
+    {
+     "name": "A. alliacea"
+    },
+    {
+     "name": "A. maritima 'Alba'"
+    },
+    {
+     "name": "A. maritima 'Bloodstone'"
+    },
+    {
+     "name": "A. maritima 'Morning Star Deep Rose'"
+    },
+    {
+     "name": "A. maritima 'Pink'"
+    },
+    {
+     "name": "A. maritima 'Splendens'"
+    },
+    {
+     "name": "A. maritima 'Victor Reiter'"
+    }
+   ]
+  },
+  {
+   "slug": "mugwort",
+   "sci": "Artemisia douglasiana",
+   "common": "Mugwort",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall, aromatic perennial of creek banks, with leaves green above and white-woolly beneath. It spreads by underground stems into broad stands.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "garden-artemisias",
+   "sci": "Artemisia 'Powis Castle' and relatives",
+   "common": "Garden artemisias",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrids; one California coast native)",
+   "summary": "Silver, finely cut foliage plants grown for leaf color and texture in dry gardens. Sandhill sage, from the California coast, is among them.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Powis Castle'"
+    },
+    {
+     "name": "A. pycnocephala 'David's Choice'",
+     "note": "sandhill sage; California coast native"
+    },
+    {
+     "name": "A. schmidtiana 'Silver Mound'"
+    }
+   ]
+  },
+  {
+   "slug": "artichoke",
+   "sci": "Cynara cardunculus Scolymus Group",
+   "common": "Artichoke",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A big, silver-leaved thistle grown for its edible flower buds. Left to open, the buds become violet thistle heads the size of a fist.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Improved Green Globe'"
+    }
+   ]
+  },
+  {
+   "slug": "wild-ginger",
+   "sci": "Asarum caudatum",
+   "common": "Wild ginger",
+   "kingdom": "Plants",
+   "family": "Pipevine family (Aristolochiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "An evergreen groundcover of redwood forest floors, with heart-shaped, ginger-scented leaves hiding maroon, long-tailed flowers.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "showy-milkweed",
+   "sci": "Asclepias speciosa",
+   "common": "Showy milkweed",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A stout milkweed with broad, gray-felted leaves and large balls of pink, star-shaped flowers. Like narrowleaf milkweed, it is a host plant for monarch caterpillars.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "butterfly-weed",
+   "sci": "Asclepias tuberosa",
+   "common": "Butterfly weed",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern and central North America)",
+   "summary": "A clumping milkweed with bright orange flower clusters, sold for butterfly gardens. It dies back fully in winter.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "asparagus-fern",
+   "sci": "Asparagus densiflorus and relatives",
+   "common": "Asparagus ferns",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Africa)",
+   "summary": "Feathery, arching evergreens that are lilies' relatives, not ferns, grown in pots and shady beds. The red berries are toxic and spread by birds.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "A. densiflorus 'Myers'"
+    },
+    {
+     "name": "A. densiflorus 'Sprengeri'"
+    },
+    {
+     "name": "A. retrofractus"
+    },
+    {
+     "name": "A. setaceus"
+    }
+   ]
+  },
+  {
+   "slug": "cast-iron-plant",
+   "sci": "Aspidistra elatior",
+   "common": "Cast-iron plant",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Upright, dark green leaves that put up with deep shade, dry soil and neglect better than almost any other plant.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Milky Way'"
+    }
+   ]
+  },
+  {
+   "slug": "astelia",
+   "sci": "Astelia chathamica",
+   "common": "Silver spear",
+   "kingdom": "Plants",
+   "family": "Astelia family (Asteliaceae)",
+   "origin": "planted",
+   "originText": "Planted (New Zealand)",
+   "summary": "A clump of broad, arching, metallic silver leaves, used like a flax for part shade.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Silver Shadow'"
+    },
+    {
+     "name": "'Silver Spear'"
+    }
+   ]
+  },
+  {
+   "slug": "pacific-aster",
+   "sci": "Symphyotrichum chilense",
+   "common": "Pacific aster",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A spreading native aster of grassland edges and marsh margins, with lavender daisies in late summer and fall when few other natives bloom.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Point Saint George'"
+    },
+    {
+     "name": "'Purple Haze'"
+    }
+   ]
+  },
+  {
+   "slug": "garden-asters",
+   "sci": "Aster ×frikartii and Symphyotrichum hybrids",
+   "common": "Garden asters",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrids)",
+   "summary": "Compact, fall-blooming asters with lavender, purple or pink daisies, sold for late-season color and pollinators.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Kickin® 'Carmine Red'"
+    },
+    {
+     "name": "Kickin® 'Lavender'"
+    },
+    {
+     "name": "Kickin® 'Purple'"
+    },
+    {
+     "name": "A. frikartii 'Moench'"
+    }
+   ]
+  },
+  {
+   "slug": "gold-coin",
+   "sci": "Pallenis maritima",
+   "common": "Gold coin daisy",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean coasts)",
+   "summary": "A low, tough mound covered in flat yellow daisies, good near the coast and in hot, reflected heat.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Gold Coin'"
+    }
+   ]
+  },
+  {
+   "slug": "astilbe",
+   "sci": "Astilbe hybrids",
+   "common": "Astilbe",
+   "kingdom": "Plants",
+   "family": "Saxifrage family (Saxifragaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Ferny-leaved shade perennials with feathery plumes in pink, red and white. They need steady moisture to look good here.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "A. arendsii 'Deutschland'"
+    },
+    {
+     "name": "A. chinensis You and Me Always®"
+    }
+   ]
+  },
+  {
+   "slug": "bamboo",
+   "sci": "Bambusa, Phyllostachys and Otatea",
+   "common": "Bamboos",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia and Mexico)",
+   "summary": "Woody grasses used for screens. Clumping kinds such as Bambusa stay put; golden bamboo is a runner that crosses property lines unless it is contained.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "B. multiplex 'Alphonse Karr'"
+    },
+    {
+     "name": "B. multiplex 'Golden Goddess'"
+    },
+    {
+     "name": "B. oldhamii"
+    },
+    {
+     "name": "O. acuminata subsp. aztecorum"
+    },
+    {
+     "name": "P. aurea",
+     "note": "golden bamboo; a runner"
+    }
+   ]
+  },
+  {
+   "slug": "false-indigo",
+   "sci": "Baptisia australis",
+   "common": "False indigo",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern North America)",
+   "summary": "A long-lived, shrub-like perennial with blue-green leaves and spikes of indigo, lupine-like flowers in spring.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "bergenia",
+   "sci": "Bergenia cordifolia and hybrids",
+   "common": "Bergenia",
+   "kingdom": "Plants",
+   "family": "Saxifrage family (Saxifragaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central Asia)",
+   "summary": "Thick, cabbage-like evergreen leaves and clusters of pink or white flowers in late winter. A reliable groundcover for dry shade.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Bressingham White'"
+    },
+    {
+     "name": "B. cordifolia"
+    },
+    {
+     "name": "B. cordifolia 'Winterglow'"
+    }
+   ]
+  },
+  {
+   "slug": "bougainvillea",
+   "sci": "Bougainvillea hybrids",
+   "common": "Bougainvillea",
+   "kingdom": "Plants",
+   "family": "Four o'clock family (Nyctaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A thorny, scrambling vine whose color comes from papery bracts in magenta, red, orange and white. It needs heat, sun and a frost-sheltered wall.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Barbara Karst'"
+    },
+    {
+     "name": "'California Gold'"
+    },
+    {
+     "name": "'Elizabeth Angus'"
+    },
+    {
+     "name": "'Imperial Thai Delight'"
+    },
+    {
+     "name": "'Jamaica White'"
+    },
+    {
+     "name": "'Orange King'"
+    },
+    {
+     "name": "'Purple Majesty'"
+    },
+    {
+     "name": "'Raspberry Ice'"
+    },
+    {
+     "name": "'Rosenka'"
+    },
+    {
+     "name": "'San Diego Red'"
+    },
+    {
+     "name": "'Sharon Wesley'"
+    }
+   ]
+  },
+  {
+   "slug": "grama-grass",
+   "sci": "Bouteloua gracilis and B. curtipendula",
+   "common": "Grama grasses",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (western North America)",
+   "summary": "Fine, low prairie grasses. Blue grama carries its seed heads like tiny eyebrows held sideways on the stalk, and is used for low-water meadows and lawns.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "B. curtipendula",
+     "note": "sideoats grama"
+    },
+    {
+     "name": "B. gracilis",
+     "note": "blue grama"
+    },
+    {
+     "name": "B. gracilis 'Blonde Ambition'"
+    }
+   ]
+  },
+  {
+   "slug": "boysenberry",
+   "sci": "Rubus ursinus × R. idaeus hybrid",
+   "common": "Boysenberry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (California hybrid)",
+   "summary": "A trailing bramble with large, dark, wine-flavored berries, bred in California in the 1920s from blackberry, raspberry and loganberry.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "thornless form"
+    }
+   ]
+  },
+  {
+   "slug": "swan-river-daisy",
+   "sci": "Brachyscome multifida",
+   "common": "Cut-leaf daisy",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A fine-leaved, trailing perennial with small lavender daisies over a long season.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'New Amethyst'"
+    }
+   ]
+  },
+  {
+   "slug": "brunnera",
+   "sci": "Brunnera macrophylla",
+   "common": "Siberian bugloss",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Caucasus)",
+   "summary": "A shade perennial with heart-shaped, often silver-frosted leaves and sprays of forget-me-not blue flowers in spring.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Jack Frost'"
+    }
+   ]
+  },
+  {
+   "slug": "bulbine",
+   "sci": "Bulbine frutescens",
+   "common": "Bulbine",
+   "kingdom": "Plants",
+   "family": "Asphodel family (Asphodelaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A soft, succulent-leaved groundcover with wands of small orange or yellow stars nearly year-round.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Hallmark'"
+    },
+    {
+     "name": "'Orange'"
+    }
+   ]
+  },
+  {
+   "slug": "reed-grasses",
+   "sci": "Calamagrostis ×acutiflora, C. foliosa and C. nutkaensis",
+   "common": "Reed grasses",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe; two California coast natives)",
+   "summary": "'Karl Foerster' feather reed grass makes narrow, upright sheaves of wheat-colored plumes. Pacific and Mendocino reed grass are arching natives of the coast.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "C. acutiflora 'Karl Foerster'"
+    },
+    {
+     "name": "C. acutiflora 'Overdam'"
+    },
+    {
+     "name": "C. foliosa",
+     "note": "Mendocino reed grass"
+    },
+    {
+     "name": "C. nutkaensis",
+     "note": "Pacific reed grass"
+    }
+   ]
+  },
+  {
+   "slug": "sundrops",
+   "sci": "Oenothera section Calylophus",
+   "common": "Sundrops",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "planted",
+   "originText": "Planted (south-central US)",
+   "summary": "Low, shrubby perennials with crinkled, bright yellow four-petaled flowers through the heat of summer.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "O. drummondianus"
+    },
+    {
+     "name": "O. hartwegii 'Texas Gold'"
+    }
+   ]
+  },
+  {
+   "slug": "western-morning-glory",
+   "sci": "Calystegia purpurata",
+   "common": "Smooth western morning glory",
+   "kingdom": "Plants",
+   "family": "Morning glory family (Convolvulaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native twining vine of chaparral and scrub with arrowhead leaves and cream to pale pink funnel flowers striped in purple.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "bellflower",
+   "sci": "Campanula poscharskyana and relatives",
+   "common": "Bellflowers",
+   "kingdom": "Plants",
+   "family": "Bellflower family (Campanulaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Europe)",
+   "summary": "Trailing and clumping perennials with blue-violet stars and bells. Serbian bellflower spills over walls and seeds into cracks in part shade.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "C. garganica 'Dickson's Gold'"
+    },
+    {
+     "name": "C. glomerata 'Joan Elliott'"
+    },
+    {
+     "name": "C. muralis"
+    },
+    {
+     "name": "C. poscharskyana"
+    },
+    {
+     "name": "C. poscharskyana 'Alba'"
+    },
+    {
+     "name": "C. poscharskyana Blue Waterfall"
+    }
+   ]
+  },
+  {
+   "slug": "trumpet-vine",
+   "sci": "Campsis radicans and hybrids",
+   "common": "Trumpet vine",
+   "kingdom": "Plants",
+   "family": "Trumpet creeper family (Bignoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern North America and China)",
+   "summary": "A vigorous deciduous vine that clings with aerial roots and carries clusters of orange-red trumpets in summer. It suckers widely.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "C. radicans"
+    },
+    {
+     "name": "C. radicans 'Flava'"
+    },
+    {
+     "name": "C. tagliabuana 'Madame Galen'"
+    }
+   ]
+  },
+  {
+   "slug": "canna",
+   "sci": "Canna hybrids",
+   "common": "Canna",
+   "kingdom": "Plants",
+   "family": "Canna family (Cannaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical America)",
+   "summary": "Tall, tropical-looking perennials with banana-like leaves, often bronze or striped, and bright flowers in red, orange and yellow.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Australia'"
+    },
+    {
+     "name": "'Black Knight'"
+    },
+    {
+     "name": "'Cleopatra'"
+    },
+    {
+     "name": "'Lucifer'"
+    },
+    {
+     "name": "'Pretoria' (Bengal Tiger)"
+    },
+    {
+     "name": "'Tropicanna'"
+    }
+   ]
+  },
+  {
+   "slug": "native-sedges",
+   "sci": "Carex barbarae, C. praegracilis, C. tumulicola and relatives",
+   "common": "Native sedges",
+   "kingdom": "Plants",
+   "family": "Sedge family (Cyperaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "Grass-like natives with solid, three-sided stems. Santa Barbara sedge and torrent sedge line the county's creeks; field sedge and foothill sedge are used as meadow and lawn substitutes.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "C. barbarae",
+     "note": "Santa Barbara sedge"
+    },
+    {
+     "name": "C. nudata",
+     "note": "torrent sedge"
+    },
+    {
+     "name": "C. pansa",
+     "note": "dune sedge; coastal"
+    },
+    {
+     "name": "C. praegracilis",
+     "note": "field sedge"
+    },
+    {
+     "name": "C. tumulicola",
+     "note": "foothill sedge"
+    }
+   ]
+  },
+  {
+   "slug": "garden-sedges",
+   "sci": "Carex testacea, C. oshimensis and relatives",
+   "common": "Garden sedges",
+   "kingdom": "Plants",
+   "family": "Sedge family (Cyperaceae)",
+   "origin": "planted",
+   "originText": "Planted (New Zealand, Japan and Europe)",
+   "summary": "Sedges grown for foliage color: orange and bronze from New Zealand, gold- and white-striped from Japan. Berkeley sedge, long sold as a native, is European.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Evergold'"
+    },
+    {
+     "name": "EverColor® Everest"
+    },
+    {
+     "name": "EverColor® Everillo"
+    },
+    {
+     "name": "EverColor® Everoro"
+    },
+    {
+     "name": "Feather Falls™"
+    },
+    {
+     "name": "Moon Falls"
+    },
+    {
+     "name": "C. divulsa",
+     "note": "Berkeley sedge; European"
+    },
+    {
+     "name": "C. flacca 'Blue Zinger'"
+    },
+    {
+     "name": "C. morrowii 'Ice Dance'"
+    },
+    {
+     "name": "C. testacea"
+    },
+    {
+     "name": "C. testacea 'Prairie Fire'"
+    }
+   ]
+  },
+  {
+   "slug": "spanish-shawl",
+   "sci": "Centradenia floribunda",
+   "common": "Spanish shawl",
+   "kingdom": "Plants",
+   "family": "Melastome family (Melastomataceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "A trailing, bronze-leaved perennial with magenta flowers, for hanging baskets and frost-free spots.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "red-valerian",
+   "sci": "Centranthus ruber",
+   "common": "Red valerian",
+   "kingdom": "Plants",
+   "family": "Honeysuckle family (Caprifoliaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized (Mediterranean); also planted",
+   "summary": "A blue-green perennial with domed clusters of rose-red or white flowers that seeds into walls, road cuts and rock outcrops.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Albus'"
+    }
+   ]
+  },
+  {
+   "slug": "snow-in-summer",
+   "sci": "Cerastium tomentosum",
+   "common": "Snow-in-summer",
+   "kingdom": "Plants",
+   "family": "Pink family (Caryophyllaceae)",
+   "origin": "planted",
+   "originText": "Planted (Italy)",
+   "summary": "A silver, mat-forming groundcover blanketed in white flowers in late spring.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "dwarf-plumbago",
+   "sci": "Ceratostigma plumbaginoides",
+   "common": "Dwarf plumbago",
+   "kingdom": "Plants",
+   "family": "Leadwort family (Plumbaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A spreading groundcover with cobalt blue flowers in late summer and leaves that redden in fall.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "restios",
+   "sci": "Elegia tectorum and other restios",
+   "common": "Cape rushes",
+   "kingdom": "Plants",
+   "family": "Restio family (Restionaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "Rush-like plants from the Cape with jointed, leafless green stems and brown papery bracts. Small cape rush is the common one, used in place of grasses near water and in modern plantings.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "E. elephantinum",
+     "note": "large cape rush"
+    },
+    {
+     "name": "E. tectorum",
+     "note": "small cape rush"
+    },
+    {
+     "name": "E. tectorum 'El Campo'"
+    },
+    {
+     "name": "E. capensis"
+    },
+    {
+     "name": "R. capensis"
+    },
+    {
+     "name": "T. insignis"
+    }
+   ]
+  },
+  {
+   "slug": "western-virgins-bower",
+   "sci": "Clematis ligusticifolia",
+   "common": "Western virgin's bower",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native clematis that scrambles over streamside trees and shrubs, with masses of small cream flowers in summer and silky, feathered seed heads in fall.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "clematis",
+   "sci": "Clematis armandii and hybrids",
+   "common": "Clematis",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia and hybrids)",
+   "summary": "Vines that climb by twisting leaf stalks. Evergreen clematis has long, leathery leaves and scented white flowers in early spring; the large-flowered hybrids bloom later.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Duchess of Edinburgh'"
+    },
+    {
+     "name": "'Pink Champagne'"
+    },
+    {
+     "name": "Vancouver™ 'Fragrant Star'"
+    },
+    {
+     "name": "C. armandii",
+     "note": "evergreen clematis"
+    },
+    {
+     "name": "C. armandii 'Snowdrift'"
+    },
+    {
+     "name": "C. ×cartmanii 'Joe'"
+    },
+    {
+     "name": "C. montana 'Grandiflora'"
+    },
+    {
+     "name": "C. montana var. rubens"
+    },
+    {
+     "name": "C. terniflora"
+    }
+   ]
+  },
+  {
+   "slug": "clivia",
+   "sci": "Clivia miniata",
+   "common": "Clivia",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "Dark, strap-leaved clumps for dry shade under trees, with clusters of orange or yellow trumpets in late winter.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Belgian Hybrid Orange'"
+    },
+    {
+     "name": "'Belgian Hybrid Yellow'"
+    },
+    {
+     "name": "'Solomone Hybrid Yellow'"
+    }
+   ]
+  },
+  {
+   "slug": "violet-trumpet-vine",
+   "sci": "Bignonia callistegioides",
+   "common": "Violet trumpet vine",
+   "kingdom": "Plants",
+   "family": "Trumpet creeper family (Bignoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "An evergreen tendril vine with glossy leaves and lavender, purple-veined trumpets in late spring.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "garden-morning-glories",
+   "sci": "Convolvulus cneorum and C. sabatius",
+   "common": "Bush and ground morning glories",
+   "kingdom": "Plants",
+   "family": "Morning glory family (Convolvulaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Well-behaved relatives of bindweed: a silky silver shrublet with white flowers, and a trailing groundcover with lavender-blue ones.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "C. cneorum",
+     "note": "bush morning glory"
+    },
+    {
+     "name": "C. cneorum 'Snow Angel'"
+    },
+    {
+     "name": "C. mauritanicus",
+     "note": "ground morning glory"
+    },
+    {
+     "name": "C. sabatius 'Compacta'"
+    },
+    {
+     "name": "C. sabatius 'Prime White'"
+    }
+   ]
+  },
+  {
+   "slug": "coreopsis",
+   "sci": "Coreopsis hybrids and species",
+   "common": "Coreopsis",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (North America; one California coast native)",
+   "summary": "Easy, long-blooming perennials with yellow, red or bicolored daisies. Giant coreopsis, from the Southern California coast, is a thick-trunked oddity that goes leafless in summer.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Red Satin'"
+    },
+    {
+     "name": "'Tequila Sunrise'"
+    },
+    {
+     "name": "Li'l Bang™ 'Candy Stripes'"
+    },
+    {
+     "name": "Li'l Bang™ 'Red Elf'"
+    },
+    {
+     "name": "C. auriculata 'Nana'"
+    },
+    {
+     "name": "C. gigantea",
+     "note": "giant coreopsis, Southern California coast"
+    },
+    {
+     "name": "C. grandiflora 'Early Sunrise'"
+    },
+    {
+     "name": "C. grandiflora 'Sunfire'"
+    },
+    {
+     "name": "C. grandiflora Solanna™ Bright Touch"
+    },
+    {
+     "name": "C. grandiflora Solanna™ Golden Sphere"
+    },
+    {
+     "name": "C. verticillata 'Moonbeam'"
+    },
+    {
+     "name": "C. verticillata 'Zagreb'"
+    }
+   ]
+  },
+  {
+   "slug": "crocosmia",
+   "sci": "Crocosmia hybrids",
+   "common": "Crocosmia",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Africa)",
+   "summary": "Sword-leaved clumps from corms with arching sprays of orange, red or yellow flowers in summer. Old orange montbretia spreads freely.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'George Davidson'"
+    }
+   ]
+  },
+  {
+   "slug": "cuphea",
+   "sci": "Cuphea hyssopifolia, C. ignea and hybrids",
+   "common": "Cupheas",
+   "kingdom": "Plants",
+   "family": "Loosestrife family (Lythraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "Small, twiggy perennials: Mexican heather with tiny lavender flowers, and cigar plants with orange-red tubes that hummingbirds work constantly.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Starlight'"
+    },
+    {
+     "name": "'Vermillionaire'"
+    },
+    {
+     "name": "C. cyanea 'Caribbean Sunset'"
+    },
+    {
+     "name": "C. hyssopifolia"
+    },
+    {
+     "name": "C. hyssopifolia 'Alba'"
+    },
+    {
+     "name": "C. hyssopifolia 'Allyson'"
+    },
+    {
+     "name": "C. hyssopifolia 'Lavender Lace'"
+    },
+    {
+     "name": "C. ignea 'David Verity'"
+    }
+   ]
+  },
+  {
+   "slug": "lemongrass",
+   "sci": "Cymbopogon citratus",
+   "common": "Lemongrass",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical Asia)",
+   "summary": "A tall, clumping, lemon-scented grass whose swollen stem bases season Southeast Asian cooking. It is frost-tender and often grown in pots.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "papyrus",
+   "sci": "Cyperus papyrus",
+   "common": "Papyrus",
+   "kingdom": "Plants",
+   "family": "Sedge family (Cyperaceae)",
+   "origin": "planted",
+   "originText": "Planted (Africa)",
+   "summary": "A giant sedge for ponds and wet pots, with tall bare stems topped by mop heads of thread-like rays.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "dahlia",
+   "sci": "Dahlia hybrids",
+   "common": "Dahlia",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "Tuberous perennials bred into every flower size and color but blue, blooming from summer to frost.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Dahlinova® 'Temptation Orange'"
+    }
+   ]
+  },
+  {
+   "slug": "tufted-hair-grass",
+   "sci": "Deschampsia cespitosa",
+   "common": "Tufted hair grass",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A dense, dark green bunchgrass of moist meadows and seeps with airy, shimmering clouds of flowers in early summer.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Northern Lights'"
+    }
+   ]
+  },
+  {
+   "slug": "flax-lily",
+   "sci": "Dianella tasmanica, D. revoluta and D. caerulea",
+   "common": "Flax lilies",
+   "kingdom": "Plants",
+   "family": "Asphodel family (Asphodelaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "Strappy evergreen clumps with small blue flowers and bright blue berries, widely used in commercial landscapes for sun or shade.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "BluTopia"
+    },
+    {
+     "name": "D. revoluta Little Rev™"
+    },
+    {
+     "name": "D. caerulea Cassa Blue"
+    },
+    {
+     "name": "D. caerulea Little Becca"
+    },
+    {
+     "name": "D. revoluta Baby Bliss"
+    },
+    {
+     "name": "D. revoluta Coolvista™"
+    },
+    {
+     "name": "D. tasmanica"
+    },
+    {
+     "name": "D. tasmanica 'Silver Streak'"
+    },
+    {
+     "name": "D. tasmanica 'Variegata'"
+    },
+    {
+     "name": "D. tasmanica Wyeena"
+    }
+   ]
+  },
+  {
+   "slug": "dianthus",
+   "sci": "Dianthus hybrids",
+   "common": "Pinks",
+   "kingdom": "Plants",
+   "family": "Pink family (Caryophyllaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Low, blue-gray mats with fringed, clove-scented flowers in pink, red and white.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Chomley Farran'"
+    },
+    {
+     "name": "Early Bird Radiance"
+    },
+    {
+     "name": "'Tiny Rubies'"
+    }
+   ]
+  },
+  {
+   "slug": "bleeding-heart",
+   "sci": "Lamprocapnos spectabilis",
+   "common": "Bleeding heart",
+   "kingdom": "Plants",
+   "family": "Poppy family (Papaveraceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A spring shade perennial with arching stems of dangling, heart-shaped pink flowers. It dies back by summer.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Goldilocks™"
+    }
+   ]
+  },
+  {
+   "slug": "dichondra",
+   "sci": "Dichondra argentea and D. sericea",
+   "common": "Dichondra",
+   "kingdom": "Plants",
+   "family": "Morning glory family (Convolvulaceae)",
+   "origin": "planted",
+   "originText": "Planted (Americas)",
+   "summary": "Creeping plants with small, round leaves: the green kind was once a common lawn substitute here, and 'Silver Falls' trails from pots.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Emerald Falls'"
+    },
+    {
+     "name": "Silver Falls"
+    },
+    {
+     "name": "D. sericea"
+    }
+   ]
+  },
+  {
+   "slug": "fortnight-lily",
+   "sci": "Dietes iridioides, D. grandiflora and D. bicolor",
+   "common": "Fortnight lilies",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Africa)",
+   "summary": "Stiff, iris-like evergreen clumps with white or pale yellow flowers that come in flushes about two weeks apart. Among the most common landscape perennials in the Valley.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Lemon Drop'"
+    },
+    {
+     "name": "'Orange Drop'"
+    },
+    {
+     "name": "D. bicolor",
+     "note": "yellow fortnight lily"
+    },
+    {
+     "name": "D. bicolor Milky Way™"
+    },
+    {
+     "name": "D. grandiflora"
+    },
+    {
+     "name": "D. grandiflora 'Sunstripe'"
+    },
+    {
+     "name": "D. grandiflora 'Variegata'"
+    },
+    {
+     "name": "D. iridioides",
+     "note": "white fortnight lily"
+    }
+   ]
+  },
+  {
+   "slug": "foxglove",
+   "sci": "Digitalis hybrids",
+   "common": "Foxgloves",
+   "kingdom": "Plants",
+   "family": "Plantain family (Plantaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and Canary Islands)",
+   "summary": "Spires of tubular, speckled flowers. The Digiplexis hybrids bloom for months in sunset colors. All parts are poisonous.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Digiplexis 'Berry Canary'"
+    },
+    {
+     "name": "Digiplexis Illumination Flame"
+    },
+    {
+     "name": "Digiplexis Illumination Raspberry"
+    },
+    {
+     "name": "D. ×mertonensis"
+    }
+   ]
+  },
+  {
+   "slug": "royal-trumpet-vine",
+   "sci": "Distictis buccinatoria and D. 'Rivers'",
+   "common": "Blood-red and royal trumpet vines",
+   "kingdom": "Plants",
+   "family": "Trumpet creeper family (Bignoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "Strong evergreen tendril vines with large red-orange or purple trumpets, for big fences and warm walls.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Rivers'"
+    },
+    {
+     "name": "D. buccinatoria"
+    }
+   ]
+  },
+  {
+   "slug": "dymondia",
+   "sci": "Dymondia margaretae",
+   "common": "Silver carpet",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A flat, tight mat of narrow gray-green leaves with white undersides, used between pavers and as a walkable lawn substitute.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "coneflower",
+   "sci": "Echinacea purpurea and hybrids",
+   "common": "Coneflower",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern and central North America)",
+   "summary": "Summer daisies with raised, bristly cones and drooping rays, now bred in orange, red, yellow and white as well as the original pink-purple.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Cheyenne Spirit'"
+    },
+    {
+     "name": "'Guatemala Gold'"
+    },
+    {
+     "name": "Artisan™ Red Ombre"
+    },
+    {
+     "name": "Panama Red"
+    },
+    {
+     "name": "Sombrero® Mix"
+    },
+    {
+     "name": "Sombrero® Poco Hot Coral"
+    },
+    {
+     "name": "Sombrero® Sangrita"
+    },
+    {
+     "name": "Sombrero® Tres Amigos"
+    },
+    {
+     "name": "SunSeekers® Golden Sun"
+    },
+    {
+     "name": "SunSeekers® White Perfection"
+    },
+    {
+     "name": "'Magnus'"
+    },
+    {
+     "name": "'Mellow Yellows'"
+    },
+    {
+     "name": "'Ruby Star'"
+    },
+    {
+     "name": "'White Swan'"
+    },
+    {
+     "name": "PowWow White"
+    },
+    {
+     "name": "PowWow Wild Berry"
+    }
+   ]
+  },
+  {
+   "slug": "pride-of-madeira",
+   "sci": "Echium candicans",
+   "common": "Pride of Madeira",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Madeira); invasive on the coast",
+   "summary": "A big, gray, shrubby perennial with huge spikes of blue-purple flowers in spring, mobbed by bees. It seeds freely and has escaped along the coast.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Star of Madeira'"
+    }
+   ]
+  },
+  {
+   "slug": "epimedium",
+   "sci": "Epimedium ×versicolor",
+   "common": "Bishop's hat",
+   "kingdom": "Plants",
+   "family": "Barberry family (Berberidaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A tough groundcover for dry shade, with heart-shaped leaflets and small, spurred yellow flowers in spring.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Sulphureum'"
+    }
+   ]
+  },
+  {
+   "slug": "horsetail",
+   "sci": "Equisetum hyemale",
+   "common": "Scouring rush",
+   "kingdom": "Plants",
+   "family": "Horsetail family (Equisetaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "Jointed, hollow, dark green stems with no evident leaves, from a lineage older than flowering plants. It is native along streams and sold for modern planters, where it must be contained.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "seaside-daisy",
+   "sci": "Erigeron glaucus",
+   "common": "Seaside daisy",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (California coast native)",
+   "summary": "A low coastal native with wide lavender daisies around yellow centers, flowering longest where summers are cool.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Compacta'"
+    },
+    {
+     "name": "'Ron's Pink'"
+    },
+    {
+     "name": "'White Lights'"
+    }
+   ]
+  },
+  {
+   "slug": "santa-barbara-daisy",
+   "sci": "Erigeron karvinskianus",
+   "common": "Santa Barbara daisy",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico); naturalized",
+   "summary": "A wiry, trailing daisy with small white flowers that age pink. It blooms most of the year and seeds into walls and paving.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Moerheimii'"
+    },
+    {
+     "name": "'Profusion'"
+    },
+    {
+     "name": "'Spindrift'"
+    }
+   ]
+  },
+  {
+   "slug": "native-buckwheats",
+   "sci": "Eriogonum grande var. rubescens and relatives",
+   "common": "Garden buckwheats",
+   "kingdom": "Plants",
+   "family": "Buckwheat family (Polygonaceae)",
+   "origin": "planted",
+   "originText": "Planted (California natives)",
+   "summary": "California buckwheats grown in gardens: red buckwheat from the Channel Islands, coast and seacliff buckwheat, saffron buckwheat and sulfur flower. All are first-rate butterfly and bee plants.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "E. crocatum",
+     "note": "saffron buckwheat"
+    },
+    {
+     "name": "E. grande var. rubescens",
+     "note": "red buckwheat"
+    },
+    {
+     "name": "E. latifolium",
+     "note": "coast buckwheat"
+    },
+    {
+     "name": "E. parvifolium",
+     "note": "seacliff buckwheat"
+    },
+    {
+     "name": "E. umbellatum 'Shasta Sulfur'"
+    }
+   ]
+  },
+  {
+   "slug": "lizard-tail",
+   "sci": "Eriophyllum staechadifolium",
+   "common": "Seaside woolly sunflower",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (California coast native)",
+   "summary": "A gray, mounding coastal shrublet with finely cut leaves and dense heads of yellow flowers.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "storksbill-erodium",
+   "sci": "Erodium reichardii and E. ×variabile",
+   "common": "Alpine geranium",
+   "kingdom": "Plants",
+   "family": "Geranium family (Geraniaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean islands)",
+   "summary": "Tiny, tight mounds with pink or white veined flowers, for rock gardens and between pavers.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "E. reichardii 'Album'"
+    },
+    {
+     "name": "E. reichardii 'Bishop's Form'"
+    },
+    {
+     "name": "E. reichardii 'Pink'"
+    }
+   ]
+  },
+  {
+   "slug": "sea-holly",
+   "sci": "Eryngium planum",
+   "common": "Sea holly",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and Central Asia)",
+   "summary": "A spiny perennial with steel-blue stems and thimble-shaped blue flower heads.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Blue Glitter'"
+    }
+   ]
+  },
+  {
+   "slug": "wallflower",
+   "sci": "Erysimum hybrids",
+   "common": "Wallflower",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrids)",
+   "summary": "Shrubby, short-lived perennials that bloom for months. 'Bowles' Mauve' is the standard, with mauve flowers over gray-green leaves.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Bowles' Mauve'"
+    },
+    {
+     "name": "Erysistible Magenta"
+    },
+    {
+     "name": "Glow 'Golden'"
+    },
+    {
+     "name": "Erysistible™ Fire"
+    },
+    {
+     "name": "Erysistible™ Tricolor"
+    }
+   ]
+  },
+  {
+   "slug": "garden-euphorbias",
+   "sci": "Euphorbia characias and relatives",
+   "common": "Garden spurges",
+   "kingdom": "Plants",
+   "family": "Spurge family (Euphorbiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean and hybrids)",
+   "summary": "Evergreen perennials with whorled blue-gray leaves and domes of chartreuse bracts in late winter. The milky sap irritates skin and eyes, and some kinds seed around freely.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Ascot Rainbow'"
+    },
+    {
+     "name": "'Dean's Hybrid'"
+    },
+    {
+     "name": "Blackbird"
+    },
+    {
+     "name": "Miner's Merlot"
+    },
+    {
+     "name": "Tiny Tim"
+    },
+    {
+     "name": "E. amygdaloides 'Purpurea'"
+    },
+    {
+     "name": "E. amygdaloides 'Robbiae'"
+    },
+    {
+     "name": "E. characias 'Glacier Blue'"
+    },
+    {
+     "name": "E. characias 'Silver Swan'"
+    },
+    {
+     "name": "E. characias 'Tasmanian Tiger'"
+    },
+    {
+     "name": "E. characias wulfenii",
+     "note": "the large classic form"
+    },
+    {
+     "name": "E. martini"
+    },
+    {
+     "name": "E. myrsinites"
+    },
+    {
+     "name": "E. polychroma 'Bonfire'"
+    },
+    {
+     "name": "E. rigida"
+    }
+   ]
+  },
+  {
+   "slug": "blue-daze",
+   "sci": "Evolvulus glomeratus",
+   "common": "Blue daze",
+   "kingdom": "Plants",
+   "family": "Morning glory family (Convolvulaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A low, gray-green trailer with clear blue flowers that close in the afternoon.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Beach Bum Blue'"
+    },
+    {
+     "name": "'Blue Daze'"
+    }
+   ]
+  },
+  {
+   "slug": "leopard-plant",
+   "sci": "Farfugium japonicum",
+   "common": "Leopard plant",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Big, round, glossy leaves, sometimes spotted yellow, for moist shade, with yellow daisies in fall.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Argenteum'"
+    },
+    {
+     "name": "'Aureomaculatum'"
+    },
+    {
+     "name": "'Gigantea'"
+    }
+   ]
+  },
+  {
+   "slug": "blue-marguerite",
+   "sci": "Felicia amelloides",
+   "common": "Blue marguerite",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A small, shrubby perennial with sky-blue daisies and yellow centers nearly year-round.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Astrid Thomas'"
+    },
+    {
+     "name": "'Santa Anita'"
+    }
+   ]
+  },
+  {
+   "slug": "california-fescue",
+   "sci": "Festuca californica",
+   "common": "California fescue",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A large, blue-green native bunchgrass of shaded slopes under oaks, with tall, open flower stalks in spring.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Blue Form"
+    }
+   ]
+  },
+  {
+   "slug": "idaho-fescue",
+   "sci": "Festuca idahoensis",
+   "common": "Idaho fescue",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A fine, tufted, blue-green native bunchgrass of open woodland and coastal prairie; several blue selections are sold.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Siskiyou Blue'"
+    },
+    {
+     "name": "'Stony Creek'"
+    },
+    {
+     "name": "'Tomales Bay'"
+    }
+   ]
+  },
+  {
+   "slug": "red-fescue",
+   "sci": "Festuca rubra",
+   "common": "Red fescue",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A fine, creeping fescue used unmown as a soft, flowing meadow. Selections from the California coast are the ones sold.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Molate'"
+    }
+   ]
+  },
+  {
+   "slug": "garden-fescues",
+   "sci": "Festuca glauca and relatives",
+   "common": "Blue fescue and relatives",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and North Africa)",
+   "summary": "Small, steel-blue tufts used as edging and in patterns, plus the larger Atlas fescue from Morocco.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "F. amethystina 'Superba'"
+    },
+    {
+     "name": "F. arundinacea 'Glow Sticks'"
+    },
+    {
+     "name": "F. glauca 'Boulder Blue'"
+    },
+    {
+     "name": "F. glauca 'Elijah Blue'"
+    },
+    {
+     "name": "F. glauca Beyond Blue™"
+    },
+    {
+     "name": "F. mairei"
+    },
+    {
+     "name": "F. glauca"
+    }
+   ]
+  },
+  {
+   "slug": "woodland-strawberry",
+   "sci": "Fragaria vesca",
+   "common": "Woodland strawberry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The small wild strawberry of shaded woods and forest edges, spreading by runners, with tiny, intensely flavored fruit.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "beach-strawberry",
+   "sci": "Fragaria chiloensis",
+   "common": "Beach strawberry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (California coast native)",
+   "summary": "A glossy, dark-leaved strawberry of coastal dunes and bluffs, used as a groundcover. It is one parent of the garden strawberry.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Lipstick'"
+    },
+    {
+     "name": "'Chaval'"
+    }
+   ]
+  },
+  {
+   "slug": "blanket-flower",
+   "sci": "Gaillardia ×grandiflora",
+   "common": "Blanket flower",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (North America)",
+   "summary": "Heat-loving daisies banded in red and yellow, blooming all summer on little water.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Arizona Red Shades'"
+    },
+    {
+     "name": "'Arizona Sun'"
+    },
+    {
+     "name": "'Spintop Red'"
+    }
+   ]
+  },
+  {
+   "slug": "sweet-woodruff",
+   "sci": "Galium odoratum",
+   "common": "Sweet woodruff",
+   "kingdom": "Plants",
+   "family": "Madder family (Rubiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A low groundcover for moist shade with whorled leaves and small white flowers; the dried leaves smell of fresh hay.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "gaura",
+   "sci": "Oenothera lindheimeri",
+   "common": "Gaura",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "planted",
+   "originText": "Planted (Texas and Louisiana)",
+   "summary": "Airy wands of white or pink flowers that hover like small butterflies from spring to fall. It is drought-tough and seeds around.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Plum Pretty'"
+    },
+    {
+     "name": "'Siskiyou Pink'"
+    },
+    {
+     "name": "'Siskiyou White'"
+    },
+    {
+     "name": "'So White'"
+    },
+    {
+     "name": "Belleza Compact Light Pink"
+    },
+    {
+     "name": "Belleza Dark Pink"
+    }
+   ]
+  },
+  {
+   "slug": "gazania",
+   "sci": "Gazania hybrids",
+   "common": "Gazania",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "Low clumping or trailing daisies in hot oranges, yellows and reds that open in sun and close at night. Widely used on banks and medians.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Giant Deep Orange'"
+    },
+    {
+     "name": "'Sunbathers® Nahui'"
+    },
+    {
+     "name": "'Sunbathers® Otomi'"
+    },
+    {
+     "name": "'Sunbathers® Tikal'"
+    },
+    {
+     "name": "'Sunbathers® Totonaca'"
+    },
+    {
+     "name": "Daybreak Mix"
+    },
+    {
+     "name": "Trailing Gray Yellow"
+    },
+    {
+     "name": "'Adonis'"
+    },
+    {
+     "name": "Kiss™ Yellow"
+    },
+    {
+     "name": "Kiss™ Yellow Flame"
+    }
+   ]
+  },
+  {
+   "slug": "carolina-jessamine",
+   "sci": "Gelsemium sempervirens",
+   "common": "Carolina jessamine",
+   "kingdom": "Plants",
+   "family": "Gelsemium family (Gelsemiaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern US)",
+   "summary": "A twining evergreen vine with fragrant yellow trumpets in late winter. All parts are highly poisonous.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "hardy-geranium",
+   "sci": "Geranium hybrids and species",
+   "common": "Cranesbills",
+   "kingdom": "Plants",
+   "family": "Geranium family (Geraniaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and hybrids)",
+   "summary": "True geraniums: low, spreading perennials with lobed leaves and five-petaled flowers in blue, pink and magenta. 'Rozanne' blooms for months.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Rozanne'"
+    },
+    {
+     "name": "G. cantabrigiense 'Biokovo'"
+    },
+    {
+     "name": "G. cantabrigiense 'Cambridge'"
+    },
+    {
+     "name": "G. cantabrigiense 'Karmina'"
+    },
+    {
+     "name": "G. incanum"
+    },
+    {
+     "name": "G. riversleaianum 'Mavis Simpson'"
+    },
+    {
+     "name": "G. riversleaianum 'Russell Prichard'"
+    },
+    {
+     "name": "G. sanguineum"
+    },
+    {
+     "name": "G. sanguineum 'Tiny Monster'"
+    }
+   ]
+  },
+  {
+   "slug": "geum",
+   "sci": "Geum hybrids",
+   "common": "Geum",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrids)",
+   "summary": "Clumps of fuzzy leaves with wiry stems of orange, yellow or red flowers in spring and early summer.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Blazing Sunset'"
+    },
+    {
+     "name": "'Fire Storm'"
+    },
+    {
+     "name": "'Lady Stratheden'"
+    },
+    {
+     "name": "'Orange Pumpkin'"
+    },
+    {
+     "name": "'Totally Tangerine'"
+    },
+    {
+     "name": "Tempo™ Fiesta"
+    }
+   ]
+  },
+  {
+   "slug": "grape",
+   "sci": "Vitis vinifera",
+   "common": "Grape",
+   "kingdom": "Plants",
+   "family": "Grape family (Vitaceae)",
+   "origin": "planted",
+   "originText": "Planted (western Asia and Europe)",
+   "summary": "The table and wine grape. Vineyards once covered much of the Valley floor and still climb the hills above Saratoga, Los Gatos and Gilroy.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Crimson Seedless'",
+     "group": "Table grapes"
+    },
+    {
+     "name": "'Flame Seedless'",
+     "group": "Table grapes"
+    },
+    {
+     "name": "'Interlaken'",
+     "group": "Table grapes"
+    },
+    {
+     "name": "'Princess'",
+     "group": "Table grapes"
+    },
+    {
+     "name": "'Thompson Seedless'",
+     "group": "Table grapes"
+    },
+    {
+     "name": "'Cabernet Sauvignon'",
+     "group": "Wine grapes"
+    },
+    {
+     "name": "'Chardonnay'",
+     "group": "Wine grapes"
+    },
+    {
+     "name": "'Merlot'",
+     "group": "Wine grapes"
+    },
+    {
+     "name": "'Pinot Noir'",
+     "group": "Wine grapes"
+    }
+   ]
+  },
+  {
+   "slug": "california-wild-grape",
+   "sci": "Vitis californica",
+   "common": "California wild grape",
+   "kingdom": "Plants",
+   "family": "Grape family (Vitaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A vigorous native vine that drapes streamside trees, with round leaves that turn yellow and red in fall and small, seedy purple grapes.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Roger's Red'"
+    }
+   ]
+  },
+  {
+   "slug": "marsh-gumplant",
+   "sci": "Grindelia stricta",
+   "common": "Marsh gumplant",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A sprawling perennial of salt marsh edges along the Bay, with yellow daisies and buds filled with sticky white gum.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "japanese-forest-grass",
+   "sci": "Hakonechloa macra",
+   "common": "Japanese forest grass",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "A soft, arching, bamboo-like grass for moist shade, usually in golden or striped forms.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'All Gold'"
+    },
+    {
+     "name": "'Beni-Kaze'"
+    }
+   ]
+  },
+  {
+   "slug": "lilac-vine",
+   "sci": "Hardenbergia violacea",
+   "common": "Lilac vine",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A twining evergreen vine with leathery leaves and cascades of small purple pea flowers in late winter.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Happy Wanderer'"
+    },
+    {
+     "name": "'White Out'"
+    }
+   ]
+  },
+  {
+   "slug": "english-ivy",
+   "sci": "Hedera helix",
+   "common": "English ivy",
+   "kingdom": "Plants",
+   "family": "Aralia family (Araliaceae)",
+   "origin": "invasive",
+   "originText": "Invasive (Europe); still sold",
+   "summary": "An evergreen vine that carpets the ground and climbs trees by aerial roots. It smothers creekside and forest understory across the county.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Glacier'"
+    }
+   ]
+  },
+  {
+   "slug": "sunrose",
+   "sci": "Helianthemum hybrids",
+   "common": "Sunrose",
+   "kingdom": "Plants",
+   "family": "Rockrose family (Cistaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Low, spreading shrublets with small rose-like flowers in red, orange, yellow and white, each lasting a day.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Ben Ledi'"
+    },
+    {
+     "name": "'Hartswood Ruby'"
+    },
+    {
+     "name": "'Henfield Brilliant'"
+    },
+    {
+     "name": "'The Bride'"
+    }
+   ]
+  },
+  {
+   "slug": "licorice-plant",
+   "sci": "Helichrysum petiolare",
+   "common": "Licorice plant",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa); invasive on the coast",
+   "summary": "A sprawling foliage plant with round, felted gray or lime leaves. It has escaped into coastal scrub.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Limelight'"
+    }
+   ]
+  },
+  {
+   "slug": "blue-oat-grass",
+   "sci": "Helictotrichon sempervirens",
+   "common": "Blue oat grass",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (southwestern Europe)",
+   "summary": "A stiff, steel-blue fountain of narrow leaves, like a large blue fescue.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "heliotrope",
+   "sci": "Heliotropium arborescens",
+   "common": "Heliotrope",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Peru)",
+   "summary": "A tender perennial with dark, veined leaves and clusters of purple flowers that smell of vanilla and cherry.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Ecuador'"
+    },
+    {
+     "name": "'Fragrant Delight'"
+    }
+   ]
+  },
+  {
+   "slug": "hellebore",
+   "sci": "Helleborus ×hybridus and relatives",
+   "common": "Hellebores",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and western Asia)",
+   "summary": "Evergreen shade perennials that bloom in winter with nodding, long-lasting flowers in white, green, pink and near-black. All parts are poisonous.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Spring Sparkle Red'"
+    },
+    {
+     "name": "Double Green"
+    },
+    {
+     "name": "Double Red"
+    },
+    {
+     "name": "Double White"
+    },
+    {
+     "name": "FrostKiss Molly's White"
+    },
+    {
+     "name": "FrostKiss Penny's Pink"
+    },
+    {
+     "name": "FrostKiss Pippa's Purple"
+    },
+    {
+     "name": "FrostKiss™ Anna's Red"
+    },
+    {
+     "name": "FrostKiss™ Dana's Dulcet"
+    },
+    {
+     "name": "FrostKiss™ Moondance®"
+    },
+    {
+     "name": "Ivory Prince"
+    },
+    {
+     "name": "Single Pink"
+    },
+    {
+     "name": "Single Spotted Mix"
+    },
+    {
+     "name": "Single White"
+    },
+    {
+     "name": "Winter Jewels 'Onyx Odyssey'"
+    },
+    {
+     "name": "Winter Jewels 'Painted Strain'"
+    },
+    {
+     "name": "H. argutifolius"
+    },
+    {
+     "name": "H. argutifolius 'Pacific Frost'"
+    },
+    {
+     "name": "H. argutifolius 'Silver Lace'"
+    },
+    {
+     "name": "H. ballardiae HGC Pink Frost"
+    },
+    {
+     "name": "H. ericsmithii HGC Champion"
+    },
+    {
+     "name": "H. niger HGC 'Jacob'"
+    },
+    {
+     "name": "H. niger HGC Jasper"
+    },
+    {
+     "name": "H. orientalis"
+    }
+   ]
+  },
+  {
+   "slug": "golden-aster",
+   "sci": "Heterotheca sessiliflora 'San Bruno Mountain'",
+   "common": "San Bruno Mountain golden aster",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (California native)",
+   "summary": "A low, mat-forming native with gray-green leaves and yellow daisies over a long summer season.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'San Bruno Mountain'"
+    }
+   ]
+  },
+  {
+   "slug": "crevice-alumroot",
+   "sci": "Heuchera micrantha",
+   "common": "Crevice alumroot",
+   "kingdom": "Plants",
+   "family": "Saxifrage family (Saxifragaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native of shaded, mossy rock faces and road cuts, with scalloped leaves and airy sprays of tiny white flowers.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Martha Roderick'"
+    }
+   ]
+  },
+  {
+   "slug": "coral-bells",
+   "sci": "Heuchera hybrids",
+   "common": "Coral bells",
+   "kingdom": "Plants",
+   "family": "Saxifrage family (Saxifragaceae)",
+   "origin": "planted",
+   "originText": "Planted (North American hybrids)",
+   "summary": "Mounding shade perennials bred for leaf color, from lime and caramel to purple-black, with slender wands of small flowers. Island alumroot and its hybrids are the most durable here.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Amethyst Myst'"
+    },
+    {
+     "name": "'Bressingham Hybrids'"
+    },
+    {
+     "name": "'Canyon Duet'"
+    },
+    {
+     "name": "'Caramel'"
+    },
+    {
+     "name": "'Carnival Rose Granita'"
+    },
+    {
+     "name": "'Citronelle'"
+    },
+    {
+     "name": "'Electra'"
+    },
+    {
+     "name": "'Electric Lime'"
+    },
+    {
+     "name": "'Fire Alarm'"
+    },
+    {
+     "name": "'Fire Chief'"
+    },
+    {
+     "name": "'Georgia Peach'"
+    },
+    {
+     "name": "'Ginger Ale'"
+    },
+    {
+     "name": "'Lime Ruffles'"
+    },
+    {
+     "name": "'Obsidian'"
+    },
+    {
+     "name": "'Old La Rochette'"
+    },
+    {
+     "name": "'Palace Purple'"
+    },
+    {
+     "name": "'Peach Flambe'"
+    },
+    {
+     "name": "'Plum Pudding'"
+    },
+    {
+     "name": "'Silver Scrolls'"
+    },
+    {
+     "name": "'Stainless Steel'"
+    },
+    {
+     "name": "Forever Purple"
+    },
+    {
+     "name": "Forever Red"
+    },
+    {
+     "name": "Indian Summer Gojiberry"
+    },
+    {
+     "name": "Indian Summer Mulberry"
+    },
+    {
+     "name": "Indian Summer Silverberry"
+    },
+    {
+     "name": "Indian Summer™ Limeberry"
+    },
+    {
+     "name": "Kira™ Arizona"
+    },
+    {
+     "name": "Kira™ Jersey"
+    },
+    {
+     "name": "Kira™ Purple Rain Forest"
+    },
+    {
+     "name": "Lemon Supreme"
+    },
+    {
+     "name": "Melting Fire"
+    },
+    {
+     "name": "Spice Curls™"
+    },
+    {
+     "name": "H. cylindrica",
+     "note": "roundleaf alumroot"
+    },
+    {
+     "name": "H. maxima",
+     "note": "island alumroot"
+    },
+    {
+     "name": "H. sanguinea 'Firefly'"
+    },
+    {
+     "name": "H. sanguinea 'Splendens'"
+    },
+    {
+     "name": "Heucherella 'Pink Revolution'"
+    },
+    {
+     "name": "Heucherella 'Stoplight'"
+    }
+   ]
+  },
+  {
+   "slug": "hosta",
+   "sci": "Hosta hybrids",
+   "common": "Hosta",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Shade plants grown for bold, ribbed leaves in blue, gold and variegated forms. They need summer water, winter chill and protection from snails.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'August Moon'"
+    },
+    {
+     "name": "'Blue Mouse Ears'"
+    },
+    {
+     "name": "'Dancing Queen'"
+    },
+    {
+     "name": "'Francee'"
+    },
+    {
+     "name": "'Great Expectations'"
+    },
+    {
+     "name": "'June'"
+    },
+    {
+     "name": "'Minuteman'"
+    },
+    {
+     "name": "'Patriot'"
+    },
+    {
+     "name": "'Stained Glass'"
+    },
+    {
+     "name": "'Frances Williams'"
+    }
+   ]
+  },
+  {
+   "slug": "candytuft",
+   "sci": "Iberis sempervirens",
+   "common": "Evergreen candytuft",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Europe)",
+   "summary": "A low, dark evergreen mat covered in pure white flowers in early spring.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Purity'"
+    }
+   ]
+  },
+  {
+   "slug": "japanese-blood-grass",
+   "sci": "Imperata cylindrica 'Rubra'",
+   "common": "Japanese blood grass",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "An upright grass whose blades turn blood red from the tips down. The plain green species is a serious weed elsewhere.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Rubra'"
+    }
+   ]
+  },
+  {
+   "slug": "blue-dawn-flower",
+   "sci": "Ipomoea indica",
+   "common": "Blue dawn flower",
+   "kingdom": "Plants",
+   "family": "Morning glory family (Convolvulaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropics); invasive on the coast",
+   "summary": "A rampant perennial morning glory with large blue-purple funnels. It overruns fences and creekside vegetation in mild areas.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "douglas-iris",
+   "sci": "Iris douglasiana",
+   "common": "Douglas iris",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The native iris of coastal grassland and forest edges, with evergreen leaves and purple, lavender or cream flowers in spring.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "pacific-coast-iris",
+   "sci": "Iris Pacific Coast Hybrids",
+   "common": "Pacific Coast hybrid irises",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "planted",
+   "originText": "Planted (California and Oregon native hybrids)",
+   "summary": "Garden hybrids of Douglas iris and its West Coast relatives, in white, yellow, burgundy and blue, for dry part shade under oaks.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Blue'"
+    },
+    {
+     "name": "'Burgundy & Gold'"
+    },
+    {
+     "name": "'Canyon Snow'"
+    },
+    {
+     "name": "'Lavender'"
+    },
+    {
+     "name": "I. innominata"
+    }
+   ]
+  },
+  {
+   "slug": "garden-irises",
+   "sci": "Iris ×germanica and relatives",
+   "common": "Garden irises",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and Asia)",
+   "summary": "Bearded irises, the striped sweet iris, Japanese iris for wet soil, and the small crested 'Nada' for shade.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Nada'"
+    },
+    {
+     "name": "I. ensata 'Variegata'"
+    },
+    {
+     "name": "I. germanica 'Victoria Falls'"
+    },
+    {
+     "name": "I. pallida 'Albo Variegata'"
+    }
+   ]
+  },
+  {
+   "slug": "blue-star-creeper",
+   "sci": "Lobelia pedunculata",
+   "common": "Blue star creeper",
+   "kingdom": "Plants",
+   "family": "Bellflower family (Campanulaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A flat, creeping mat dotted with pale blue stars, used between stepping stones.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "jasmine",
+   "sci": "Jasminum polyanthum and relatives",
+   "common": "Jasmines",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (China and the Himalaya)",
+   "summary": "Pink jasmine is the twining vine that covers fences in pink buds and heavily scented white flowers in late winter. Italian jasmine is a yellow-flowered shrub.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "J. humile 'Revolutum'",
+     "note": "Italian jasmine; a shrub"
+    },
+    {
+     "name": "J. polyanthum",
+     "note": "pink jasmine"
+    },
+    {
+     "name": "J. polyanthum 'Pepita'"
+    }
+   ]
+  },
+  {
+   "slug": "rushes",
+   "sci": "Juncus patens and J. effusus",
+   "common": "Rushes",
+   "kingdom": "Plants",
+   "family": "Rush family (Juncaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "Clumps of round, leafless, dark or gray-green stems in seeps, ditches and creek margins. California gray rush is widely used in rain gardens and bioswales.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "J. effusus",
+     "note": "soft rush"
+    },
+    {
+     "name": "J. effusus 'Spiralis'"
+    },
+    {
+     "name": "J. effusus subsp. pacificus 'Quartz Creek'"
+    },
+    {
+     "name": "J. patens",
+     "note": "California gray rush"
+    },
+    {
+     "name": "J. patens 'Elk Blue'"
+    }
+   ]
+  },
+  {
+   "slug": "red-hot-poker",
+   "sci": "Kniphofia hybrids",
+   "common": "Red-hot poker",
+   "kingdom": "Plants",
+   "family": "Asphodel family (Asphodelaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Africa)",
+   "summary": "Grassy clumps with torch-like spikes of tubular flowers in orange, red and yellow, a draw for hummingbirds and orioles.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Mango Popsicle'"
+    },
+    {
+     "name": "'Orange Vanilla Popsicle'"
+    },
+    {
+     "name": "'Pineapple Popsicle'"
+    },
+    {
+     "name": "'Redhot Popsicle'"
+    },
+    {
+     "name": "Poco Orange"
+    },
+    {
+     "name": "Poco Yellow"
+    },
+    {
+     "name": "'Fire Dance'"
+    },
+    {
+     "name": "Glowstick"
+    }
+   ]
+  },
+  {
+   "slug": "dead-nettle",
+   "sci": "Lamium maculatum and L. galeobdolon",
+   "common": "Dead nettles",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Silver-splashed groundcovers for shade, with hooded pink, white or yellow flowers.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "L. galeobdolon 'Herman's Pride'"
+    },
+    {
+     "name": "L. galeobdolon 'Variegata'"
+    },
+    {
+     "name": "L. maculatum 'Beacon Silver'"
+    },
+    {
+     "name": "L. maculatum 'Orchid Frost'"
+    },
+    {
+     "name": "L. maculatum 'Pink Pewter'"
+    },
+    {
+     "name": "L. maculatum 'White Nancy'"
+    }
+   ]
+  },
+  {
+   "slug": "california-aster",
+   "sci": "Corethrogyne filaginifolia",
+   "common": "California aster",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A variable native of dry slopes with woolly gray leaves and lavender daisies in late summer. 'Silver Carpet' is a flat coastal form used as a groundcover.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Silver Carpet'"
+    }
+   ]
+  },
+  {
+   "slug": "shasta-daisy",
+   "sci": "Leucanthemum ×superbum",
+   "common": "Shasta daisy",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "The classic white daisy with a yellow center, bred by Luther Burbank in Santa Rosa and named for Mount Shasta.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Alaska'"
+    },
+    {
+     "name": "'Snow Lady'"
+    }
+   ]
+  },
+  {
+   "slug": "wild-ryes",
+   "sci": "Elymus condensatus, E. triticoides and relatives",
+   "common": "Wild ryes",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "Giant wild rye is a head-high native grass of slopes and creek terraces; 'Canyon Prince' is its silver-blue garden form. Creeping wild rye spreads by rhizomes across bottomlands.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Leymus arenarius 'Blue Dune'"
+    },
+    {
+     "name": "E. condensatus",
+     "note": "giant wild rye"
+    },
+    {
+     "name": "E. condensatus 'Canyon Prince'"
+    },
+    {
+     "name": "E. triticoides",
+     "note": "creeping wild rye"
+    },
+    {
+     "name": "E. triticoides 'Grey Dawn'"
+    },
+    {
+     "name": "E. triticoides 'Lagunita'"
+    }
+   ]
+  },
+  {
+   "slug": "sea-lavender",
+   "sci": "Limonium perezii",
+   "common": "Sea lavender",
+   "kingdom": "Plants",
+   "family": "Leadwort family (Plumbaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Canary Islands); naturalized on the coast",
+   "summary": "Broad, leathery leaves under clouds of papery purple-and-white flowers that dry in place.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "kurapia",
+   "sci": "Phyla nodiflora",
+   "common": "Lippia",
+   "kingdom": "Plants",
+   "family": "Verbena family (Verbenaceae)",
+   "origin": "planted",
+   "originText": "Planted (warm regions worldwide)",
+   "summary": "A flat, creeping groundcover with tiny white-and-lavender flower heads, sold as a low-water lawn substitute. Bees cover it in bloom.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Kurapia'"
+    }
+   ]
+  },
+  {
+   "slug": "lilyturf",
+   "sci": "Liriope and Ophiopogon",
+   "common": "Lilyturf and mondo grass",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Grass-like evergreen groundcovers for shade. Lilyturf has spikes of violet flowers; mondo grass is finer and darker, down to the nearly black form.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "L. gigantea"
+    },
+    {
+     "name": "L. muscari 'Aztec Grass'"
+    },
+    {
+     "name": "L. muscari 'Big Blue'"
+    },
+    {
+     "name": "L. muscari 'Majestic'"
+    },
+    {
+     "name": "L. muscari 'Monroe's White'"
+    },
+    {
+     "name": "L. muscari 'Royal Purple'"
+    },
+    {
+     "name": "L. muscari 'Silvery Sunproof'"
+    },
+    {
+     "name": "L. muscari 'Super Blue'"
+    },
+    {
+     "name": "L. spicata"
+    },
+    {
+     "name": "L. spicata 'Silver Dragon'"
+    },
+    {
+     "name": "O. japonicus",
+     "note": "mondo grass"
+    },
+    {
+     "name": "O. japonicus 'Nana'"
+    },
+    {
+     "name": "O. planiscapus 'Nigrescens'",
+     "note": "black mondo grass"
+    }
+   ]
+  },
+  {
+   "slug": "lithodora",
+   "sci": "Glandora diffusa",
+   "common": "Lithodora",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "planted",
+   "originText": "Planted (southwestern Europe)",
+   "summary": "A low evergreen mat with small flowers of an unusually pure, deep blue.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Grace Ward'"
+    }
+   ]
+  },
+  {
+   "slug": "mat-rush",
+   "sci": "Lomandra longifolia and relatives",
+   "common": "Mat rushes",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "Tough, evergreen, grass-like clumps that take sun, shade, drought and neglect. They have largely replaced true grasses in commercial landscapes.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "L. confertifolia 'Del Sol'"
+    },
+    {
+     "name": "L. confertifolia 'Finescape'"
+    },
+    {
+     "name": "L. confertifolia 'Pacific Sky'"
+    },
+    {
+     "name": "L. confertifolia 'Pom Pom'"
+    },
+    {
+     "name": "L. confertifolia Leading® Lime Tight™"
+    },
+    {
+     "name": "L. hystrix 'Katie Belles'"
+    },
+    {
+     "name": "L. hystrix Tropic Belle"
+    },
+    {
+     "name": "L. longifolia 'Arctic Frost'"
+    },
+    {
+     "name": "L. longifolia 'Katrinus Deluxe'"
+    },
+    {
+     "name": "L. longifolia Baby Breeze"
+    },
+    {
+     "name": "L. longifolia Breeze™"
+    },
+    {
+     "name": "L. longifolia Leading® Lime Tough™"
+    },
+    {
+     "name": "L. longifolia Lime Mist"
+    },
+    {
+     "name": "L. longifolia Miner's Gold"
+    },
+    {
+     "name": "L. longifolia Nyalla"
+    },
+    {
+     "name": "L. longifolia Platinum Beauty®"
+    }
+   ]
+  },
+  {
+   "slug": "twinberry",
+   "sci": "Lonicera involucrata",
+   "common": "Twinberry",
+   "kingdom": "Plants",
+   "family": "Honeysuckle family (Caprifoliaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native shrub honeysuckle of moist places with paired yellow flowers followed by twin black berries held in dark red bracts.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "honeysuckles",
+   "sci": "Lonicera japonica and L. hildebrandiana",
+   "common": "Honeysuckle vines",
+   "kingdom": "Plants",
+   "family": "Honeysuckle family (Caprifoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (East and Southeast Asia)",
+   "summary": "Twining vines with fragrant tubular flowers. Japanese honeysuckle is rampant and invasive in many regions; giant Burmese honeysuckle has the largest flowers of any.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "L. hildebrandiana",
+     "note": "giant Burmese honeysuckle"
+    },
+    {
+     "name": "L. japonica 'Halliana'",
+     "note": "Hall's honeysuckle; invasive in many regions"
+    },
+    {
+     "name": "L. japonica 'Purpurea'"
+    }
+   ]
+  },
+  {
+   "slug": "deerweed",
+   "sci": "Acmispon glaber",
+   "common": "Deerweed",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A wiry, green-stemmed native subshrub of chaparral and burns, lined with small yellow pea flowers that turn red after pollination.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "parrots-beak",
+   "sci": "Lotus berthelotii and L. maculatus",
+   "common": "Parrot's beak",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Canary Islands)",
+   "summary": "Trailing, silver, needle-leaved plants with claw-shaped flowers in orange, red and gold.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Amazon Sunset'"
+    },
+    {
+     "name": "'Flash Bulb'"
+    },
+    {
+     "name": "'Gold Flash'"
+    }
+   ]
+  },
+  {
+   "slug": "garden-lupines",
+   "sci": "Lupinus hybrids",
+   "common": "Garden lupines",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrids)",
+   "summary": "Short-lived hybrid lupines with dense, upright spikes in many colors.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Raspados'"
+    },
+    {
+     "name": "Gallery Mix"
+    }
+   ]
+  },
+  {
+   "slug": "campions",
+   "sci": "Silene coronaria and relatives",
+   "common": "Campions",
+   "kingdom": "Plants",
+   "family": "Pink family (Caryophyllaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Rose campion has felted silver leaves and magenta flowers and seeds itself around; sea campion is a low mat with white flowers and inflated calyces.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "S. coronaria",
+     "note": "rose campion"
+    },
+    {
+     "name": "Rolley's Favorite"
+    },
+    {
+     "name": "S. uniflora",
+     "note": "sea campion"
+    },
+    {
+     "name": "S. uniflora 'Druett's Variegated'"
+    }
+   ]
+  },
+  {
+   "slug": "creeping-jenny",
+   "sci": "Lysimachia nummularia",
+   "common": "Creeping Jenny",
+   "kingdom": "Plants",
+   "family": "Primrose family (Primulaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A flat trailer with round, coin-like leaves, usually sold in its golden form for moist soil and pots.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Aurea'"
+    }
+   ]
+  },
+  {
+   "slug": "mandevilla",
+   "sci": "Mandevilla hybrids and M. laxa",
+   "common": "Mandevilla",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "Twining vines with glossy leaves and large trumpets in red, pink and white. Chilean jasmine is the hardy, fragrant, white-flowered one.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Sun Parasol® FiredUp™ Orange"
+    },
+    {
+     "name": "Sunvilla® Red"
+    },
+    {
+     "name": "Tropical Breeze™ Velvet Red"
+    },
+    {
+     "name": "M. laxa",
+     "note": "Chilean jasmine"
+    }
+   ]
+  },
+  {
+   "slug": "california-melic",
+   "sci": "Melica californica",
+   "common": "California melic",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small native bunchgrass of oak woodland and grassland with narrow, papery, silver-white flower spikes in spring; it goes dormant in summer.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "ruby-grass",
+   "sci": "Melinis nerviglumis",
+   "common": "Ruby grass",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Africa)",
+   "summary": "A small blue-green grass with fluffy, ruby-pink flower heads that fade to white.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Pink Crystals'"
+    },
+    {
+     "name": "'Savannah'"
+    }
+   ]
+  },
+  {
+   "slug": "wire-vine",
+   "sci": "Muehlenbeckia complexa",
+   "common": "Maidenhair vine",
+   "kingdom": "Plants",
+   "family": "Buckwheat family (Polygonaceae)",
+   "origin": "planted",
+   "originText": "Planted (New Zealand)",
+   "summary": "A dense tangle of black, wiry stems and tiny round leaves that climbs or mounds over anything nearby.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "deer-grass",
+   "sci": "Muhlenbergia rigens",
+   "common": "Deer grass",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A large, dense native bunchgrass with slender, whip-like flower spikes radiating from the clump. It is the standard native grass in California landscapes and an important basketry plant.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "muhly-grasses",
+   "sci": "Muhlenbergia capillaris and relatives",
+   "common": "Muhly grasses",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern US and Mexico)",
+   "summary": "Clumping grasses grown for fall bloom: pink muhly turns into a rosy haze, and pine and Lindheimer muhly carry upright, silvery plumes.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "M. capillaris"
+    },
+    {
+     "name": "M. capillaris 'Regal Mist'"
+    },
+    {
+     "name": "M. capillaris 'Ruby'"
+    },
+    {
+     "name": "M. capillaris 'White Cloud'"
+    },
+    {
+     "name": "M. dubia"
+    },
+    {
+     "name": "M. emersleyi"
+    },
+    {
+     "name": "M. lindheimeri"
+    },
+    {
+     "name": "M. reverchonii Undaunted"
+    }
+   ]
+  },
+  {
+   "slug": "needlegrasses",
+   "sci": "Stipa pulchra and S. cernua",
+   "common": "Needlegrasses",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "Purple needlegrass is the state grass, a long-lived bunchgrass of the county's remaining native grasslands, with long, bent, twisting awns. Nodding needlegrass takes drier, thinner soils.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "S. cernua",
+     "note": "nodding needlegrass"
+    },
+    {
+     "name": "S. pulchra",
+     "note": "purple needlegrass"
+    }
+   ]
+  },
+  {
+   "slug": "feather-grasses",
+   "sci": "Stipa gigantea, S. ichu and S. tenuissima",
+   "common": "Feather grasses",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Spain and the Americas)",
+   "summary": "Giant feather grass carries tall, golden, oat-like sprays. Mexican feather grass is silky and fine, and seeds so freely that it is considered invasive in California.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "S. gigantea",
+     "note": "giant feather grass"
+    },
+    {
+     "name": "S. ichu",
+     "note": "Peruvian feather grass"
+    },
+    {
+     "name": "S. tenuissima",
+     "note": "Mexican feather grass; invasive"
+    }
+   ]
+  },
+  {
+   "slug": "catmint",
+   "sci": "Nepeta ×faassenii and hybrids",
+   "common": "Catmint",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrids)",
+   "summary": "Soft, gray-green mounds with months of lavender-blue flower spikes. Tough, bee-friendly and attractive to cats.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Blue Wonder'"
+    },
+    {
+     "name": "'Dropmore'"
+    },
+    {
+     "name": "'Kitten Around'"
+    },
+    {
+     "name": "'Six Hills Giant'"
+    },
+    {
+     "name": "'Snowflake'"
+    },
+    {
+     "name": "'Walker's Low'"
+    },
+    {
+     "name": "Junior Walker"
+    },
+    {
+     "name": "Whispurr™ Pink"
+    }
+   ]
+  },
+  {
+   "slug": "evening-primroses",
+   "sci": "Oenothera speciosa and relatives",
+   "common": "Evening primroses",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "planted",
+   "originText": "Planted (central North America)",
+   "summary": "Mexican evening primrose spreads into wide drifts of pink, cup-shaped flowers and is hard to contain. The yellow-flowered kinds stay in clumps.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "O. fruticosa 'African Sun'"
+    },
+    {
+     "name": "O. missouriensis"
+    },
+    {
+     "name": "O. speciosa 'Rosea'",
+     "note": "Mexican evening primrose"
+    },
+    {
+     "name": "O. speciosa 'Siskiyou'"
+    }
+   ]
+  },
+  {
+   "slug": "ornamental-oregano",
+   "sci": "Origanum 'Kent Beauty'",
+   "common": "Ornamental oregano",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A trailing oregano grown for its hop-like, pink-and-green bracts, not for the kitchen.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Kent Beauty'"
+    }
+   ]
+  },
+  {
+   "slug": "african-daisy",
+   "sci": "Osteospermum hybrids",
+   "common": "African daisy",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "Spreading perennials with daisies in white, purple, yellow and orange, often with dark blue centers, blooming most heavily in the cool seasons.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Blue Eyed Beauty"
+    },
+    {
+     "name": "FlowerPower™ Spider Purple"
+    },
+    {
+     "name": "Ostica™ 'Blue Eye'"
+    },
+    {
+     "name": "Serenity Bronze"
+    },
+    {
+     "name": "Serenity Dark Purple"
+    },
+    {
+     "name": "Serenity Pink"
+    },
+    {
+     "name": "Serenity Rose Magic"
+    },
+    {
+     "name": "Serenity White"
+    },
+    {
+     "name": "Voltage White"
+    },
+    {
+     "name": "Voltage Yellow"
+    },
+    {
+     "name": "Zion™ Orange Burst"
+    },
+    {
+     "name": "Zion™ Violet Feather"
+    }
+   ]
+  },
+  {
+   "slug": "redwood-sorrel",
+   "sci": "Oxalis oregana",
+   "common": "Redwood sorrel",
+   "kingdom": "Plants",
+   "family": "Wood sorrel family (Oxalidaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The clover-like carpet of the redwood forest floor, with white to pink flowers and leaflets that fold down in direct sun.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "pachysandra",
+   "sci": "Pachysandra terminalis",
+   "common": "Japanese spurge",
+   "kingdom": "Plants",
+   "family": "Boxwood family (Buxaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A glossy evergreen groundcover for deep shade and acid soil.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "peony",
+   "sci": "Paeonia lactiflora and Itoh hybrids",
+   "common": "Peonies",
+   "kingdom": "Plants",
+   "family": "Peony family (Paeoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Long-lived perennials with enormous, often fragrant flowers in late spring. They need winter chill; the Itoh hybrids are the most reliable in the Valley.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Itoh Bartzella'"
+    },
+    {
+     "name": "'Itoh Cora Louise'"
+    },
+    {
+     "name": "'Itoh Keiko'"
+    },
+    {
+     "name": "Itoh 'Julia Rose'"
+    },
+    {
+     "name": "Itoh Garden Candy™ Candy Apple"
+    },
+    {
+     "name": "Itoh Garden Candy™ Double Bubble Pink™"
+    },
+    {
+     "name": "Itoh Garden Candy™ Peach-A-Licious™"
+    },
+    {
+     "name": "P. lactiflora 'Bowl of Beauty'"
+    },
+    {
+     "name": "P. lactiflora 'Coral Charm'"
+    },
+    {
+     "name": "P. lactiflora 'Inspecteur Lavergne'"
+    },
+    {
+     "name": "P. lactiflora 'Jan van Leeuwen'"
+    },
+    {
+     "name": "P. lactiflora 'Karl Rosenfield'"
+    },
+    {
+     "name": "P. lactiflora 'Lady Orchid'"
+    },
+    {
+     "name": "P. lactiflora 'Raspberry Sundae'"
+    },
+    {
+     "name": "P. lactiflora 'Sarah Bernhardt'"
+    },
+    {
+     "name": "P. lactiflora 'Shirley Temple'"
+    }
+   ]
+  },
+  {
+   "slug": "bower-vine",
+   "sci": "Pandorea jasminoides",
+   "common": "Bower vine",
+   "kingdom": "Plants",
+   "family": "Trumpet creeper family (Bignoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A twining evergreen vine with glossy leaflets and white or pink trumpets with deep rose throats.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Alba'"
+    },
+    {
+     "name": "'Lady Di'"
+    },
+    {
+     "name": "'Rosea'"
+    },
+    {
+     "name": "'Variegata'"
+    }
+   ]
+  },
+  {
+   "slug": "boston-ivy",
+   "sci": "Parthenocissus tricuspidata",
+   "common": "Boston ivy",
+   "kingdom": "Plants",
+   "family": "Grape family (Vitaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A deciduous vine that climbs walls with adhesive pads and turns scarlet in fall.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "passion-vine",
+   "sci": "Passiflora edulis and hybrids",
+   "common": "Passion vines",
+   "kingdom": "Plants",
+   "family": "Passion flower family (Passifloraceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "Tendril vines with intricate, fringed flowers. Passion fruit is grown for its fruit; the hybrids are grown for flowers and as host plants for gulf fritillary butterflies.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Blue Horizon'"
+    },
+    {
+     "name": "'Coral Glow'"
+    },
+    {
+     "name": "'Fata Confetto'"
+    },
+    {
+     "name": "'Lavender Lady'"
+    },
+    {
+     "name": "'Purple Tiger'"
+    },
+    {
+     "name": "'Susan Brigham'"
+    },
+    {
+     "name": "'Witchcraft'"
+    },
+    {
+     "name": "P. edulis 'Frederick'"
+    },
+    {
+     "name": "P. edulis",
+     "note": "passion fruit"
+    },
+    {
+     "name": "P. jamesonii 'Coral Seas'"
+    },
+    {
+     "name": "P. manicata 'Linda Escobar'"
+    }
+   ]
+  },
+  {
+   "slug": "pelargoniums",
+   "sci": "Pelargonium species and hybrids",
+   "common": "Geraniums (Pelargonium)",
+   "kingdom": "Plants",
+   "family": "Geranium family (Geraniaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "The geraniums of window boxes: zonal, ivy and regal kinds, plus scented-leaf species.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Vancouver Centennial'"
+    },
+    {
+     "name": "P. citrosum 'Citronella'"
+    },
+    {
+     "name": "P. ×domesticum",
+     "note": "regal geraniums"
+    },
+    {
+     "name": "P. hortorum 'Lady Plymouth'"
+    },
+    {
+     "name": "P. hortorum Zonal Lavender"
+    },
+    {
+     "name": "P. hortorum Zonal White"
+    },
+    {
+     "name": "P. ionidiflorum"
+    },
+    {
+     "name": "P. peltatum Lavender"
+    },
+    {
+     "name": "P. peltatum White"
+    },
+    {
+     "name": "P. sidoides"
+    },
+    {
+     "name": "P. tomentosum"
+    }
+   ]
+  },
+  {
+   "slug": "fountain-grasses",
+   "sci": "Cenchrus (Pennisetum) species",
+   "common": "Fountain grasses",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Africa and Asia)",
+   "summary": "Arching grasses with bottlebrush flower heads. Green fountain grass is invasive in California; purple fountain grass and the oriental and dwarf kinds are the usual substitutes.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "P. alopecuroides 'Hameln'"
+    },
+    {
+     "name": "P. alopecuroides 'Little Bunny'"
+    },
+    {
+     "name": "P. orientale"
+    },
+    {
+     "name": "P. orientale 'Fairy Tails'"
+    },
+    {
+     "name": "P. orientale 'Karley Rose'"
+    },
+    {
+     "name": "P. rupellii"
+    },
+    {
+     "name": "P. setaceum",
+     "note": "green fountain grass; invasive, avoid"
+    },
+    {
+     "name": "P. setaceum 'Eaton Canyon'"
+    },
+    {
+     "name": "P. setaceum 'Fireworks'"
+    },
+    {
+     "name": "P. setaceum 'Rubrum'",
+     "note": "purple fountain grass"
+    },
+    {
+     "name": "P. spathiolatum"
+    }
+   ]
+  },
+  {
+   "slug": "scarlet-bugler",
+   "sci": "Penstemon centranthifolius",
+   "common": "Scarlet bugler",
+   "kingdom": "Plants",
+   "family": "Plantain family (Plantaginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native penstemon of dry, open slopes with blue-gray leaves and tall wands of narrow scarlet tubes made for hummingbirds.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "garden-penstemons",
+   "sci": "Penstemon hybrids and species",
+   "common": "Garden penstemons",
+   "kingdom": "Plants",
+   "family": "Plantain family (Plantaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrids and western North America)",
+   "summary": "Border penstemons with large, open-mouthed bells in red, pink, purple and white, plus a few species from the interior West.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Apple Blossom'"
+    },
+    {
+     "name": "'Cherry Sparks'"
+    },
+    {
+     "name": "'Garnet'"
+    },
+    {
+     "name": "'Lavender Ruffles'"
+    },
+    {
+     "name": "'PepTalk Purple'"
+    },
+    {
+     "name": "'Sour Grapes'"
+    },
+    {
+     "name": "Cha Cha Lavender"
+    },
+    {
+     "name": "Riding Hood Red"
+    },
+    {
+     "name": "P. digitalis 'Dark Towers'"
+    },
+    {
+     "name": "P. digitalis 'Pocahontas'"
+    },
+    {
+     "name": "P. eatonii",
+     "note": "firecracker penstemon"
+    },
+    {
+     "name": "P. fruticosus"
+    },
+    {
+     "name": "P. gloxinioides 'Belle of Dawn'"
+    },
+    {
+     "name": "P. gloxinioides 'Bev Jensen'"
+    },
+    {
+     "name": "P. gloxinioides 'Firebird'"
+    },
+    {
+     "name": "P. gloxinioides 'Holly's White'"
+    },
+    {
+     "name": "P. gloxinioides 'Midnight'"
+    },
+    {
+     "name": "P. gloxinioides 'Thorn'"
+    }
+   ]
+  },
+  {
+   "slug": "russian-sage",
+   "sci": "Salvia yangii",
+   "common": "Russian sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central Asia)",
+   "summary": "An upright, silvery, aromatic subshrub that turns into a lavender-blue haze in summer heat.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Blue Jean Baby'"
+    },
+    {
+     "name": "'Blue Spire'"
+    },
+    {
+     "name": "'CrazyBlue'"
+    },
+    {
+     "name": "'Little Spire'"
+    }
+   ]
+  },
+  {
+   "slug": "creeping-phlox",
+   "sci": "Phlox subulata",
+   "common": "Creeping phlox",
+   "kingdom": "Plants",
+   "family": "Phlox family (Polemoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern North America)",
+   "summary": "A needle-leaved mat that disappears under flowers in spring.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Alba'"
+    }
+   ]
+  },
+  {
+   "slug": "new-zealand-flax",
+   "sci": "Phormium tenax, P. cookianum and hybrids",
+   "common": "New Zealand flax",
+   "kingdom": "Plants",
+   "family": "Asphodel family (Asphodelaceae)",
+   "origin": "planted",
+   "originText": "Planted (New Zealand)",
+   "summary": "Bold fans of sword-shaped leaves in green, bronze, red, pink and yellow stripes. Māori weave its strong leaf fiber.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Alison Blackman'"
+    },
+    {
+     "name": "'Amazing Red'"
+    },
+    {
+     "name": "'Apricot Queen'"
+    },
+    {
+     "name": "'Black Rage'"
+    },
+    {
+     "name": "'Bronze Baby'"
+    },
+    {
+     "name": "'Dark Delight'"
+    },
+    {
+     "name": "'Doug's Warrior'"
+    },
+    {
+     "name": "'Duet'"
+    },
+    {
+     "name": "'Dusky Chief'"
+    },
+    {
+     "name": "'Golden Ray'"
+    },
+    {
+     "name": "'Guardsman'"
+    },
+    {
+     "name": "'Jack Spratt'"
+    },
+    {
+     "name": "'Jester'"
+    },
+    {
+     "name": "'Jubilee'"
+    },
+    {
+     "name": "'Mat's Merlot'"
+    },
+    {
+     "name": "'Pink Panther'"
+    },
+    {
+     "name": "'Pink Stripe'"
+    },
+    {
+     "name": "'Platt's Black'"
+    },
+    {
+     "name": "'Rainbow Chief'"
+    },
+    {
+     "name": "'Rainbow Maiden'"
+    },
+    {
+     "name": "'Rainbow Queen'"
+    },
+    {
+     "name": "'Rainbow Sunrise'"
+    },
+    {
+     "name": "'Rainbow Warrior'"
+    },
+    {
+     "name": "'Sea Jade'"
+    },
+    {
+     "name": "'Sundowner'"
+    },
+    {
+     "name": "'Tiny Tiger'"
+    },
+    {
+     "name": "'Tom Thumb'"
+    },
+    {
+     "name": "'Tony Tiger'"
+    },
+    {
+     "name": "'Yellow Wave'"
+    },
+    {
+     "name": "Black Adder"
+    },
+    {
+     "name": "P. cookianum"
+    },
+    {
+     "name": "P. cookianum 'Blondie'"
+    },
+    {
+     "name": "P. cookianum 'Cream Delight'"
+    },
+    {
+     "name": "P. cookianum 'Tricolor'"
+    },
+    {
+     "name": "P. tenax",
+     "note": "the large species"
+    }
+   ]
+  },
+  {
+   "slug": "silver-spurflower",
+   "sci": "Plectranthus argentatus",
+   "common": "Silver spurflower",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A soft, sprawling foliage plant with large, silver-felted leaves, for part shade.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "solomons-seal",
+   "sci": "Polygonatum odoratum 'Variegatum'",
+   "common": "Solomon's seal",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Eurasia)",
+   "summary": "Arching stems with paired, white-edged leaves and small white bells hanging beneath, for woodland shade.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Variegatum'"
+    }
+   ]
+  },
+  {
+   "slug": "shrubby-cinquefoil",
+   "sci": "Dasiphora fruticosa",
+   "common": "Shrubby cinquefoil",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (northern hemisphere)",
+   "summary": "A small, fine-leaved deciduous shrub with yellow, buttercup-like flowers through summer.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Gold Star'"
+    }
+   ]
+  },
+  {
+   "slug": "creeping-raspberry",
+   "sci": "Rubus rolfei",
+   "common": "Creeping raspberry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Taiwan)",
+   "summary": "A dense evergreen groundcover with puckered, rounded leaves that color bronze in winter.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Emerald Carpet'"
+    }
+   ]
+  },
+  {
+   "slug": "black-eyed-susan",
+   "sci": "Rudbeckia fulgida, R. hirta and relatives",
+   "common": "Black-eyed Susans",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (North America)",
+   "summary": "Golden daisies with dark central cones for late summer. 'Goldsturm' is the durable perennial; the gloriosa daisies are short-lived.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "R. fulgida 'Goldsturm'"
+    },
+    {
+     "name": "R. hirta 'Autumn Colors'"
+    },
+    {
+     "name": "R. hirta 'Cherry Brandy'"
+    },
+    {
+     "name": "R. hirta 'Irish Eyes'"
+    },
+    {
+     "name": "R. hirta Sunbeckia® Laura"
+    },
+    {
+     "name": "R. occidentalis",
+     "note": "western coneflower; California mountains"
+    }
+   ]
+  },
+  {
+   "slug": "creeping-sage",
+   "sci": "Salvia sonomensis hybrids",
+   "common": "Creeping sage hybrids",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (California native hybrids)",
+   "summary": "Low, wide-spreading native sage hybrids with gray-green leaves and lavender-blue flowers, used as groundcovers on dry banks.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Bee's Bliss'"
+    },
+    {
+     "name": "'Dara's Choice'"
+    },
+    {
+     "name": "'Mrs. Beard'"
+    }
+   ]
+  },
+  {
+   "slug": "hummingbird-sage",
+   "sci": "Salvia spathacea",
+   "common": "Hummingbird sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native sage of oak woodland shade that spreads by rhizomes, with large, fruity-scented leaves and stout spikes of magenta flowers.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "germander-sage",
+   "sci": "Salvia chamaedryoides",
+   "common": "Germander sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "A low, spreading sage with small silver leaves and clear blue flowers.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Marine Blue'"
+    }
+   ]
+  },
+  {
+   "slug": "meadow-sage",
+   "sci": "Salvia nemorosa and hybrids",
+   "common": "Meadow sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and western Asia)",
+   "summary": "Compact perennial sages with dense, upright spikes of violet, blue, pink or white in late spring, repeating if cut back.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Blue Hills'"
+    },
+    {
+     "name": "'Blue Marvel'"
+    },
+    {
+     "name": "'Bumblesnow'"
+    },
+    {
+     "name": "'Caradonna'"
+    },
+    {
+     "name": "'East Friesland'"
+    },
+    {
+     "name": "'Marcus'"
+    },
+    {
+     "name": "'May Night'"
+    },
+    {
+     "name": "'Rose Marvel'"
+    },
+    {
+     "name": "'Snowhill'"
+    },
+    {
+     "name": "Apex™ Pink"
+    },
+    {
+     "name": "Lyrical Blues"
+    },
+    {
+     "name": "Lyrical White"
+    }
+   ]
+  },
+  {
+   "slug": "anise-scented-sage",
+   "sci": "Salvia guaranitica and hybrids",
+   "common": "Anise-scented sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "Tall sages with deep blue or purple flowers in dark calyces, blooming from summer to frost. 'Amistad' is the best known.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Amistad'"
+    },
+    {
+     "name": "Pink Amistad"
+    },
+    {
+     "name": "S. guaranitica 'Amante'"
+    },
+    {
+     "name": "S. guaranitica 'Black and Blue'"
+    }
+   ]
+  },
+  {
+   "slug": "garden-sages",
+   "sci": "Salvia hybrids and species",
+   "common": "Garden sages",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Americas and hybrids)",
+   "summary": "The many other ornamental sages sold here, most from Mexico and Central and South America, nearly all of them hummingbird plants.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Anthony Parker'"
+    },
+    {
+     "name": "'Dancing Dolls'"
+    },
+    {
+     "name": "'Indigo Spires'"
+    },
+    {
+     "name": "'Kisses and Wishes'"
+    },
+    {
+     "name": "'Sally Greenwood'"
+    },
+    {
+     "name": "'Waverly'"
+    },
+    {
+     "name": "'Wendy's Wish'"
+    },
+    {
+     "name": "Ember's Wish"
+    },
+    {
+     "name": "Love and Wishes"
+    },
+    {
+     "name": "Mystic Spires"
+    },
+    {
+     "name": "Rockin'® 'Red Flamingo'"
+    },
+    {
+     "name": "Vibe® 'Ignition Cranberry'"
+    },
+    {
+     "name": "Vibe® 'Ignition Orange'"
+    },
+    {
+     "name": "Vibe® 'Ignition Purple'"
+    },
+    {
+     "name": "Vibe® 'Ignition Sunrise'"
+    },
+    {
+     "name": "S. chiapensis"
+    },
+    {
+     "name": "S. darcyi"
+    },
+    {
+     "name": "S. lanceolata"
+    },
+    {
+     "name": "S. lemmonii"
+    },
+    {
+     "name": "S. mexicana 'Limelight'"
+    },
+    {
+     "name": "S. officinalis 'Purpurea'"
+    },
+    {
+     "name": "S. pachyphylla"
+    },
+    {
+     "name": "S. semiatrata"
+    },
+    {
+     "name": "S. sinaloensis"
+    },
+    {
+     "name": "S. uliginosa"
+    }
+   ]
+  },
+  {
+   "slug": "lavender-cotton",
+   "sci": "Santolina chamaecyparissus and S. rosmarinifolia",
+   "common": "Lavender cotton",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Aromatic gray or green mounds with yellow button flowers, used for low hedges and edging.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "S. chamaecyparissus"
+    },
+    {
+     "name": "S. chamaecyparissus 'Nana'"
+    },
+    {
+     "name": "S. rosmarinifolia"
+    },
+    {
+     "name": "S. rosmarinifolia 'Lemon Fizz'"
+    }
+   ]
+  },
+  {
+   "slug": "pincushion-flower",
+   "sci": "Scabiosa columbaria",
+   "common": "Pincushion flower",
+   "kingdom": "Plants",
+   "family": "Honeysuckle family (Caprifoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Low clumps with lavender-blue or pink pincushion flowers on wiry stems nearly year-round.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Vivid Violet'"
+    },
+    {
+     "name": "'Butterfly Blue'"
+    },
+    {
+     "name": "'Pink Mist'"
+    }
+   ]
+  },
+  {
+   "slug": "fan-flower",
+   "sci": "Scaevola aemula and hybrids",
+   "common": "Fan flower",
+   "kingdom": "Plants",
+   "family": "Goodenia family (Goodeniaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "Trailing plants whose flowers have all five petals on one side, like a small open fan.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Surdiva® Blue Violet"
+    },
+    {
+     "name": "Surdiva® Fashion Pink"
+    },
+    {
+     "name": "Surdiva® Lilac Mist"
+    },
+    {
+     "name": "Surdiva® Purple"
+    },
+    {
+     "name": "Surdiva® White"
+    },
+    {
+     "name": "S. aemula 'Blue Fan'"
+    },
+    {
+     "name": "S. aemula 'Fanatix Yellow'"
+    },
+    {
+     "name": "S. aemula Blessing Pink"
+    },
+    {
+     "name": "S. albida 'Mauve Clusters'"
+    }
+   ]
+  },
+  {
+   "slug": "moor-grasses",
+   "sci": "Sesleria autumnalis and relatives",
+   "common": "Moor grasses",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Neat, evergreen, clumping grasses that tolerate sun or shade and little water, widely used in meadow-style plantings.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Greenlee Hybrid'"
+    },
+    {
+     "name": "S. autumnalis"
+    },
+    {
+     "name": "S. autumnalis 'Campo Azul'"
+    },
+    {
+     "name": "S. autumnalis Campo Verde"
+    },
+    {
+     "name": "S. caerulea"
+    }
+   ]
+  },
+  {
+   "slug": "yellow-eyed-grass",
+   "sci": "Sisyrinchium californicum",
+   "common": "Yellow-eyed grass",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "planted",
+   "originText": "Planted (California coast native)",
+   "summary": "A small iris relative of wet coastal ground with bright yellow, star-like flowers.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "california-goldenrod",
+   "sci": "Solidago velutina subsp. californica",
+   "common": "California goldenrod",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native perennial of grassland and woodland edges with gray-green leaves and wands of yellow flowers in late summer and fall.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "bluebell-creeper",
+   "sci": "Billardiera heterophylla",
+   "common": "Bluebell creeper",
+   "kingdom": "Plants",
+   "family": "Pittosporum family (Pittosporaceae)",
+   "origin": "planted",
+   "originText": "Planted (Western Australia)",
+   "summary": "A small, loosely twining shrub with nodding sky-blue bells in summer.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Monterey Bay Sapphire'"
+    }
+   ]
+  },
+  {
+   "slug": "globe-mallow",
+   "sci": "Sphaeralcea hybrids",
+   "common": "Globe mallow",
+   "kingdom": "Plants",
+   "family": "Mallow family (Malvaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A gray-leaved, drought-tough perennial with small coral flowers like miniature hollyhocks.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Newleaze Coral'"
+    }
+   ]
+  },
+  {
+   "slug": "dropseeds",
+   "sci": "Sporobolus airoides and S. heterolepis",
+   "common": "Dropseeds",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "native",
+   "originText": "Native (alkali sacaton); prairie dropseed planted",
+   "summary": "Alkali sacaton is a coarse native bunchgrass of alkaline flats with wide, airy, pinkish flower heads. Prairie dropseed is a fine, fragrant grass from the Midwest.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "S. airoides",
+     "note": "alkali sacaton"
+    },
+    {
+     "name": "S. heterolepis",
+     "note": "prairie dropseed"
+    }
+   ]
+  },
+  {
+   "slug": "lambs-ears",
+   "sci": "Stachys byzantina and relatives",
+   "common": "Lamb's ears",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (western Asia and Europe)",
+   "summary": "Mats of thick, woolly, silver leaves that invite touching. 'Hummelo' betony is a green-leaved relative with purple spikes.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "S. byzantina"
+    },
+    {
+     "name": "S. byzantina 'Fuzzy Wuzzy'"
+    },
+    {
+     "name": "S. byzantina 'Helene von Stein'"
+    },
+    {
+     "name": "S. byzantina 'Silver Carpet'"
+    },
+    {
+     "name": "S. officinalis 'Hummelo'"
+    }
+   ]
+  },
+  {
+   "slug": "germander",
+   "sci": "Teucrium chamaedrys, T. fruticans and relatives",
+   "common": "Germanders",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Wall germander is a small, dark green edging plant with pink flowers; bush germander is a large silver shrub with pale blue flowers nearly year-round.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "T. chamaedrys",
+     "note": "wall germander"
+    },
+    {
+     "name": "T. chamaedrys 'Alba'"
+    },
+    {
+     "name": "T. chamaedrys 'Prostratum'"
+    },
+    {
+     "name": "T. chamaedrys 'Summer Sunshine'"
+    },
+    {
+     "name": "T. cossonii"
+    },
+    {
+     "name": "T. fruticans",
+     "note": "bush germander"
+    },
+    {
+     "name": "T. fruticans 'Azureum'"
+    },
+    {
+     "name": "T. fruticans 'Compactum'"
+    }
+   ]
+  },
+  {
+   "slug": "orange-clock-vine",
+   "sci": "Thunbergia gregorii",
+   "common": "Orange clock vine",
+   "kingdom": "Plants",
+   "family": "Acanthus family (Acanthaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical Africa)",
+   "summary": "A twining evergreen vine with pure, bright orange flowers through most of the year.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "thyme",
+   "sci": "Thymus species and hybrids",
+   "common": "Thymes",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Creeping, aromatic mats used between pavers and as small-scale groundcovers, including lemon, woolly and red-flowered kinds.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Victor Reiter'"
+    },
+    {
+     "name": "T. citriodorus 'Aureus'"
+    },
+    {
+     "name": "T. citriodorus 'Lemon Creeping'"
+    },
+    {
+     "name": "T. citriodorus 'Lime'"
+    },
+    {
+     "name": "T. citriodorus"
+    },
+    {
+     "name": "T. praecox 'Albus'"
+    },
+    {
+     "name": "T. pseudolanuginosus"
+    },
+    {
+     "name": "T. serpyllum"
+    },
+    {
+     "name": "T. serpyllum 'Coccineus'"
+    },
+    {
+     "name": "T. serpyllum 'Elfin'"
+    },
+    {
+     "name": "T. serpyllum 'Mauve'"
+    },
+    {
+     "name": "T. serpyllum 'Pink Chintz'"
+    }
+   ]
+  },
+  {
+   "slug": "star-jasmine",
+   "sci": "Trachelospermum jasminoides and T. asiaticum",
+   "common": "Star jasmine",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A glossy evergreen grown as a vine or groundcover, with pinwheel-shaped white flowers and a heavy sweet scent in late spring. One of the most planted vines in the Valley.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "T. asiaticum"
+    },
+    {
+     "name": "T. asiaticum 'Summer Sunset'"
+    },
+    {
+     "name": "T. jasminoides"
+    },
+    {
+     "name": "T. jasminoides 'Pink Showers'"
+    }
+   ]
+  },
+  {
+   "slug": "purple-heart",
+   "sci": "Tradescantia pallida and T. spathacea",
+   "common": "Purple heart and relatives",
+   "kingdom": "Plants",
+   "family": "Spiderwort family (Commelinaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "Trailing, succulent-stemmed foliage plants in deep purple and striped forms.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "T. pallida"
+    },
+    {
+     "name": "T. pallida Variegata"
+    },
+    {
+     "name": "T. spathacea 'Tricolor'"
+    }
+   ]
+  },
+  {
+   "slug": "cedros-island-verbena",
+   "sci": "Verbena lilacina",
+   "common": "Cedros Island verbena",
+   "kingdom": "Plants",
+   "family": "Verbena family (Verbenaceae)",
+   "origin": "planted",
+   "originText": "Planted (Baja California)",
+   "summary": "A mounding perennial from an island off Baja with ferny leaves and fragrant lavender flowers nearly year-round. A staple of California native-style gardens.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'De La Mina'"
+    },
+    {
+     "name": "'Paseo Rancho'"
+    }
+   ]
+  },
+  {
+   "slug": "garden-verbenas",
+   "sci": "Verbena and Glandularia hybrids",
+   "common": "Garden verbenas",
+   "kingdom": "Plants",
+   "family": "Verbena family (Verbenaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America and hybrids)",
+   "summary": "Trailing verbenas with flat clusters in purple, red, pink and white, and tall, see-through purpletop verbena, which seeds around.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Homestead Hot Pink'"
+    },
+    {
+     "name": "'Homestead Purple'"
+    },
+    {
+     "name": "'Homestead Red'"
+    },
+    {
+     "name": "Lanai Lavender"
+    },
+    {
+     "name": "Lanai Purple"
+    },
+    {
+     "name": "Lanai Red"
+    },
+    {
+     "name": "Lanai White"
+    },
+    {
+     "name": "Lanai® Candy Cane"
+    },
+    {
+     "name": "Tapien 'Pink'"
+    },
+    {
+     "name": "Tapien Blue Violet"
+    },
+    {
+     "name": "V. bonariensis",
+     "note": "purpletop verbena; seeds around"
+    },
+    {
+     "name": "V. bonariensis 'Lollipop'"
+    },
+    {
+     "name": "V. peruviana Firehouse Purple"
+    },
+    {
+     "name": "V. peruviana Firehouse Red"
+    },
+    {
+     "name": "V. peruviana Firehouse White"
+    }
+   ]
+  },
+  {
+   "slug": "speedwell",
+   "sci": "Veronica species and hybrids",
+   "common": "Speedwells",
+   "kingdom": "Plants",
+   "family": "Plantain family (Plantaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and western Asia)",
+   "summary": "Creeping mats with small blue flowers in spring, and upright kinds with summer spikes.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Waterperry Blue'"
+    },
+    {
+     "name": "V. peduncularis 'Georgia Blue'"
+    },
+    {
+     "name": "V. spicata Red Fox"
+    },
+    {
+     "name": "V. spicata Royal Candles"
+    }
+   ]
+  },
+  {
+   "slug": "dwarf-periwinkle",
+   "sci": "Vinca minor",
+   "common": "Dwarf periwinkle",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A trailing evergreen groundcover for shade with small blue-violet pinwheels, smaller and less aggressive than big periwinkle.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Alba'"
+    },
+    {
+     "name": "'Bowles'"
+    },
+    {
+     "name": "'Illumination'"
+    },
+    {
+     "name": "'Variegata'"
+    }
+   ]
+  },
+  {
+   "slug": "watsonia",
+   "sci": "Watsonia species",
+   "common": "Watsonia",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "Tall, gladiolus-like spikes in spring from corms. Bulbil watsonia spreads by stem bulbils and is invasive on the coast.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "W. intermedia"
+    },
+    {
+     "name": "W. meriana var. bulbillifera",
+     "note": "bulbil watsonia; invasive on the coast"
+    }
+   ]
+  },
+  {
+   "slug": "wisteria",
+   "sci": "Wisteria sinensis, W. floribunda and relatives",
+   "common": "Wisteria",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia and eastern US)",
+   "summary": "Powerful, long-lived twining vines with hanging clusters of fragrant violet, pink or white pea flowers in spring. The seeds and pods are poisonous.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "W. brachybotrys 'Shiro-Beni'"
+    },
+    {
+     "name": "W. brachybotrys 'Shiro-Kapitan Fuji'"
+    },
+    {
+     "name": "W. floribunda 'Black Dragon'"
+    },
+    {
+     "name": "W. floribunda 'Honbeni'"
+    },
+    {
+     "name": "W. floribunda 'Longissima Alba'"
+    },
+    {
+     "name": "W. floribunda 'Rosea'"
+    },
+    {
+     "name": "W. floribunda 'Tea Garden Form'"
+    },
+    {
+     "name": "W. floribunda 'Texas Purple'"
+    },
+    {
+     "name": "W. frutescens 'Longwood Purple'"
+    },
+    {
+     "name": "W. macrostachya 'Blue Moon'"
+    },
+    {
+     "name": "W. sinensis 'Caroline'"
+    },
+    {
+     "name": "W. sinensis 'Cooke's Purple'"
+    },
+    {
+     "name": "W. venusta 'Alba'"
+    }
+   ]
+  },
+  {
+   "slug": "calla-lily",
+   "sci": "Zantedeschia aethiopica",
+   "common": "Calla lily",
+   "kingdom": "Plants",
+   "family": "Arum family (Araceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Africa); naturalized",
+   "summary": "Arrow-shaped leaves and white, funnel-like spathes in late winter. It persists around old gardens and has naturalized in wet coastal ground.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "rain-lily",
+   "sci": "Zephyranthes candida and relatives",
+   "common": "Rain lilies",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "Small bulbs with grassy leaves and crocus-like flowers that appear after late summer watering or rain.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Z. candida"
+    },
+    {
+     "name": "Z. flavissima"
+    }
+   ]
+  },
+  {
+   "slug": "creeping-fig",
+   "sci": "Ficus pumila",
+   "common": "Creeping fig",
+   "kingdom": "Plants",
+   "family": "Mulberry family (Moraceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "An evergreen vine that plasters itself flat to walls with tiny, heart-shaped juvenile leaves.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Minima'"
+    }
+   ]
+  },
+  {
+   "slug": "climbing-hydrangea",
+   "sci": "Hydrangea anomala subsp. petiolaris",
+   "common": "Climbing hydrangea",
+   "kingdom": "Plants",
+   "family": "Hydrangea family (Hydrangeaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A slow, self-clinging deciduous vine for shaded walls, with white lacecap flowers.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "potato-vine",
+   "sci": "Solanum laxum",
+   "common": "Potato vine",
+   "kingdom": "Plants",
+   "family": "Nightshade family (Solanaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A fast, twining evergreen vine with clusters of small white, star-shaped flowers nearly year-round.",
+   "habit": "vine",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "maiden-grass",
+   "sci": "Miscanthus sinensis and M. transmorrisonensis",
+   "common": "Maiden grass",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Tall, fountain-shaped clumping grasses with silvery or coppery plumes in fall, in fine-leaved, striped and banded forms. Evergreen miscanthus stays green through winter here.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "M. sinensis 'Adagio'"
+    },
+    {
+     "name": "M. sinensis 'Gold Bar'"
+    },
+    {
+     "name": "M. sinensis 'Gracillimus'"
+    },
+    {
+     "name": "M. sinensis 'Little Kitten'"
+    },
+    {
+     "name": "M. sinensis 'Little Zebra'"
+    },
+    {
+     "name": "M. sinensis 'Morning Light'"
+    },
+    {
+     "name": "M. sinensis 'Purpurascens'"
+    },
+    {
+     "name": "M. sinensis 'Variegatus'"
+    },
+    {
+     "name": "M. sinensis 'Yaku Jima'"
+    },
+    {
+     "name": "M. transmorrisonensis"
     }
    ]
   }
