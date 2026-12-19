@@ -164,7 +164,7 @@ for p in pages:
     if p.get("key"):
         cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in the Tree ID Field Guide</span></a>')
     if p.get("wf"):
-        cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Annual Wildflowers key</span></a>')
+        cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Seasonal Wildflowers key</span></a>')
     if p.get("eth"):
         e = p["eth"]
         cards.append(f'<a class="card" href="/ethnobotany/{e["page"]}/"><b>Edible {E(e["label"])} →</b><span>History, harvest and recipes in the South Bay Ethnobotany guide</span></a>')

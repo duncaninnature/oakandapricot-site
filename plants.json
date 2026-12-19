@@ -1789,7 +1789,8 @@
     "page": "bermuda-buttercup",
     "label": "greens"
    },
-   "seen": true
+   "seen": true,
+   "wf": true
   },
   {
    "slug": "black-mustard",
@@ -2001,7 +2002,8 @@
     "page": "dandelion",
     "label": "greens"
    },
-   "seen": true
+   "seen": true,
+   "wf": true
   },
   {
    "slug": "daylily",
@@ -2407,7 +2409,8 @@
     "page": "sow-thistle",
     "label": "greens"
    },
-   "seen": true
+   "seen": true,
+   "wf": true
   },
   {
    "slug": "spearmint",
@@ -3382,6 +3385,435 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A sprawling Mediterranean clover of lawns, roadsides and pasture, known by its coiled, spiny seed burs.",
+   "wf": true
+  },
+  {
+   "slug": "western-larkspur",
+   "sci": "Delphinium hesperium",
+   "common": "Western larkspur",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native larkspur of grassland and oak woodland edges with tall spikes of deep blue, spurred flowers in late spring. Like all larkspurs it is poisonous, especially to cattle.",
+   "wf": true
+  },
+  {
+   "slug": "royal-larkspur",
+   "sci": "Delphinium variegatum",
+   "common": "Royal larkspur",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A short native larkspur of open grassland with a few large flowers of deep royal blue.",
+   "wf": true
+  },
+  {
+   "slug": "zigzag-larkspur",
+   "sci": "Delphinium patens",
+   "common": "Zigzag larkspur",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The common larkspur of shady oak woodland and scrub, its loose spikes of blue-purple flowers often on a slightly zigzag stem.",
+   "wf": true
+  },
+  {
+   "slug": "blue-dicks",
+   "sci": "Dichelostemma capitatum",
+   "common": "Blue dicks",
+   "kingdom": "Plants",
+   "family": "Brodiaea family (Themidaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "One of the first native bulbs to bloom, raising tight lavender-blue heads on bare stalks through grassland and woodland. Its corms were a staple food of California peoples.",
+   "wf": true
+  },
+  {
+   "slug": "harvest-brodiaea",
+   "sci": "Brodiaea elegans",
+   "common": "Harvest brodiaea",
+   "kingdom": "Plants",
+   "family": "Brodiaea family (Themidaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native bulb that blooms violet in dry grassland at the start of summer, when the hay is being cut.",
+   "wf": true
+  },
+  {
+   "slug": "ithuriels-spear",
+   "sci": "Triteleia laxa",
+   "common": "Ithuriel's spear",
+   "kingdom": "Plants",
+   "family": "Brodiaea family (Themidaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The most common native bulb of the county's grassland, with loose sprays of blue-violet flowers in late spring.",
+   "wf": true
+  },
+  {
+   "slug": "yellow-mariposa-lily",
+   "sci": "Calochortus luteus",
+   "common": "Yellow mariposa lily",
+   "kingdom": "Plants",
+   "family": "Lily family (Liliaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A golden native lily of grassland, its three-petaled cups painted inside with fine red-brown markings.",
+   "wf": true
+  },
+  {
+   "slug": "white-globe-lily",
+   "sci": "Calochortus albus",
+   "common": "White globe lily",
+   "kingdom": "Plants",
+   "family": "Lily family (Liliaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "Also called fairy lantern: a native lily of shady slopes with nodding white globes that never fully open.",
+   "wf": true
+  },
+  {
+   "slug": "soap-plant",
+   "sci": "Chlorogalum pomeridianum",
+   "common": "Soap plant",
+   "kingdom": "Plants",
+   "family": "Agave family (Agavaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native bulb with wavy, strap-like leaves and starry white flowers that open at dusk. California peoples used the bulb for soap and its fibrous husk for brushes.",
+   "wf": true
+  },
+  {
+   "slug": "padres-shooting-star",
+   "sci": "Primula clevelandii",
+   "common": "Padre's shooting star",
+   "kingdom": "Plants",
+   "family": "Primrose family (Primulaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "One of the earliest native wildflowers, with nodding magenta flowers whose petals sweep back like a shooting star.",
+   "wf": true
+  },
+  {
+   "slug": "california-buttercup",
+   "sci": "Ranunculus californicus",
+   "common": "California buttercup",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The glossy yellow buttercup of spring grassland and woodland edges, with more petals than most buttercups.",
+   "wf": true
+  },
+  {
+   "slug": "johnny-jump-up",
+   "sci": "Viola pedunculata",
+   "common": "Johnny-jump-up",
+   "kingdom": "Plants",
+   "family": "Violet family (Violaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "California's golden violet, scattering grassy slopes with yellow in late winter. It is the host plant of the callippe silverspot butterfly.",
+   "wf": true
+  },
+  {
+   "slug": "blue-eyed-grass",
+   "sci": "Sisyrinchium bellum",
+   "common": "Blue-eyed grass",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small native iris of grassland with blue-purple, yellow-eyed flowers on flat, grassy stems.",
+   "wf": true
+  },
+  {
+   "slug": "yarrow",
+   "sci": "Achillea millefolium",
+   "common": "Yarrow",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tough native perennial with flat white flower clusters and feathery, pungent leaves, found from grassland to roadsides.",
+   "wf": true
+  },
+  {
+   "slug": "naked-buckwheat",
+   "sci": "Eriogonum nudum",
+   "common": "Naked buckwheat",
+   "kingdom": "Plants",
+   "family": "Buckwheat family (Polygonaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native buckwheat of dry slopes whose tall, nearly bare stems carry pom-poms of small white flowers through summer and fall.",
+   "wf": true
+  },
+  {
+   "slug": "california-fuchsia",
+   "sci": "Epilobium canum",
+   "common": "California fuchsia",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The scarlet trumpet of dry rocky slopes at the end of summer, when hummingbirds depend on it.",
+   "wf": true
+  },
+  {
+   "slug": "narrowleaf-milkweed",
+   "sci": "Asclepias fascicularis",
+   "common": "Narrowleaf milkweed",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The native milkweed of the valley, a host plant for monarch butterflies, with pinkish-white flower clusters and narrow whorled leaves.",
+   "wf": true
+  },
+  {
+   "slug": "great-valley-gumplant",
+   "sci": "Grindelia camporum",
+   "common": "Great Valley gumplant",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A sturdy native daisy of dry grassland and creek edges, its buds filled with sticky white resin.",
+   "wf": true
+  },
+  {
+   "slug": "narrowleaf-mules-ears",
+   "sci": "Wyethia angustifolia",
+   "common": "Narrowleaf mule's ears",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native sunflower of grassland with large yellow daisies above long, narrow leaves.",
+   "wf": true
+  },
+  {
+   "slug": "seep-monkeyflower",
+   "sci": "Erythranthe guttata",
+   "common": "Seep monkeyflower",
+   "kingdom": "Plants",
+   "family": "Lopseed family (Phrymaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A yellow monkeyflower of seeps, springs and creek banks, blooming as long as the ground stays wet.",
+   "wf": true
+  },
+  {
+   "slug": "coast-paintbrush",
+   "sci": "Castilleja affinis",
+   "common": "Coast paintbrush",
+   "kingdom": "Plants",
+   "family": "Broomrape family (Orobanchaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A scarlet paintbrush of scrub and woodland edges. Like its relatives, it taps the roots of nearby plants.",
+   "wf": true
+  },
+  {
+   "slug": "woolly-paintbrush",
+   "sci": "Castilleja foliolosa",
+   "common": "Woolly paintbrush",
+   "kingdom": "Plants",
+   "family": "Broomrape family (Orobanchaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A paintbrush of dry chaparral and serpentine, made gray-white by its dense woolly hairs.",
+   "wf": true
+  },
+  {
+   "slug": "checkerbloom",
+   "sci": "Sidalcea malviflora",
+   "common": "Checkerbloom",
+   "kingdom": "Plants",
+   "family": "Mallow family (Malvaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native mallow of grassland with satiny pink flowers like a small hollyhock.",
+   "wf": true
+  },
+  {
+   "slug": "fremonts-star-lily",
+   "sci": "Toxicoscordion fremontii",
+   "common": "Fremont's star lily",
+   "kingdom": "Plants",
+   "family": "Bunchflower family (Melanthiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native bulb of grassland and chaparral with sprays of creamy white starry flowers. All of it is highly poisonous, so it is sometimes called death camas.",
+   "wf": true
+  },
+  {
+   "slug": "giant-wakerobin",
+   "sci": "Trillium chloropetalum",
+   "common": "Giant wakerobin",
+   "kingdom": "Plants",
+   "family": "Bunchflower family (Melanthiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native trillium of shady, moist woodland, with three upright petals resting on a whorl of three mottled leaves.",
+   "wf": true
+  },
+  {
+   "slug": "checker-lily",
+   "sci": "Fritillaria affinis",
+   "common": "Checker lily",
+   "kingdom": "Plants",
+   "family": "Lily family (Liliaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native lily of oak woodland with nodding bells checkered purple-brown and yellow-green.",
+   "wf": true
+  },
+  {
+   "slug": "woodland-star",
+   "sci": "Lithophragma affine",
+   "common": "Woodland star",
+   "kingdom": "Plants",
+   "family": "Saxifrage family (Saxifragaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A delicate native of woodland edges and grassy slopes with small white star-shaped flowers whose petals are each cut into three.",
+   "wf": true
+  },
+  {
+   "slug": "indian-warrior",
+   "sci": "Pedicularis densiflora",
+   "common": "Indian warrior",
+   "kingdom": "Plants",
+   "family": "Broomrape family (Orobanchaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "One of the first native wildflowers of the year, with dark red, beaked flowers and fern-like leaves in chaparral and oak woodland.",
+   "wf": true
+  },
+  {
+   "slug": "california-bee-plant",
+   "sci": "Scrophularia californica",
+   "common": "California bee plant",
+   "kingdom": "Plants",
+   "family": "Figwort family (Scrophulariaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall native figwort whose tiny maroon flowers are full of nectar for bees and hummingbirds.",
+   "wf": true
+  },
+  {
+   "slug": "coyote-mint",
+   "sci": "Monardella villosa",
+   "common": "Coyote mint",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native mint of dry slopes with lavender flower heads and leaves that make a fragrant tea.",
+   "wf": true
+  },
+  {
+   "slug": "foothill-penstemon",
+   "sci": "Penstemon heterophyllus",
+   "common": "Foothill penstemon",
+   "kingdom": "Plants",
+   "family": "Plantain family (Plantaginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native penstemon of dry slopes with tubular flowers in a striking blue.",
+   "wf": true
+  },
+  {
+   "slug": "chicory",
+   "sci": "Cichorium intybus",
+   "common": "Chicory",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A European roadside perennial with sky-blue flowers on stiff, wiry stems through summer and fall. Its roasted root is a coffee substitute, and its leaves are a bitter salad green.",
+   "wf": true
+  },
+  {
+   "slug": "fennel",
+   "sci": "Foeniculum vulgare",
+   "common": "Fennel",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "A Mediterranean herb run wild along roadsides and fields, tall and feathery with a strong licorice smell. It is rated a high-impact invasive in California.",
+   "wf": true
+  },
+  {
+   "slug": "hairy-cats-ear",
+   "sci": "Hypochaeris radicata",
+   "common": "Hairy cat's ear",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A European dandelion look-alike of lawns and roadsides, told apart by its branching, wiry stems and hairy leaves.",
+   "wf": true
+  },
+  {
+   "slug": "field-bindweed",
+   "sci": "Convolvulus arvensis",
+   "common": "Field bindweed",
+   "kingdom": "Plants",
+   "family": "Morning glory family (Convolvulaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A creeping European morning glory with white-to-pink funnel flowers and arrowhead leaves. Its deep roots make it one of the hardest weeds to get rid of.",
+   "wf": true
+  },
+  {
+   "slug": "milk-thistle",
+   "sci": "Silybum marianum",
+   "common": "Milk thistle",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A Mediterranean thistle of pastures and roadsides with big purple heads and white-marbled leaves.",
+   "wf": true
+  },
+  {
+   "slug": "italian-thistle",
+   "sci": "Carduus pycnocephalus",
+   "common": "Italian thistle",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "An invasive Mediterranean thistle of disturbed grassland and woodland edges, with small, narrow pink heads on spiny-winged stems.",
+   "wf": true
+  },
+  {
+   "slug": "bull-thistle",
+   "sci": "Cirsium vulgare",
+   "common": "Bull thistle",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "A tall, very spiny European thistle of pastures and creek flats, flowering purple through summer and fall.",
+   "wf": true
+  },
+  {
+   "slug": "big-periwinkle",
+   "sci": "Vinca major",
+   "common": "Big periwinkle",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "A garden groundcover gone wild, carpeting shady creek banks with glossy leaves and blue-violet pinwheel flowers.",
    "wf": true
   }
  ]

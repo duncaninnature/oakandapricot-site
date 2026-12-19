@@ -1,5 +1,5 @@
 {
- "about": "Traits for the Annual Wildflowers key (/wildflowers/). One entry per species; names, family and origin come from plants.json. obs = iNaturalist research-grade observations in Santa Clara County via GBIF (Dec 2026). Run scripts/build_site.py after editing.",
+ "about": "Traits for the Seasonal Wildflowers key (/wildflowers/). One entry per species; names, family and origin come from plants.json. obs = iNaturalist research-grade observations in Santa Clara County via GBIF (Dec 2026). Run scripts/build_site.py after editing.",
  "species": [
   {
    "slug": "california-poppy",
@@ -40,7 +40,11 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Four satiny petals that fold shut at night and on gray days, above a flat pink-edged rim. Lacy blue-green leaves."
+   "clue": "Four satiny petals that fold shut at night and on gray days, above a flat pink-edged rim. Lacy blue-green leaves.",
+   "life": [
+    "a",
+    "p"
+   ]
   },
   {
    "slug": "cream-cups",
@@ -80,7 +84,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Six cream petals, often yellow at the base or tip, on a hairy stalk. Narrow grassy leaves and a fuzz of many stamens."
+   "clue": "Six cream petals, often yellow at the base or tip, on a hairy stalk. Narrow grassy leaves and a fuzz of many stamens.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "wind-poppy",
@@ -120,7 +127,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Four orange-red petals, each with a dark purple blotch at the base, nodding in bud on a slender stalk."
+   "clue": "Four orange-red petals, each with a dark purple blotch at the base, nodding in bud on a slender stalk.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "miniature-lupine",
@@ -161,7 +171,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Tiny blue pea flowers with a white banner spot, in short whorled spikes. Hairy finger-like leaflets."
+   "clue": "Tiny blue pea flowers with a white banner spot, in short whorled spikes. Hairy finger-like leaflets.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "sky-lupine",
@@ -198,7 +211,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Bright blue pea flowers in tidy whorls, the banner with a white or yellowish spot that ages purple."
+   "clue": "Bright blue pea flowers in tidy whorls, the banner with a white or yellowish spot that ages purple.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "arroyo-lupine",
@@ -239,7 +255,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "A big, thick-stemmed lupine with fleshy, hollow stems and broad leaflets. Deep violet flowers with a white spot that turns magenta."
+   "clue": "A big, thick-stemmed lupine with fleshy, hollow stems and broad leaflets. Deep violet flowers with a white spot that turns magenta.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "chick-lupine",
@@ -279,7 +298,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Flowers in separate tiers of whorls up the stalk, in pink, purple, white or pale yellow. Pods curve downward."
+   "clue": "Flowers in separate tiers of whorls up the stalk, in pink, purple, white or pale yellow. Pods curve downward.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "tomcat-clover",
@@ -322,7 +344,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Round heads of pink-purple flowers tipped white, sitting in a star-shaped cup of bracts. Very narrow leaflets."
+   "clue": "Round heads of pink-purple flowers tipped white, sitting in a star-shaped cup of bracts. Very narrow leaflets.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "spanish-lotus",
@@ -364,7 +389,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Single small pale pink-and-cream pea flowers on long stalks, each with a small leaf just below. Soft-hairy, sprawling."
+   "clue": "Single small pale pink-and-cream pea flowers on long stalks, each with a small leaf just below. Soft-hairy, sprawling.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "birds-eye-gilia",
@@ -405,7 +433,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Pale violet bowls with a dark purple ring and a yellow throat: the three colors of its name."
+   "clue": "Pale violet bowls with a dark purple ring and a yellow throat: the three colors of its name.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "evening-snow",
@@ -442,7 +473,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Large white flowers that open toward evening and stay closed and purplish by day. Needle-thin leaf lobes."
+   "clue": "Large white flowers that open toward evening and stay closed and purplish by day. Needle-thin leaf lobes.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "false-babystars",
@@ -482,7 +516,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Clusters of small starry flowers on long thin tubes, pink to white with a contrasting eye, above whorls of needle-like leaflets."
+   "clue": "Clusters of small starry flowers on long thin tubes, pink to white with a contrasting eye, above whorls of needle-like leaflets.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "baby-blue-eyes",
@@ -523,7 +560,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Sky-blue bowls fading to a white center, often with fine dark dots. Soft, sprawling stems with pinnately lobed leaves."
+   "clue": "Sky-blue bowls fading to a white center, often with fine dark dots. Soft, sprawling stems with pinnately lobed leaves.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "canyon-nemophila",
@@ -563,7 +603,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Small white to faintly blue flowers on weak, sprawling stems in the shade. Lower leaves deeply lobed, upper ones less so."
+   "clue": "Small white to faintly blue flowers on weak, sprawling stems in the shade. Lower leaves deeply lobed, upper ones less so.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "common-phacelia",
@@ -607,7 +650,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Small lavender bells unrolling from a fiddlehead coil. Fern-like, bristly leaves."
+   "clue": "Small lavender bells unrolling from a fiddlehead coil. Fern-like, bristly leaves.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "common-fiddleneck",
@@ -647,7 +693,10 @@
     "bristly"
    ],
    "sc": 0,
-   "clue": "Small yellow-orange flowers along a tight coil shaped like a violin's neck. Stiff bristles that prick the skin."
+   "clue": "Small yellow-orange flowers along a tight coil shaped like a violin's neck. Stiff bristles that prick the skin.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "rusty-popcorn-flower",
@@ -685,7 +734,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Small white flowers with yellow eyes on uncoiling stems above a basal rosette. Crushed stems and roots leave a purple stain."
+   "clue": "Small white flowers with yellow eyes on uncoiling stems above a basal rosette. Crushed stems and roots leave a purple stain.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "whispering-bells",
@@ -723,7 +775,10 @@
     "sticky"
    ],
    "sc": 1,
-   "clue": "Nodding cream-yellow bells that turn papery and rustle as they dry. Sticky, sweet-smelling foliage."
+   "clue": "Nodding cream-yellow bells that turn papery and rustle as they dry. Sticky, sweet-smelling foliage.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "fiesta-flower",
@@ -763,7 +818,10 @@
     "bristly"
    ],
    "sc": 0,
-   "clue": "Lavender saucers with darker streaks and a pale center, on brittle scrambling stems armed with hooked prickles that catch on clothes."
+   "clue": "Lavender saucers with darker streaks and a pale center, on brittle scrambling stems armed with hooked prickles that catch on clothes.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "elegant-clarkia",
@@ -804,7 +862,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Four diamond-shaped petals on long narrow stalks (claws), pink to salmon or purple, along tall reddish stems."
+   "clue": "Four diamond-shaped petals on long narrow stalks (claws), pink to salmon or purple, along tall reddish stems.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "winecup-clarkia",
@@ -846,7 +907,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Small cupped flowers, four petals, in wine, lavender or purple, sometimes with a darker spot. Narrow leaves."
+   "clue": "Small cupped flowers, four petals, in wine, lavender or purple, sometimes with a darker spot. Narrow leaves.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "farewell-to-spring",
@@ -885,7 +949,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Big satiny cups of four pink-lavender petals, each with a red blotch at the base."
+   "clue": "Big satiny cups of four pink-lavender petals, each with a red blotch at the base.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "red-ribbons",
@@ -924,7 +991,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Four bright pink petals, each split into three ribbon-like lobes. Grows on shady banks."
+   "clue": "Four bright pink petals, each split into three ribbon-like lobes. Grows on shady banks.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "purple-owls-clover",
@@ -965,7 +1035,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Dense spikes of magenta bracts with tiny flowers tipped white or yellow, like owl faces. Thread-like leaf lobes."
+   "clue": "Dense spikes of magenta bracts with tiny flowers tipped white or yellow, like owl faces. Thread-like leaf lobes.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "dense-flower-owls-clover",
@@ -1007,7 +1080,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Crowded spikes of pink-purple flowers with white tips, the bracts greener and less showy than purple owl's clover."
+   "clue": "Crowded spikes of pink-purple flowers with white tips, the bracts greener and less showy than purple owl's clover.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "valley-tassels",
@@ -1045,7 +1121,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Slender spikes of creamy white flowers with tips dotted purple, among narrow leaves."
+   "clue": "Slender spikes of creamy white flowers with tips dotted purple, among narrow leaves.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "butter-and-eggs",
@@ -1083,7 +1162,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Short spikes of pouched flowers in yellow and white, on purplish stems with finely divided leaves."
+   "clue": "Short spikes of pouched flowers in yellow and white, on purplish stems with finely divided leaves.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "chinese-houses",
@@ -1122,7 +1204,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Two-lipped flowers, white above and purple below, stacked in tiers of whorls like a pagoda."
+   "clue": "Two-lipped flowers, white above and purple below, stacked in tiers of whorls like a pagoda.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "california-goldfields",
@@ -1161,7 +1246,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Low, thin stems with small golden daisies and narrow opposite leaves, often in solid carpets."
+   "clue": "Low, thin stems with small golden daisies and narrow opposite leaves, often in solid carpets.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "tidy-tips",
@@ -1201,7 +1289,10 @@
     "sticky"
    ],
    "sc": 0,
-   "clue": "Yellow ray petals neatly tipped white around a yellow center. Narrow, toothed, somewhat sticky leaves."
+   "clue": "Yellow ray petals neatly tipped white around a yellow center. Narrow, toothed, somewhat sticky leaves.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "common-madia",
@@ -1241,7 +1332,10 @@
     "sticky"
    ],
    "sc": 1,
-   "clue": "Yellow daisies, often with a maroon patch at the base of the rays, that open in late afternoon. Sticky, strong-smelling foliage."
+   "clue": "Yellow daisies, often with a maroon patch at the base of the rays, that open in late afternoon. Sticky, strong-smelling foliage.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "hayfield-tarweed",
@@ -1283,7 +1377,10 @@
     "hairy"
    ],
    "sc": 1,
-   "clue": "Small white (sometimes pale yellow) daisies in clusters on summer-dry grassland. Sticky, with a strong resinous smell."
+   "clue": "Small white (sometimes pale yellow) daisies in clusters on summer-dry grassland. Sticky, with a strong resinous smell.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "blow-wives",
@@ -1323,7 +1420,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Small, mostly closed yellow-red heads. Easier to spot in seed: a shining silvery ball of papery scales."
+   "clue": "Small, mostly closed yellow-red heads. Easier to spot in seed: a shining silvery ball of papery scales.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "silver-puffs",
@@ -1363,7 +1463,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "A pale yellow dandelion-like flower on a leafless stalk, followed by a silver seed head of star-like scales."
+   "clue": "A pale yellow dandelion-like flower on a leafless stalk, followed by a silver seed head of star-like scales.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "annual-agoseris",
@@ -1404,7 +1507,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Small yellow dandelion-like heads on leafless stalks above a rosette. Milky sap."
+   "clue": "Small yellow dandelion-like heads on leafless stalks above a rosette. Milky sap.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "california-chicory",
@@ -1443,7 +1549,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "White dandelion-like flowers, the rays often streaked rose-purple underneath. Lobed leaves, milky sap."
+   "clue": "White dandelion-like flowers, the rays often streaked rose-purple underneath. Lobed leaves, milky sap.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "red-maids",
@@ -1482,7 +1591,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Small shiny magenta flowers with five petals, open only in full sun, on fleshy sprawling stems."
+   "clue": "Small shiny magenta flowers with five petals, open only in full sun, on fleshy sprawling stems.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "chia",
@@ -1524,7 +1636,10 @@
     "hairy"
    ],
    "sc": 1,
-   "clue": "Small blue lipped flowers packed in round, spiny-bracted balls stacked up a square stem. Wrinkled, lobed leaves smelling of sage."
+   "clue": "Small blue lipped flowers packed in round, spiny-bracted balls stacked up a square stem. Wrinkled, lobed leaves smelling of sage.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "miners-lettuce",
@@ -1563,7 +1678,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Tiny white flowers rising from the middle of a round, disc-like leaf that wraps the stem. Juicy and smooth."
+   "clue": "Tiny white flowers rising from the middle of a round, disc-like leaf that wraps the stem. Juicy and smooth.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "tall-annual-willowherb",
@@ -1603,7 +1721,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Small pink or white flowers with four notched petals on wiry, branching summer stems with peeling bark."
+   "clue": "Small pink or white flowers with four notched petals on wiry, branching summer stems with peeling bark.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "vinegarweed",
@@ -1642,7 +1763,10 @@
     "sticky"
    ],
    "sc": 1,
-   "clue": "Small blue-violet flowers with long arching stamens. The sticky leaves smell sharply of vinegar."
+   "clue": "Small blue-violet flowers with long arching stamens. The sticky leaves smell sharply of vinegar.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "long-spurred-plectritis",
@@ -1683,7 +1807,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Dense round heads of tiny pink flowers with dark spots and a slender spur, on square stems with paired oval leaves."
+   "clue": "Dense round heads of tiny pink flowers with dark spots and a slender spur, on square stems with paired oval leaves.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "redstem-filaree",
@@ -1723,7 +1850,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Small pink-lavender flowers above a flat, fern-like rosette. The fruits are long beaks like a stork's bill that twist into corkscrews."
+   "clue": "Small pink-lavender flowers above a flat, fern-like rosette. The fruits are long beaks like a stork's bill that twist into corkscrews.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "rose-clover",
@@ -1764,7 +1894,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Rounded, densely hairy heads of rose-pink flowers with a leafy collar just below. Softly hairy leaves."
+   "clue": "Rounded, densely hairy heads of rose-pink flowers with a leafy collar just below. Softly hairy leaves.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "hairy-vetch",
@@ -1804,7 +1937,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "One-sided spikes of narrow violet (sometimes purple-and-white) pea flowers on a scrambling vine with tendrils."
+   "clue": "One-sided spikes of narrow violet (sometimes purple-and-white) pea flowers on a scrambling vine with tendrils.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "scarlet-pimpernel",
@@ -1843,7 +1979,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Small salmon-orange flowers (rarely blue) with a purple-red eye, on low square stems with small paired leaves. Closes in cloudy weather."
+   "clue": "Small salmon-orange flowers (rarely blue) with a purple-red eye, on low square stems with small paired leaves. Closes in cloudy weather.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "black-mustard",
@@ -1882,7 +2021,10 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Tall branching plant with small four-petaled yellow flowers and short pods pressed close to the stem. Lower leaves lobed and bristly."
+   "clue": "Tall branching plant with small four-petaled yellow flowers and short pods pressed close to the stem. Lower leaves lobed and bristly.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "wild-radish",
@@ -1924,7 +2066,10 @@
     "bristly"
    ],
    "sc": 0,
-   "clue": "Four petals in pale pink, purple, white or yellow, marked with dark veins. Bristly, deeply lobed leaves that taste of radish."
+   "clue": "Four petals in pale pink, purple, white or yellow, marked with dark veins. Bristly, deeply lobed leaves that taste of radish.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "yellow-star-thistle",
@@ -1965,7 +2110,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Yellow thistle-like heads ringed with long, stiff spines. Gray, woolly plant with winged stems."
+   "clue": "Yellow thistle-like heads ringed with long, stiff spines. Gray, woolly plant with winged stems.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "windmill-pink",
@@ -2006,7 +2154,10 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Small white to pale pink flowers whose five notched petals twist like a pinwheel, along sticky-hairy stems."
+   "clue": "Small white to pale pink flowers whose five notched petals twist like a pinwheel, along sticky-hairy stems.",
+   "life": [
+    "a"
+   ]
   },
   {
    "slug": "bur-clover",
@@ -2045,7 +2196,1792 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Tiny yellow pea flowers in small clusters, followed by coiled, spiny burs. Clover-like leaves, often with a dark spot."
+   "clue": "Tiny yellow pea flowers in small clusters, followed by coiled, spiny burs. Clover-like leaves, often with a dark spot.",
+   "life": [
+    "a"
+   ]
+  },
+  {
+   "slug": "western-larkspur",
+   "obs": 156,
+   "col": [
+    "blue",
+    "purple"
+   ],
+   "tt": "b",
+   "form": [
+    "spurred"
+   ],
+   "pet": null,
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "m",
+    "l"
+   ],
+   "ht": [
+    "mid",
+    "tall"
+   ],
+   "mo": [
+    4,
+    7
+   ],
+   "hab": [
+    "g",
+    "w"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Tall spikes of deep blue-purple flowers, each with a long spur pointing back. Leaves cut like fingers, mostly near the base."
+  },
+  {
+   "slug": "royal-larkspur",
+   "obs": 27,
+   "col": [
+    "blue",
+    "purple"
+   ],
+   "tt": "b",
+   "form": [
+    "spurred"
+   ],
+   "pet": null,
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    3,
+    5
+   ],
+   "hab": [
+    "g"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "A few large, deep royal-blue spurred flowers on a short stem, the upper petals often pale. Leaves mostly at the base."
+  },
+  {
+   "slug": "zigzag-larkspur",
+   "obs": 495,
+   "col": [
+    "blue",
+    "purple"
+   ],
+   "tt": "b",
+   "form": [
+    "spurred"
+   ],
+   "pet": null,
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    3,
+    5
+   ],
+   "hab": [
+    "w",
+    "c"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Loose spikes of blue-purple spurred flowers on a stem that often bends at each flower. Smooth, fingered leaves."
+  },
+  {
+   "slug": "blue-dicks",
+   "obs": 1436,
+   "col": [
+    "blue",
+    "purple"
+   ],
+   "tt": "0",
+   "form": [
+    "head"
+   ],
+   "pet": "6",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "grass"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    2,
+    5
+   ],
+   "hab": [
+    "g",
+    "w",
+    "c",
+    "s"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "A tight ball of lavender-blue flowers atop a single bare stalk, with a few grass-like leaves at the base."
+  },
+  {
+   "slug": "harvest-brodiaea",
+   "obs": 351,
+   "col": [
+    "purple",
+    "blue"
+   ],
+   "tt": "0",
+   "form": [
+    "open",
+    "cluster"
+   ],
+   "pet": "6",
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "grass"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    4,
+    7
+   ],
+   "hab": [
+    "g"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Upright, violet funnel flowers in a loose cluster on a bare stalk. The grass-like leaves have usually withered by bloom."
+  },
+  {
+   "slug": "ithuriels-spear",
+   "obs": 2191,
+   "col": [
+    "blue",
+    "purple"
+   ],
+   "tt": "0",
+   "form": [
+    "open",
+    "cluster"
+   ],
+   "pet": "6",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "grass"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    4,
+    6
+   ],
+   "hab": [
+    "g",
+    "w"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "A loose, airy cluster of blue-violet funnel flowers on a tall bare stalk, blooming as the grass dries."
+  },
+  {
+   "slug": "yellow-mariposa-lily",
+   "obs": 923,
+   "col": [
+    "yellow"
+   ],
+   "tt": "1",
+   "form": [
+    "open"
+   ],
+   "pet": "3",
+   "fs": [
+    "l"
+   ],
+   "lt": [
+    "grass"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    4,
+    6
+   ],
+   "hab": [
+    "g"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Three broad, golden petals forming a cup, marked inside with red-brown lines and a dark blotch."
+  },
+  {
+   "slug": "white-globe-lily",
+   "obs": 2002,
+   "col": [
+    "white",
+    "pink"
+   ],
+   "tt": "0",
+   "form": [
+    "bell"
+   ],
+   "pet": "3",
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "grass"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    3,
+    6
+   ],
+   "hab": [
+    "w",
+    "c"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Nodding, closed white globes like paper lanterns, sometimes blushed pink, on branching stems in the shade."
+  },
+  {
+   "slug": "soap-plant",
+   "obs": 1552,
+   "col": [
+    "white"
+   ],
+   "tt": "b",
+   "form": [
+    "open"
+   ],
+   "pet": "6",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "grass"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    5,
+    8
+   ],
+   "hab": [
+    "g",
+    "w",
+    "c"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "A rosette of long, wavy-edged leaves with a tall branching stalk of white, purple-veined flowers that open in the evening."
+  },
+  {
+   "slug": "padres-shooting-star",
+   "obs": 257,
+   "col": [
+    "pink",
+    "purple",
+    "white"
+   ],
+   "tt": "1",
+   "form": [
+    "reflexed"
+   ],
+   "pet": "5",
+   "fs": [
+    "s",
+    "m"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "m",
+    "l"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    1,
+    4
+   ],
+   "hab": [
+    "g",
+    "w"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Nodding magenta flowers with petals swept straight back from a dark, pointed beak, above a rosette of smooth leaves."
+  },
+  {
+   "slug": "california-buttercup",
+   "obs": 1094,
+   "col": [
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "open"
+   ],
+   "pet": "6",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    2,
+    5
+   ],
+   "hab": [
+    "g",
+    "w"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Glossy, varnished-looking yellow flowers with many petals (often 9 to 17), above deeply lobed leaves."
+  },
+  {
+   "slug": "johnny-jump-up",
+   "obs": 1236,
+   "col": [
+    "yellow"
+   ],
+   "tt": "1",
+   "form": [
+    "open"
+   ],
+   "pet": "5",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "toothed"
+   ],
+   "ls": [
+    "s",
+    "m"
+   ],
+   "ht": [
+    "low"
+   ],
+   "mo": [
+    2,
+    4
+   ],
+   "hab": [
+    "g"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Golden-yellow violets with brown veins and brownish backs, on long stalks over scalloped leaves."
+  },
+  {
+   "slug": "blue-eyed-grass",
+   "obs": 2036,
+   "col": [
+    "blue",
+    "purple"
+   ],
+   "tt": "1",
+   "form": [
+    "open"
+   ],
+   "pet": "6",
+   "fs": [
+    "s",
+    "m"
+   ],
+   "lt": [
+    "grass"
+   ],
+   "ls": [
+    "m",
+    "l"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    3,
+    6
+   ],
+   "hab": [
+    "g"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Blue-purple stars with a yellow eye on flat, grass-like stems. Not a grass: it is an iris."
+  },
+  {
+   "slug": "yarrow",
+   "obs": 1607,
+   "col": [
+    "white",
+    "pink"
+   ],
+   "tt": "0",
+   "form": [
+    "cluster"
+   ],
+   "pet": null,
+   "fs": [
+    "t",
+    "s"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "m",
+    "l"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    4,
+    9
+   ],
+   "hab": [
+    "g",
+    "w",
+    "c",
+    "d"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 1,
+   "life": [
+    "p"
+   ],
+   "clue": "Flat-topped clusters of tiny white flower heads over feathery, finely divided, aromatic leaves."
+  },
+  {
+   "slug": "naked-buckwheat",
+   "obs": 621,
+   "col": [
+    "white",
+    "pink",
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "cluster",
+    "head"
+   ],
+   "pet": null,
+   "fs": [
+    "t"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    6,
+    10
+   ],
+   "hab": [
+    "c",
+    "g",
+    "s"
+   ],
+   "tex": [
+    "smooth",
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Small balls of tiny white to pinkish flowers on tall, nearly leafless, forking stems. Leaves woolly underneath, at the base."
+  },
+  {
+   "slug": "california-fuchsia",
+   "obs": 1001,
+   "col": [
+    "red",
+    "orange"
+   ],
+   "tt": "0",
+   "form": [
+    "bell"
+   ],
+   "pet": "4",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "s",
+    "m"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    7,
+    11
+   ],
+   "hab": [
+    "c",
+    "s"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Bright scarlet trumpets with protruding stamens on gray-green, low shrubby plants of rocky slopes in late summer."
+  },
+  {
+   "slug": "narrowleaf-milkweed",
+   "obs": 1324,
+   "col": [
+    "white",
+    "pink"
+   ],
+   "tt": "0",
+   "form": [
+    "cluster"
+   ],
+   "pet": "5",
+   "fs": [
+    "s"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "m",
+    "l"
+   ],
+   "ht": [
+    "mid",
+    "tall"
+   ],
+   "mo": [
+    5,
+    9
+   ],
+   "hab": [
+    "g",
+    "d",
+    "m"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Round clusters of small pinkish-white crown-shaped flowers. Narrow leaves in whorls, milky sap, and long seed pods."
+  },
+  {
+   "slug": "great-valley-gumplant",
+   "obs": 405,
+   "col": [
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "daisy"
+   ],
+   "pet": null,
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "toothed"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "mid",
+    "tall"
+   ],
+   "mo": [
+    5,
+    10
+   ],
+   "hab": [
+    "g",
+    "d",
+    "m"
+   ],
+   "tex": [
+    "sticky"
+   ],
+   "sc": 1,
+   "life": [
+    "p"
+   ],
+   "clue": "Yellow daisies whose buds are capped with sticky white gum. Stiff, toothed, resinous leaves."
+  },
+  {
+   "slug": "narrowleaf-mules-ears",
+   "obs": 139,
+   "col": [
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "daisy"
+   ],
+   "pet": null,
+   "fs": [
+    "l"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    4,
+    6
+   ],
+   "hab": [
+    "g"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Large yellow daisies on stems rising from a clump of long, narrow, rough leaves."
+  },
+  {
+   "slug": "seep-monkeyflower",
+   "obs": 838,
+   "col": [
+    "yellow"
+   ],
+   "tt": "1",
+   "form": [
+    "lipped"
+   ],
+   "pet": null,
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "toothed"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "low",
+    "mid",
+    "tall"
+   ],
+   "mo": [
+    3,
+    8
+   ],
+   "hab": [
+    "m"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "a",
+    "p"
+   ],
+   "clue": "Bright yellow snapdragon-like flowers with red spots in the throat, in wet seeps and along creeks."
+  },
+  {
+   "slug": "coast-paintbrush",
+   "obs": 294,
+   "col": [
+    "red",
+    "orange"
+   ],
+   "tt": "0",
+   "form": [
+    "spike"
+   ],
+   "pet": null,
+   "fs": [
+    "s",
+    "m"
+   ],
+   "lt": [
+    "simple",
+    "divided"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    2,
+    6
+   ],
+   "hab": [
+    "c",
+    "w"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Spikes of scarlet bracts hiding narrow green flowers, on green, hairy stems."
+  },
+  {
+   "slug": "woolly-paintbrush",
+   "obs": 529,
+   "col": [
+    "red",
+    "orange"
+   ],
+   "tt": "0",
+   "form": [
+    "spike"
+   ],
+   "pet": null,
+   "fs": [
+    "s",
+    "m"
+   ],
+   "lt": [
+    "simple",
+    "divided"
+   ],
+   "ls": [
+    "s",
+    "m"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    2,
+    6
+   ],
+   "hab": [
+    "c",
+    "s"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Orange-red paintbrush on a bushy plant covered in white, woolly hairs."
+  },
+  {
+   "slug": "checkerbloom",
+   "obs": 1155,
+   "col": [
+    "pink",
+    "purple"
+   ],
+   "tt": "b",
+   "form": [
+    "open"
+   ],
+   "pet": "5",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "toothed",
+    "divided"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    3,
+    6
+   ],
+   "hab": [
+    "g"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Satiny pink hollyhock-like flowers with white veins. Round lower leaves, deeply fingered upper ones."
+  },
+  {
+   "slug": "fremonts-star-lily",
+   "obs": 534,
+   "col": [
+    "white"
+   ],
+   "tt": "1",
+   "form": [
+    "open"
+   ],
+   "pet": "6",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "grass"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    2,
+    5
+   ],
+   "hab": [
+    "g",
+    "c",
+    "s"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Branching spikes of creamy white stars, each petal with a yellow-green spot at the base. Broad, grass-like leaves."
+  },
+  {
+   "slug": "giant-wakerobin",
+   "obs": 694,
+   "col": [
+    "red",
+    "purple",
+    "white",
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "open"
+   ],
+   "pet": "3",
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    2,
+    4
+   ],
+   "hab": [
+    "w",
+    "m"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Three upright petals, maroon, white or yellowish, sitting on three large, mottled leaves."
+  },
+  {
+   "slug": "checker-lily",
+   "obs": 898,
+   "col": [
+    "purple",
+    "yellow"
+   ],
+   "tt": "1",
+   "form": [
+    "bell"
+   ],
+   "pet": "6",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "m",
+    "l"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    2,
+    5
+   ],
+   "hab": [
+    "w",
+    "c"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Nodding bells checkered in brown-purple and yellow-green, with narrow leaves in whorls."
+  },
+  {
+   "slug": "woodland-star",
+   "obs": 325,
+   "col": [
+    "white"
+   ],
+   "tt": "0",
+   "form": [
+    "open"
+   ],
+   "pet": "5",
+   "fs": [
+    "s",
+    "m"
+   ],
+   "lt": [
+    "toothed",
+    "divided"
+   ],
+   "ls": [
+    "s",
+    "m"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    3,
+    5
+   ],
+   "hab": [
+    "w",
+    "g"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Small white flowers with three-lobed petals on slender stalks above round, lobed basal leaves."
+  },
+  {
+   "slug": "indian-warrior",
+   "obs": 1326,
+   "col": [
+    "red"
+   ],
+   "tt": "0",
+   "form": [
+    "spike",
+    "lipped"
+   ],
+   "pet": null,
+   "fs": [
+    "s",
+    "m"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    1,
+    4
+   ],
+   "hab": [
+    "c",
+    "w"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Dense spikes of dark red, beaked flowers among fern-like, reddish leaves, in chaparral and under oaks in winter."
+  },
+  {
+   "slug": "california-bee-plant",
+   "obs": 1014,
+   "col": [
+    "red",
+    "purple"
+   ],
+   "tt": "0",
+   "form": [
+    "lipped"
+   ],
+   "pet": null,
+   "fs": [
+    "t",
+    "s"
+   ],
+   "lt": [
+    "toothed"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    2,
+    7
+   ],
+   "hab": [
+    "w",
+    "c",
+    "m",
+    "d"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 1,
+   "life": [
+    "p"
+   ],
+   "clue": "Tall stems with many tiny maroon-brown, two-lipped flowers and large toothed leaves with a rank smell."
+  },
+  {
+   "slug": "coyote-mint",
+   "obs": 684,
+   "col": [
+    "purple",
+    "pink"
+   ],
+   "tt": "0",
+   "form": [
+    "head"
+   ],
+   "pet": null,
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "toothed",
+    "simple"
+   ],
+   "ls": [
+    "s",
+    "m"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    5,
+    9
+   ],
+   "hab": [
+    "c",
+    "w"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 1,
+   "life": [
+    "p"
+   ],
+   "clue": "Round, lavender pom-pom heads of small flowers over gray-green leaves with a strong minty smell."
+  },
+  {
+   "slug": "foothill-penstemon",
+   "obs": 260,
+   "col": [
+    "blue",
+    "purple",
+    "pink"
+   ],
+   "tt": "b",
+   "form": [
+    "lipped",
+    "bell"
+   ],
+   "pet": null,
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    4,
+    7
+   ],
+   "hab": [
+    "c",
+    "g"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Tubular flowers shading from pink-purple to bright blue, on slender stems with narrow leaves."
+  },
+  {
+   "slug": "chicory",
+   "obs": 268,
+   "col": [
+    "blue",
+    "white"
+   ],
+   "tt": "0",
+   "form": [
+    "dandelion"
+   ],
+   "pet": null,
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "toothed",
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    5,
+    10
+   ],
+   "hab": [
+    "d"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Sky-blue flowers with square-tipped petals on stiff, nearly leafless, branching stems. Open in the morning, shut by afternoon."
+  },
+  {
+   "slug": "fennel",
+   "obs": 1295,
+   "col": [
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "cluster"
+   ],
+   "pet": null,
+   "fs": [
+    "t"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    5,
+    10
+   ],
+   "hab": [
+    "d",
+    "g"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 1,
+   "life": [
+    "p"
+   ],
+   "clue": "Tall, blue-green stems with feathery, thread-like leaves, flat umbrellas of tiny yellow flowers, and a strong licorice smell."
+  },
+  {
+   "slug": "bermuda-buttercup",
+   "obs": 1692,
+   "col": [
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "open"
+   ],
+   "pet": "5",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "three"
+   ],
+   "ls": [
+    "s",
+    "m"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    11,
+    4
+   ],
+   "hab": [
+    "d",
+    "g",
+    "w"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Bright yellow, five-petaled funnels above clover-like leaves of three heart-shaped leaflets."
+  },
+  {
+   "slug": "dandelion",
+   "obs": 211,
+   "col": [
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "dandelion"
+   ],
+   "pet": null,
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "toothed",
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "low"
+   ],
+   "mo": [
+    1,
+    12
+   ],
+   "hab": [
+    "d"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "A single yellow head on each hollow, leafless stalk, over a flat rosette of jagged leaves. Milky sap."
+  },
+  {
+   "slug": "hairy-cats-ear",
+   "obs": 24,
+   "col": [
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "dandelion"
+   ],
+   "pet": null,
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "toothed"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid"
+   ],
+   "mo": [
+    3,
+    10
+   ],
+   "hab": [
+    "d",
+    "g"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Like a dandelion, but with wiry, branching, solid stems and a rosette of hairy, lobed leaves."
+  },
+  {
+   "slug": "field-bindweed",
+   "obs": 599,
+   "col": [
+    "white",
+    "pink"
+   ],
+   "tt": "b",
+   "form": [
+    "bell",
+    "open"
+   ],
+   "pet": "5",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "s",
+    "m"
+   ],
+   "ht": [
+    "low"
+   ],
+   "mo": [
+    4,
+    10
+   ],
+   "hab": [
+    "d"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "White to pink funnel flowers on twining stems with arrowhead-shaped leaves, creeping over the ground or up fences."
+  },
+  {
+   "slug": "milk-thistle",
+   "obs": 1733,
+   "col": [
+    "purple",
+    "pink"
+   ],
+   "tt": "0",
+   "form": [
+    "button"
+   ],
+   "pet": null,
+   "fs": [
+    "l"
+   ],
+   "lt": [
+    "toothed",
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    3,
+    7
+   ],
+   "hab": [
+    "d",
+    "g"
+   ],
+   "tex": [
+    "bristly"
+   ],
+   "sc": 0,
+   "life": [
+    "a",
+    "p"
+   ],
+   "clue": "Big purple thistle heads ringed with stout spines, over large glossy leaves marbled with white veins."
+  },
+  {
+   "slug": "italian-thistle",
+   "obs": 584,
+   "col": [
+    "pink",
+    "purple"
+   ],
+   "tt": "0",
+   "form": [
+    "button"
+   ],
+   "pet": null,
+   "fs": [
+    "s"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid",
+    "tall"
+   ],
+   "mo": [
+    3,
+    7
+   ],
+   "hab": [
+    "d",
+    "g",
+    "w"
+   ],
+   "tex": [
+    "bristly"
+   ],
+   "sc": 0,
+   "life": [
+    "a"
+   ],
+   "clue": "Small, narrow pink-purple thistle heads in clusters on stems with spiny wings."
+  },
+  {
+   "slug": "bull-thistle",
+   "obs": 581,
+   "col": [
+    "purple",
+    "pink"
+   ],
+   "tt": "0",
+   "form": [
+    "button"
+   ],
+   "pet": null,
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    6,
+    10
+   ],
+   "hab": [
+    "d",
+    "g",
+    "m"
+   ],
+   "tex": [
+    "bristly"
+   ],
+   "sc": 0,
+   "life": [
+    "a",
+    "p"
+   ],
+   "clue": "Large purple thistle heads on a tall, spiny-winged stem, with deeply cut, very spiny leaves."
+  },
+  {
+   "slug": "big-periwinkle",
+   "obs": 1003,
+   "col": [
+    "blue",
+    "purple"
+   ],
+   "tt": "0",
+   "form": [
+    "open"
+   ],
+   "pet": "5",
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "m"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    2,
+    6
+   ],
+   "hab": [
+    "w",
+    "m",
+    "d"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Blue-violet pinwheel flowers on long trailing stems with glossy, paired leaves, carpeting shady creek banks."
+  },
+  {
+   "slug": "sow-thistle",
+   "obs": 182,
+   "col": [
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "dandelion"
+   ],
+   "pet": null,
+   "fs": [
+    "s",
+    "m"
+   ],
+   "lt": [
+    "toothed",
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid",
+    "tall"
+   ],
+   "mo": [
+    1,
+    12
+   ],
+   "hab": [
+    "d"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "a"
+   ],
+   "clue": "Small yellow dandelion-like heads in loose clusters on a hollow, branching stem. Soft, clasping leaves with soft prickles. Milky sap."
   }
  ]
 }
