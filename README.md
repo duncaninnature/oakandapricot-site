@@ -34,3 +34,4 @@ Species in `plants.json` with `"sj": true` appear in the San José Street Tree P
 ## Nursery plants and cultivars
 
 Species with `"nursery"` in `plants.json` were listed by a local nursery (`ocf` = Our City Forest's community nursery, `sw` = SummerWinds Nursery; lists read December 2026). `"cultivars"` holds the named selections those nurseries listed, each with `name`, an optional `trade` name, an optional `group` heading and an optional `note`. Cultivars appear as a section on the species page, not as pages of their own, and the Species List search matches them.
+`wt` in `"nursery"` marks plants found in a regional wholesale availability list (December 2026); the supplier is not named on the site, and no prices, sizes or quantities were kept.

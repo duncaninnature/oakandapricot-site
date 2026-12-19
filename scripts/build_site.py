@@ -154,6 +154,11 @@ def rel_item(q, why=""):
 SEEN_TAG = ' <span class="tag seen">Seen by Duncan in the county</span>'
 
 NURSERIES = {"ocf": "Our City Forest's community nursery", "sw": "SummerWinds Nursery"}
+def nursery_line(src):
+    named = [NURSERIES[x] for x in src if x != "wt"]
+    if named and "wt" in src: return "Listed by " + " and ".join(named) + ", and sold in the regional wholesale nursery trade (December 2026)."
+    if named: return "Listed by " + " and ".join(named) + " (December 2026)."
+    return "Sold in the regional wholesale nursery trade (December 2026)."
 SJ_TAG = ' <span class="tag sj">{n:,} San José street trees</span>'
 nat = root / "nature"
 nat.mkdir(exist_ok=True)
@@ -218,16 +223,17 @@ for p in pages:
         for c in p["cultivars"]:
             if c.get("group") and c["group"] != grp:
                 grp = c["group"]; rows += f'<li class="cg">{E(grp)}</li>'
-            nm = (f'{E(c["trade"])} <small>({fmt_sci(c["name"]) if " " in c["name"].split("'")[0].strip() else E(c["name"])})</small>' if c.get("trade")
-                  else (fmt_sci(c["name"]) if c["name"][:1].isupper() and " " in c["name"].split("'")[0].strip() and "'" in c["name"] else E(c["name"])))
+            latin = bool(re.match(r"^(?:[A-Z]\.|Tilia|Lavandula|Arctostaphylos|Cistus) [a-z×]", c["name"]))
+            nm = (f'{E(c["trade"])} <small>({fmt_sci(c["name"]) if latin else E(c["name"])})</small>' if c.get("trade")
+                  else (fmt_sci(c["name"]) if latin else E(c["name"])))
             rows += f'<li><b>{nm}</b>{" · " + E(c["note"]) if c.get("note") else ""}</li>'
         body += f"""
-    <h2>Cultivars sold locally</h2>
+    <h2>Selections sold locally</h2>
     <ul class="cv">{rows}</ul>
 """
     if p.get("nursery"):
         body += f"""
-    <p class="nurs">Listed by {" and ".join(NURSERIES[x] for x in p["nursery"])} (December 2026). Stock changes, so call ahead.</p>
+    <p class="nurs">{nursery_line(p["nursery"])} Stock changes, so call ahead.</p>
 """
     if cards:
         body += f"""
