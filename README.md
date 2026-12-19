@@ -9,7 +9,7 @@ This work does not include exact tree locations, homeowner-specific findings, or
 
 ## Plant cross-links
 
-`plants.json` is the shared species list behind Santa Clara County Species List: one entry per species, with its summary and origin, naming the O&A pages that cover it. The Tree ID Field Guide reads it directly to link species to their ethnobotany profiles. After editing it, run `python3 scripts/build_site.py` to rebuild the species pages under `/nature/`, the A–Z index, and the cross-links on the ethnobotany profiles. To add a photo to a species page, save it as `nature/<slug>/photo.jpg` and rebuild.
+`plants.json` is the shared species list behind Santa Clara County Species List: one entry per species, with its summary and origin, naming the O&A pages that cover it. The Tree ID Field Guide reads it directly to link species to their ethnobotany profiles. After editing it, run `python3 scripts/build_site.py` to rebuild the species pages under `/nature/`, the A–Z index, and the cross-links on the ethnobotany profiles. To add a photo to a species page, save it as `nature/<slug>/photo.jpg` and rebuild. Extra photos saved as `photo-2.jpg`, `photo-3.jpg` and so on appear as a gallery of thumbnails under the main photo. Originals live in Duncan's Google Drive (Open Arboretum → 01 — Plant Photos); new uploads land in its Inbox folder, and everything there is meant for the website.
 
 ## County records check
 

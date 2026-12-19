@@ -46,6 +46,9 @@ CSS = """
     .facts { margin:0.75rem 0 1rem; }
     .photo { margin:0 0 1rem; border-radius:12px; overflow:hidden; }
     .photo img { display:block; width:100%; height:auto; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:0.5rem; margin:-0.4rem 0 1rem; }
+    .gallery a { display:block; border-radius:8px; overflow:hidden; aspect-ratio:1; background:var(--line); }
+    .gallery img { display:block; width:100%; height:100%; object-fit:cover; }
     .photo.empty { border:2px dashed var(--line); color:var(--muted); min-height:140px; display:flex; align-items:center; justify-content:center; font-style:italic; }
     .summary { font-size:1.08rem; }
     h2 { color:var(--oak); font-size:1.3rem; margin:1.75rem 0 0.6rem; border-bottom:2px solid var(--oak); padding-bottom:0.3rem; }
@@ -131,6 +134,10 @@ for p in pages:
     d.mkdir(exist_ok=True)
     photo = (f'<div class="photo"><img src="photo.jpg" alt="{E(p["common"])}"></div>' if (d / "photo.jpg").exists()
              else '<div class="photo empty">Photo to come</div>')
+    extra = sorted(d.glob("photo-*.jpg"), key=lambda f: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", f.name)])
+    if extra and (d / "photo.jpg").exists():
+        photo += ('\n    <div class="gallery" aria-label="More photos">' + "".join(
+            f'<a href="{f.name}"><img src="{f.name}" alt="{E(p["common"])}, photo {i}" loading="lazy"></a>' for i, f in enumerate(extra, 2)) + '</div>')
     cards = []
     if p.get("key"):
         cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in the Tree ID Field Guide</span></a>')
