@@ -226,7 +226,7 @@ for p in pages:
     </nav>
     <h1>{E(p["common"])}</h1>
     <p class="sci">{fmt_sci(p["sci"])} · {E(p["family"])}</p>
-    <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SEEN_TAG if p.get("seen") else ""}{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}</p>
+    <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}</p>
     {photo}
     <p class="summary">{E(p["summary"])}</p>
 """
@@ -297,7 +297,7 @@ for L, ps in groups.items():
     lis += f'    <h3 class="letter">{L}</h3>\n    <ul class="az">\n'
     for p in ps:
         hay = E((p["common"] + " " + p["sci"] + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
-        lis += (f'      <li data-o="{p["origin"]}" data-seen="{1 if p.get("seen") else 0}" data-n="{1 if p.get("nursery") else 0}" data-e="{1 if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST else 0}" data-a="{1 if p.get("habit") == "annual" else 0}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
+        lis += (f'      <li data-o="{p["origin"]}" data-ph="{1 if (root / "nature" / p["slug"] / "photo.jpg").exists() else 0}" data-n="{1 if p.get("nursery") else 0}" data-e="{1 if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST else 0}" data-a="{1 if p.get("habit") == "annual" else 0}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
                 f'<span class="az-sci">{fmt_sci(p["sci"])}</span></a><span class="tag {p["origin"]}">{E(p["origin"].capitalize())}</span></li>\n')
     lis += "    </ul>\n"
 counts = collections.Counter(p["origin"] for p in pages)
@@ -321,14 +321,14 @@ idx_css = """
     .seenbox input { width:20px; height:20px; accent-color:var(--oak); }
 """
 n = len(pages)
-nseen = sum(1 for p in pages if p.get("seen"))
+nph = sum(1 for p in pages if (root / "nature" / p["slug"] / "photo.jpg").exists())
 nnurs = sum(1 for p in pages if p.get("nursery"))
 NURS_CHIP = f'    <label class="seenbox"><input type="checkbox" id="nurs"> Only plants listed by local nurseries ({nnurs})</label>\n'
 nveg = sum(1 for p in pages if p.get('habit') in ('vegetable', 'herb') or p['slug'] in MG_VEG_EXIST)
 nann = sum(1 for p in pages if p.get('habit') == 'annual')
 NURS_CHIP += f'    <label class="seenbox"><input type="checkbox" id="veg"> Only vegetables and herbs ({nveg})</label>\n'
 NURS_CHIP += f'    <label class="seenbox"><input type="checkbox" id="ann"> Only garden annuals ({nann})</label>\n'
-SEEN_CHIP = (f'    <label class="seenbox"><input type="checkbox" id="seen"> Only plants I\'ve seen in the county ({nseen})</label>\n' if nseen else "")
+PHOTO_CHIP = (f'    <label class="seenbox"><input type="checkbox" id="photo"> Only plants with photos ({nph})</label>\n' if nph else "")
 idx_body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
     </nav>
@@ -342,17 +342,17 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
       <button type="button" data-o="invasive" aria-pressed="false">Invasive {counts["invasive"]}</button>
       <button type="button" data-o="planted" aria-pressed="false">Planted {counts["planted"]}</button>
     </div>
-{SEEN_CHIP}{NURS_CHIP}
+{PHOTO_CHIP}{NURS_CHIP}
     <p class="shown" id="shown"></p>
 {lis}    <script>
-      const picked = new Set(), q = document.getElementById("q"), sb = document.getElementById("seen");
-      const seenOnly = () => !!(sb && sb.checked);
+      const picked = new Set(), q = document.getElementById("q"), sb = document.getElementById("photo");
+      const photoOnly = () => !!(sb && sb.checked);
       if (sb) sb.addEventListener("change", () => apply());
       const nb = document.getElementById("nurs"); nb.addEventListener("change", () => apply()); const vb = document.getElementById("veg"); vb.addEventListener("change", () => apply()); const ab = document.getElementById("ann"); ab.addEventListener("change", () => apply());
       function apply() {{
         const t = q.value.trim().toLowerCase(); let n = 0;
         document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
-        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!seenOnly() || li.dataset.seen === "1") && (!nb.checked || li.dataset.n === "1") && (!vb.checked || li.dataset.e === "1") && (!ab.checked || li.dataset.a === "1"); li.classList.toggle("hide", !ok); if (ok) n++; }});
+        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!photoOnly() || li.dataset.ph === "1") && (!nb.checked || li.dataset.n === "1") && (!vb.checked || li.dataset.e === "1") && (!ab.checked || li.dataset.a === "1"); li.classList.toggle("hide", !ok); if (ok) n++; }});
         document.querySelectorAll("ul.az").forEach(ul => {{ const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); }});
         document.getElementById("shown").textContent = n + " of {n} species";
       }}
@@ -403,7 +403,7 @@ merged = []
 for s in wfd:
     p = allp[s["slug"]]
     merged.append({**s, "sci": taxon(p["sci"]) if "×" not in p["sci"] else p["sci"], "common": p["common"], "family": p["family"],
-                   "origin": p["origin"], "originText": p["originText"], "seen": bool(p.get("seen"))})
+                   "origin": p["origin"], "originText": p["originText"], "ph": 1 if (nat / s["slug"] / "photo.jpg").exists() else 0})
 wt = wfp.read_text()
 wt = re.sub(r"/\*WF\*/.*?/\*END WF\*/", lambda m: "/*WF*/" + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + "/*END WF*/", wt, flags=re.S)
 wfp.write_text(wt)
