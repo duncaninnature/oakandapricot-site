@@ -10,3 +10,7 @@ This work does not include exact tree locations, homeowner-specific findings, or
 ## Plant cross-links
 
 `plants.json` is the shared species list behind Nature of Santa Clara County: one entry per species, with its summary and origin, naming the O&A pages that cover it. The Tree ID Field Guide reads it directly to link species to their ethnobotany profiles. After editing it, run `python3 scripts/build_site.py` to rebuild the species pages under `/nature/`, the A–Z index, and the cross-links on the ethnobotany profiles. To add a photo to a species page, save it as `nature/<slug>/photo.jpg` and rebuild.
+
+## County records check
+
+`data/county_records.csv` lists every species in the Tree ID Field Guide with its Santa Clara County evidence: iNaturalist observations (wild and cultivated, place 1250) and, where iNaturalist had none, the San José street tree inventory. Species with no record are hidden in the key by default (a "Show them" link brings them back). The list of hidden species lives in `NOREC` near the top of the key's script; update both when new records turn up.

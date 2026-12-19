@@ -1,0 +1,278 @@
+key_group,code,scientific_name,common_name,inat_wild_obs,inat_cultivated_obs,san_jose_street_trees,county_status
+Quercus,ag,Quercus agrifolia,Coast live oak,6510,526,,recorded
+Quercus,lo,Quercus lobata,Valley oak,3999,173,,recorded
+Quercus,do,Quercus douglasii,Blue oak,1292,49,,recorded
+Quercus,ke,Quercus kelloggii,California black oak,978,33,,recorded
+Quercus,wi,Quercus wislizeni,Interior live oak,153,24,,recorded
+Quercus,ch,Quercus chrysolepis,Canyon live oak,830,4,,recorded
+Quercus,be,Quercus berberidifolia,Scrub oak,1043,7,,recorded
+Quercus,du,Quercus durata,Leather oak,718,12,,recorded
+Quercus,su,Quercus suber,Cork oak,7,201,,recorded
+Quercus,il,Quercus ilex,Holm oak,30,260,,recorded
+Quercus,vi,Quercus virginiana,Southern live oak,2,53,,recorded
+Quercus,ru,Quercus rubra,Northern red oak,1,56,,recorded
+Quercus,co,Quercus coccinea,Scarlet oak,0,14,,recorded
+Quercus,pa,Quercus palustris,Pin oak,0,25,,recorded
+Quercus,sh,Quercus shumardii,Shumard oak,0,27,,recorded
+Quercus,ph,Quercus phellos,Willow oak,0,1,,recorded
+Quercus,ro,Quercus robur,English oak,2,6,,recorded
+Quercus,fr,Quercus frainetto,Hungarian oak,0,18,,recorded
+Gum trees,gl,Eucalyptus globulus,Tasmanian blue gum,396,50,,recorded
+Gum trees,ca,Eucalyptus camaldulensis,River red gum,113,12,,recorded
+Gum trees,vi,Eucalyptus viminalis,Manna gum,1,3,,recorded
+Gum trees,si,Eucalyptus sideroxylon,Red ironbark,156,55,,recorded
+Gum trees,po,Eucalyptus polyanthemos subsp. polyanthemos,Silver dollar gum (smooth-barked),161,23,,recorded
+Gum trees,cl,Eucalyptus cladocalyx,Sugar gum,10,3,,recorded
+Gum trees,cf,Eucalyptus conferruminata,Bushy yate,46,13,,recorded
+Gum trees,le,Eucalyptus leucoxylon,White ironbark / yellow gum,4,8,,recorded
+Gum trees,ni,Eucalyptus nicholii,Narrow-leaved black peppermint,2,4,,recorded
+Gum trees,mi,Eucalyptus microtheca,Coolibah,0,0,,none
+Gum trees,te,Eucalyptus tereticornis,Forest red gum,0,0,,none
+Gum trees,ro,Eucalyptus robusta,Swamp mahogany,0,4,,recorded
+Gum trees,ru,Eucalyptus rudis,Flooded gum,1,4,,recorded
+Gum trees,ci,Eucalyptus cinerea,Argyle apple,13,10,,recorded
+Gum trees,to,Eucalyptus torquata,Coral gum,11,2,,recorded
+Gum trees,sp,Eucalyptus spathulata,Swamp mallet,35,13,,recorded
+Gum trees,cc,Corymbia citriodora,Lemon-scented gum,6,3,,recorded
+Gum trees,cm,Corymbia maculata,Spotted gum,1,0,,recorded
+Gum trees,cx,Corymbia ficifolia,Red-flowering gum,1,56,,recorded
+Gum trees,gu,Eucalyptus gunnii,Cider gum,0,1,,recorded
+Gum trees,fa,Eucalyptus fastigata,Brown barrel,0,0,,none
+Gum trees,gr,Eucalyptus grandis,Flooded gum (rose gum),1,0,,recorded
+Gum trees,ki,Eucalyptus kitsoniana,Gippsland mallee,1,2,,recorded
+Gum trees,mc,Eucalyptus macarthurii,Camden woollybutt,0,0,,none
+Gum trees,mn,Eucalyptus mannifera,Brittle gum,0,1,,recorded
+Gum trees,ov,Eucalyptus ovata,Swamp gum,0,0,,none
+Gum trees,pv,Eucalyptus parvula,Small-leaved gum,0,1,,recorded
+Gum trees,pu,Eucalyptus pulchella,White peppermint,0,0,,none
+Gum trees,am,Eucalyptus amygdalina,Black peppermint,0,0,,none
+Gum trees,bl,Eucalyptus blakelyi,Blakely's red gum,0,0,,none
+Gum trees,bo,Eucalyptus botryoides,Bangalay,0,2,,recorded
+Gum trees,da,Eucalyptus dalrympleana,Mountain gum,0,0,,none
+Gum trees,dv,Eucalyptus dives,Broad-leaved peppermint,0,0,,none
+Gum trees,ne,Eucalyptus neglecta,Omeo gum,2,4,,recorded
+Gum trees,pa,Eucalyptus paniculata,Grey ironbark,0,0,,none
+Gum trees,ra,Eucalyptus radiata,Narrow-leaved peppermint,0,0,,none
+Gum trees,rg,Eucalyptus regnans,Mountain ash,0,0,,none
+Gum trees,rs,Eucalyptus resinifera,Red mahogany,0,0,,none
+Gum trees,rb,Eucalyptus rubida,Candlebark,0,0,,none
+Gum trees,sa,Eucalyptus saligna,Sydney blue gum,4,2,,recorded
+Gum trees,mg,Eucalyptus megacornuta,Warty yate,0,0,,none
+Gum trees,mr,Corymbia calophylla,Marri,3,4,,recorded
+Gum trees,cr,Eucalyptus cornuta,Yate,0,0,,none
+Gum trees,er,Eucalyptus erythrocorys,Illyarrie,0,0,,none
+Gum trees,md,Eucalyptus macrandra,Long-flowered marlock,0,1,,recorded
+Gum trees,me,Eucalyptus melliodora,Yellow box,0,1,,recorded
+Gum trees,pf,Eucalyptus pauciflora,Snow gum,0,0,,none
+Gum trees,pr,Eucalyptus preissiana,Bell-fruited mallee,0,0,,none
+Gum trees,pl,Eucalyptus pulverulenta,Silver-leaved mountain gum,7,1,,recorded
+Gum trees,pn,Eucalyptus punctata,Grey gum,0,0,,none
+Gum trees,dc,Eucalyptus diversicolor,Karri,0,0,,none
+Gum trees,pt,Eucalyptus polyanthemos subsp. vestita,Red box (rough-barked silver dollar),161,23,,recorded
+Gum trees,ac,Angophora costata,Smooth-barked apple,1,0,,recorded
+Willows,al,Salix alba,White willow,0,1,,recorded
+Willows,ba,Salix babylonica,Weeping willow,93,87,,recorded
+Willows,pp,Salix purpurea,Purple osier,0,1,,recorded
+Willows,xs,Salix ×sepulcralis,Hybrid weeping willow,0,0,,none
+Willows,mt,Salix matsudana 'Tortuosa',Corkscrew willow,0,0,21,recorded
+Willows,cp,Salix caprea,Goat willow (pussy willow),0,0,,none
+Willows,be,Salix bebbiana,Bebb willow,0,0,,none
+Willows,bo,Salix boothii,Booth willow,0,0,,none
+Willows,br,Salix brachycarpa,Short-fruited willow,0,0,,none
+Willows,bw,Salix breweri,Brewer willow,0,0,,none
+Willows,dn,Salix delnortensis,Del Norte willow,0,0,,none
+Willows,dr,Salix drummondiana,Drummond willow,0,0,,none
+Willows,ea,Salix eastwoodiae,Eastwood willow,0,0,,none
+Willows,ex,Salix exigua,Narrowleaf (sandbar) willow,170,3,,recorded
+Willows,ge,Salix geyeriana,Geyer willow,0,0,,none
+Willows,go,Salix gooddingii,Goodding's black willow,4,4,,recorded
+Willows,ho,Salix hookeriana,Coastal willow,0,0,,none
+Willows,je,Salix jepsonii,Jepson willow,0,0,,none
+Willows,lv,Salix laevigata,Red willow,396,7,,recorded
+Willows,la,Salix lasiandra,Pacific (shining) willow,52,2,,recorded
+Willows,lp,Salix lasiolepis,Arroyo willow,652,12,,recorded
+Willows,le,Salix lemmonii,Lemmon willow,0,0,,none
+Willows,li,Salix ligulifolia,Strapleaf willow,0,0,,none
+Willows,lu,Salix lutea,Yellow willow,0,0,,none
+Willows,me,Salix melanopsis,Dusky willow,0,0,,none
+Willows,ni,Salix nivalis,Snow willow,0,0,,none
+Willows,or,Salix orestera,Sierra willow,0,0,,none
+Willows,pe,Salix petrophila,Alpine willow,0,0,,none
+Willows,pl,Salix planifolia,Diamondleaf willow,0,0,,none
+Willows,pr,Salix prolixa,Mackenzie willow,0,0,,none
+Willows,sc,Salix scouleriana,Scouler willow,14,0,,recorded
+Willows,si,Salix sitchensis,Sitka willow,4,1,,recorded
+Willows,tr,Salix tracyi,Tracy willow,0,0,,none
+Pines,co,Pinus coulteri,Coulter pine,127,22,,recorded
+Pines,sa,Pinus sabiniana,Gray pine,796,17,,recorded
+Pines,po,Pinus ponderosa,Ponderosa pine,158,22,,recorded
+Pines,je,Pinus jeffreyi,Jeffrey pine,0,9,,recorded
+Pines,wa,Pinus washoensis,Washoe pine,0,0,,none
+Pines,ra,Pinus radiata,Monterey pine,159,15,,recorded
+Pines,at,Pinus attenuata,Knobcone pine,99,5,,recorded
+Pines,mu,Pinus muricata,Bishop pine,25,5,,recorded
+Pines,ct,Pinus contorta subsp. contorta,Shore pine,10,4,,recorded
+Pines,cm,Pinus contorta subsp. murrayana,Lodgepole pine,10,4,,recorded
+Pines,to,Pinus torreyana,Torrey pine,0,21,,recorded
+Pines,la,Pinus lambertiana,Sugar pine,0,3,,recorded
+Pines,mo,Pinus monticola,Western white pine,0,2,,recorded
+Pines,fl,Pinus flexilis,Limber pine,0,0,3,recorded
+Pines,al,Pinus albicaulis,Whitebark pine,0,0,,none
+Pines,ba,Pinus balfouriana,Foxtail pine,0,0,,none
+Pines,lo,Pinus longaeva,Great Basin bristlecone pine,0,0,,none
+Pines,mp,Pinus monophylla,Single-leaf pinyon,0,0,,none
+Pines,qu,Pinus quadrifolia,Parry pinyon,0,2,,recorded
+Pines,pn,Pinus pinea,Italian stone pine,6,80,,recorded
+Pines,ca,Pinus canariensis,Canary Island pine,5,138,,recorded
+Pines,ha,Pinus halepensis,Aleppo pine,77,15,,recorded
+Pines,br,Pinus brutia var. eldarica,Afghan (Mondell) pine,2,4,,recorded
+Pines,th,Pinus thunbergii,Japanese black pine,0,6,,recorded
+Pines,pi,Pinus pinaster,Maritime pine,0,0,,none
+Pines,mg,Pinus mugo,Mugo pine,1,9,,recorded
+Pines,ni,Pinus nigra,Austrian (black) pine,0,5,,recorded
+Ashes,la,Fraxinus latifolia,Oregon ash,56,18,,recorded
+Ashes,ve,Fraxinus velutina,Velvet ash (incl. 'Modesto'),14,15,,recorded
+Ashes,dp,Fraxinus dipetala,California (flowering) ash,95,2,,recorded
+Ashes,an,Fraxinus anomala,Singleleaf ash,0,1,,recorded
+Ashes,py,Fraxinus parryi,Chaparral ash,0,0,,none
+Ashes,uh,Fraxinus uhdei,Shamel (evergreen) ash,11,98,,recorded
+Ashes,ag,Fraxinus angustifolia 'Raywood',Raywood (claret) ash,15,14,,recorded
+Ashes,pe,Fraxinus pennsylvanica,Green ash,0,24,,recorded
+Ashes,am,Fraxinus americana,White ash,0,8,,recorded
+Ashes,ex,Fraxinus excelsior,European ash,5,7,,recorded
+Ashes,or,Fraxinus ornus,Manna (flowering) ash,0,0,5,recorded
+Maples,ma,Acer macrophyllum,Bigleaf maple,1187,16,,recorded
+Maples,ne,Acer negundo,Box elder,513,14,,recorded
+Maples,ci,Acer circinatum,Vine maple,0,2,,recorded
+Maples,gl,Acer glabrum,Rocky Mountain maple,0,0,,none
+Maples,ru,Acer rubrum,Red maple,1,67,,recorded
+Maples,sc,Acer saccharinum,Silver maple,0,44,,recorded
+Maples,pa,Acer palmatum,Japanese maple,3,479,,recorded
+Maples,pl,Acer platanoides,Norway maple,6,11,,recorded
+Maples,ps,Acer pseudoplatanus,Sycamore maple,0,0,6,recorded
+Maples,bu,Acer buergerianum,Trident maple,1,36,,recorded
+Maples,ca,Acer campestre,Hedge maple,2,4,,recorded
+Maples,gr,Acer griseum,Paperbark maple,0,11,,recorded
+Maples,px,Acer paxii,Evergreen maple,0,0,2,recorded
+Maples,sa,Acer saccharum,Sugar maple,0,3,,recorded
+Maples,fr,Acer ×freemanii,Freeman maple ('Autumn Blaze'),1,25,,recorded
+Maples,gi,Acer tataricum subsp. ginnala,Amur maple,2,4,,recorded
+Prunus,il,Prunus ilicifolia,Hollyleaf cherry,1746,110,,recorded
+Prunus,ly,Prunus ilicifolia subsp. lyonii,Catalina cherry,1746,110,,recorded
+Prunus,vd,Prunus virginiana var. demissa,Western chokecherry,44,16,,recorded
+Prunus,em,Prunus emarginata,Bitter cherry,22,2,,recorded
+Prunus,sb,Prunus subcordata,Sierra plum,4,2,,recorded
+Prunus,cf,Prunus cerasifera,Cherry plum (incl. purple-leaf plum),342,190,,recorded
+Prunus,do,Prunus domestica,"European plum, prune",26,57,,recorded
+Prunus,sl,Prunus salicina,Japanese plum,0,2,,recorded
+Prunus,av,Prunus avium,Sweet cherry,7,33,,recorded
+Prunus,cs,Prunus cerasus,Sour cherry,1,3,,recorded
+Prunus,ar,Prunus armeniaca,Apricot,2,97,,recorded
+Prunus,pe,Prunus persica,"Peach, nectarine",1,186,,recorded
+Prunus,du,Prunus dulcis,Almond,324,41,,recorded
+Prunus,sr,Prunus serrulata,Japanese flowering cherry ('Kwanzan'),2,149,,recorded
+Prunus,ye,Prunus ×yedoensis,Yoshino cherry,0,2,,recorded
+Prunus,sh,Prunus ×subhirtella,"Higan cherry (incl. 'Autumnalis', weeping)",0,0,13,recorded
+Prunus,la,Prunus laurocerasus,"English laurel, cherry laurel",5,82,,recorded
+Prunus,lu,Prunus lusitanica,Portugal laurel,0,19,,recorded
+Prunus,bl,Prunus ×blireiana,Blireiana plum (double flowering plum),0,0,542,recorded
+Prunus,cr,Prunus caroliniana,Carolina laurel cherry,2,68,,recorded
+Malus,fu,Malus fusca,Oregon (Pacific) crabapple,3,4,,recorded
+Malus,do,Malus domestica,Apple (orchard and escaped),51,57,,recorded
+Malus,sy,Malus sylvestris,European crabapple,1,0,,recorded
+Malus,fl,Malus ×floribunda,Japanese flowering crabapple,0,3,,recorded
+Malus,ba,Malus baccata,Siberian crabapple,3,3,,recorded
+Malus,hu,Malus hupehensis,Tea crabapple,0,1,,recorded
+Malus,to,Malus toringo (incl. var. sargentii),Toringo / Sargent crabapple,0,0,,none
+Malus,zu,Malus ×zumi (incl. 'Calocarpa'),Zumi crabapple,0,0,,none
+Malus,pu,Malus ×purpurea and purple-leaf hybrids,"Purple crabapple ('Lemoinei', 'Aldenhamensis', etc.)",0,0,,none
+Malus,io,Malus ioensis 'Plena',Bechtel crabapple,0,1,,recorded
+Celtis,re,Celtis reticulata,Netleaf hackberry,0,0,2,recorded
+Celtis,oc,Celtis occidentalis,Common hackberry,3,3,,recorded
+Celtis,la,Celtis laevigata,Sugarberry,0,0,,none
+Celtis,au,Celtis australis,European hackberry (nettle tree),21,12,,recorded
+Celtis,si,Celtis sinensis,Chinese hackberry,27,18,,recorded
+Celtis,eh,Celtis ehrenbergiana,Desert (spiny) hackberry,0,0,,none
+Conifers,pi,Pinus,Pine,,,,recorded
+Conifers,ce,Cedrus,"True cedar (deodar, Atlas, cedar of Lebanon)",,,,recorded
+Conifers,lx,Larix,Larch,,,,recorded
+Conifers,ab,Abies,Fir,,,,recorded
+Conifers,ps,Pseudotsuga,Douglas-fir,,,,recorded
+Conifers,pc,Picea,Spruce,,,,recorded
+Conifers,ts,Tsuga,Hemlock,,,,none
+Conifers,sq,Sequoia,Coast redwood,,,,recorded
+Conifers,sd,Sequoiadendron,Giant sequoia,,,,recorded
+Conifers,me,Metasequoia,Dawn redwood,,,,recorded
+Conifers,tx,Taxodium,Bald cypress,,,,recorded
+Conifers,cr,Cryptomeria,Japanese cedar (sugi),,,,recorded
+Conifers,ca,Calocedrus,Incense cedar,,,,recorded
+Conifers,cu,Hesperocyparis / Cupressus,"Cypress (Monterey, Italian, Leyland)",,,,recorded
+Conifers,ju,Juniperus,Juniper,,,,recorded
+Conifers,th,Thuja,"Arborvitae, western redcedar",,,,recorded
+Conifers,ch,Chamaecyparis,"False cypress (Port Orford cedar, hinoki)",,,,recorded
+Conifers,pl,Platycladus,Oriental arborvitae,,,,recorded
+Conifers,ty,Taxus,Yew,,,,recorded
+Conifers,to,Torreya,California nutmeg,,,,recorded
+Conifers,po,Podocarpus,Yew pine (podocarp),,,,recorded
+Conifers,ar,Araucaria,"Monkey puzzle, Norfolk Island pine, bunya",,,,recorded
+Conifers,gi,Ginkgo,Ginkgo,,,,recorded
+Populus,fr,Populus fremontii,Fremont cottonwood,1035,19,,recorded
+Populus,tc,Populus trichocarpa,Black cottonwood,153,3,,recorded
+Populus,tm,Populus tremuloides,Quaking aspen,3,1,,recorded
+Populus,an,Populus angustifolia,Narrowleaf cottonwood,0,0,,none
+Populus,py,Populus ×parryi,Parry cottonwood (Fremont × black),0,0,,none
+Populus,al,Populus alba,White poplar,33,3,,recorded
+Populus,it,Populus nigra 'Italica',Lombardy poplar,39,8,,recorded
+Populus,ca,Populus ×canadensis,Carolina (Canadian) poplar,0,1,,recorded
+Populus,de,Populus deltoides,Eastern (plains) cottonwood,18,6,,recorded
+Alnus,rh,Alnus rhombifolia,White alder,407,24,,recorded
+Alnus,ru,Alnus rubra,Red alder,7,1,,recorded
+Alnus,te,Alnus incana subsp. tenuifolia,Mountain alder,1,5,,recorded
+Alnus,si,Alnus alnobetula subsp. sinuata,Sitka alder,0,0,,none
+Alnus,co,Alnus cordata,Italian alder,1,11,,recorded
+Alnus,gl,Alnus glutinosa,Black (European) alder,0,4,,recorded
+Platanus,rc,Platanus racemosa,California (western) sycamore,1701,71,,recorded
+Platanus,wr,Platanus wrightii,Arizona sycamore,0,1,,recorded
+Platanus,hi,Platanus ×hispanica,"London plane (incl. 'Bloodgood', 'Columbia', 'Liberty', 'Yarwood')",37,104,,recorded
+Platanus,oc,Platanus occidentalis,American sycamore,4,248,,recorded
+Platanus,or,Platanus orientalis,Oriental plane,2,4,,recorded
+Cypresses,mc,Hesperocyparis macrocarpa,Monterey cypress,62,23,,recorded
+Cypresses,ab,Hesperocyparis abramsiana,Santa Cruz cypress,0,5,,recorded
+Cypresses,gv,Hesperocyparis goveniana,Gowen cypress,0,0,,none
+Cypresses,sg,Hesperocyparis sargentii,Sargent cypress,3,3,,recorded
+Cypresses,mn,Hesperocyparis macnabiana,McNab cypress,0,1,,recorded
+Cypresses,az,Hesperocyparis arizonica,Arizona cypress (incl. smooth-bark forms),0,5,,recorded
+Cypresses,se,Cupressus sempervirens,Italian cypress,0,121,,recorded
+Cypresses,ly,×Cuprocyparis leylandii,Leyland cypress,0,0,102,recorded
+Cypresses,ch,Chamaecyparis lawsoniana,Port Orford cedar (Lawson cypress),0,21,,recorded
+Cypresses,ob,Chamaecyparis obtusa,Hinoki cypress,0,2,,recorded
+Cypresses,pi,Chamaecyparis pisifera,Sawara cypress,0,1,,recorded
+Cypresses,nk,Callitropsis nootkatensis,Nootka cypress (Alaska yellow cedar),0,1,,recorded
+Abies,co,Abies concolor,White fir,0,0,,none
+Abies,gr,Abies grandis,Grand fir,1,2,,recorded
+Abies,ma,Abies magnifica,California red fir (incl. Shasta red fir),0,1,,recorded
+Abies,br,Abies bracteata,Santa Lucia (bristlecone) fir,0,2,,recorded
+Abies,am,Abies amabilis,Pacific silver fir,0,0,,none
+Abies,la,Abies lasiocarpa,Subalpine fir,0,0,,none
+Abies,ps,Abies pinsapo,Spanish fir,1,27,,recorded
+Abies,no,Abies nordmanniana,Nordmann fir,0,0,,none
+Abies,ko,Abies koreana,Korean fir,0,0,,none
+Picea,si,Picea sitchensis,Sitka spruce,0,0,,none
+Picea,br,Picea breweriana,Brewer (weeping) spruce,0,0,,none
+Picea,en,Picea engelmannii,Engelmann spruce,0,0,,none
+Picea,pu,Picea pungens,Colorado blue spruce,0,23,,recorded
+Picea,ab,Picea abies,Norway spruce,0,3,,recorded
+Picea,gl,Picea glauca,White spruce (incl. dwarf Alberta spruce),0,2,,recorded
+Picea,om,Picea omorika,Serbian spruce,0,0,,none
+Picea,or,Picea orientalis,Oriental (Caucasian) spruce,0,0,,none
+Ulmus,pv,Ulmus parvifolia,Chinese (lacebark) elm,9,251,,recorded
+Ulmus,pu,Ulmus pumila,Siberian elm,18,8,,recorded
+Ulmus,mi,Ulmus minor,Field (smooth-leaved) elm,63,6,,recorded
+Ulmus,am,Ulmus americana,American elm,39,5,,recorded
+Ulmus,pr,Ulmus procera,English elm,0,0,85,recorded
+Ulmus,gl,Ulmus glabra,Wych elm,2,1,,recorded
+Ulmus,fr,Ulmus 'Frontier',Frontier elm,0,0,356,recorded
+Ulmus,ac,Ulmus 'Morton' (Accolade),Accolade elm,0,0,264,recorded
+Ulmus,tr,Ulmus 'Morton Glossy' (Triumph),Triumph elm,0,0,,none
+Ulmus,pro,Ulmus davidiana var. japonica 'Prospector',Prospector elm,0,2,,recorded
+Ulmus,ho,Ulmus 'Homestead',Homestead elm,0,0,,none
