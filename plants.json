@@ -1804,7 +1804,8 @@
     "page": "black-mustard",
     "label": "greens"
    },
-   "seen": true
+   "seen": true,
+   "wf": true
   },
   {
    "slug": "black-sage",
@@ -1954,7 +1955,8 @@
     "page": "chia",
     "label": "nuts and seeds"
    },
-   "seen": true
+   "seen": true,
+   "wf": true
   },
   {
    "slug": "chickweed",
@@ -2179,7 +2181,8 @@
     "page": "miners-lettuce",
     "label": "greens"
    },
-   "seen": true
+   "seen": true,
+   "wf": true
   },
   {
    "slug": "mulberry",
@@ -2509,7 +2512,8 @@
     "page": "wild-radish",
     "label": "greens"
    },
-   "seen": true
+   "seen": true,
+   "wf": true
   },
   {
    "slug": "persimmon",
@@ -2862,6 +2866,523 @@
    "originText": "Native",
    "summary": "A shrub or climbing vine of oak woodland, chaparral and creek banks, with leaves of three oak-lobed leaflets. New leaves open glossy bronze-red in spring, and in fall the plant turns red, orange or yellow before dropping its leaves. Clusters of small whitish berries hang from the stems from late summer into winter. Every part carries urushiol, the oil behind its itchy rash, even bare winter stems and the smoke from burning it, so wash skin and clothes with soap and cool water soon after brushing against it. California peoples such as the Pomo still put it to use, weaving the stems into baskets and dyeing them black with its sap.",
    "seen": true
+  },
+  {
+   "slug": "california-poppy",
+   "sci": "Eschscholzia californica",
+   "common": "California poppy",
+   "kingdom": "Plants",
+   "family": "Poppy family (Papaveraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The state flower, blazing orange across hillsides and roadsides from late winter into summer. It grows as an annual or a short-lived perennial, and its petals close every evening and on cloudy days.",
+   "wf": true
+  },
+  {
+   "slug": "cream-cups",
+   "sci": "Platystemon californicus",
+   "common": "Cream cups",
+   "kingdom": "Plants",
+   "family": "Poppy family (Papaveraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small, shaggy-stemmed poppy of open grassland and burned slopes, with six cream petals often washed yellow. It is easy to miss until a sunny spring day opens whole patches at once.",
+   "wf": true
+  },
+  {
+   "slug": "wind-poppy",
+   "sci": "Stylomecon heterophylla",
+   "common": "Wind poppy",
+   "kingdom": "Plants",
+   "family": "Poppy family (Papaveraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A delicate orange-red poppy with a dark purple spot at the base of each petal. It turns up in chaparral and oak woodland, especially in the springs after a fire.",
+   "wf": true
+  },
+  {
+   "slug": "miniature-lupine",
+   "sci": "Lupinus bicolor",
+   "common": "Miniature lupine",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The small blue-and-white lupine that carpets grassy slopes and roadsides in spring. Like all lupines it fixes nitrogen, enriching poor soils.",
+   "wf": true
+  },
+  {
+   "slug": "sky-lupine",
+   "sci": "Lupinus nanus",
+   "common": "Sky lupine",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A showy annual lupine of open grassland, its spikes of sky-blue flowers sometimes coloring whole fields in good years.",
+   "wf": true
+  },
+  {
+   "slug": "arroyo-lupine",
+   "sci": "Lupinus succulentus",
+   "common": "Arroyo lupine",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The largest annual lupine here, with thick, fleshy stems and deep violet flower spikes. It favors heavy soils, roadsides and disturbed ground.",
+   "wf": true
+  },
+  {
+   "slug": "chick-lupine",
+   "sci": "Lupinus microcarpus",
+   "common": "Chick lupine",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A variable lupine with flowers stacked in neat, separate whorls, ranging from pink and purple to white or pale yellow.",
+   "wf": true
+  },
+  {
+   "slug": "tomcat-clover",
+   "sci": "Trifolium willdenovii",
+   "common": "Tomcat clover",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The most common native clover of the county's grasslands, with purple-and-white flower heads set in a toothed, star-shaped cup.",
+   "wf": true
+  },
+  {
+   "slug": "spanish-lotus",
+   "sci": "Acmispon americanus",
+   "common": "Spanish lotus",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A sprawling, soft-hairy native with single small pea flowers that keeps blooming into summer and fall, long after most annuals have dried up.",
+   "wf": true
+  },
+  {
+   "slug": "birds-eye-gilia",
+   "sci": "Gilia tricolor",
+   "common": "Bird's-eye gilia",
+   "kingdom": "Plants",
+   "family": "Phlox family (Polemoniaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A grassland annual whose pale violet flowers have a dark purple ring around a golden throat, like a bird's eye.",
+   "wf": true
+  },
+  {
+   "slug": "evening-snow",
+   "sci": "Linanthus dichotomus",
+   "common": "Evening snow",
+   "kingdom": "Plants",
+   "family": "Phlox family (Polemoniaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A wiry annual of serpentine and rocky openings whose white flowers open in the late afternoon, scattering the ground with 'snow' at dusk.",
+   "wf": true
+  },
+  {
+   "slug": "false-babystars",
+   "sci": "Leptosiphon androsaceus",
+   "common": "False babystars",
+   "kingdom": "Plants",
+   "family": "Phlox family (Polemoniaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A dainty annual of grassy openings and oak woodland, with clusters of little starry flowers on hair-thin tubes.",
+   "wf": true
+  },
+  {
+   "slug": "baby-blue-eyes",
+   "sci": "Nemophila menziesii",
+   "common": "Baby blue eyes",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "One of the first and best-loved spring flowers, opening sky-blue bowls with white centers in grassland and along woodland edges.",
+   "wf": true
+  },
+  {
+   "slug": "canyon-nemophila",
+   "sci": "Nemophila heterophylla",
+   "common": "Canyon nemophila",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small, sprawling white-flowered nemophila of shady oak woodland and canyon slopes.",
+   "wf": true
+  },
+  {
+   "slug": "common-phacelia",
+   "sci": "Phacelia distans",
+   "common": "Common phacelia",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A bristly annual of scrub, woodland edges and disturbed ground, its pale lavender flowers unrolling along coiled stems.",
+   "wf": true
+  },
+  {
+   "slug": "common-fiddleneck",
+   "sci": "Amsinckia menziesii",
+   "common": "Common fiddleneck",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A bristly native named for its coiled flower spike, common in grassland and disturbed ground. Its bristles irritate skin, and it can be toxic to livestock.",
+   "wf": true
+  },
+  {
+   "slug": "rusty-popcorn-flower",
+   "sci": "Plagiobothrys nothofulvus",
+   "common": "Rusty popcorn flower",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The white 'popcorn' sprinkled through spring grassland. Its stems and roots hold a purple dye that stains your fingers.",
+   "wf": true
+  },
+  {
+   "slug": "whispering-bells",
+   "sci": "Emmenanthe penduliflora",
+   "common": "Whispering bells",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A fire-follower of chaparral, with sticky, fragrant leaves and pale yellow bells that dry papery and rustle in the wind.",
+   "wf": true
+  },
+  {
+   "slug": "fiesta-flower",
+   "sci": "Pholistoma auritum",
+   "common": "Fiesta flower",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A scrambling annual of shady oak woodland whose lavender flowers are striped like festival bunting. Its stems cling to clothing with tiny hooked prickles.",
+   "wf": true
+  },
+  {
+   "slug": "elegant-clarkia",
+   "sci": "Clarkia unguiculata",
+   "common": "Elegant clarkia",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall, late-spring clarkia of oak woodland, its four petals narrowed to slender stalks like little paddles.",
+   "wf": true
+  },
+  {
+   "slug": "winecup-clarkia",
+   "sci": "Clarkia purpurea",
+   "common": "Winecup clarkia",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small clarkia of grassland and open woodland with wine-colored cups that bloom as the hills turn gold.",
+   "wf": true
+  },
+  {
+   "slug": "farewell-to-spring",
+   "sci": "Clarkia rubicunda",
+   "common": "Farewell-to-spring",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "Its pink cups open as the grass dries, the traditional sign that spring is over. The seeds of clarkias were gathered and eaten by California peoples.",
+   "wf": true
+  },
+  {
+   "slug": "red-ribbons",
+   "sci": "Clarkia concinna",
+   "common": "Red ribbons",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A clarkia of shady woodland banks whose bright pink petals are each divided into three ribbon-like lobes.",
+   "wf": true
+  },
+  {
+   "slug": "purple-owls-clover",
+   "sci": "Castilleja exserta",
+   "common": "Purple owl's clover",
+   "kingdom": "Plants",
+   "family": "Broomrape family (Orobanchaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The magenta spikes that tint spring grassland purple. Not a clover at all, it is a relative of paintbrush that taps the roots of neighboring plants.",
+   "wf": true
+  },
+  {
+   "slug": "dense-flower-owls-clover",
+   "sci": "Castilleja densiflora",
+   "common": "Dense-flower owl's clover",
+   "kingdom": "Plants",
+   "family": "Broomrape family (Orobanchaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A grassland owl's clover with crowded pink-purple and white spikes, often on serpentine.",
+   "wf": true
+  },
+  {
+   "slug": "valley-tassels",
+   "sci": "Castilleja attenuata",
+   "common": "Valley tassels",
+   "kingdom": "Plants",
+   "family": "Broomrape family (Orobanchaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A slender owl's clover of grassland with creamy, purple-dotted flowers like little tassels.",
+   "wf": true
+  },
+  {
+   "slug": "butter-and-eggs",
+   "sci": "Triphysaria eriantha",
+   "common": "Butter-and-eggs",
+   "kingdom": "Plants",
+   "family": "Broomrape family (Orobanchaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "Also called Johnny-tuck: a low grassland annual whose pouched yellow-and-white flowers can color the ground in spring.",
+   "wf": true
+  },
+  {
+   "slug": "chinese-houses",
+   "sci": "Collinsia heterophylla",
+   "common": "Chinese houses",
+   "kingdom": "Plants",
+   "family": "Plantain family (Plantaginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A shade-loving annual of oak woodland whose two-toned flowers stack in rings up the stem like the tiers of a pagoda.",
+   "wf": true
+  },
+  {
+   "slug": "california-goldfields",
+   "sci": "Lasthenia californica",
+   "common": "California goldfields",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tiny golden daisy that can carpet grassland and serpentine flats solid yellow in early spring.",
+   "wf": true
+  },
+  {
+   "slug": "tidy-tips",
+   "sci": "Layia platyglossa",
+   "common": "Tidy tips",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A cheerful grassland daisy whose yellow rays end in crisp white tips.",
+   "wf": true
+  },
+  {
+   "slug": "common-madia",
+   "sci": "Madia elegans",
+   "common": "Common madia",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall summer tarweed whose yellow daisies open late in the day. Madia seeds were gathered for food and pressed for oil.",
+   "wf": true
+  },
+  {
+   "slug": "hayfield-tarweed",
+   "sci": "Hemizonia congesta",
+   "common": "Hayfield tarweed",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The white summer daisy of dry grassland, blooming long after the grass has browned and filling the air with a resinous smell.",
+   "wf": true
+  },
+  {
+   "slug": "blow-wives",
+   "sci": "Achyrachaena mollis",
+   "common": "Blow wives",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "An unassuming grassland daisy that is most noticeable in seed, when it forms a glistening silver puff.",
+   "wf": true
+  },
+  {
+   "slug": "silver-puffs",
+   "sci": "Uropappus lindleyi",
+   "common": "Silver puffs",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A grassland relative of dandelions whose seed heads open into silvery, star-shaped puffs.",
+   "wf": true
+  },
+  {
+   "slug": "annual-agoseris",
+   "sci": "Agoseris heterophylla",
+   "common": "Annual agoseris",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small native 'mountain dandelion' of spring grassland, with yellow heads on bare stalks and milky sap.",
+   "wf": true
+  },
+  {
+   "slug": "california-chicory",
+   "sci": "Rafinesquia californica",
+   "common": "California chicory",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall native of chaparral and burns with white, dandelion-like flowers streaked rose on the back.",
+   "wf": true
+  },
+  {
+   "slug": "red-maids",
+   "sci": "Calandrinia menziesii",
+   "common": "Red maids",
+   "kingdom": "Plants",
+   "family": "Miner's lettuce family (Montiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A low, fleshy annual with glossy magenta flowers that open only in sunshine. Its shiny black seeds were an important food for California peoples.",
+   "wf": true
+  },
+  {
+   "slug": "tall-annual-willowherb",
+   "sci": "Epilobium brachycarpum",
+   "common": "Tall annual willowherb",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A wiry summer annual of dry grassland and roadsides, with small notched pink flowers when little else is blooming.",
+   "wf": true
+  },
+  {
+   "slug": "vinegarweed",
+   "sci": "Trichostema lanceolatum",
+   "common": "Vinegarweed",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A late-summer mint of dry grassland whose sticky leaves smell strongly of vinegar. Its arching stamens give it the other name 'blue curls'.",
+   "wf": true
+  },
+  {
+   "slug": "long-spurred-plectritis",
+   "sci": "Plectritis ciliosa",
+   "common": "Long-spurred plectritis",
+   "kingdom": "Plants",
+   "family": "Valerian family (Valerianaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small spring annual of moist grassy slopes with dense heads of tiny pink, spurred flowers.",
+   "wf": true
+  },
+  {
+   "slug": "redstem-filaree",
+   "sci": "Erodium cicutarium",
+   "common": "Redstem filaree",
+   "kingdom": "Plants",
+   "family": "Geranium family (Geraniaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A Mediterranean annual so widespread it arrived with the first Spanish livestock. Its beaked seeds corkscrew themselves into the soil.",
+   "wf": true
+  },
+  {
+   "slug": "rose-clover",
+   "sci": "Trifolium hirtum",
+   "common": "Rose clover",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A Mediterranean clover once seeded on rangeland, now one of the most common clovers in the county's grassland.",
+   "wf": true
+  },
+  {
+   "slug": "hairy-vetch",
+   "sci": "Vicia villosa",
+   "common": "Hairy vetch",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A European vine of roadsides and field edges, climbing by tendrils with long one-sided spikes of violet flowers.",
+   "wf": true
+  },
+  {
+   "slug": "scarlet-pimpernel",
+   "sci": "Lysimachia arvensis",
+   "common": "Scarlet pimpernel",
+   "kingdom": "Plants",
+   "family": "Primrose family (Primulaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A low European annual of gardens and disturbed ground, its little salmon flowers closing when clouds come over: 'the poor man's weatherglass.' It is mildly toxic.",
+   "wf": true
+  },
+  {
+   "slug": "yellow-star-thistle",
+   "sci": "Centaurea solstitialis",
+   "common": "Yellow star-thistle",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "One of California's worst invasive weeds, spreading through dry grassland and roadsides in summer. Its spiny heads injure animals and it is toxic to horses.",
+   "wf": true
+  },
+  {
+   "slug": "windmill-pink",
+   "sci": "Silene gallica",
+   "common": "Windmill pink",
+   "kingdom": "Plants",
+   "family": "Pink family (Caryophyllaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A small European annual of grassland and disturbed ground, with pale petals twisted like a windmill.",
+   "wf": true
+  },
+  {
+   "slug": "bur-clover",
+   "sci": "Medicago polymorpha",
+   "common": "Bur clover",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized",
+   "summary": "A sprawling Mediterranean clover of lawns, roadsides and pasture, known by its coiled, spiny seed burs.",
+   "wf": true
   }
  ]
 }

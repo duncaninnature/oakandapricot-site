@@ -163,6 +163,8 @@ for p in pages:
     cards = []
     if p.get("key"):
         cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in the Tree ID Field Guide</span></a>')
+    if p.get("wf"):
+        cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Annual Wildflowers key</span></a>')
     if p.get("eth"):
         e = p["eth"]
         cards.append(f'<a class="card" href="/ethnobotany/{e["page"]}/"><b>Edible {E(e["label"])} →</b><span>History, harvest and recipes in the South Bay Ethnobotany guide</span></a>')
@@ -328,4 +330,16 @@ for f in sorted((root / "ethnobotany").glob("*/index.html")):
         t = t.replace("\n\n    <h2>Sources</h2>",
                       f'\n\n    <!-- nature-link --><h2>Santa Clara County Species List</h2>\n    <p>{lab}: {links}</p><!-- /nature-link -->\n\n    <h2>Sources</h2>', 1)
     f.write_text(t)
-print(len(pages), "species pages")
+# ---- Annual Wildflowers key: inject traits merged with names from plants.json
+wfp = root / "wildflowers" / "index.html"
+wfd = json.loads((root / "data" / "wildflowers.json").read_text())["species"]
+allp = {p["slug"]: p for p in plants if p.get("slug")}
+merged = []
+for s in wfd:
+    p = allp[s["slug"]]
+    merged.append({**s, "sci": taxon(p["sci"]) if "×" not in p["sci"] else p["sci"], "common": p["common"], "family": p["family"],
+                   "origin": p["origin"], "originText": p["originText"], "seen": bool(p.get("seen"))})
+wt = wfp.read_text()
+wt = re.sub(r"/\*WF\*/.*?/\*END WF\*/", lambda m: "/*WF*/" + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + "/*END WF*/", wt, flags=re.S)
+wfp.write_text(wt)
+print(len(pages), "species pages,", len(merged), "wildflowers")
