@@ -63,7 +63,8 @@
     "m"
    ],
    "lt": [
-    "simple"
+    "simple",
+    "grass"
    ],
    "ls": [
     "m"
@@ -141,7 +142,8 @@
    ],
    "tt": "1",
    "form": [
-    "pea"
+    "pea",
+    "spike"
    ],
    "pet": null,
    "fs": [
@@ -185,7 +187,8 @@
    ],
    "tt": "1",
    "form": [
-    "pea"
+    "pea",
+    "spike"
    ],
    "pet": null,
    "fs": [
@@ -225,7 +228,8 @@
    ],
    "tt": "1",
    "form": [
-    "pea"
+    "pea",
+    "spike"
    ],
    "pet": null,
    "fs": [
@@ -271,7 +275,8 @@
    ],
    "tt": "b",
    "form": [
-    "pea"
+    "pea",
+    "spike"
    ],
    "pet": null,
    "fs": [
@@ -453,7 +458,8 @@
     "m"
    ],
    "lt": [
-    "divided"
+    "divided",
+    "palmate"
    ],
    "ls": [
     "s"
@@ -495,7 +501,8 @@
     "s"
    ],
    "lt": [
-    "divided"
+    "divided",
+    "palmate"
    ],
    "ls": [
     "s"
@@ -885,7 +892,8 @@
     "m"
    ],
    "lt": [
-    "simple"
+    "simple",
+    "grass"
    ],
    "ls": [
     "m"
@@ -991,7 +999,7 @@
     "smooth"
    ],
    "sc": 0,
-   "clue": "Four bright pink petals, each split into three ribbon-like lobes. Grows on shady banks.",
+   "clue": "Four bright pink petals, each split into three ribbon-like lobes. Grows on shady banks. Each 'ribbon' is one petal cut in three: count it as four petals.",
    "life": [
     "a"
    ]
@@ -1035,7 +1043,7 @@
     "hairy"
    ],
    "sc": 0,
-   "clue": "Dense spikes of magenta bracts with tiny flowers tipped white or yellow, like owl faces. Thread-like leaf lobes.",
+   "clue": "Dense spikes of magenta bracts with tiny flowers tipped white or yellow, like owl faces. Thread-like leaf lobes. The magenta is mostly bracts; the flowers are the little 'owl faces' between them.",
    "life": [
     "a"
    ]
@@ -1101,7 +1109,8 @@
     "s"
    ],
    "lt": [
-    "simple"
+    "simple",
+    "grass"
    ],
    "ls": [
     "m"
@@ -1225,7 +1234,8 @@
     "m"
    ],
    "lt": [
-    "simple"
+    "simple",
+    "grass"
    ],
    "ls": [
     "s",
@@ -1344,7 +1354,7 @@
     "white",
     "yellow"
    ],
-   "tt": "0",
+   "tt": "b",
    "form": [
     "daisy"
    ],
@@ -1442,7 +1452,8 @@
    ],
    "lt": [
     "simple",
-    "toothed"
+    "toothed",
+    "grass"
    ],
    "ls": [
     "m",
@@ -1520,7 +1531,8 @@
    ],
    "tt": "b",
    "form": [
-    "dandelion"
+    "dandelion",
+    "daisy"
    ],
    "pet": null,
    "fs": [
@@ -1861,7 +1873,7 @@
    "col": [
     "pink"
    ],
-   "tt": "0",
+   "tt": "b",
    "form": [
     "head",
     "pea"
@@ -1908,7 +1920,8 @@
    ],
    "tt": "b",
    "form": [
-    "pea"
+    "pea",
+    "spike"
    ],
    "pet": null,
    "fs": [
@@ -2210,14 +2223,16 @@
    ],
    "tt": "b",
    "form": [
-    "spurred"
+    "spurred",
+    "spike"
    ],
    "pet": "5",
    "fs": [
     "m"
    ],
    "lt": [
-    "divided"
+    "divided",
+    "palmate"
    ],
    "ls": [
     "m",
@@ -2253,7 +2268,8 @@
    ],
    "tt": "b",
    "form": [
-    "spurred"
+    "spurred",
+    "spike"
    ],
    "pet": "5",
    "fs": [
@@ -2261,7 +2277,8 @@
     "l"
    ],
    "lt": [
-    "divided"
+    "divided",
+    "palmate"
    ],
    "ls": [
     "m"
@@ -2295,14 +2312,16 @@
    ],
    "tt": "b",
    "form": [
-    "spurred"
+    "spurred",
+    "spike"
    ],
    "pet": "5",
    "fs": [
     "m"
    ],
    "lt": [
-    "divided"
+    "divided",
+    "palmate"
    ],
    "ls": [
     "m"
@@ -2320,7 +2339,8 @@
     "c"
    ],
    "tex": [
-    "smooth"
+    "smooth",
+    "hairy"
    ],
    "sc": 0,
    "life": [
@@ -2428,7 +2448,8 @@
    ],
    "pet": "6",
    "fs": [
-    "m"
+    "m",
+    "l"
    ],
    "lt": [
     "grass"
@@ -2466,7 +2487,7 @@
    "form": [
     "open"
    ],
-   "pet": "3",
+   "pet": "3 6",
    "fs": [
     "l"
    ],
@@ -2493,7 +2514,7 @@
    "life": [
     "p"
    ],
-   "clue": "Three broad, golden petals forming a cup, marked inside with red-brown lines and a dark blotch."
+   "clue": "Three broad, golden petals forming a cup, marked inside with red-brown lines and a dark blotch. Three broad petals, with three narrow green sepals showing between them."
   },
   {
    "slug": "white-globe-lily",
@@ -2506,7 +2527,7 @@
    "form": [
     "bell"
    ],
-   "pet": "3",
+   "pet": "3 6",
    "fs": [
     "m",
     "l"
@@ -2535,7 +2556,7 @@
    "life": [
     "p"
    ],
-   "clue": "Nodding, closed white globes like paper lanterns, sometimes blushed pink, on branching stems in the shade."
+   "clue": "Nodding, closed white globes like paper lanterns, sometimes blushed pink, on branching stems in the shade. Three petals inside, three smaller sepals outside."
   },
   {
    "slug": "soap-plant",
@@ -2590,7 +2611,7 @@
    "form": [
     "reflexed"
    ],
-   "pet": "5",
+   "pet": "4 5",
    "fs": [
     "s",
     "m"
@@ -2633,7 +2654,7 @@
    "form": [
     "open"
    ],
-   "pet": "6",
+   "pet": "5 6",
    "fs": [
     "m"
    ],
@@ -2744,7 +2765,7 @@
    "life": [
     "p"
    ],
-   "clue": "Blue-purple stars with a yellow eye on flat, grass-like stems. Not a grass: it is an iris."
+   "clue": "Blue-purple stars with a yellow eye on flat, grass-like stems. Not a grass: it is an iris. Its six 'petals' are three petals and three look-alike sepals, together called tepals."
   },
   {
    "slug": "yarrow",
@@ -2760,7 +2781,8 @@
    "pet": null,
    "fs": [
     "t",
-    "s"
+    "s",
+    "l"
    ],
    "lt": [
     "divided"
@@ -2789,7 +2811,7 @@
    "life": [
     "p"
    ],
-   "clue": "Flat-topped clusters of tiny white flower heads over feathery, finely divided, aromatic leaves."
+   "clue": "Flat-topped clusters of tiny white flower heads over feathery, finely divided, aromatic leaves. Each 'flower' in the cluster is a tiny daisy head with about five rays."
   },
   {
    "slug": "naked-buckwheat",
@@ -2806,7 +2828,8 @@
    ],
    "pet": null,
    "fs": [
-    "t"
+    "t",
+    "s"
    ],
    "lt": [
     "simple"
@@ -2885,16 +2908,19 @@
     "white",
     "pink"
    ],
-   "tt": "0",
+   "tt": "b",
    "form": [
-    "cluster"
+    "cluster",
+    "head"
    ],
    "pet": "5",
    "fs": [
-    "s"
+    "s",
+    "m"
    ],
    "lt": [
-    "simple"
+    "simple",
+    "grass"
    ],
    "ls": [
     "m",
@@ -3087,7 +3113,7 @@
    "life": [
     "p"
    ],
-   "clue": "Spikes of scarlet bracts hiding narrow green flowers, on green, hairy stems."
+   "clue": "Spikes of scarlet bracts hiding narrow green flowers, on green, hairy stems. The red color is in bracts, leafy parts around the flowers, not the petals."
   },
   {
    "slug": "woolly-paintbrush",
@@ -3096,7 +3122,7 @@
     "red",
     "orange"
    ],
-   "tt": "0",
+   "tt": "b",
    "form": [
     "spike"
    ],
@@ -3131,7 +3157,7 @@
    "life": [
     "p"
    ],
-   "clue": "Orange-red paintbrush on a bushy plant covered in white, woolly hairs."
+   "clue": "Orange-red paintbrush on a bushy plant covered in white, woolly hairs. The color is in bracts, leafy parts around the flowers, not the petals."
   },
   {
    "slug": "checkerbloom",
@@ -3150,7 +3176,8 @@
    ],
    "lt": [
     "toothed",
-    "divided"
+    "divided",
+    "palmate"
    ],
    "ls": [
     "m"
@@ -3182,7 +3209,8 @@
    ],
    "tt": "1",
    "form": [
-    "open"
+    "open",
+    "cluster"
    ],
    "pet": "6",
    "fs": [
@@ -3222,7 +3250,8 @@
     "red",
     "purple",
     "white",
-    "yellow"
+    "yellow",
+    "brown"
    ],
    "tt": "0",
    "form": [
@@ -3265,7 +3294,8 @@
    "obs": 898,
    "col": [
     "purple",
-    "yellow"
+    "yellow",
+    "brown"
    ],
    "tt": "1",
    "form": [
@@ -3344,13 +3374,14 @@
    "life": [
     "p"
    ],
-   "clue": "Small white flowers with three-lobed petals on slender stalks above round, lobed basal leaves."
+   "clue": "Small white flowers with three-lobed petals on slender stalks above round, lobed basal leaves. Five petals, each cut into three lobes, so it can look like more."
   },
   {
    "slug": "indian-warrior",
    "obs": 1326,
    "col": [
-    "red"
+    "red",
+    "brown"
    ],
    "tt": "0",
    "form": [
@@ -3394,7 +3425,8 @@
    "obs": 1014,
    "col": [
     "red",
-    "purple"
+    "purple",
+    "brown"
    ],
    "tt": "0",
    "form": [
@@ -3528,7 +3560,8 @@
    ],
    "tt": "0",
    "form": [
-    "dandelion"
+    "dandelion",
+    "daisy"
    ],
    "pet": null,
    "fs": [
@@ -3573,7 +3606,9 @@
    ],
    "pet": null,
    "fs": [
-    "t"
+    "t",
+    "m",
+    "l"
    ],
    "lt": [
     "divided"
@@ -3737,7 +3772,7 @@
     "bell",
     "open"
    ],
-   "pet": "5",
+   "pet": null,
    "fs": [
     "m"
    ],
@@ -3749,7 +3784,9 @@
     "m"
    ],
    "ht": [
-    "low"
+    "low",
+    "mid",
+    "tall"
    ],
    "mo": [
     4,
@@ -3826,7 +3863,8 @@
     "s"
    ],
    "lt": [
-    "divided"
+    "divided",
+    "toothed"
    ],
    "ls": [
     "l"
@@ -3870,7 +3908,8 @@
     "l"
    ],
    "lt": [
-    "divided"
+    "divided",
+    "toothed"
    ],
    "ls": [
     "l"
@@ -3904,7 +3943,7 @@
     "blue",
     "purple"
    ],
-   "tt": "0",
+   "tt": "b",
    "form": [
     "open"
    ],
