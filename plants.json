@@ -592,7 +592,7 @@
     "g": "Willows",
     "sp": "lv"
    },
-   "seen": false
+   "seen": true
   },
   {
    "slug": "pacific-willow",
@@ -1720,7 +1720,7 @@
     "g": "Cypresses",
     "sp": "az"
    },
-   "seen": false,
+   "seen": true,
    "sjTrees": 88
   },
   {
@@ -3003,7 +3003,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "The state flower, blazing orange across hillsides and roadsides from late winter into summer. It grows as an annual or a short-lived perennial, and its petals close every evening and on cloudy days.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "cream-cups",
@@ -3157,7 +3158,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A bristly annual of scrub, woodland edges and disturbed ground, its pale lavender flowers unrolling along coiled stems.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "common-fiddleneck",
@@ -3168,7 +3170,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A bristly native named for its coiled flower spike, common in grassland and disturbed ground. Its bristles irritate skin, and it can be toxic to livestock.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "rusty-popcorn-flower",
@@ -3256,7 +3259,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "The magenta spikes that tint spring grassland purple. Not a clover at all, it is a relative of paintbrush that taps the roots of neighboring plants.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "dense-flower-owls-clover",
@@ -3465,7 +3469,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A European vine of roadsides and field edges, climbing by tendrils with long one-sided spikes of violet flowers.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "scarlet-pimpernel",
@@ -3509,7 +3514,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A sprawling Mediterranean clover of lawns, roadsides and pasture, known by its coiled, spiny seed burs.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "western-larkspur",
@@ -3520,7 +3526,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A native larkspur of grassland and oak woodland edges with tall spikes of deep blue, spurred flowers in late spring. Like all larkspurs it is poisonous, especially to cattle.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "royal-larkspur",
@@ -3553,7 +3560,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "One of the first native bulbs to bloom, raising tight lavender-blue heads on bare stalks through grassland and woodland. Its corms were a staple food of California peoples.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "harvest-brodiaea",
@@ -3586,7 +3594,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A golden native lily of grassland, its three-petaled cups painted inside with fine red-brown markings.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "white-globe-lily",
@@ -3597,7 +3606,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "Also called fairy lantern: a native lily of shady slopes with nodding white globes that never fully open.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "soap-plant",
@@ -3608,7 +3618,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A native bulb with wavy, strap-like leaves and starry white flowers that open at dusk. California peoples used the bulb for soap and its fibrous husk for brushes.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "padres-shooting-star",
@@ -3641,7 +3652,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "California's golden violet, scattering grassy slopes with yellow in late winter. It is the host plant of the callippe silverspot butterfly.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "blue-eyed-grass",
@@ -3652,7 +3664,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small native iris of grassland with blue-purple, yellow-eyed flowers on flat, grassy stems.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "yarrow",
@@ -3663,7 +3676,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A tough native perennial with flat white flower clusters and feathery, pungent leaves, found from grassland to roadsides.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "naked-buckwheat",
@@ -3685,7 +3699,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "The scarlet trumpet of dry rocky slopes at the end of summer, when hummingbirds depend on it.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "narrowleaf-milkweed",
@@ -3696,7 +3711,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "The native milkweed of the valley, a host plant for monarch butterflies, with pinkish-white flower clusters and narrow whorled leaves.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "great-valley-gumplant",
@@ -3839,7 +3855,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A native mint of dry slopes with lavender flower heads and leaves that make a fragrant tea.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "foothill-penstemon",
@@ -3850,7 +3867,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A native penstemon of dry slopes with tubular flowers in a striking blue.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "chicory",
@@ -3861,7 +3879,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A European roadside perennial with sky-blue flowers on stiff, wiry stems through summer and fall. Its roasted root is a coffee substitute, and its leaves are a bitter salad green.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "fennel",
@@ -3872,7 +3891,8 @@
    "origin": "invasive",
    "originText": "Invasive",
    "summary": "A Mediterranean herb run wild along roadsides and fields, tall and feathery with a strong licorice smell. It is rated a high-impact invasive in California.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "hairy-cats-ear",
@@ -3894,7 +3914,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A creeping European morning glory with white-to-pink funnel flowers and arrowhead leaves. Its deep roots make it one of the hardest weeds to get rid of.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "milk-thistle",
@@ -3905,7 +3926,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A Mediterranean thistle of pastures and roadsides with big purple heads and white-marbled leaves.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "italian-thistle",
@@ -3927,7 +3949,8 @@
    "origin": "invasive",
    "originText": "Invasive",
    "summary": "A tall, very spiny European thistle of pastures and creek flats, flowering purple through summer and fall.",
-   "wf": true
+   "wf": true,
+   "seen": true
   },
   {
    "slug": "big-periwinkle",
@@ -3954,7 +3977,8 @@
     "sp": "ps"
    },
    "sj": true,
-   "sjTrees": 580
+   "sjTrees": 580,
+   "seen": true
   },
   {
    "slug": "mexican-fan-palm",
@@ -3965,7 +3989,8 @@
    "origin": "planted",
    "originText": "Planted (Baja California), naturalizing",
    "summary": "The tall, skinny palm of the valley skyline, with a slender trunk and a small crown of fan-shaped fronds. Birds spread its seeds, so seedlings pop up in yards, fence lines and creek banks.",
-   "sjTrees": 5186
+   "sjTrees": 5186,
+   "seen": true
   },
   {
    "slug": "queen-palm",
@@ -3976,7 +4001,8 @@
    "origin": "planted",
    "originText": "Planted (South America)",
    "summary": "A feather palm with a smooth gray, ringed trunk and long, arching, plume-like fronds, common in front yards and park strips. It bears hanging clusters of orange, date-like fruit.",
-   "sjTrees": 3713
+   "sjTrees": 3713,
+   "seen": true
   },
   {
    "slug": "glossy-privet",
@@ -4002,7 +4028,8 @@
     "g": "Maples",
     "sp": "pl"
    },
-   "sjTrees": 2666
+   "sjTrees": 2666,
+   "seen": true
   },
   {
    "slug": "european-white-birch",
@@ -4024,7 +4051,8 @@
    "origin": "planted",
    "originText": "Planted (California desert native)",
    "summary": "California's only native palm, from desert oases in the south of the state. It is stouter and shorter than Mexican fan palm, with a thick trunk and a broad, open crown of gray-green fans.",
-   "sjTrees": 1667
+   "sjTrees": 1667,
+   "seen": true
   },
   {
    "slug": "evergreen-pear",
@@ -4061,7 +4089,8 @@
    "origin": "planted",
    "originText": "Planted (Mediterranean)",
    "summary": "A tough evergreen shrub, sometimes trained as a small tree, with narrow leathery leaves and pink, red or white flowers all summer. Every part of the plant is highly poisonous.",
-   "sjTrees": 1200
+   "sjTrees": 1200,
+   "seen": true
   },
   {
    "slug": "fern-pine",
@@ -4083,7 +4112,8 @@
    "origin": "planted",
    "originText": "Planted (hybrid)",
    "summary": "A hybrid madrone relative with peeling cinnamon-red bark, pink urn-shaped flowers in fall and winter, and warty red-and-yellow fruit. It is one of the most planted newer street trees.",
-   "sjTrees": 814
+   "sjTrees": 814,
+   "seen": true
   },
   {
    "slug": "chinese-juniper",
@@ -4109,7 +4139,8 @@
    "origin": "planted",
    "originText": "Planted (East Asia)",
    "summary": "A small tree with ferny, toothed leaflets, showy sprays of yellow flowers in early summer and papery, lantern-like seed pods. Chinese flame tree is its later-blooming cousin.",
-   "sjTrees": 801
+   "sjTrees": 801,
+   "seen": true
   },
   {
    "slug": "black-locust",
@@ -4120,7 +4151,8 @@
    "origin": "planted",
    "originText": "Planted (eastern US), naturalized",
    "summary": "A thorny, deeply furrowed tree with hanging clusters of fragrant white pea flowers in spring. It suckers from the roots and has naturalized along creeks and old homesteads. The flowers are edible; the bark, leaves and seeds are toxic.",
-   "sjTrees": 730
+   "sjTrees": 730,
+   "seen": true
   },
   {
    "slug": "mayten",
@@ -4142,7 +4174,8 @@
    "origin": "planted",
    "originText": "Planted (Europe)",
    "summary": "A neat, dense tree with pleated, toothed leaves and smooth, fluted gray bark, usually planted in its narrow, upright form 'Fastigiata'.",
-   "sjTrees": 635
+   "sjTrees": 635,
+   "seen": true
   },
   {
    "slug": "spanish-dagger",
@@ -4153,7 +4186,8 @@
    "origin": "planted",
    "originText": "Planted (southeastern US)",
    "summary": "A trunk-forming yucca with rosettes of stiff, sword-shaped leaves and tall spikes of creamy white, bell-shaped flowers.",
-   "sjTrees": 633
+   "sjTrees": 633,
+   "seen": true
   },
   {
    "slug": "canary-island-date-palm",
@@ -4164,7 +4198,8 @@
    "origin": "planted",
    "originText": "Planted (Canary Islands)",
    "summary": "A massive palm with a thick, diamond-patterned trunk and a huge crown of arching feather fronds, a landmark of older neighborhoods and avenues. Its lower leaflets are sharp spines.",
-   "sjTrees": 605
+   "sjTrees": 605,
+   "seen": true
   },
   {
    "slug": "tulip-tree",
@@ -4175,7 +4210,8 @@
    "origin": "planted",
    "originText": "Planted (eastern US)",
    "summary": "A tall, straight-trunked magnolia relative with distinctive four-lobed leaves that look cut off at the tip, and green-and-orange tulip-shaped flowers high in the crown. It drips honeydew from aphids in summer.",
-   "sjTrees": 593
+   "sjTrees": 593,
+   "seen": true
   },
   {
    "slug": "english-walnut",
@@ -4186,7 +4222,8 @@
    "origin": "planted",
    "originText": "Planted (Central Asia)",
    "summary": "The walnut of commerce, with smooth silver-gray bark and leaves of five to nine broad leaflets. The valley once had many walnut orchards, usually grafted onto native black walnut rootstock, which shows as a dark, rough trunk base.",
-   "sjTrees": 569
+   "sjTrees": 569,
+   "seen": true
   },
   {
    "slug": "brisbane-box",
@@ -4197,7 +4234,8 @@
    "origin": "planted",
    "originText": "Planted (Australia)",
    "summary": "A tidy evergreen eucalyptus relative with reddish, peeling bark, leathery leaves clustered at the branch tips and small, frilly white flowers.",
-   "sjTrees": 565
+   "sjTrees": 565,
+   "seen": true
   },
   {
    "slug": "purple-robe-locust",
@@ -4219,7 +4257,8 @@
    "origin": "planted",
    "originText": "Planted (hybrid)",
    "summary": "A hybrid of desert willow and catalpa with long, narrow leaves and clusters of pale pink or white trumpet flowers all summer.",
-   "sjTrees": 555
+   "sjTrees": 555,
+   "seen": true
   },
   {
    "slug": "blue-potato-bush",
@@ -4230,7 +4269,8 @@
    "origin": "planted",
    "originText": "Planted (South America)",
    "summary": "A sprawling shrub, often trained as a small standard tree, covered for most of the year in violet-blue flowers with yellow centers. Like many nightshades it is poisonous.",
-   "sjTrees": 554
+   "sjTrees": 554,
+   "seen": true
   },
   {
    "slug": "windmill-palm",
@@ -4241,7 +4281,8 @@
    "origin": "planted",
    "originText": "Planted (China)",
    "summary": "A small, cold-hardy fan palm whose slender trunk is wrapped in dark, hairy fiber.",
-   "sjTrees": 521
+   "sjTrees": 521,
+   "seen": true
   },
   {
    "slug": "myoporum",
@@ -4274,7 +4315,8 @@
    "origin": "invasive",
    "originText": "Invasive (China)",
    "summary": "A fast, weedy tree of vacant lots, alleys and creek banks, with very long leaves of many leaflets that smell rank when crushed. Each leaflet has one or two glandular teeth at its base. It spreads by root suckers and winged seeds.",
-   "sjTrees": 465
+   "sjTrees": 465,
+   "seen": true
   },
   {
    "slug": "tupelo",
@@ -4285,7 +4327,8 @@
    "origin": "planted",
    "originText": "Planted (eastern US)",
    "summary": "A neat, pyramidal tree with glossy, smooth-edged leaves that turn brilliant scarlet and orange in fall, increasingly planted as a street tree.",
-   "sjTrees": 448
+   "sjTrees": 448,
+   "seen": true
   },
   {
    "slug": "fraser-photinia",
@@ -4296,7 +4339,8 @@
    "origin": "planted",
    "originText": "Planted (hybrid)",
    "summary": "The hedge shrub with bright red new leaves, sometimes grown as a small tree. It bears flat clusters of white flowers in spring.",
-   "sjTrees": 419
+   "sjTrees": 419,
+   "seen": true
   },
   {
    "slug": "avocado",
@@ -4307,7 +4351,8 @@
    "origin": "planted",
    "originText": "Planted (Mexico and Central America)",
    "summary": "A dense evergreen tree with large, leathery leaves, grown in valley yards for its fruit. Old seedling trees can reach great size.",
-   "sjTrees": 394
+   "sjTrees": 394,
+   "seen": true
   },
   {
    "slug": "brazilian-pepper-tree",
@@ -4381,7 +4426,8 @@
     "g": "Ulmus",
     "sp": "ac"
    },
-   "sjTrees": 264
+   "sjTrees": 264,
+   "seen": true
   },
   {
    "slug": "cabbage-tree",
@@ -4414,7 +4460,8 @@
    "origin": "planted",
    "originText": "Planted (Australia)",
    "summary": "A shrub or small tree with bright red, bottlebrush-shaped flower spikes loved by hummingbirds, and stiff leaves that smell of lemon when crushed.",
-   "sjTrees": 187
+   "sjTrees": 187,
+   "seen": true
   },
   {
    "slug": "carrotwood",
@@ -4436,7 +4483,8 @@
    "origin": "planted",
    "originText": "Planted (hybrid)",
    "summary": "A small deciduous magnolia that covers its bare branches in large pink-and-white, goblet-shaped flowers in late winter.",
-   "sjTrees": 180
+   "sjTrees": 180,
+   "seen": true
   },
   {
    "slug": "weeping-bottlebrush",
@@ -4447,7 +4495,8 @@
    "origin": "planted",
    "originText": "Planted (Australia)",
    "summary": "A small tree with drooping branches and hanging red bottlebrush flowers.",
-   "sjTrees": 178
+   "sjTrees": 178,
+   "seen": true
   },
   {
    "slug": "bronze-loquat",
@@ -4458,7 +4507,8 @@
    "origin": "planted",
    "originText": "Planted (Taiwan)",
    "summary": "An ornamental loquat with coppery-red new leaves and creamy white flowers. Its small fruit is not the eating loquat.",
-   "sjTrees": 178
+   "sjTrees": 178,
+   "seen": true
   },
   {
    "slug": "oriental-arborvitae",
@@ -4484,7 +4534,8 @@
    "origin": "planted",
    "originText": "Planted (Southern California native)",
    "summary": "A blue-green oak native to Southern California, planted here as a drought-tolerant street tree. Leaves are flat, leathery and mostly smooth-edged.",
-   "sjTrees": 165
+   "sjTrees": 165,
+   "seen": true
   },
   {
    "slug": "blackwood-acacia",
@@ -4495,7 +4546,8 @@
    "origin": "planted",
    "originText": "Planted (Australia), naturalizing",
    "summary": "A dense evergreen with leathery, slightly curved 'leaves' (really flattened leafstalks) and pale yellow puffball flowers. It suckers from the roots and seeds itself around.",
-   "sjTrees": 157
+   "sjTrees": 157,
+   "seen": true
   },
   {
    "slug": "silk-oak",
@@ -4506,7 +4558,8 @@
    "origin": "planted",
    "originText": "Planted (Australia)",
    "summary": "A tall, narrow tree with ferny leaves, silvery underneath, and big orange-gold, comb-like flower clusters in spring. Its wood is brittle.",
-   "sjTrees": 152
+   "sjTrees": 152,
+   "seen": true
   },
   {
    "slug": "norfolk-island-pine",
@@ -4521,7 +4574,8 @@
     "g": "Conifers",
     "sp": "ar"
    },
-   "sjTrees": 140
+   "sjTrees": 140,
+   "seen": true
   },
   {
    "slug": "washington-hawthorn",
@@ -4543,7 +4597,8 @@
    "origin": "planted",
    "originText": "Planted (China)",
    "summary": "A glossy evergreen shrub with bronzy new growth, usually seen as a hedge and sometimes trained into a small tree.",
-   "sjTrees": 134
+   "sjTrees": 134,
+   "seen": true
   },
   {
    "slug": "flaxleaf-paperbark",
@@ -4576,7 +4631,8 @@
    "origin": "planted",
    "originText": "Planted (Japan and Korea)",
    "summary": "A dense evergreen shrub or small tree with thick, glossy, rounded leaves, smaller than glossy privet, and white flower clusters with a heavy scent.",
-   "sjTrees": 115
+   "sjTrees": 115,
+   "seen": true
   },
   {
    "slug": "hedge-maple",
@@ -4628,7 +4684,8 @@
    "origin": "planted",
    "originText": "Planted (Asia)",
    "summary": "A fast, umbrella-shaped tree with twice-divided leaves, fragrant lilac flowers in spring and hard yellow berries that hang on all winter. The berries are poisonous.",
-   "sjTrees": 99
+   "sjTrees": 99,
+   "seen": true
   },
   {
    "slug": "hopseed-bush",
@@ -4639,7 +4696,8 @@
    "origin": "planted",
    "originText": "Planted (warm regions worldwide)",
    "summary": "A tough evergreen shrub or small tree with narrow, willow-like leaves, often the purple-bronze form, and papery, winged, hop-like seed capsules.",
-   "sjTrees": 92
+   "sjTrees": 92,
+   "seen": true
   },
   {
    "slug": "brush-cherry",
@@ -4709,7 +4767,8 @@
    "origin": "planted",
    "originText": "Planted (central US)",
    "summary": "A coarse tree with huge heart-shaped leaves, frilly white flowers marked with purple and yellow, and long, hanging, bean-like pods.",
-   "sjTrees": 84
+   "sjTrees": 84,
+   "seen": true
   },
   {
    "slug": "eastern-black-walnut",
@@ -4768,7 +4827,8 @@
    "origin": "planted",
    "originText": "Planted (Japan and China)",
    "summary": "A narrow, upright evergreen conifer with long, flat, dark green leaves, stiffer and broader than those of fern pine. Common beside buildings and as a clipped column.",
-   "sjTrees": 67
+   "sjTrees": 67,
+   "seen": true
   },
   {
    "slug": "pecan",
@@ -4790,7 +4850,8 @@
    "origin": "planted",
    "originText": "Planted (Australia)",
    "summary": "A dense, dome-shaped evergreen with glossy, wavy-edged leaves, sweetly fragrant creamy flowers in spring and sticky orange seed capsules.",
-   "sjTrees": 56
+   "sjTrees": 56,
+   "seen": true
   },
   {
    "slug": "yellow-box",
@@ -4838,7 +4899,8 @@
    "origin": "planted",
    "originText": "Planted (California desert native)",
    "summary": "A small, airy tree of desert washes with long, narrow, willow-like leaves and pink to lavender trumpet flowers through summer. It is not a willow.",
-   "sjTrees": 47
+   "sjTrees": 47,
+   "seen": true
   },
   {
    "slug": "american-arborvitae",
@@ -4886,7 +4948,8 @@
    "origin": "planted",
    "originText": "Planted (East Asia)",
    "summary": "An upright deciduous shrub, often trained as a small tree, with three-lobed leaves and hollyhock-like flowers in white, pink or lavender in late summer.",
-   "sjTrees": 42
+   "sjTrees": 42,
+   "seen": true
   },
   {
    "slug": "king-palm",
@@ -4923,7 +4986,8 @@
    "origin": "planted",
    "originText": "Planted (Australia), naturalizing",
    "summary": "A small tree with feathery blue-gray leaves that covers itself in fragrant yellow puffball flowers in January and February. It is short-lived and seeds itself around.",
-   "sjTrees": 39
+   "sjTrees": 39,
+   "seen": true
   },
   {
    "slug": "smoke-tree",
@@ -4934,7 +4998,8 @@
    "origin": "planted",
    "originText": "Planted (southern Europe to China)",
    "summary": "A large shrub or small tree with rounded leaves, often purple, whose fading flower clusters turn into hazy, smoke-like plumes in summer.",
-   "sjTrees": 37
+   "sjTrees": 37,
+   "seen": true
   },
   {
    "slug": "tarata",
@@ -4956,7 +5021,8 @@
    "origin": "planted",
    "originText": "Planted (East Asia)",
    "summary": "A dense evergreen shrub, sometimes a small tree, with whorls of thick, blunt, dark green leaves and creamy flowers that smell of orange blossom.",
-   "sjTrees": 37
+   "sjTrees": 37,
+   "seen": true
   },
   {
    "slug": "pear",
@@ -4967,7 +5033,8 @@
    "origin": "planted",
    "originText": "Planted (Europe)",
    "summary": "The fruiting pear, once a major valley orchard crop. Old trees are tall and upright with glossy leaves, white spring blossom and dark, blocky bark.",
-   "sjTrees": 36
+   "sjTrees": 36,
+   "seen": true
   },
   {
    "slug": "western-redcedar",
@@ -4993,7 +5060,8 @@
    "origin": "planted",
    "originText": "Planted (Balkans)",
    "summary": "A big, coarse tree with hand-shaped leaves of seven leaflets, upright spikes of white flowers and spiny husks holding glossy brown seeds, which are poisonous.",
-   "sjTrees": 36
+   "sjTrees": 36,
+   "seen": true
   },
   {
    "slug": "mediterranean-fan-palm",
@@ -5026,7 +5094,8 @@
    "origin": "planted",
    "originText": "Planted (New Zealand)",
    "summary": "A fine-textured hedge and screen tree with small, wavy-edged leaves on thin black twigs and tiny dark purple flowers.",
-   "sjTrees": 30
+   "sjTrees": 30,
+   "seen": true
   },
   {
    "slug": "shore-pine",
@@ -5070,7 +5139,8 @@
    "origin": "planted",
    "originText": "Planted (eastern US)",
    "summary": "A small tree whose spring 'flowers' are really four white or pink bracts around a button of tiny true flowers. It needs some shade and water here.",
-   "sjTrees": 25
+   "sjTrees": 25,
+   "seen": true
   },
   {
    "slug": "cajeput-tree",
@@ -5103,7 +5173,8 @@
    "origin": "planted",
    "originText": "Planted (Australia)",
    "summary": "A glossy hedge and screen tree very like brush cherry, with bronzy new growth, white fluffy flowers and pink-red berries.",
-   "sjTrees": 24
+   "sjTrees": 24,
+   "seen": true
   },
   {
    "slug": "bigtooth-maple",
@@ -5125,7 +5196,8 @@
    "origin": "planted",
    "originText": "Planted (Mexico and Central America)",
    "summary": "A tree-sized, many-trunked yucca with a swollen base and soft-tipped, spineless leaves. Often listed as Yucca elephantipes.",
-   "sjTrees": 23
+   "sjTrees": 23,
+   "seen": true
   },
   {
    "slug": "date-palm",
