@@ -59,6 +59,7 @@ details.out ul{margin:.2rem 0;padding-left:1.1rem;color:var(--muted);font-size:.
 
   <h2 id="reshead">Plants that fit</h2>
   <p id="tally" aria-live="polite"></p>
+  <div id="rescue"></div>
   <ul class="res" id="res"></ul>
   <button type="button" class="act" id="more" hidden></button>
   <details class="out" id="outbox" hidden><summary id="outsum"></summary><ul id="out"></ul></details>
@@ -121,6 +122,14 @@ function render(){
   const any=Object.values(st).some(v=>v.length);
   $("barn").textContent=fit.length+" of "+PLANTS.length+" plants fit";
   $("tally").textContent=!any?"All "+PLANTS.length+" plants are still in. Answer a question above to start narrowing.":fit.length===0?"Nothing fits every answer. Undo the one you're least sure of.":fit.length===1?"One plant fits.":fit.length+" plants fit."+(fit.length>25?" Answer another question to narrow it.":"");
+  let rescue="";
+  if(any&&!fit.length){
+    const alt=[];
+    for(const k in st)if(st[k].length){const keep=st[k];st[k]=[];const n=PLANTS.filter(p=>!why(p)).length;st[k]=keep;if(n)alt.push([n,k])}
+    alt.sort((a,b)=>b[0]-a[0]);
+    rescue=alt.length?"<p class='aside'><b>One answer may be off.</b> Dropping it brings plants back:</p><div class='opts' style='margin-bottom:1rem'>"+alt.map(([n,k])=>{const q=Q.find(x=>x.k===k);return `<button type="button" data-drop="${k}">${esc(q.q)}<small>skip this one: ${n} ${n===1?"plant fits":"plants fit"}</small></button>`}).join("")+"</div>":"";
+  }
+  $("rescue").innerHTML=rescue;
   const show=!any?[]:showAll?fit:fit.slice(0,25);
   $("res").innerHTML=show.map(p=>`<li>${p.ph?`<img src="/nature/${p.s}/photo.jpg" alt="" loading="lazy">`:""}<span><a class="n" href="/nature/${p.s}/">${esc(p.n)}</a> <i>${esc(p.i)}</i><span class="f">${p.o==="n"?'<span class="tag n">Native</span>':p.o==="x"?'<span class="tag x">Invasive</span>':""}${facts(p)}</span><span class="tell">${esc(p.d)}</span><a class="lk" href="/nature/${p.s}/">Its page →</a>${p.k?` &nbsp; <a class="lk" href="${p.k}">Confirm it in the Tree ID Field Guide →</a>`:""}</span></li>`).join("");
   $("more").hidden=!(any&&fit.length>show.length);$("more").textContent="Show all "+fit.length;
@@ -130,6 +139,7 @@ function render(){
   history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:""));
 }
 document.addEventListener("click",e=>{
+  const d=e.target.closest("[data-drop]");if(d){st[d.dataset.drop]=[];showAll=false;render();return}
   const b=e.target.closest(".opts button");if(!b)return;
   const k=b.parentNode.dataset.k,v=b.dataset.v,q=Q.find(x=>x.k===k),a=st[k],i=a.indexOf(v);
   if(i>=0)a.splice(i,1);else{a.push(v);while(a.length>(q.multi||1))a.shift()}
