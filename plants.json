@@ -2840,6 +2840,17 @@
    "originText": "Planted (eastern Australia)",
    "summary": "A drought-tolerant street tree with long, narrow, drooping leaves on a weeping crown, and tiny white flowers. It is a citrus relative, not a willow.",
    "seen": true
+  },
+  {
+   "slug": "pokeweed",
+   "sci": "Phytolacca americana",
+   "common": "Pokeweed",
+   "kingdom": "Plants",
+   "family": "Pokeweed family (Phytolaccaceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "A tall, bushy perennial weed with magenta stems and drooping strings of glossy purple-black berries in late summer and fall. Every part is poisonous, roots most of all. In the Southeast, young spring shoots are boiled in several changes of water as 'poke sallet', but poisonings are common enough that this guide does not recommend eating it.",
+   "seen": true
   }
  ]
 }

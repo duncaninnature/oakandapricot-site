@@ -62,16 +62,16 @@
     </nav>
     <h1>Santa Clara County Species List</h1>
     <p class="lede">Every plant on Oak &amp; Apricot in one place: what it is, where it comes from, and links to key it out, eat it or learn more. Wild, naturalized and planted species from the Valley floor to the hills.</p>
-    <div class="branches" aria-label="Branches"><span class="on">Plants · 179</span><span class="off">Fungi · later</span><span class="off">Animals · later</span></div>
+    <div class="branches" aria-label="Branches"><span class="on">Plants · 180</span><span class="off">Fungi · later</span><span class="off">Animals · later</span></div>
     <input type="search" id="q" placeholder="Search by common or scientific name" aria-label="Search species">
     <div class="filter" role="group" aria-label="Filter by origin">
       <button type="button" data-o="all" aria-pressed="true">All</button>
       <button type="button" data-o="native" aria-pressed="false">Native 43</button>
       <button type="button" data-o="naturalized" aria-pressed="false">Naturalized 15</button>
-      <button type="button" data-o="invasive" aria-pressed="false">Invasive 5</button>
+      <button type="button" data-o="invasive" aria-pressed="false">Invasive 6</button>
       <button type="button" data-o="planted" aria-pressed="false">Planted 116</button>
     </div>
-    <label class="seenbox"><input type="checkbox" id="seen"> Only plants I've seen in the county (133)</label>
+    <label class="seenbox"><input type="checkbox" id="seen"> Only plants I've seen in the county (134)</label>
 
     <p class="shown" id="shown"></p>
     <h3 class="letter">A</h3>
@@ -249,6 +249,7 @@
       <li data-o="planted" data-seen="1" data-s="pineapple guava acca sellowiana myrtle family (myrtaceae)"><a href="/nature/pineapple-guava/"><b>Pineapple guava</b><span class="az-sci"><i>Acca sellowiana</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-seen="1" data-s="pineapple sage salvia elegans mint family (lamiaceae)"><a href="/nature/pineapple-sage/"><b>Pineapple sage</b><span class="az-sci"><i>Salvia elegans</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="native" data-seen="1" data-s="pineapple weed matricaria discoidea sunflower family (asteraceae)"><a href="/nature/pineapple-weed/"><b>Pineapple weed</b><span class="az-sci"><i>Matricaria discoidea</i></span></a><span class="tag native">Native</span></li>
+      <li data-o="invasive" data-seen="1" data-s="pokeweed phytolacca americana pokeweed family (phytolaccaceae)"><a href="/nature/pokeweed/"><b>Pokeweed</b><span class="az-sci"><i>Phytolacca americana</i></span></a><span class="tag invasive">Invasive</span></li>
       <li data-o="planted" data-seen="1" data-s="pomegranate punica granatum loosestrife family (lythraceae)"><a href="/nature/pomegranate/"><b>Pomegranate</b><span class="az-sci"><i>Punica granatum</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-seen="0" data-s="portugal laurel prunus lusitanica rose family (rosaceae)"><a href="/nature/portugal-laurel/"><b>Portugal laurel</b><span class="az-sci"><i>Prunus lusitanica</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="naturalized" data-seen="1" data-s="prickly pear opuntia ficus-indica cactus family (cactaceae)"><a href="/nature/prickly-pear/"><b>Prickly pear</b><span class="az-sci"><i>Opuntia ficus-indica</i></span></a><span class="tag naturalized">Naturalized</span></li>
@@ -328,7 +329,7 @@
         document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
         document.querySelectorAll("ul.az li").forEach(li => { const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!seenOnly() || li.dataset.seen === "1"); li.classList.toggle("hide", !ok); if (ok) n++; });
         document.querySelectorAll("ul.az").forEach(ul => { const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); });
-        document.getElementById("shown").textContent = n + " of 179 species";
+        document.getElementById("shown").textContent = n + " of 180 species";
       }
       document.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => { const o = b.dataset.o; if (o === "all") picked.clear(); else picked.has(o) ? picked.delete(o) : picked.add(o); apply(); }));
       q.addEventListener("input", apply); apply();
