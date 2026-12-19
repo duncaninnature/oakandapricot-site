@@ -17,6 +17,7 @@ button,select{font:inherit;color:inherit}
 button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acorn);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 16px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.homebtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:10px;background:#fffdf8;border:1px solid #ddd4c4;color:#1f3f2a;font:600 16px/1 Arial,Helvetica,sans-serif;text-decoration:none;box-sizing:border-box}
 </style>
 </head>
 <body>
@@ -24,7 +25,6 @@ button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visi
 <style>
 header{background:var(--field);color:var(--fieldink);padding:18px 0 16px}
 header .top{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between}
-.homebtn{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;margin:0 0 10px;border-radius:10px;border:1px solid currentColor;color:inherit;font-weight:700;text-decoration:none}
 header h1{font-size:clamp(30px,6vw,46px)}
 header p{margin:4px 0 0;opacity:.85;font-size:15px}
 .genus{display:flex;gap:8px;align-items:center}
@@ -36,7 +36,7 @@ header p{margin:4px 0 0;opacity:.85;font-size:15px}
 </style>
 <header>
  <div class="wrap">
-  <a class="homebtn" href="/">← Home</a>
+  <nav class="homebar" style="margin:0 0 12px"><a class="homebtn" href="/"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a></nav>
   <div class="top">
    <div><h1>Tree ID Field Guide</h1><p>Answer any question, in any order. Conflicting species grey out.</p></div>
    <label class="genus">Group <select id="genus" aria-label="Genus"></select></label>
