@@ -20,7 +20,8 @@ LOOKALIKES = [("chinese-hackberry", "chinese-elm"), ("european-hackberry", "chin
               ("catalina-cherry", "cherry-laurel"), ("hollyleaf-cherry", "toyon"), ("coast-live-oak", "holm-oak"),
               ("strawberry-tree", "manzanita"), ("italian-stone-pine", "aleppo-pine"), ("box-elder", "oregon-ash"),
               ("london-plane", "california-sycamore"), ("monterey-cypress", "leyland-cypress"), ("cherry-plum", "blireiana-plum"),
-              ("white-alder", "italian-alder"), ("coast-redwood", "giant-sequoia"), ("coast-redwood", "dawn-redwood")]
+              ("white-alder", "italian-alder"), ("coast-redwood", "giant-sequoia"), ("coast-redwood", "dawn-redwood"),
+              ("japanese-zelkova", "chinese-elm"), ("african-sumac", "peruvian-pepper-tree"), ("water-gum", "pohutukawa")]
 look = collections.defaultdict(list)
 for a, b in LOOKALIKES:
     if a in by_slug and b in by_slug:
@@ -74,10 +75,11 @@ def fmt_sci(sci):
 # Trees and large shrubs without a Tree ID entry that SelecTree covers.
 TREES = {"callery-pear", "carob", "fig", "loquat", "olive", "peruvian-pepper-tree", "pineapple-guava", "strawberry-tree", "sweet-bay",
          "linden", "mulberry", "persimmon", "pomegranate", "jujube", "citrus", "california-bay", "black-walnut", "toyon",
-         "western-redbud", "eastern-redbud", "blue-elderberry", "strawberry-guava", "natal-plum", "manzanita"}
+         "western-redbud", "eastern-redbud", "blue-elderberry", "strawberry-guava", "natal-plum", "manzanita",
+         "water-gum", "river-she-oak", "chinese-flame-tree", "honey-locust", "pohutukawa", "jacaranda", "crape-myrtle", "american-sweetgum", "california-buckeye", "catalina-ironwood", "chinese-tallow", "african-sumac", "chinese-pistache", "silk-tree", "camphor-tree", "southern-magnolia", "japanese-zelkova", "australian-willow"}
 
 # Planted species that are California natives, so Jepson and Calflora cover them.
-CA_PLANTED = {"monterey-pine", "torrey-pine", "catalina-cherry", "giant-sequoia", "incense-cedar", "monterey-cypress", "velvet-ash", "arizona-cypress"}
+CA_PLANTED = {"monterey-pine", "torrey-pine", "catalina-cherry", "giant-sequoia", "incense-cedar", "monterey-cypress", "velvet-ash", "arizona-cypress", "catalina-ironwood"}
 
 
 def taxon(sci):

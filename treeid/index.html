@@ -142,7 +142,7 @@ main{padding-bottom:24px!important}
 const G={
  Quercus:{
   label:'Oaks (Quercus)',note:'Oak values checked against Flora of North America vol. 3 and Trees and Shrubs Online, Dec 2026. Not confirmed there: pin and Shumard oak sinus depth, Shumard tufts, canyon live oak maturation, holm oak convexity.',tags:['Planted','CA native'],only:'Natives only',
-  order:'ag lo do ke wi ch be du su il vi ru co pa sh ph ro fr'.split(' '),
+  order:'ag lo do ke wi ch be du su il vi ru co pa sh ph ro fr ma'.split(' '),
   sp:{
    ag:['agrifolia','Coast live oak',1,'Strongly convex, wrinkled leaves; underside smooth or with hair tufts in vein axils (densely hairy in southern var. oxyadenia). Red-oak group, but acorns mature in one season.','FNA vol. 3 (Nixon 1997)'],
    lo:['lobata','Valley oak',1,'Moderately to deeply lobed, sinuses usually past halfway; underside whitish with star-shaped hairs. Long spindle-shaped nut, 3–6 cm, in a warty cup.','FNA vol. 3 (Nixon 1997)'],
@@ -161,29 +161,30 @@ const G={
    sh:['shumardii','Shumard oak',0,'Lobes widen toward the tip with several bristles; sinuses past halfway. Cup covers a quarter (var. shumardii) to a third (var. schneckii).','FNA vol. 3 (Nixon 1997); MDC field guide'],
    ph:['phellos','Willow oak',0,'Narrow, entire, willow-like leaves (5–12 × 1–2.5 cm) with a single bristle tip; hairless below.','FNA vol. 3 (Nixon 1997)'],
    ro:['robur','English oak',0,'Nearly stalkless leaves with ear-like basal lobes, hairless below; acorns on long slender stalks.','Trees and Shrubs Online'],
-   fr:['frainetto','Hungarian oak',0,'Very deeply lobed (half to three-quarters to midrib), ear-like base, very short petiole, downy gray-green below. Cup holds the lower half of the nut.','Trees and Shrubs Online']
+   fr:['frainetto','Hungarian oak',0,'Very deeply lobed (half to three-quarters to midrib), ear-like base, very short petiole, downy gray-green below. Cup holds the lower half of the nut.','Trees and Shrubs Online'],
+   ma:['macrocarpa','Bur oak',0,'Large leaves, widest above the middle, with a deep pair of middle sinuses nearly cutting the blade in two; underside pale and softly hairy. Cup deep, with a mossy fringe of long scales at the rim; acorns mature in one season.','FNA vol. 3 (Nixon 1997)']
   },
   groups:{habit:'Habit',leaf:'Leaf shape',surf:'Leaf surfaces',bark:'Bark',fruit:'Acorn & cup'},
   q:[
-   ['ever','habit','Evergreen? Leaves stay green through winter','Live oaks hold leaves year-round.','ynnnyyvyyyvnnnnnnn'],
-   ['shrub','habit','Usually a multi-stemmed shrub under about 5 m?','Chaparral and serpentine oaks.','nnnnvvyynnnnnnnnnn'],
-   ['lobed','leaf','Leaves clearly lobed, with sinuses between lobes?','Not just toothed or wavy.','nyvynnvnnnnyyyynyy'],
-   ['deep','leaf','Sinuses reach more than halfway to the midrib?','Judge on sun leaves.','nynynnnnnnnnyyynvy'],
-   ['bristle','leaf','Lobe tips or teeth end in a bristle or spine?','Run a finger along the margin.','ynnyvvyvnvnyyyyynn'],
-   ['convex','leaf','Leaf domed or cupped, edges curling under?','Upper surface bulges like a spoon back.','ynnnnnvyynnnnnnnnn'],
-   ['narrow','leaf','Leaf narrow and untoothed, over 4× as long as wide?','Willow-like.','nnnnnnnnnnnnnnnynn'],
-   ['auricle','leaf','Small ear-like lobes at the leaf base, petiole very short?','Look where blade meets stalk.','nnnnnnnnnnnnnnnnyy'],
-   ['small','leaf','Most leaves under about 4 cm long?','Measure typical mature leaves.','vnnnvvyyvnvnnnnnnn'],
-   ['blue','surf','Upper surface blue-gray or gray-green?','Not glossy dark green.','nnynnnnvnnnnnnnnnn'],
-   ['felt','surf','Underside pale and densely hairy or felted?','Hand lens: a mat of hairs, not just tufts.','nvvvnvvyyyynnnnnny'],
-   ['tufts','surf','Underside smooth except hair tufts in the vein angles?','Tufts sit where side veins leave the midrib.','ynnvnnnnnnnyyyynnn'],
-   ['green','surf','Underside nearly as green and glossy as the top?','Two-sided shine.','nnnnynnnnnnnnnnnnn'],
-   ['cork','bark','Bark thick and spongy, gives under a thumbnail?','True cork.','nnnnnnnnynnnnnnnnn'],
-   ['two','fruit','Small first-year acorns on new growth plus full-size ones on older wood?','Acorns take two seasons to mature.','nnnyyynnvnnyyyyynn'],
-   ['cup','fruit','Cup covers a third or more of the nut?','Deep cup rather than a saucer or beret.','vvnyynvyyyyvynvvvy'],
-   ['long','fruit','Nut slender and tapered, over 2× as long as wide?','','vyvnynnnvvnnnnnnvn'],
-   ['stalk','fruit','Acorns on a long stalk, over about 2 cm?','','nnnnnnnnvvvnnnnnyn'],
-   ['gold','fruit','Cup thick and covered in golden felt?','Like a fuzzy turban.','nnnnnynnnnnnnnnnnn']
+   ['ever','habit','Evergreen? Leaves stay green through winter','Live oaks hold leaves year-round.','ynnnyyvyyyvnnnnnnnn'],
+   ['shrub','habit','Usually a multi-stemmed shrub under about 5 m?','Chaparral and serpentine oaks.','nnnnvvyynnnnnnnnnnn'],
+   ['lobed','leaf','Leaves clearly lobed, with sinuses between lobes?','Not just toothed or wavy.','nyvynnvnnnnyyyynyyy'],
+   ['deep','leaf','Sinuses reach more than halfway to the midrib?','Judge on sun leaves.','nynynnnnnnnnyyynvyv'],
+   ['bristle','leaf','Lobe tips or teeth end in a bristle or spine?','Run a finger along the margin.','ynnyvvyvnvnyyyyynnn'],
+   ['convex','leaf','Leaf domed or cupped, edges curling under?','Upper surface bulges like a spoon back.','ynnnnnvyynnnnnnnnnn'],
+   ['narrow','leaf','Leaf narrow and untoothed, over 4× as long as wide?','Willow-like.','nnnnnnnnnnnnnnnynnn'],
+   ['auricle','leaf','Small ear-like lobes at the leaf base, petiole very short?','Look where blade meets stalk.','nnnnnnnnnnnnnnnnyyn'],
+   ['small','leaf','Most leaves under about 4 cm long?','Measure typical mature leaves.','vnnnvvyyvnvnnnnnnnn'],
+   ['blue','surf','Upper surface blue-gray or gray-green?','Not glossy dark green.','nnynnnnvnnnnnnnnnnn'],
+   ['felt','surf','Underside pale and densely hairy or felted?','Hand lens: a mat of hairs, not just tufts.','nvvvnvvyyyynnnnnnyy'],
+   ['tufts','surf','Underside smooth except hair tufts in the vein angles?','Tufts sit where side veins leave the midrib.','ynnvnnnnnnnyyyynnnn'],
+   ['green','surf','Underside nearly as green and glossy as the top?','Two-sided shine.','nnnnynnnnnnnnnnnnnn'],
+   ['cork','bark','Bark thick and spongy, gives under a thumbnail?','True cork.','nnnnnnnnynnnnnnnnnn'],
+   ['two','fruit','Small first-year acorns on new growth plus full-size ones on older wood?','Acorns take two seasons to mature.','nnnyyynnvnnyyyyynnn'],
+   ['cup','fruit','Cup covers a third or more of the nut?','Deep cup rather than a saucer or beret.','vvnyynvyyyyvynvvvyy'],
+   ['long','fruit','Nut slender and tapered, over 2× as long as wide?','','vyvnynnnvvnnnnnnvnn'],
+   ['stalk','fruit','Acorns on a long stalk, over about 2 cm?','','nnnnnnnnvvvnnnnnynn'],
+   ['gold','fruit','Cup thick and covered in golden felt?','Like a fuzzy turban.','nnnnnynnnnnnnnnnnnn']
   ]
  },
  'Gum trees':{

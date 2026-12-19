@@ -510,7 +510,7 @@
     "g": "Gum trees",
     "sp": "cc"
    },
-   "seen": false
+   "seen": true
   },
   {
    "slug": "spotted-gum",
@@ -2584,6 +2584,261 @@
     "page": "yerba-buena",
     "label": "tea and seasoning"
    },
+   "seen": true
+  },
+  {
+   "slug": "water-gum",
+   "sci": "Tristaniopsis laurina",
+   "common": "Water gum",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern Australia)",
+   "summary": "A tidy evergreen street and park tree with glossy, narrow leaves and small yellow flowers in early summer. Its smooth bark peels to show cream and orange patches.",
+   "seen": true
+  },
+  {
+   "slug": "river-she-oak",
+   "sci": "Casuarina cunninghamiana",
+   "common": "River she-oak",
+   "kingdom": "Plants",
+   "family": "She-oak family (Casuarinaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern Australia)",
+   "summary": "A wispy, pine-like tree whose 'needles' are really jointed green twigs with tiny leaves in whorls. It bears small woody cones and sighs in the wind.",
+   "seen": true
+  },
+  {
+   "slug": "chinese-flame-tree",
+   "sci": "Koelreuteria bipinnata",
+   "common": "Chinese flame tree",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern China)",
+   "summary": "A late-summer street tree with large, twice-divided leaves and sprays of yellow flowers followed by papery, salmon-pink seed capsules like little lanterns.",
+   "seen": true
+  },
+  {
+   "slug": "deodar-cedar",
+   "sci": "Cedrus deodara",
+   "common": "Deodar cedar",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (western Himalaya)",
+   "summary": "A big conifer with drooping branch tips and soft blue-green needles in tufts on short spurs. Its upright, barrel-shaped cones break apart on the tree.",
+   "key": {
+    "g": "Conifers",
+    "sp": "ce"
+   },
+   "seen": true
+  },
+  {
+   "slug": "honey-locust",
+   "sci": "Gleditsia triacanthos",
+   "common": "Honey locust",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (central and eastern US)",
+   "summary": "A light-shaded street and park tree with fine, feathery leaves that turn yellow in fall. Planted forms are thornless, and some drop long, twisting pods with sweet pulp inside.",
+   "eth": {
+    "page": "honey-locust",
+    "label": "pod pulp"
+   },
+   "seen": true
+  },
+  {
+   "slug": "pohutukawa",
+   "sci": "Metrosideros excelsa",
+   "common": "Pōhutukawa",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (New Zealand)",
+   "summary": "New Zealand Christmas tree: an evergreen with thick leaves, felted white below, and crimson pompom flowers in early summer. Older trees can drop aerial roots.",
+   "seen": true
+  },
+  {
+   "slug": "jacaranda",
+   "sci": "Jacaranda mimosifolia",
+   "common": "Jacaranda",
+   "kingdom": "Plants",
+   "family": "Bignonia family (Bignoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "The lavender-blue flowering tree of late spring, with ferny leaves and flat, round seed pods like castanets.",
+   "seen": true
+  },
+  {
+   "slug": "bur-oak",
+   "sci": "Quercus macrocarpa",
+   "common": "Bur oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (central and eastern US)",
+   "summary": "A Midwest white oak with huge leaves, nearly cut in two by a deep pair of middle sinuses, and acorns in deep cups with a mossy, fringed rim. Young trees are planted in a few San José parks.",
+   "key": {
+    "g": "Quercus",
+    "sp": "ma"
+   },
+   "seen": true
+  },
+  {
+   "slug": "crape-myrtle",
+   "sci": "Lagerstroemia indica and hybrids",
+   "common": "Crape myrtle",
+   "kingdom": "Plants",
+   "family": "Loosestrife family (Lythraceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A summer-flowering small tree with crinkled flowers in white, pink or red and smooth, mottled bark. Hybrids with L. fauriei, like 'Natchez', have cinnamon-and-cream trunks.",
+   "seen": true
+  },
+  {
+   "slug": "american-sweetgum",
+   "sci": "Liquidambar styraciflua",
+   "common": "American sweetgum",
+   "kingdom": "Plants",
+   "family": "Sweetgum family (Altingiaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "A common street tree with star-shaped, maple-like leaves that turn red and purple in fall, and spiky seed balls that litter sidewalks. Leaves are alternate, unlike maples.",
+   "seen": true
+  },
+  {
+   "slug": "california-buckeye",
+   "sci": "Aesculus californica",
+   "common": "California buckeye",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A low, spreading foothill tree with hand-shaped leaves, fragrant white flower spikes in May, and early leaf drop in summer. Its large shiny seeds are poisonous raw; Ohlone and other California peoples leached them as a famine food and used them to stun fish.",
+   "seen": true
+  },
+  {
+   "slug": "catalina-ironwood",
+   "sci": "Lyonothamnus floribundus",
+   "common": "Catalina ironwood",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (California Channel Islands)",
+   "summary": "A slender Channel Islands endemic with fern-like divided leaves, flat clusters of white flowers and shaggy, red-brown bark that peels in long strips.",
+   "seen": true
+  },
+  {
+   "slug": "chinese-tallow",
+   "sci": "Triadica sebifera",
+   "common": "Chinese tallow",
+   "kingdom": "Plants",
+   "family": "Spurge family (Euphorbiaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A fast-growing shade tree with poplar-like, long-pointed leaves that color brilliantly in fall and white, waxy seeds. It is a serious invader of wetlands in the southeastern US.",
+   "seen": true
+  },
+  {
+   "slug": "african-sumac",
+   "sci": "Searsia lancea",
+   "common": "African sumac",
+   "kingdom": "Plants",
+   "family": "Cashew family (Anacardiaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Africa)",
+   "summary": "A weeping evergreen with leaves of three narrow leaflets and dark, rough bark. Female trees bear clusters of small yellow-brown fruit.",
+   "eth": {
+    "page": "african-sumac",
+    "label": "fruit"
+   },
+   "seen": true
+  },
+  {
+   "slug": "indian-hawthorn",
+   "sci": "Rhaphiolepis indica",
+   "common": "Indian hawthorn",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern China)",
+   "summary": "A tough, evergreen landscape shrub with leathery toothed leaves, pink or white spring flowers and blue-black berries.",
+   "seen": true
+  },
+  {
+   "slug": "chinese-pistache",
+   "sci": "Pistacia chinensis",
+   "common": "Chinese pistache",
+   "kingdom": "Plants",
+   "family": "Cashew family (Anacardiaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "One of the Valley's best fall-color street trees, with feathery leaves of 10 to 12 leaflets that turn scarlet and orange. Female trees bear small red fruit that ripens blue.",
+   "eth": {
+    "page": "chinese-pistache",
+    "label": "young shoots"
+   },
+   "seen": true
+  },
+  {
+   "slug": "silk-tree",
+   "sci": "Albizia julibrissin",
+   "common": "Silk tree",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "A flat-topped small tree with ferny leaves that fold at night and pink, powder-puff flowers in summer, followed by flat pods.",
+   "seen": true
+  },
+  {
+   "slug": "camphor-tree",
+   "sci": "Cinnamomum camphora",
+   "common": "Camphor tree",
+   "kingdom": "Plants",
+   "family": "Laurel family (Lauraceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A big, round-headed evergreen with glossy leaves that smell of camphor when crushed, and small black berries. Its roots are hard on sidewalks.",
+   "seen": true
+  },
+  {
+   "slug": "southern-magnolia",
+   "sci": "Magnolia grandiflora",
+   "common": "Southern magnolia",
+   "kingdom": "Plants",
+   "family": "Magnolia family (Magnoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern US)",
+   "summary": "An evergreen with stiff, glossy leaves, often rusty below, and huge white, lemon-scented flowers in summer. The cone-like fruit splits to show red seeds.",
+   "eth": {
+    "page": "southern-magnolia",
+    "label": "flowers"
+   },
+   "seen": true
+  },
+  {
+   "slug": "japanese-zelkova",
+   "sci": "Zelkova serrata",
+   "common": "Japanese zelkova",
+   "kingdom": "Plants",
+   "family": "Elm family (Ulmaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan, Korea and China)",
+   "summary": "A vase-shaped elm relative planted as a street tree. Leaves are sharply toothed with straight side veins; the bark is smooth gray, flaking in patches with age.",
+   "seen": true
+  },
+  {
+   "slug": "australian-willow",
+   "sci": "Geijera parviflora",
+   "common": "Australian willow",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern Australia)",
+   "summary": "A drought-tolerant street tree with long, narrow, drooping leaves on a weeping crown, and tiny white flowers. It is a citrus relative, not a willow.",
    "seen": true
   }
  ]
