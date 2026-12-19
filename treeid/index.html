@@ -53,6 +53,11 @@ h2{font-size:24px;margin-bottom:8px}
 .sp li button{width:100%;text-align:start;display:flex;gap:10px;align-items:center;min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer}
 .sp li button i{font-weight:700}
 .sp li button small{color:var(--mute);margin-inline-start:auto;text-align:end;font-size:13px}
+.sp li button::after{content:"";flex:none;width:9px;height:9px;margin-inline-start:6px;border-right:2.5px solid currentColor;border-bottom:2.5px solid currentColor;transform:rotate(45deg);margin-top:-4px;opacity:.7}
+.sp li button small{margin-inline-start:auto}
+.sp li button[aria-expanded="true"]::after{transform:rotate(-135deg);margin-top:4px}
+.sp li button.pclose{justify-content:center;min-height:44px;margin-top:8px;font-weight:700;color:var(--ink)}
+.sp li button.pclose::after{transform:rotate(-135deg);margin-top:4px}
 .sp li.dead button{background:transparent;color:var(--off);border-style:dashed}
 .sp li.dead i{text-decoration:line-through}
 .sp li.dead small{color:var(--off)}
@@ -1095,7 +1100,7 @@ function render(){
  $('msg').innerHTML=alive.length===1?`<div class="msg one">Down to one: <i>${esc(full(d.sp[alive[0]][0]))}</i>${xl(alive[0])}</div>`:alive.length===0&&active.length?'<div class="msg none">Nothing fits. Recheck an answer, or a character value may be off.</div>':'';
  const sorted=[...alive,...active.filter(s=>kills[s].length)];
  $('spList').innerHTML=sorted.map(s=>{const [ep,cn,nat,note,src]=d.sp[s],dead=kills[s].length;
-  const prof=S.open===s?`<div class="prof"><p>${esc(note)}</p><p style="font-size:13px;color:var(--mute)">Source: ${esc(src||'')}</p>${refLinks(ep)}${xl(s)}<dl>${d.q.map(q=>`<dt>${esc(q[2].split('?')[0])}</dt><dd>${L[val(q,s)]||'Unknown'}</dd>`).join('')}</dl></div>`:'';
+  const prof=S.open===s?`<div class="prof"><p>${esc(note)}</p><p style="font-size:13px;color:var(--mute)">Source: ${esc(src||'')}</p>${refLinks(ep)}${xl(s)}<dl>${d.q.map(q=>`<dt>${esc(q[2].split('?')[0])}</dt><dd>${L[val(q,s)]||'Unknown'}</dd>`).join('')}</dl><button type="button" class="pclose" data-sp="${s}" aria-label="Close ${esc(cn)}">Close</button></div>`:'';
   return `<li class="${dead?'dead':alive.length===1?'win':''}"><button type="button" data-sp="${s}" aria-expanded="${S.open===s}"><span><i>${esc(ab(ep))}</i><br><span style="font-size:14px">${esc(cn)}</span></span><span class="tag">${esc(d.tags[nat])}</span><small>${dead?'Ruled out by: '+esc(kills[s].map(q=>q[0]).join(', ')):''}</small></button>${prof}</li>`}).join('');
  // question usefulness among survivors
  const score=q=>{const yk=alive.filter(s=>val(q,s)!=='n').length,nk=alive.filter(s=>val(q,s)!=='y').length;return [alive.length-yk,alive.length-nk]};
@@ -1126,7 +1131,7 @@ document.body.addEventListener('click',e=>{
  if(b.dataset.ex){expOpen=expOpen===b.dataset.ex?null:b.dataset.ex;render();return}
  if(b.id==='fUndo'){const H=(S.hist||{})[S.genus]||[],q=H.pop();if(q)delete ans()[q];render();return}
  if(b.dataset.q){const A=ans(),q=b.dataset.q;S.hist||={};const H=(S.hist[S.genus]||=[]);const i=H.indexOf(q);if(i>-1)H.splice(i,1);if(A[q]!==b.dataset.a)H.push(q);A[q]=A[q]===b.dataset.a?undefined:b.dataset.a;if(!A[q])delete A[q];render()}
- else if(b.dataset.sp){S.open=S.open===b.dataset.sp?null:b.dataset.sp;render()}
+ else if(b.dataset.sp){const c=b.classList.contains('pclose'),sp=b.dataset.sp;S.open=S.open===sp?null:sp;render();if(c){const h=document.querySelector(`#spList button[data-sp="${sp}"]`);if(h)h.scrollIntoView({block:'center'})}}
 });
 $('boxes').addEventListener('change',e=>{const s=e.target.dataset.pick;if(s){e.target.checked?delete off()[s]:off()[s]=1;render()}});
 $('allOn').onclick=()=>{S.off[S.genus]={};render()};
