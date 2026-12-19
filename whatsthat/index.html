@@ -116,7 +116,7 @@ function draw(){
   $("qs").innerHTML=Q.map((q,i)=>`<fieldset><legend>${i+1}. ${q.q}</legend>${q.help?`<p class="help">${q.help}</p>`:""}<div class="opts" data-k="${q.k}">${q.opts.map(o=>`<button type="button" data-v="${o[0]}" aria-pressed="${st[q.k].includes(o[0])}">${o[3]?`<span class="sw" style="background:${o[3]}"></span>`:""}${o[1]}${o[2]?`<small>${o[2]}</small>`:""}</button>`).join("")}</div></fieldset>`).join("");
 }
 function render(){
-  document.querySelectorAll(".opts").forEach(d=>d.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",st[d.dataset.k].includes(b.dataset.v))));
+  document.querySelectorAll(".opts[data-k]").forEach(d=>d.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",st[d.dataset.k].includes(b.dataset.v))));
   const fit=[],out=[];
   for(const p of PLANTS){const r=why(p);r?out.push([p,r]):fit.push(p)}
   const any=Object.values(st).some(v=>v.length);
