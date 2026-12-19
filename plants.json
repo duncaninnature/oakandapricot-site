@@ -4043,7 +4043,8 @@
    "wf": true,
    "seen": true,
    "nursery": ["wt"],
-   "cultivars": [{"name": "'Russian River'"}]
+   "cultivars": [{"name": "'Russian River'"}],
+   "eth": {"page": "coyote-mint", "label": "leaves for tea"}
   },
   {
    "slug": "foothill-penstemon",
@@ -4081,7 +4082,8 @@
    "originText": "Invasive",
    "summary": "A Mediterranean herb run wild along roadsides and fields, tall and feathery with a strong licorice smell. It is rated a high-impact invasive in California.",
    "wf": true,
-   "seen": true
+   "seen": true,
+   "eth": {"page": "fennel", "label": "fronds and seeds"}
   },
   {
    "slug": "hairy-cats-ear",
@@ -9945,7 +9947,8 @@
    "habit": "perennial",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "mugwort", "label": "leaves for tea"}
   },
   {
    "slug": "garden-artemisias",
@@ -9990,7 +9993,8 @@
     {
      "name": "'Improved Green Globe'"
     }
-   ]
+   ],
+   "eth": {"page": "artichoke", "label": "flower buds"}
   },
   {
    "slug": "wild-ginger",
@@ -10358,7 +10362,8 @@
     {
      "name": "thornless form"
     }
-   ]
+   ],
+   "eth": {"page": "boysenberry", "label": "berries"}
   },
   {
    "slug": "swan-river-daisy",
@@ -11016,7 +11021,8 @@
    "habit": "grass",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "lemongrass", "label": "stalks and leaves"}
   },
   {
    "slug": "papyrus",
@@ -11824,7 +11830,8 @@
    "habit": "perennial",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "wild-strawberries", "label": "strawberries", "primary": true}
   },
   {
    "slug": "beach-strawberry",
@@ -11846,7 +11853,8 @@
     {
      "name": "'Chaval'"
     }
-   ]
+   ],
+   "eth": {"page": "wild-strawberries", "label": "strawberries"}
   },
   {
    "slug": "blanket-flower",
@@ -12108,7 +12116,8 @@
      "name": "'Pinot Noir'",
      "group": "Wine grapes"
     }
-   ]
+   ],
+   "eth": {"page": "grape", "label": "grapes"}
   },
   {
    "slug": "california-wild-grape",
@@ -12127,7 +12136,8 @@
     {
      "name": "'Roger's Red'"
     }
-   ]
+   ],
+   "eth": {"page": "wild-grape", "label": "grapes"}
   },
   {
    "slug": "marsh-gumplant",
@@ -13604,7 +13614,8 @@
    "habit": "perennial",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "redwood-sorrel", "label": "leaves"}
   },
   {
    "slug": "pachysandra",
@@ -13774,7 +13785,8 @@
     {
      "name": "P. manicata 'Linda Escobar'"
     }
-   ]
+   ],
+   "eth": {"page": "passion-fruit", "label": "passion fruit"}
   },
   {
    "slug": "pelargoniums",
@@ -14274,7 +14286,8 @@
    "habit": "perennial",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "hummingbird-sage", "label": "leaves for tea"}
   },
   {
    "slug": "germander-sage",
@@ -14820,7 +14833,8 @@
     {
      "name": "T. serpyllum 'Pink Chintz'"
     }
-   ]
+   ],
+   "eth": {"page": "thyme", "label": "leaves"}
   },
   {
    "slug": "star-jasmine",
