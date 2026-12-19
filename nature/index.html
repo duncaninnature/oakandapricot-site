@@ -62,14 +62,14 @@
     </nav>
     <h1>Santa Clara County Species List</h1>
     <p class="lede">Every plant on Oak &amp; Apricot in one place: what it is, where it comes from, and links to key it out, eat it or learn more. Wild, naturalized and planted species from the Valley floor to the hills.</p>
-    <div class="branches" aria-label="Branches"><span class="on">Plants · 267</span><span class="off">Fungi · later</span><span class="off">Animals · later</span></div>
+    <div class="branches" aria-label="Branches"><span class="on">Plants · 268</span><span class="off">Fungi · later</span><span class="off">Animals · later</span></div>
     <input type="search" id="q" placeholder="Search by common or scientific name" aria-label="Search species">
     <div class="filter" role="group" aria-label="Filter by origin">
       <button type="button" data-o="all" aria-pressed="true">All</button>
       <button type="button" data-o="native" aria-pressed="false">Native 115</button>
       <button type="button" data-o="naturalized" aria-pressed="false">Naturalized 25</button>
       <button type="button" data-o="invasive" aria-pressed="false">Invasive 11</button>
-      <button type="button" data-o="planted" aria-pressed="false">Planted 116</button>
+      <button type="button" data-o="planted" aria-pressed="false">Planted 117</button>
     </div>
     <label class="seenbox"><input type="checkbox" id="seen"> Only plants I've seen in the county (135)</label>
 
@@ -357,6 +357,7 @@
       <li data-o="planted" data-seen="0" data-s="strawberry guava psidium cattleianum myrtle family (myrtaceae)"><a href="/nature/strawberry-guava/"><b>Strawberry guava</b><span class="az-sci"><i>Psidium cattleianum</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-seen="1" data-s="strawberry tree arbutus unedo heath family (ericaceae)"><a href="/nature/strawberry-tree/"><b>Strawberry tree</b><span class="az-sci"><i>Arbutus unedo</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-seen="0" data-s="sugar gum eucalyptus cladocalyx myrtle family (myrtaceae)"><a href="/nature/sugar-gum/"><b>Sugar gum</b><span class="az-sci"><i>Eucalyptus cladocalyx</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="planted" data-seen="0" data-s="sunshine elm ulmus propinqua &#x27;jfs-bieberich&#x27; elm family (ulmaceae)"><a href="/nature/sunshine-elm/"><b>Sunshine elm</b><span class="az-sci"><i>Ulmus propinqua</i> &#x27;JFS-Bieberich&#x27;</span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-seen="0" data-s="swamp mahogany eucalyptus robusta myrtle family (myrtaceae)"><a href="/nature/swamp-mahogany/"><b>Swamp mahogany</b><span class="az-sci"><i>Eucalyptus robusta</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-seen="1" data-s="sweet bay laurus nobilis laurel family (lauraceae)"><a href="/nature/sweet-bay/"><b>Sweet bay</b><span class="az-sci"><i>Laurus nobilis</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-seen="1" data-s="sweet cherry prunus avium rose family (rosaceae)"><a href="/nature/sweet-cherry/"><b>Sweet cherry</b><span class="az-sci"><i>Prunus avium</i></span></a><span class="tag planted">Planted</span></li>
@@ -419,7 +420,7 @@
         document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
         document.querySelectorAll("ul.az li").forEach(li => { const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!seenOnly() || li.dataset.seen === "1"); li.classList.toggle("hide", !ok); if (ok) n++; });
         document.querySelectorAll("ul.az").forEach(ul => { const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); });
-        document.getElementById("shown").textContent = n + " of 267 species";
+        document.getElementById("shown").textContent = n + " of 268 species";
       }
       document.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => { const o = b.dataset.o; if (o === "all") picked.clear(); else picked.has(o) ? picked.delete(o) : picked.add(o); apply(); }));
       q.addEventListener("input", apply); apply();

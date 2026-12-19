@@ -18,3 +18,11 @@ This work does not include exact tree locations, homeowner-specific findings, or
 ## Learn more links
 
 Every species page ends with a "Learn more" list built by `scripts/build_site.py`: CalPhotos, iNaturalist and Plants of the World Online on all pages; Jepson eFlora and Calflora for wild and naturalized plants; Calscape for California natives; SelecTree for trees; Missouri Botanical Garden Plant Finder for planted non-natives; Cal-IPC (`CALIPC`) for species in the Cal-IPC Inventory; and the UC IPM Weed Gallery (`UCIPM`) for weeds. Add a species to `CALIPC` or `UCIPM` by hand when it has a page on those sites.
+
+## Street tree study links
+
+Species in `plants.json` with `"sj": true` appear in the San José Street Tree Project. `scripts/build_site.py` gives their species pages a button to the study and links each *Genus species* (common name) on `/sjtrees/` to its species page. To link a new taxon, add `"sj": true` to its entry and rebuild.
+
+## Seasonal Wildflowers
+
+`data/wildflowers.json` holds the traits behind `/wildflowers/`; names, families and origins come from `plants.json` (entries with `"wf": true`). The build injects the merged data into the page.

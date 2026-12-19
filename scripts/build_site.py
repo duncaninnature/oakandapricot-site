@@ -163,6 +163,8 @@ for p in pages:
     cards = []
     if p.get("key"):
         cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in the Tree ID Field Guide</span></a>')
+    if p.get("sj"):
+        cards.append('<a class="card" href="/sjtrees/"><b>San José Street Tree Project →</b><span>Street tree survival and replacement in San José District 10</span></a>')
     if p.get("wf"):
         cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Seasonal Wildflowers key</span></a>')
     if p.get("eth"):
@@ -342,4 +344,17 @@ for s in wfd:
 wt = wfp.read_text()
 wt = re.sub(r"/\*WF\*/.*?/\*END WF\*/", lambda m: "/*WF*/" + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + "/*END WF*/", wt, flags=re.S)
 wfp.write_text(wt)
-print(len(pages), "species pages,", len(merged), "wildflowers")
+# ---- San José Street Tree Project: link each study taxon to its species page
+sjp = root / "sjtrees" / "index.html"
+st = re.sub(r'<a class="sp" href="/nature/[^"]*/">(.*?)</a>', r"\1", sjp.read_text())
+sjsci = {taxon(p["sci"]).replace("×", "").replace("  ", " ").split(" '")[0].strip(): p["slug"] for p in pages if p.get("sj")}
+sjsci = {re.sub(r"\s+", " ", k): v for k, v in sjsci.items()}
+def sjlink(m):
+    name = re.sub(r"\s+", " ", m.group(2).replace("×", "")).strip()
+    slug = sjsci.get(name)
+    return f'<a class="sp" href="/nature/{slug}/">{m.group(1)}</a>' if slug else m.group(1)
+st = re.sub(r"(<em>([^<]+)</em> \([^)]+\))", sjlink, st)
+if "a.sp{" not in st:
+    st = st.replace("</style>", "a.sp{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}\n</style>", 1)
+sjp.write_text(st)
+print(len(pages), "species pages,", len(merged), "wildflowers,", st.count('class="sp"'), "study links")

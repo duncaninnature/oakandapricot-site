@@ -949,7 +949,8 @@
     "g": "Maples",
     "sp": "pa"
    },
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "trident-maple",
@@ -979,7 +980,8 @@
     "g": "Maples",
     "sp": "fr"
    },
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "hollyleaf-cherry",
@@ -1052,7 +1054,8 @@
     "page": "cherry-plum",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "european-plum",
@@ -1181,7 +1184,8 @@
     "g": "Prunus",
     "sp": "sr"
    },
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "yoshino-cherry",
@@ -1465,7 +1469,8 @@
     "page": "ginkgo",
     "label": "seeds, with care"
    },
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "fremont-cottonwood",
@@ -2364,7 +2369,8 @@
     "page": "redbud",
     "label": "flowers"
    },
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "rosemary",
@@ -2602,7 +2608,8 @@
    "origin": "planted",
    "originText": "Planted (eastern Australia)",
    "summary": "A tidy evergreen street and park tree with glossy, narrow leaves and small yellow flowers in early summer. Its smooth bark peels to show cream and orange patches.",
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "river-she-oak",
@@ -2676,7 +2683,8 @@
    "origin": "planted",
    "originText": "Planted (South America)",
    "summary": "The lavender-blue flowering tree of late spring, with ferny leaves and flat, round seed pods like castanets.",
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "bur-oak",
@@ -2702,7 +2710,8 @@
    "origin": "planted",
    "originText": "Planted (East Asia)",
    "summary": "A summer-flowering small tree with crinkled flowers in white, pink or red and smooth, mottled bark. Hybrids with L. fauriei, like 'Natchez', have cinnamon-and-cream trunks.",
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "american-sweetgum",
@@ -2787,7 +2796,8 @@
     "page": "chinese-pistache",
     "label": "young shoots"
    },
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "silk-tree",
@@ -2835,7 +2845,8 @@
    "origin": "planted",
    "originText": "Planted (Japan, Korea and China)",
    "summary": "A vase-shaped elm relative planted as a street tree. Leaves are sharply toothed with straight side veins; the bark is smooth gray, flaking in patches with age.",
-   "seen": true
+   "seen": true,
+   "sj": true
   },
   {
    "slug": "australian-willow",
@@ -3815,6 +3826,21 @@
    "originText": "Invasive",
    "summary": "A garden groundcover gone wild, carpeting shady creek banks with glossy leaves and blue-violet pinwheel flowers.",
    "wf": true
+  },
+  {
+   "slug": "sunshine-elm",
+   "sci": "Ulmus propinqua 'JFS-Bieberich'",
+   "common": "Sunshine elm",
+   "kingdom": "Plants",
+   "family": "Elm family (Ulmaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "An East Asian elm selection (sold as Emerald Sunshine) planted as a heat- and drought-tolerant street tree, resistant to Dutch elm disease, with an upright, vase-shaped crown and glossy leaves.",
+   "key": {
+    "g": "Ulmus",
+    "sp": "ps"
+   },
+   "sj": true
   }
  ]
 }
