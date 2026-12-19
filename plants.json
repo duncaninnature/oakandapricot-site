@@ -17,7 +17,8 @@
    "eth": {
     "page": "acorns",
     "label": "acorns"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "valley-oak",
@@ -35,7 +36,8 @@
    "eth": {
     "page": "acorns",
     "label": "acorns"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "blue-oak",
@@ -53,7 +55,8 @@
    "eth": {
     "page": "acorns",
     "label": "acorns"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "california-black-oak",
@@ -71,7 +74,8 @@
    "eth": {
     "page": "acorns",
     "label": "acorns"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "interior-live-oak",
@@ -85,7 +89,8 @@
    "key": {
     "g": "Quercus",
     "sp": "wi"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "canyon-live-oak",
@@ -99,7 +104,8 @@
    "key": {
     "g": "Quercus",
     "sp": "ch"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "scrub-oak",
@@ -113,7 +119,8 @@
    "key": {
     "g": "Quercus",
     "sp": "be"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "leather-oak",
@@ -127,7 +134,8 @@
    "key": {
     "g": "Quercus",
     "sp": "du"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "cork-oak",
@@ -141,7 +149,8 @@
    "key": {
     "g": "Quercus",
     "sp": "su"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "holm-oak",
@@ -155,7 +164,8 @@
    "key": {
     "g": "Quercus",
     "sp": "il"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "southern-live-oak",
@@ -169,7 +179,8 @@
    "key": {
     "g": "Quercus",
     "sp": "vi"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "northern-red-oak",
@@ -183,7 +194,8 @@
    "key": {
     "g": "Quercus",
     "sp": "ru"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "scarlet-oak",
@@ -197,7 +209,8 @@
    "key": {
     "g": "Quercus",
     "sp": "co"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "pin-oak",
@@ -211,7 +224,8 @@
    "key": {
     "g": "Quercus",
     "sp": "pa"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "shumard-oak",
@@ -225,7 +239,8 @@
    "key": {
     "g": "Quercus",
     "sp": "sh"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "willow-oak",
@@ -239,7 +254,8 @@
    "key": {
     "g": "Quercus",
     "sp": "ph"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "english-oak",
@@ -253,7 +269,8 @@
    "key": {
     "g": "Quercus",
     "sp": "ro"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "hungarian-oak",
@@ -267,7 +284,8 @@
    "key": {
     "g": "Quercus",
     "sp": "fr"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "tasmanian-blue-gum",
@@ -281,7 +299,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "gl"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "river-red-gum",
@@ -295,7 +314,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "ca"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "manna-gum",
@@ -309,7 +329,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "vi"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "red-ironbark",
@@ -323,7 +344,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "si"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "silver-dollar-gum",
@@ -337,7 +359,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "po"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "sugar-gum",
@@ -351,7 +374,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "cl"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "bushy-yate",
@@ -365,7 +389,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "cf"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "white-ironbark",
@@ -379,7 +404,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "le"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "narrow-leaved-black-peppermint",
@@ -393,7 +419,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "ni"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "coolibah",
@@ -437,7 +464,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "ro"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "argyle-apple",
@@ -451,7 +479,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "ci"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "coral-gum",
@@ -465,7 +494,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "to"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "lemon-scented-gum",
@@ -479,7 +509,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "cc"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "spotted-gum",
@@ -493,7 +524,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "cm"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "red-flowering-gum",
@@ -507,7 +539,8 @@
    "key": {
     "g": "Gum trees",
     "sp": "cx"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "arroyo-willow",
@@ -521,7 +554,8 @@
    "key": {
     "g": "Willows",
     "sp": "lp"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "red-willow",
@@ -535,7 +569,8 @@
    "key": {
     "g": "Willows",
     "sp": "lv"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "pacific-willow",
@@ -549,7 +584,8 @@
    "key": {
     "g": "Willows",
     "sp": "la"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "narrowleaf-willow",
@@ -563,7 +599,8 @@
    "key": {
     "g": "Willows",
     "sp": "ex"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "weeping-willow",
@@ -577,7 +614,8 @@
    "key": {
     "g": "Willows",
     "sp": "ba"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "corkscrew-willow",
@@ -591,7 +629,8 @@
    "key": {
     "g": "Willows",
     "sp": "mt"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "coulter-pine",
@@ -605,7 +644,8 @@
    "key": {
     "g": "Pines",
     "sp": "co"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "gray-pine",
@@ -619,7 +659,8 @@
    "key": {
     "g": "Pines",
     "sp": "sa"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "knobcone-pine",
@@ -633,7 +674,8 @@
    "key": {
     "g": "Pines",
     "sp": "at"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "monterey-pine",
@@ -647,7 +689,8 @@
    "key": {
     "g": "Pines",
     "sp": "ra"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "torrey-pine",
@@ -661,7 +704,8 @@
    "key": {
     "g": "Pines",
     "sp": "to"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "italian-stone-pine",
@@ -679,7 +723,8 @@
    "eth": {
     "page": "stone-pine",
     "label": "pine nuts"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "canary-island-pine",
@@ -693,7 +738,8 @@
    "key": {
     "g": "Pines",
     "sp": "ca"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "aleppo-pine",
@@ -707,7 +753,8 @@
    "key": {
     "g": "Pines",
     "sp": "ha"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "afghan-pine",
@@ -721,7 +768,8 @@
    "key": {
     "g": "Pines",
     "sp": "br"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "japanese-black-pine",
@@ -735,7 +783,8 @@
    "key": {
     "g": "Pines",
     "sp": "th"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "oregon-ash",
@@ -749,7 +798,8 @@
    "key": {
     "g": "Ashes",
     "sp": "la"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "california-ash",
@@ -763,7 +813,8 @@
    "key": {
     "g": "Ashes",
     "sp": "dp"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "velvet-ash",
@@ -777,7 +828,8 @@
    "key": {
     "g": "Ashes",
     "sp": "ve"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "shamel-ash",
@@ -791,7 +843,8 @@
    "key": {
     "g": "Ashes",
     "sp": "uh"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "raywood-ash",
@@ -805,7 +858,8 @@
    "key": {
     "g": "Ashes",
     "sp": "ag"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "green-ash",
@@ -819,7 +873,8 @@
    "key": {
     "g": "Ashes",
     "sp": "pe"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "bigleaf-maple",
@@ -833,7 +888,8 @@
    "key": {
     "g": "Maples",
     "sp": "ma"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "box-elder",
@@ -847,7 +903,8 @@
    "key": {
     "g": "Maples",
     "sp": "ne"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "red-maple",
@@ -861,7 +918,8 @@
    "key": {
     "g": "Maples",
     "sp": "ru"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "silver-maple",
@@ -875,7 +933,8 @@
    "key": {
     "g": "Maples",
     "sp": "sc"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "japanese-maple",
@@ -889,7 +948,8 @@
    "key": {
     "g": "Maples",
     "sp": "pa"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "trident-maple",
@@ -903,7 +963,8 @@
    "key": {
     "g": "Maples",
     "sp": "bu"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "freeman-maple",
@@ -917,7 +978,8 @@
    "key": {
     "g": "Maples",
     "sp": "fr"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "hollyleaf-cherry",
@@ -935,7 +997,8 @@
    "eth": {
     "page": "catalina-cherry",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "western-chokecherry",
@@ -949,7 +1012,8 @@
    "key": {
     "g": "Prunus",
     "sp": "vd"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "catalina-cherry",
@@ -968,7 +1032,8 @@
     "page": "catalina-cherry",
     "label": "fruit",
     "primary": true
-   }
+   },
+   "seen": true
   },
   {
    "slug": "cherry-plum",
@@ -986,7 +1051,8 @@
    "eth": {
     "page": "cherry-plum",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "european-plum",
@@ -1004,7 +1070,8 @@
    "eth": {
     "page": "european-plum",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "japanese-plum",
@@ -1022,7 +1089,8 @@
    "eth": {
     "page": "japanese-plum",
     "label": "fruit"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "sweet-cherry",
@@ -1040,7 +1108,8 @@
    "eth": {
     "page": "sweet-cherry",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "apricot",
@@ -1058,7 +1127,8 @@
    "eth": {
     "page": "apricot",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "peach",
@@ -1076,7 +1146,8 @@
    "eth": {
     "page": "peach",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "almond",
@@ -1094,7 +1165,8 @@
    "eth": {
     "page": "almond",
     "label": "nuts"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "japanese-flowering-cherry",
@@ -1108,7 +1180,8 @@
    "key": {
     "g": "Prunus",
     "sp": "sr"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "yoshino-cherry",
@@ -1122,7 +1195,8 @@
    "key": {
     "g": "Prunus",
     "sp": "ye"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "blireiana-plum",
@@ -1136,7 +1210,8 @@
    "key": {
     "g": "Prunus",
     "sp": "bl"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "cherry-laurel",
@@ -1150,7 +1225,8 @@
    "key": {
     "g": "Prunus",
     "sp": "la"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "portugal-laurel",
@@ -1164,7 +1240,8 @@
    "key": {
     "g": "Prunus",
     "sp": "lu"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "carolina-laurel-cherry",
@@ -1178,7 +1255,8 @@
    "key": {
     "g": "Prunus",
     "sp": "cr"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "apple",
@@ -1197,7 +1275,8 @@
     "page": "apple",
     "label": "fruit",
     "primary": true
-   }
+   },
+   "seen": true
   },
   {
    "slug": "japanese-flowering-crabapple",
@@ -1215,7 +1294,8 @@
    "eth": {
     "page": "apple",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "purple-crabapple",
@@ -1252,7 +1332,8 @@
    "eth": {
     "page": "hackberry",
     "label": "berries"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "european-hackberry",
@@ -1270,7 +1351,8 @@
    "eth": {
     "page": "hackberry",
     "label": "berries"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "common-hackberry",
@@ -1288,7 +1370,8 @@
    "eth": {
     "page": "hackberry",
     "label": "berries"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "coast-redwood",
@@ -1302,7 +1385,8 @@
    "key": {
     "g": "Conifers",
     "sp": "sq"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "giant-sequoia",
@@ -1316,7 +1400,8 @@
    "key": {
     "g": "Conifers",
     "sp": "sd"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "dawn-redwood",
@@ -1330,7 +1415,8 @@
    "key": {
     "g": "Conifers",
     "sp": "me"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "douglas-fir",
@@ -1344,7 +1430,8 @@
    "key": {
     "g": "Conifers",
     "sp": "ps"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "incense-cedar",
@@ -1358,7 +1445,8 @@
    "key": {
     "g": "Conifers",
     "sp": "ca"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "ginkgo",
@@ -1376,7 +1464,8 @@
    "eth": {
     "page": "ginkgo",
     "label": "seeds, with care"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "fremont-cottonwood",
@@ -1390,7 +1479,8 @@
    "key": {
     "g": "Populus",
     "sp": "fr"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "black-cottonwood",
@@ -1404,7 +1494,8 @@
    "key": {
     "g": "Populus",
     "sp": "tc"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "white-poplar",
@@ -1418,7 +1509,8 @@
    "key": {
     "g": "Populus",
     "sp": "al"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "lombardy-poplar",
@@ -1432,7 +1524,8 @@
    "key": {
     "g": "Populus",
     "sp": "it"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "white-alder",
@@ -1446,7 +1539,8 @@
    "key": {
     "g": "Alnus",
     "sp": "rh"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "italian-alder",
@@ -1460,7 +1554,8 @@
    "key": {
     "g": "Alnus",
     "sp": "co"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "california-sycamore",
@@ -1474,7 +1569,8 @@
    "key": {
     "g": "Platanus",
     "sp": "rc"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "london-plane",
@@ -1488,7 +1584,8 @@
    "key": {
     "g": "Platanus",
     "sp": "hi"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "monterey-cypress",
@@ -1502,7 +1599,8 @@
    "key": {
     "g": "Cypresses",
     "sp": "mc"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "italian-cypress",
@@ -1516,7 +1614,8 @@
    "key": {
     "g": "Cypresses",
     "sp": "se"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "leyland-cypress",
@@ -1530,7 +1629,8 @@
    "key": {
     "g": "Cypresses",
     "sp": "ly"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "arizona-cypress",
@@ -1544,7 +1644,8 @@
    "key": {
     "g": "Cypresses",
     "sp": "az"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "chinese-elm",
@@ -1558,7 +1659,8 @@
    "key": {
     "g": "Ulmus",
     "sp": "pv"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "siberian-elm",
@@ -1572,7 +1674,8 @@
    "key": {
     "g": "Ulmus",
     "sp": "pu"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "american-elm",
@@ -1586,7 +1689,8 @@
    "key": {
     "g": "Ulmus",
     "sp": "am"
-   }
+   },
+   "seen": false
   },
   {
    "sci": "Celtis laevigata",
@@ -1684,7 +1788,8 @@
    "eth": {
     "page": "bermuda-buttercup",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "black-mustard",
@@ -1698,7 +1803,8 @@
    "eth": {
     "page": "black-mustard",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "black-sage",
@@ -1712,7 +1818,8 @@
    "eth": {
     "page": "black-sage",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "black-walnut",
@@ -1726,7 +1833,8 @@
    "eth": {
     "page": "black-walnut",
     "label": "nuts and seeds"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "california-bay",
@@ -1740,7 +1848,8 @@
    "eth": {
     "page": "california-bay",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "california-blackberry",
@@ -1754,7 +1863,8 @@
    "eth": {
     "page": "california-blackberry",
     "label": "fruit"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "california-wild-rose",
@@ -1768,7 +1878,8 @@
    "eth": {
     "page": "california-rose",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "callery-pear",
@@ -1782,7 +1893,8 @@
    "eth": {
     "page": "callery-pear",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "carob",
@@ -1796,7 +1908,8 @@
    "eth": {
     "page": "carob",
     "label": "nuts and seeds"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "cattail",
@@ -1810,7 +1923,8 @@
    "eth": {
     "page": "cattail",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "cheeseweed-mallow",
@@ -1824,7 +1938,8 @@
    "eth": {
     "page": "cheeseweed-mallow",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "chia",
@@ -1838,7 +1953,8 @@
    "eth": {
     "page": "chia",
     "label": "nuts and seeds"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "chickweed",
@@ -1852,7 +1968,8 @@
    "eth": {
     "page": "chickweed",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "curly-dock",
@@ -1866,7 +1983,8 @@
    "eth": {
     "page": "curly-dock",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "dandelion",
@@ -1880,7 +1998,8 @@
    "eth": {
     "page": "dandelion",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "daylily",
@@ -1894,7 +2013,8 @@
    "eth": {
     "page": "daylily",
     "label": "flowers"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "blue-elderberry",
@@ -1908,7 +2028,8 @@
    "eth": {
     "page": "elderberry",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "fig",
@@ -1922,7 +2043,8 @@
    "eth": {
     "page": "fig",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "fuchsia",
@@ -1936,7 +2058,8 @@
    "eth": {
     "page": "fuchsia",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "garden-roses",
@@ -1950,7 +2073,8 @@
    "eth": {
     "page": "garden-roses",
     "label": "flowers"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "himalayan-blackberry",
@@ -1964,7 +2088,8 @@
    "eth": {
     "page": "himalayan-blackberry",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "lambs-quarters",
@@ -1978,7 +2103,8 @@
    "eth": {
     "page": "lambs-quarters",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "lavender",
@@ -1992,7 +2118,8 @@
    "eth": {
     "page": "lavender",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "linden",
@@ -2006,7 +2133,8 @@
    "eth": {
     "page": "linden",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "loquat",
@@ -2020,7 +2148,8 @@
    "eth": {
     "page": "loquat",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "manzanita",
@@ -2034,7 +2163,8 @@
    "eth": {
     "page": "manzanita",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "miners-lettuce",
@@ -2048,7 +2178,8 @@
    "eth": {
     "page": "miners-lettuce",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "mulberry",
@@ -2062,7 +2193,8 @@
    "eth": {
     "page": "mulberry",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "nasturtium",
@@ -2076,7 +2208,8 @@
    "eth": {
     "page": "nasturtium",
     "label": "flowers"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "natal-plum",
@@ -2090,7 +2223,8 @@
    "eth": {
     "page": "natal-plum",
     "label": "fruit"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "olive",
@@ -2104,7 +2238,8 @@
    "eth": {
     "page": "olive",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "pineapple-guava",
@@ -2118,7 +2253,8 @@
    "eth": {
     "page": "pineapple-guava",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "pineapple-sage",
@@ -2132,7 +2268,8 @@
    "eth": {
     "page": "pineapple-sage",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "pineapple-weed",
@@ -2146,7 +2283,8 @@
    "eth": {
     "page": "pineapple-weed",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "peruvian-pepper-tree",
@@ -2160,7 +2298,8 @@
    "eth": {
     "page": "pink-peppercorn",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "prickly-pear",
@@ -2174,7 +2313,8 @@
    "eth": {
     "page": "prickly-pear",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "purslane",
@@ -2188,7 +2328,8 @@
    "eth": {
     "page": "purslane",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "western-redbud",
@@ -2202,7 +2343,8 @@
    "eth": {
     "page": "redbud",
     "label": "flowers"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "eastern-redbud",
@@ -2216,7 +2358,8 @@
    "eth": {
     "page": "redbud",
     "label": "flowers"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "rosemary",
@@ -2230,7 +2373,8 @@
    "eth": {
     "page": "rosemary",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "society-garlic",
@@ -2244,7 +2388,8 @@
    "eth": {
     "page": "society-garlic",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "sow-thistle",
@@ -2258,7 +2403,8 @@
    "eth": {
     "page": "sow-thistle",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "spearmint",
@@ -2272,7 +2418,8 @@
    "eth": {
     "page": "spearmint",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "stinging-nettle",
@@ -2286,7 +2433,8 @@
    "eth": {
     "page": "stinging-nettle",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "strawberry-guava",
@@ -2300,7 +2448,8 @@
    "eth": {
     "page": "strawberry-guava",
     "label": "fruit"
-   }
+   },
+   "seen": false
   },
   {
    "slug": "strawberry-tree",
@@ -2314,7 +2463,8 @@
    "eth": {
     "page": "strawberry-tree",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "sweet-bay",
@@ -2328,7 +2478,8 @@
    "eth": {
     "page": "sweet-bay",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "toyon",
@@ -2342,7 +2493,8 @@
    "eth": {
     "page": "toyon",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "wild-radish",
@@ -2356,7 +2508,8 @@
    "eth": {
     "page": "wild-radish",
     "label": "greens"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "persimmon",
@@ -2370,7 +2523,8 @@
    "eth": {
     "page": "yard-fruits",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "pomegranate",
@@ -2384,7 +2538,8 @@
    "eth": {
     "page": "yard-fruits",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "jujube",
@@ -2398,7 +2553,8 @@
    "eth": {
     "page": "yard-fruits",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "citrus",
@@ -2412,7 +2568,8 @@
    "eth": {
     "page": "yard-fruits",
     "label": "fruit"
-   }
+   },
+   "seen": true
   },
   {
    "slug": "yerba-buena",
@@ -2426,7 +2583,8 @@
    "eth": {
     "page": "yerba-buena",
     "label": "tea and seasoning"
-   }
+   },
+   "seen": true
   }
  ]
 }
