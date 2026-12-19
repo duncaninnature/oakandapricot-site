@@ -410,7 +410,7 @@ for s, v in WTP.items():
     p = allp[s]
     tell = re.split(r"(?<=[.!?]) ", p["summary"])[0]
     wtp_rows.append({"s": s, "n": p["common"], "i": p["sci"], "o": "n" if p["origin"] == "native" else ("x" if p["origin"] == "invasive" or "invasive" in p["originText"].lower() else ""),
-                     "t": v["t"], "h": v["h"], "b": v["b"], "col": v["col"], "lf": v["lf"], "fc": v["fc"], "ev": v["ev"], "ft": v["ft"], "d": tell,
+                     "t": v["t"], "t2": v.get("t2", ""), "h": v["h"], "b": v["b"], "col": v["col"], "lf": v["lf"], "fc": v["fc"], "ev": v["ev"], "ft": v["ft"], "d": tell,
                      "k": keyurl(p["key"]) if p.get("key") else "", "ph": 1 if (nat / s / "photo.jpg").exists() else 0})
 wtp_rows.sort(key=lambda r: r["n"].lower())
 wt2 = wtpp.read_text()
