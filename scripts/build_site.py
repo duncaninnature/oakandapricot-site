@@ -57,7 +57,7 @@ CSS = """
     .card b { display:block; font-size:1.08rem; } .card span { font-size:0.95rem; opacity:0.9; }
     ul.rel { list-style:none; padding:0; margin:0; }
     ul.rel li { margin:0 0 0.5rem; } ul.rel a { color:var(--oak); font-weight:700; } ul.rel i, ul.rel small { color:var(--muted); }
-    .refs a { color:var(--oak); }
+    ul.refs { list-style:none; padding:0; margin:0; } ul.refs li { margin:0 0 0.55rem; } ul.refs a { color:var(--oak); font-weight:700; } ul.refs small { display:block; color:var(--muted); font-size:0.9rem; }
     footer { margin-top:2.5rem; color:var(--muted); font-size:0.9rem; text-align:center; } footer a { color:var(--oak); }
 """
 
@@ -84,6 +84,27 @@ TREES = {"callery-pear", "carob", "fig", "loquat", "olive", "peruvian-pepper-tre
 
 # Planted species that are California natives, so Jepson and Calflora cover them.
 CA_PLANTED = {"monterey-pine", "torrey-pine", "catalina-cherry", "giant-sequoia", "incense-cedar", "monterey-cypress", "velvet-ash", "arizona-cypress", "catalina-ironwood"}
+
+
+# Cal-IPC Inventory profiles (checked against cal-ipc.org/plants/inventory, Dec 2026).
+CALIPC = {"tasmanian-blue-gum": "eucalyptus-globulus-profile", "river-red-gum": "eucalyptus-camaldulensis-profile", "fig": "ficus-carica-profile",
+          "bermuda-buttercup": "oxalis-pes-caprae-profile", "black-mustard": "brassica-nigra-profile", "callery-pear": "pyrus-calleryana-profile",
+          "himalayan-blackberry": "rubus-armeniacus-profile", "curly-dock": "rumex-crispus-profile", "olive": "olea-europaea-profile",
+          "peruvian-pepper-tree": "schinus-molle-profile", "wild-radish": "raphanus-sativus-profile", "cherry-plum": "prunus-cerasifera-profile",
+          "chinese-tallow": "triadica-sebifera-plant-profile", "pokeweed": "phytolacca-americana-profile"}
+
+# UC IPM Weed Identification Gallery pages.
+UCIPM = {"bermuda-buttercup": "bermuda_buttercup", "black-mustard": "mustards", "cheeseweed-mallow": "little_mallow",
+         "chickweed": "common_chickweed", "curly-dock": "curly_dock", "dandelion": "dandelion", "himalayan-blackberry": "wild_blackberry",
+         "california-blackberry": "wild_blackberry", "lambs-quarters": "lambsquarters", "purslane": "purslane", "sow-thistle": "annual_sowthistle",
+         "wild-radish": "wild_radish", "poison-oak": "pacific_poisonoak", "pineapple-weed": "pineapple_weed", "miners-lettuce": "miners_lettuce",
+         "cattail": "cattails", "pokeweed": "common_pokeweed"}
+
+REFNOTE = {"Jepson eFlora": "the botanical description for California", "Calflora": "California range map and records",
+           "Calscape": "growing it and its wildlife value (California Native Plant Society)", "CalPhotos": "UC Berkeley's photo archive",
+           "iNaturalist": "photos and sightings, including near you", "Plants of the World Online": "names and worldwide range (Kew)",
+           "SelecTree": "tree size, growth and care (Cal Poly)", "Missouri Botanical Garden Plant Finder": "growing it in gardens",
+           "Cal-IPC": "invasive rating and impacts (California Invasive Plant Council)", "UC IPM Weed Gallery": "identification and weed management (UC)"}
 
 
 def taxon(sci):
@@ -152,14 +173,26 @@ for p in pages:
     loose = re.sub(r"\s+", " ", re.sub(r"\b(subsp|var)\.\s*", "", tx.replace("×", ""))).strip()
     q = urllib.parse.quote(loose)
     refs = []
-    if p["origin"] != "planted" or p["slug"] in CA_PLANTED or "naturaliz" in p["originText"].lower():
+    native_ca = p["origin"] != "planted" or p["slug"] in CA_PLANTED
+    bino = " ".join(loose.split()[:2]) if len(loose.split()) >= 2 else ""
+    if native_ca or "naturaliz" in p["originText"].lower():
         jep = urllib.parse.quote(tx.replace("×", "").strip()).replace("%20", "+")
         refs += [("Jepson eFlora", "https://ucjeps.berkeley.edu/eflora/search_eflora.php?name=" + jep),
                  ("Calflora", "https://www.calflora.org/entry/psearch.html?namesoup=" + jep)]
+    if (p["origin"] == "native" or p["slug"] in CA_PLANTED) and bino:
+        refs.append(("Calscape", "https://calscape.org/" + bino.replace(" ", "-") + "-()"))
+    refs.append(("CalPhotos", "https://calphotos.berkeley.edu/cgi/img_query?where-taxon=" + loose.replace(" ", "+")
+                 + ("" if bino else "&rel-taxon=begins+with")))
     refs += [("iNaturalist", "https://www.inaturalist.org/taxa/search?q=" + q),
              ("Plants of the World Online", "https://powo.science.kew.org/results?q=" + q)]
     if p.get("key") or p["slug"] in TREES:
         refs.append(("SelecTree", "https://selectree.calpoly.edu/search-results#searchTerm=" + q + "&activePage=1&resultsPerPage=50&sort=1"))
+    if p["origin"] == "planted" and p["slug"] not in CA_PLANTED:
+        refs.append(("Missouri Botanical Garden Plant Finder", "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderProfileResults.aspx?basic=" + q))
+    if p["slug"] in CALIPC:
+        refs.append(("Cal-IPC", "https://www.cal-ipc.org/plants/profile/" + CALIPC[p["slug"]] + "/"))
+    if p["slug"] in UCIPM:
+        refs.append(("UC IPM Weed Gallery", "https://ipm.ucanr.edu/PMG/WEEDS/" + UCIPM[p["slug"]] + ".html"))
     body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
       <a href="/nature/">← Santa Clara County Species List</a>
@@ -181,8 +214,8 @@ for p in pages:
     <ul class="rel">{rel}</ul>
 """
     body += f"""
-    <h2>Check it</h2>
-    <p class="refs">{" · ".join(f'<a href="{E(u)}" target="_blank" rel="noopener">{n}</a>' for n, u in refs)}</p>"""
+    <h2>Learn more</h2>
+    <ul class="refs">{"".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{n}</a> <small>{REFNOTE[n]}</small></li>' for n, u in refs)}</ul>"""
     (d / "index.html").write_text(page(f'{p["common"]} ({tx or p["sci"]}) | Santa Clara County Species List | Oak & Apricot',
                                        f'{p["common"]} in Santa Clara County. {p["summary"][:140]}', body))
 

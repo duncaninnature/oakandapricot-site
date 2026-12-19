@@ -14,3 +14,7 @@ This work does not include exact tree locations, homeowner-specific findings, or
 ## County records check
 
 `data/county_records.csv` lists every species in the Tree ID Field Guide with its Santa Clara County evidence: iNaturalist observations (wild and cultivated, place 1250) and, where iNaturalist had none, the San José street tree inventory. Species with no record are hidden in the key by default (a "Show them" link brings them back). The list of hidden species lives in `NOREC` near the top of the key's script; update both when new records turn up.
+
+## Learn more links
+
+Every species page ends with a "Learn more" list built by `scripts/build_site.py`: CalPhotos, iNaturalist and Plants of the World Online on all pages; Jepson eFlora and Calflora for wild and naturalized plants; Calscape for California natives; SelecTree for trees; Missouri Botanical Garden Plant Finder for planted non-natives; Cal-IPC (`CALIPC`) for species in the Cal-IPC Inventory; and the UC IPM Weed Gallery (`UCIPM`) for weeds. Add a species to `CALIPC` or `UCIPM` by hand when it has a page on those sites.
