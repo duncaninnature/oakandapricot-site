@@ -1,7 +1,7 @@
 """Build the cross-linked parts of oakandapricot.com from plants.json.
 
 - /nature/<slug>/   one page per species (entries without "page": false)
-- /nature/          the A-Z index of Nature of Santa Clara County
+- /nature/          the A-Z index of Santa Clara County Species List
 - ethnobotany profiles: "Key it out" button and links to species pages
 The Tree ID Field Guide reads plants.json itself when it loads.
 Run from anywhere: python3 scripts/build_site.py
@@ -145,7 +145,7 @@ for p in pages:
              ("Plants of the World Online", "https://powo.science.kew.org/results?q=" + q)]
     body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
-      <a href="/nature/">← Nature of Santa Clara County</a>
+      <a href="/nature/">← Santa Clara County Species List</a>
     </nav>
     <h1>{E(p["common"])}</h1>
     <p class="sci">{fmt_sci(p["sci"])} · {E(p["family"])}</p>
@@ -166,7 +166,7 @@ for p in pages:
     body += f"""
     <h2>Check it</h2>
     <p class="refs">{" · ".join(f'<a href="{E(u)}" target="_blank" rel="noopener">{n}</a>' for n, u in refs)}</p>"""
-    (d / "index.html").write_text(page(f'{p["common"]} ({tx or p["sci"]}) | Nature of Santa Clara County | Oak & Apricot',
+    (d / "index.html").write_text(page(f'{p["common"]} ({tx or p["sci"]}) | Santa Clara County Species List | Oak & Apricot',
                                        f'{p["common"]} in Santa Clara County. {p["summary"][:140]}', body))
 
 # remove pages for species no longer listed (keep any folder holding a photo)
@@ -215,7 +215,7 @@ SEEN_CHIP = (f'    <label class="seenbox"><input type="checkbox" id="seen"> Only
 idx_body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
     </nav>
-    <h1>Nature of Santa Clara County</h1>
+    <h1>Santa Clara County Species List</h1>
     <p class="lede">Every plant on Oak &amp; Apricot in one place: what it is, where it comes from, and links to key it out, eat it or learn more. Wild, naturalized and planted species from the Valley floor to the hills.</p>
     <div class="branches" aria-label="Branches"><span class="on">Plants · {n}</span><span class="off">Fungi · later</span><span class="off">Animals · later</span></div>
     <input type="search" id="q" placeholder="Search by common or scientific name" aria-label="Search species">
@@ -242,7 +242,7 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
       document.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => {{ const o = b.dataset.o; if (o === "all") picked.clear(); else picked.has(o) ? picked.delete(o) : picked.add(o); apply(); }}));
       q.addEventListener("input", apply); apply();
     </script>"""
-(nat / "index.html").write_text(page("Nature of Santa Clara County | Oak & Apricot",
+(nat / "index.html").write_text(page("Santa Clara County Species List | Oak & Apricot",
     "Wild, naturalized and planted species of Santa Clara County, linked to Oak & Apricot's tree key and ethnobotany guide.", idx_body, idx_css))
 
 # ---- ethnobotany profiles: key-it-out button and species-page links
@@ -276,6 +276,6 @@ for f in sorted((root / "ethnobotany").glob("*/index.html")):
         links = " · ".join(f'<a href="/nature/{p["slug"]}/">{E(p["common"])}</a>' for p in sorted(s, key=lambda p: p["common"]))
         lab = "Species page" if len(s) == 1 else "Species pages"
         t = t.replace("\n\n    <h2>Sources</h2>",
-                      f'\n\n    <!-- nature-link --><h2>Nature of Santa Clara County</h2>\n    <p>{lab}: {links}</p><!-- /nature-link -->\n\n    <h2>Sources</h2>', 1)
+                      f'\n\n    <!-- nature-link --><h2>Santa Clara County Species List</h2>\n    <p>{lab}: {links}</p><!-- /nature-link -->\n\n    <h2>Sources</h2>', 1)
     f.write_text(t)
 print(len(pages), "species pages")

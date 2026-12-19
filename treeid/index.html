@@ -1073,7 +1073,7 @@ const KEY='plantid.v1';
 // ---- Links to other O&A pages, from the shared /plants.json
 let XL={};
 let XN={};
-const xl=s=>{const k=S.genus+'|'+s,e=XL[k],n=XN[k];return (n?`<a class="xlink nl" href="/nature/${esc(n)}/">Species page in Nature of Santa Clara County →</a>`:'')+(e?`<a class="xlink" href="/ethnobotany/${esc(e.page)}/">Edible ${esc(e.label)}: see the South Bay Ethnobotany profile →</a>`:'')};
+const xl=s=>{const k=S.genus+'|'+s,e=XL[k],n=XN[k];return (n?`<a class="xlink nl" href="/nature/${esc(n)}/">On the Santa Clara County Species List →</a>`:'')+(e?`<a class="xlink" href="/ethnobotany/${esc(e.page)}/">Edible ${esc(e.label)}: see the South Bay Ethnobotany profile →</a>`:'')};
 let fShow=false;
 let S={genus:'Quercus',ans:{},off:{},order:'part',open:null,v3:1};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&G[s.genus])S={...S,...s}}catch(e){}

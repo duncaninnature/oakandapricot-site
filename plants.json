@@ -1,5 +1,5 @@
 {
- "about": "Shared species list for oakandapricot.com (Nature of Santa Clara County). One entry per species: what it is and which O&A pages cover it. Entries with \"page\": false are linked between guides but get no species page. Run scripts/build_site.py after editing.",
+ "about": "Shared species list for oakandapricot.com (Santa Clara County Species List). One entry per species: what it is and which O&A pages cover it. Entries with \"page\": false are linked between guides but get no species page. Run scripts/build_site.py after editing.",
  "plants": [
   {
    "slug": "coast-live-oak",
