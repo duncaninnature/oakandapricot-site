@@ -161,6 +161,7 @@ def nursery_line(src):
     if named: return "Listed by " + " and ".join(named) + " (December 2026)."
     return "Sold in the regional wholesale nursery trade (December 2026)."
 PAL = json.loads((root / "data" / "palette.json").read_text())
+WTP = json.loads((root / "data" / "whatsthat.json").read_text())
 MG_VEG_EXIST = {"artichoke", "fennel", "rosemary", "thyme", "sweet-bay", "lavender", "lemon-verbena", "spearmint"}
 SJ_TAG = ' <span class="tag sj">{n:,} San José street trees</span>'
 nat = root / "nature"
@@ -181,6 +182,8 @@ for p in pages:
         cards.append('<a class="card" href="/sjtrees/"><b>San José Street Tree Project →</b><span>Street tree survival and replacement in San José District 10</span></a>')
     if p.get("wf"):
         cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Seasonal Wildflowers key</span></a>')
+    if p["slug"] in WTP:
+        cards.append(f'<a class="card" href="/whatsthat/?like={p["slug"]}"><b>See its look-alikes →</b><span>Plants with the same form, flower color and leaf type in What&#x27;s That Plant?</span></a>')
     if p["slug"] in PAL:
         cards.append(f'<a class="card" href="/palette/?add={p["slug"]}"><b>Build a palette with it →</b><span>See plants that share its sun and water in the Plant Palette Builder</span></a>')
     if p.get("eth"):
@@ -400,6 +403,19 @@ for s in wfd:
 wt = wfp.read_text()
 wt = re.sub(r"/\*WF\*/.*?/\*END WF\*/", lambda m: "/*WF*/" + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + "/*END WF*/", wt, flags=re.S)
 wfp.write_text(wt)
+# ---- What's That Plant?: inject identification traits merged with names from plants.json
+wtpp = root / "whatsthat" / "index.html"
+wtp_rows = []
+for s, v in WTP.items():
+    p = allp[s]
+    tell = re.split(r"(?<=[.!?]) ", p["summary"])[0]
+    wtp_rows.append({"s": s, "n": p["common"], "i": p["sci"], "o": "n" if p["origin"] == "native" else ("x" if p["origin"] == "invasive" or "invasive" in p["originText"].lower() else ""),
+                     "t": v["t"], "h": v["h"], "b": v["b"], "col": v["col"], "lf": v["lf"], "fc": v["fc"], "ev": v["ev"], "ft": v["ft"], "d": tell,
+                     "k": keyurl(p["key"]) if p.get("key") else "", "ph": 1 if (nat / s / "photo.jpg").exists() else 0})
+wtp_rows.sort(key=lambda r: r["n"].lower())
+wt2 = wtpp.read_text()
+wt2 = re.sub(r"/\*WTP\*/.*?/\*END WTP\*/", lambda m: "/*WTP*/" + json.dumps(wtp_rows, ensure_ascii=False, separators=(",", ":")) + "/*END WTP*/", wt2, flags=re.S)
+wtpp.write_text(wt2)
 # ---- Plant Palette Builder: inject traits merged with names from plants.json
 palp = root / "palette" / "index.html"
 pal_rows = []

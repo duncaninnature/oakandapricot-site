@@ -43,3 +43,7 @@ Garden annuals carry `"habit": "annual"` plus `"season"` (cool or warm), `"sun"`
 ## Plant Palette Builder
 
 `/palette/` suggests plants for a spot by sun and summer water, grouped into layers, with a bloom-season tally. Traits live in `data/palette.json` (per slug: `t` type, `sun`, `w` water 1–4, `h` height in feet, `b` bloom seasons from w/s/u/f, `c` native communities, `e` edible) and are injected by `scripts/build_site.py`. A species appears in the builder only if it is in that file; invasive plants are left out. Traits are unchecked first drafts.
+
+## What's That Plant?
+
+`/whatsthat/` is a plain-language elimination key for landscape plants, the everyday counterpart to the Tree ID Field Guide. Traits live in `data/whatsthat.json` (per slug: `t` type, `h` height, `b` bloom seasons, `col` flower colors, `lf` leaf kind, `fc` foliage color, `ev` evergreen/deciduous/mixed, `ft` features: T thorns, A aromatic leaves, F fragrant flowers, B showy fruit, K bark, C fall color). Add a slug there and it joins the key at the next build. Traits are unchecked first drafts; invasive plants are included.
