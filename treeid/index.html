@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Plant ID by Elimination | Oak &amp; Apricot</title>
+<meta name="description" content="A multi-access key for identifying Santa Clara Valley trees by elimination: oaks, gums, willows, pines, ashes, maples, cherries, elms and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1711);--ink:light-dark(#18211a,#e8efe8);--mute:light-dark(#5d6b60,#9fb0a2);--line:light-dark(#dfe6df,#26332a);--field:light-dark(#1f4a2c,#163a22);--fieldink:#f2f7ef;--acorn:light-dark(#8a5a2b,#d9a465);--accent:light-dark(#d8ef6a,#d8ef6a);--card:light-dark(#f5f8f3,#16211a);--off:light-dark(#b8c2ba,#4a564d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.05;margin:0}
+button,select{font:inherit;color:inherit}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acorn);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--field);color:var(--fieldink);padding:18px 0 16px}
+header .top{display:flex;flex-wrap:wrap;gap:12px;align-items:end;justify-content:space-between}
+header h1{font-size:clamp(30px,6vw,46px)}
+header p{margin:4px 0 0;opacity:.85;font-size:15px}
+.genus{display:flex;gap:8px;align-items:center}
+.genus select{min-height:44px;font-size:17px;border-radius:10px;border:0;padding:0 12px;background:var(--fieldink);color:#18211a;font-weight:700;max-width:100%}
+.tally{display:flex;align-items:baseline;gap:10px;margin-top:14px;flex-wrap:wrap}
+.tally b{font:700 clamp(40px,9vw,64px)/1 Alegreya,serif;color:var(--accent)}
+.tally span{font-size:16px}
+.tally button{margin-inline-start:auto;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--fieldink);background:transparent;color:var(--fieldink);cursor:pointer}
+</style>
+<header>
+ <div class="wrap">
+  <div class="top">
+   <div><h1>Plant ID by elimination</h1><p>Answer any question, in any order. Conflicting species grey out.</p></div>
+   <label class="genus">Group <select id="genus" aria-label="Genus"></select></label>
+  </div>
+  <div class="tally"><b id="left"></b><span id="leftTxt"></span><button id="reset" type="button">Clear answers</button></div>
+ </div>
+</header>
+
+<style>
+main{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding-top:18px;padding-bottom:40px}
+@media(min-width:900px){main{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}.sp{position:sticky;top:12px}}
+h2{font-size:24px;margin-bottom:8px}
+.sp ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.sp li button{width:100%;text-align:start;display:flex;gap:10px;align-items:center;min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.sp li button i{font-weight:700}
+.sp li button small{color:var(--mute);margin-inline-start:auto;text-align:end;font-size:13px}
+.sp li.dead button{background:transparent;color:var(--off);border-style:dashed}
+.sp li.dead i{text-decoration:line-through}
+.sp li.dead small{color:var(--off)}
+.sp li.win button{background:var(--accent);color:#18211a;border-color:var(--accent)}
+.sp li.win small{color:#2b3a2e}
+.tag{font-size:12px;padding:1px 7px;border-radius:9px;border:1px solid currentColor;opacity:.8;flex:none}
+.prof{margin:4px 0 8px;padding:10px 12px;border-left:3px solid var(--acorn);background:var(--card);border-radius:0 10px 10px 0;font-size:15px}
+.prof p{margin:0 0 6px}
+.prof dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0}
+.prof dt{color:var(--mute)}.prof dd{margin:0}
+.msg{padding:12px 14px;border-radius:12px;margin-bottom:10px;font-weight:500}
+.msg.one{background:var(--accent);color:#18211a}.msg.none{background:var(--acorn);color:#fff}
+details.pick{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:0 12px}
+details.pick summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700}
+.pick .boxes{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:2px 12px;padding-bottom:10px}
+.pick label{display:flex;gap:8px;align-items:center;min-height:40px}
+.pick input{width:20px;height:20px;accent-color:var(--field)}
+.pick .row{display:flex;gap:8px;padding-bottom:12px}
+.pick .row button{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+</style>
+<main class="wrap">
+ <section class="sp" aria-label="Species">
+  <h2>Species</h2>
+  <div id="msg"></div>
+  <ul id="spList"></ul>
+  <details class="pick" id="pick"><summary id="pickSum">Species in play</summary><div class="row"><button type="button" id="allOn">All</button><button type="button" id="nativeOnly">Natives only</button></div><div class="boxes" id="boxes"></div></details>
+  <p class="note"><span id="srcNote"></span> Tap a species for its source.</p>
+ </section>
+
+<style>
+.qhead{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:8px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.seg button{min-height:40px;padding:0 14px;border:0;background:transparent;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--field);color:var(--fieldink)}
+.q{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.q .t{font-weight:500;font-size:17px}
+.q .h{grid-column:1;font-size:14px;color:var(--mute)}
+.q .s{grid-column:1;font-size:13px;color:var(--acorn);font-weight:500}
+.q .yn{grid-row:1/span 3;grid-column:2;display:flex;gap:6px}
+.yn button{min-width:56px;min-height:44px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-weight:700}
+.yn button[aria-pressed=true]{background:var(--field);border-color:var(--field);color:var(--fieldink)}
+.q.idle .t,.q.idle .h{color:var(--off)}
+.q.idle .s{color:var(--off)}
+.grp{font:700 19px/1.2 Alegreya,Georgia,serif;color:var(--acorn);margin:24px 0 0;padding-bottom:4px;border-bottom:2px solid var(--acorn)}
+.grp:first-child{margin-top:4px}
+.ans{margin-top:22px}
+.float{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:20;display:flex;align-items:center;gap:10px;max-width:min(560px,calc(100vw - 24px));padding:8px 8px 8px 16px;border-radius:28px;background:var(--field);color:var(--fieldink);box-shadow:0 6px 24px rgba(0,0,0,.28);transition:transform .2s ease;cursor:pointer}
+.float.show{transform:translate(-50%,0)}
+.float b{font:700 28px/1 Alegreya,serif;color:var(--accent)}
+.float .ft{font-size:14px;line-height:1.25;overflow:hidden}
+.float .ft i{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.9}
+.float.one{background:var(--accent);color:#18211a}.float.one b{color:#18211a}
+.float.none{background:var(--acorn);color:#fff}.float.none b{color:#fff}
+.float button{flex:none;min-height:40px;padding:0 14px;border-radius:20px;border:1.5px solid currentColor;background:transparent;color:inherit;cursor:pointer;font-size:14px}
+main{padding-bottom:24px!important}
+.exb{grid-column:1;justify-self:start;min-height:36px;padding:0 12px;border-radius:18px;border:1px solid var(--line);background:transparent;color:var(--acorn);font-size:14px;font-weight:500;cursor:pointer}
+.exd{grid-column:1;margin:2px 0 4px;padding:8px 12px;background:var(--card);border-left:3px solid var(--acorn);border-radius:0 10px 10px 0;font-size:15px}
+.exd dt{font-weight:700}.exd dd{margin:0 0 6px}
+.exd dd:last-child{margin-bottom:0}
+</style>
+ <section aria-label="Questions">
+  <div class="qhead"><h2>Questions</h2>
+   <div class="seg" role="group" aria-label="Order"><button type="button" id="oPart">By plant part</button><button type="button" id="oBest">Best split first</button></div>
+  </div>
+  <div id="qList"></div>
+  <div class="ans" id="ansWrap"><h2>Answered</h2><div id="aList"></div></div>
+ </section>
+</main>
+<footer style="text-align:center;font-size:14px;color:var(--mute);padding:0 16px 110px"><a href="/" style="color:var(--acorn)">Oak &amp; Apricot</a> · Public-interest tree research for residents of the Santa Clara Valley</footer>
+<div class="float" id="float" role="status" aria-live="polite" title="Jump to species list"><b id="fN"></b><div class="ft"><span id="fTxt"></span><i id="fNames"></i></div><button type="button" id="fUndo">Undo last</button></div>
+
+<script>
+{
+// ---- DATA: one entry per genus. Character strings give one letter per species, in `order`:
+// y = yes, n = no, v = varies / either, ? = unknown (never eliminates).
+const G={
+ Quercus:{
+  label:'Oaks (Quercus)',note:'Oak values checked against Flora of North America vol. 3 and Trees and Shrubs Online, Dec 2026. Not confirmed there: pin and Shumard oak sinus depth, Shumard tufts, canyon live oak maturation, holm oak convexity.',tags:['Planted','CA native'],only:'Natives only',
+  order:'ag lo do ke wi ch be du su il vi ru co pa sh ph ro fr'.split(' '),
+  sp:{
+   ag:['agrifolia','Coast live oak',1,'Strongly convex, wrinkled leaves; underside smooth or with hair tufts in vein axils (densely hairy in southern var. oxyadenia). Red-oak group, but acorns mature in one season.','FNA vol. 3 (Nixon 1997)'],
+   lo:['lobata','Valley oak',1,'Moderately to deeply lobed, sinuses usually past halfway; underside whitish with star-shaped hairs. Long spindle-shaped nut, 3–6 cm, in a warty cup.','FNA vol. 3 (Nixon 1997)'],
+   do:['douglasii','Blue oak',1,'Blue-green leaves on both surfaces, shallowly lobed, toothed or entire; cup holds only the base of a 2–3 cm fusiform nut.','FNA vol. 3 (Nixon 1997)'],
+   ke:['kelloggii','California black oak',1,'Large leaves with 7–11 deep, bristle-tipped lobes; cup encloses half to two-thirds of the nut; acorns take two seasons.','FNA vol. 3 (Nixon 1997)'],
+   wi:['wislizeni','Interior live oak',1,'Flat leaves, hairless on both sides; margins entire or with up to 16 spines. Narrow 2–4 cm nut in a deep cup; two seasons to mature.','FNA vol. 3 (Nixon 1997)'],
+   ch:['chrysolepis','Canyon live oak',1,'Thick saucer cup with scales buried in golden tomentum. Leaves flat, entire or spiny-toothed (mostly juvenile growth), underside waxy with golden hairs. Two-season maturation is from its section (not stated in the species text).','FNA vol. 3 (Nixon 1997)'],
+   be:['berberidifolia','Scrub oak',1,'Subevergreen shrub; small 1–3 cm leaves, spiny-toothed and sometimes sublobate, waxy below with scattered hairs (not felted).','FNA vol. 3 (Nixon 1997)'],
+   du:['durata','Leather oak',1,'Shrub; cupped or convex 1.5–4 cm leaves with rolled edges, felty below, grayish above. Cup encloses half the nut or more.','FNA vol. 3 (Nixon 1997)'],
+   su:['suber','Cork oak',0,'Thick, deeply fissured cork bark is diagnostic. Leaves often convex above, gray-felted below, teeth only tiny points. Upper cup scales long and erect; acorns sometimes take ~18 months.','Trees and Shrubs Online'],
+   il:['ilex','Holm oak',0,'Variable leaves 4–12 cm: young leaves and young trees spiny-toothed, adult leaves wavy or entire; gray or tawny hairs below. Acorns on 0.8–5 cm stalks.','Trees and Shrubs Online'],
+   vi:['virginiana','Southern live oak',0,'Entire leaves (or 1–3 teeth per side) with minutely rolled edges, whitish below. Evergreen to partly deciduous. Nursery \'southern live oaks\' are sometimes Q. fusiformis or hybrids.','Trees and Shrubs Online'],
+   ru:['rubra','Northern red oak',0,'Lobes cut less than halfway to the midrib; hair tufts in vein axils below. Cup a saucer covering a quarter to a third of the nut.','FNA vol. 3 (Nixon 1997)'],
+   co:['coccinea','Scarlet oak',0,'Deep sinuses, usually past halfway; glossy upper surface, hair tufts below. Nut tip often has rings of fine pits.','FNA vol. 3 (Nixon 1997)'],
+   pa:['palustris','Pin oak',0,'Lobes bristle-tipped, basal pair often bent back; conspicuous vein-axil tufts. Small round nut in a thin saucer covering about a quarter.','FNA vol. 3 (Nixon 1997)'],
+   sh:['shumardii','Shumard oak',0,'Lobes widen toward the tip with several bristles; sinuses past halfway. Cup covers a quarter (var. shumardii) to a third (var. schneckii).','FNA vol. 3 (Nixon 1997); MDC field guide'],
+   ph:['phellos','Willow oak',0,'Narrow, entire, willow-like leaves (5–12 × 1–2.5 cm) with a single bristle tip; hairless below.','FNA vol. 3 (Nixon 1997)'],
+   ro:['robur','English oak',0,'Nearly stalkless leaves with ear-like basal lobes, hairless below; acorns on long slender stalks.','Trees and Shrubs Online'],
+   fr:['frainetto','Hungarian oak',0,'Very deeply lobed (half to three-quarters to midrib), ear-like base, very short petiole, downy gray-green below. Cup holds the lower half of the nut.','Trees and Shrubs Online']
+  },
+  groups:{habit:'Habit',leaf:'Leaf shape',surf:'Leaf surfaces',bark:'Bark',fruit:'Acorn & cup'},
+  q:[
+   ['ever','habit','Evergreen? Leaves stay green through winter','Live oaks hold leaves year-round.','ynnnyyvyyyvnnnnnnn'],
+   ['shrub','habit','Usually a multi-stemmed shrub under about 5 m?','Chaparral and serpentine oaks.','nnnnvvyynnnnnnnnnn'],
+   ['lobed','leaf','Leaves clearly lobed, with sinuses between lobes?','Not just toothed or wavy.','nyvynnvnnnnyyyynyy'],
+   ['deep','leaf','Sinuses reach more than halfway to the midrib?','Judge on sun leaves.','nynynnnnnnnnyyynvy'],
+   ['bristle','leaf','Lobe tips or teeth end in a bristle or spine?','Run a finger along the margin.','ynnyvvyvnvnyyyyynn'],
+   ['convex','leaf','Leaf domed or cupped, edges curling under?','Upper surface bulges like a spoon back.','ynnnnnvyynnnnnnnnn'],
+   ['narrow','leaf','Leaf narrow and untoothed, over 4× as long as wide?','Willow-like.','nnnnnnnnnnnnnnnynn'],
+   ['auricle','leaf','Small ear-like lobes at the leaf base, petiole very short?','Look where blade meets stalk.','nnnnnnnnnnnnnnnnyy'],
+   ['small','leaf','Most leaves under about 4 cm long?','Measure typical mature leaves.','vnnnvvyyvnvnnnnnnn'],
+   ['blue','surf','Upper surface blue-gray or gray-green?','Not glossy dark green.','nnynnnnvnnnnnnnnnn'],
+   ['felt','surf','Underside pale and densely hairy or felted?','Hand lens: a mat of hairs, not just tufts.','nvvvnvvyyyynnnnnny'],
+   ['tufts','surf','Underside smooth except hair tufts in the vein angles?','Tufts sit where side veins leave the midrib.','ynnvnnnnnnnyyyynnn'],
+   ['green','surf','Underside nearly as green and glossy as the top?','Two-sided shine.','nnnnynnnnnnnnnnnnn'],
+   ['cork','bark','Bark thick and spongy, gives under a thumbnail?','True cork.','nnnnnnnnynnnnnnnnn'],
+   ['two','fruit','Small first-year acorns on new growth plus full-size ones on older wood?','Acorns take two seasons to mature.','nnnyyynnvnnyyyyynn'],
+   ['cup','fruit','Cup covers a third or more of the nut?','Deep cup rather than a saucer or beret.','vvnyynvyyyyvynvvvy'],
+   ['long','fruit','Nut slender and tapered, over 2× as long as wide?','','vyvnynnnvvnnnnnnvn'],
+   ['stalk','fruit','Acorns on a long stalk, over about 2 cm?','','nnnnnnnnvvvnnnnnyn'],
+   ['gold','fruit','Cup thick and covered in golden felt?','Like a fuzzy turban.','nnnnnynnnnnnnnnnnn']
+  ]
+ },
+ 'Gum trees':{
+  label:'Gum trees (Eucalyptus, Corymbia, Angophora)',note:'Gum values from EUCLID (CSIRO) species sheets. Species list is Table 1 of Ritter & Yost 2009 (common Eucalyptus in California: naturalized, likely to naturalize, and commonly planted) plus a few other landscape gums. Bud counts are what forms; fewer per cluster is normal after some drop. Some close relatives can end as a pair (for example the peppermints, red gums, and candlebark vs. mountain gum); check the profiles to finish. A ? means the source did not say, so that species is never ruled out by that question.',
+  tags:['Planted','Naturalized in CA'],only:'Naturalized only',
+  order:'gl ca vi si po cl cf le ni mi te ro ru ci to sp cc cm cx ac gu fa gr ki mc mn ov pv pu am bl bo da dv ne pa ra rg rs rb sa mg mr cr er md me pf pr pl pn dc pt'.split(' '),
+  sp:{
+   gl:['Eucalyptus globulus','Tasmanian blue gum',1,'California\'s most planted eucalypt. Large single buds in leaf axils (rarely 3); broad, four-ribbed, glaucous fruit 1.4–2.7 cm wide; ribbons of bark in the upper branches. Other subspecies carry buds in 3s.','EUCLID; Ritter & Yost 2009'],
+   ca:['Eucalyptus camaldulensis','River red gum',1,'Second most planted in CA. Bud cap with a long beak; small hemispherical fruit with strongly protruding valves; often drooping branches.','EUCLID; Ritter & Yost 2009'],
+   vi:['Eucalyptus viminalis','Manna gum',1,'Buds in 3s; small fruit with strongly protruding valves; long ribbons of shed bark. Extensively naturalized in parts of the Bay Area.','EUCLID; Ritter & Yost 2009'],
+   si:['Eucalyptus sideroxylon','Red ironbark',1,'Hard, black, deeply furrowed ironbark; buds in 7s; flowers white to pink or red; valves enclosed. Very common landscape tree.','EUCLID; Ritter & Yost 2009'],
+   po:['Eucalyptus polyanthemos subsp. polyanthemos','Silver dollar gum (smooth-barked)',1,'Dull gray-green leaves, lance-shaped to nearly round; branched flower clusters at branch tips; tiny fruit 3–6 mm. Very common landscape tree.','EUCLID; Ritter & Yost 2009'],
+   cl:['Eucalyptus cladocalyx','Sugar gum',1,'Glossy, strongly two-toned leaves; flower clusters on leafless wood inside the crown; barrel-shaped, often ribbed fruit with deeply sunken valves.','EUCLID; Ritter & Yost 2009'],
+   cf:['Eucalyptus conferruminata','Bushy yate',1,'Formerly sold as E. lehmannii. Long horn-shaped bud caps; buds and fruit fused into a woody ball up to 6.5 cm; valve tips stay joined.','EUCLID; Ritter 2014'],
+   le:['Eucalyptus leucoxylon','White ironbark / yellow gum',0,'Despite the name, mostly smooth bark. Buds in 3s; flowers white, pink or red; fruit up to 1.4 cm with enclosed valves.','EUCLID'],
+   ni:['Eucalyptus nicholii','Narrow-leaved black peppermint',0,'Fibrous, furrowed bark to the small branches; very narrow gray-green leaves 0.5–1.2 cm wide; tiny fruit with slightly protruding valves.','EUCLID'],
+   mi:['Eucalyptus microtheca','Coolibah',0,'Rough box-type bark; branched flower clusters at branch tips; tiny fruit, valves level or barely protruding.','EUCLID'],
+   te:['Eucalyptus tereticornis','Forest red gum',1,'Mottled smooth bark; horn-shaped bud caps 0.8–1.8 cm; small fruit with strongly protruding valves; steeply ascending branches.','EUCLID; Ritter & Yost 2009'],
+   ro:['Eucalyptus robusta','Swamp mahogany',1,'Thick, spongy, reddish-brown fibrous bark; broad, glossy, two-toned leaves; cylindrical fruit whose valve tips stay joined across the opening.','EUCLID; Ritter & Yost 2009'],
+   ru:['Eucalyptus rudis','Flooded gum',0,'Rough, fibrous gray bark on part or all of the trunk; fruit with prominently protruding valves.','EUCLID'],
+   ci:['Eucalyptus cinerea','Argyle apple',0,'The florist\'s silver dollar: crown mostly of opposite, silvery juvenile leaves; rough fibrous bark; buds in 3s.','EUCLID'],
+   to:['Eucalyptus torquata','Coral gum',0,'Hard, dark, fissured trunk bark; long curved, hooked bud caps; pink and cream flowers; cylindrical fruit with a ribbed base.','EUCLID'],
+   sp:['Eucalyptus spathulata','Swamp mallet',0,'Satiny silver-coppery smooth bark; glossy, very narrow leaves 2–5 mm wide; horn-shaped bud caps.','EUCLID'],
+   cc:['Corymbia citriodora','Lemon-scented gum',1,'Smooth white to pink powdery bark; leaves strongly lemon-scented when crushed (subsp. variegata is unscented); urn- to barrel-shaped fruit.','EUCLID; Ritter & Yost 2009'],
+   cm:['Corymbia maculata','Spotted gum',0,'Smooth, mottled bark shedding in patches; buds usually in 3s on branched clusters; urn- or barrel-shaped fruit; not lemon-scented.','EUCLID'],
+   cx:['Corymbia ficifolia','Red-flowering gum',0,'Rough, fibrous bark; broad two-toned leaves; red, pink or orange flowers at branch tips; large urn-shaped fruit 2–4 cm long.','EUCLID'],
+   gu:['Eucalyptus gunnii','Cider gum',0,'Cold-hardy gum. Mostly smooth, mottled bark; small dull gray-green to blue-green adult leaves; round, silvery juvenile leaves (kept longer in subsp. divaricata); buds in 3s; small barrel-shaped fruit, valves at or below the rim.','EUCLID'],
+   fa:['Eucalyptus fastigata','Brown barrel',1,'Rough, stringy trunk bark; smooth upper branches with conspicuous ribbons; usually paired umbels of 11–15+ buds; glossy leaves.','EUCLID; Ritter & Yost 2009'],
+   gr:['Eucalyptus grandis','Flooded gum (rose gum)',1,'Rough flaky bark only on the basal 1–4 m, then smooth, powdery white; glossy two-toned leaves; valves incurved. Very close to E. saligna.','EUCLID; Ritter & Yost 2009'],
+   ki:['Eucalyptus kitsoniana','Gippsland mallee',1,'Mostly smooth coppery to creamy bark with ribbons; crown mixes juvenile and adult leaves; sessile, ridged fruit.','EUCLID; Ritter & Yost 2009'],
+   mc:['Eucalyptus macarthurii','Camden woollybutt',1,'Rough, gray, fibrous, often hard bark onto the larger branches; narrow glossy leaves; tiny fruit.','EUCLID; Ritter & Yost 2009'],
+   mn:['Eucalyptus mannifera','Brittle gum',1,'Smooth, powdery white bark; dull green to blue-green leaves; small flat-topped fruit with protruding valves.','EUCLID; Ritter & Yost 2009'],
+   ov:['Eucalyptus ovata','Swamp gum',1,'Usually smooth bark, sometimes rough to a variable height; wavy, glossy, often broad leaves; buds in 7s.','EUCLID; Ritter & Yost 2009'],
+   pv:['Eucalyptus parvula','Small-leaved gum',1,'Small tree; smooth dark gray bark with ribbons; crown keeps many juvenile leaves; small leaves 0.5–1.5 cm wide.','EUCLID; Ritter & Yost 2009'],
+   pu:['Eucalyptus pulchella','White peppermint',1,'Smooth white bark shedding in ribbons, rough only at the base; linear glossy leaves 3–10 mm wide; 9–20+ buds per umbel.','EUCLID; Ritter & Yost 2009'],
+   am:['Eucalyptus amygdalina','Black peppermint',0,'Finely fibrous peppermint bark on part or all of the trunk; narrow leaves 4–12 mm wide; 11–15+ buds per umbel.','EUCLID'],
+   bl:['Eucalyptus blakelyi','Blakely\'s red gum',0,'Smooth, patchy bark; long narrow horn-shaped bud caps; small fruit with strongly protruding valves.','EUCLID'],
+   bo:['Eucalyptus botryoides','Bangalay',0,'Thick fibrous bark on trunk and larger limbs; broad, glossy, two-toned leaves; sessile buds; cylindrical, often angled fruit.','EUCLID'],
+   da:['Eucalyptus dalrympleana','Mountain gum',0,'Smooth, patchy bark, sometimes with black scars; ribbons in the crown; buds in 3s.','EUCLID'],
+   dv:['Eucalyptus dives','Broad-leaved peppermint',0,'Finely fibrous peppermint bark; fairly broad leaves 1.4–4.2 cm wide; 11+ buds per umbel.','EUCLID'],
+   ne:['Eucalyptus neglecta','Omeo gum',0,'Small tree or mallee; rough fibrous trunk bark on larger plants; crown mostly broad, opposite juvenile leaves.','EUCLID'],
+   pa:['Eucalyptus paniculata','Grey ironbark',0,'Hard, deeply furrowed ironbark to the small branches; glossy two-toned leaves; branched clusters at branch tips.','EUCLID'],
+   ra:['Eucalyptus radiata','Narrow-leaved peppermint',0,'Finely fibrous peppermint bark over much of the trunk; leaves 0.6–1.5 cm wide; 11–20+ buds per umbel.','EUCLID'],
+   rg:['Eucalyptus regnans','Mountain ash',0,'Rough bark only at the base, smooth above with ribbons; usually paired umbels of 9–15 buds.','EUCLID'],
+   rs:['Eucalyptus resinifera','Red mahogany',0,'Stringy, red-brown bark to the small branches; glossy two-toned leaves; strongly protruding valves.','EUCLID'],
+   rb:['Eucalyptus rubida','Candlebark',0,'Smooth, powdery white bark with black scars, shedding in red-brown strips; round, silvery juvenile leaves retained; buds in 3s.','EUCLID'],
+   sa:['Eucalyptus saligna','Sydney blue gum',0,'Rough flaky bark on the basal 1–4 m, smooth above; glossy two-toned leaves; erect protruding valves. Very close to E. grandis.','EUCLID'],
+   mg:['Eucalyptus megacornuta','Warty yate',0,'Smooth mottled bark; very long, heavily warty bud caps; yellow-green flowers; large fruit 2.3–3.5 cm wide.','EUCLID'],
+   mr:['Corymbia calophylla','Marri',0,'Rough, tessellated bark to the small branches; glossy two-toned leaves; branched clusters at branch tips; very large urn-shaped fruit 2–4 cm.','EUCLID'],
+   cr:['Eucalyptus cornuta','Yate',0,'Rough bark on part or all of the trunk; very long horn-shaped bud caps; yellowish flowers; 11–21+ buds; valve tips stay joined.','EUCLID'],
+   er:['Eucalyptus erythrocorys','Illyarrie',0,'Smooth bark; opposite glossy leaves; bright red, four-lobed bud caps; yellow flowers; large square-ish fruit.','EUCLID'],
+   md:['Eucalyptus macrandra','Long-flowered marlock',0,'Mallee; smooth bark; long straight horn-shaped bud caps; pale yellow flowers; 13–31+ buds per umbel.','EUCLID'],
+   me:['Eucalyptus melliodora','Yellow box',0,'Fibrous or flaky yellow-brown bark of variable extent; dull gray-green leaves; buds in 7s.','EUCLID'],
+   pf:['Eucalyptus pauciflora','Snow gum',0,'Smooth white bark with scribbles; thick leaves with nearly parallel veins; 9–15 buds per umbel.','EUCLID'],
+   pr:['Eucalyptus preissiana','Bell-fruited mallee',0,'Spreading mallee to 2.5 m; thick, dull gray-green leaves; yellow flowers; large bell-shaped fruit 2–3.5 cm wide.','EUCLID'],
+   pl:['Eucalyptus pulverulenta','Silver-leaved mountain gum',0,'Crown almost all round, silvery, stalkless juvenile leaves in pairs; smooth bark; buds in 3s.','EUCLID'],
+   pn:['Eucalyptus punctata','Grey gum',0,'Smooth bark shedding in patches for a three-colored mottled effect; glossy two-toned leaves; buds in 7s.','EUCLID'],
+   dc:['Eucalyptus diversicolor','Karri',0,'Very tall; smooth mottled bark shedding in plates; glossy two-toned leaves; barrel-shaped fruit about 1 cm.','EUCLID'],
+   pt:['Eucalyptus polyanthemos subsp. vestita','Red box (rough-barked silver dollar)',0,'Rough box bark over the whole trunk and branches; roundish dull leaves; branched clusters at branch tips; tiny fruit.','EUCLID'],
+   ac:['Angophora costata','Smooth-barked apple',0,'Adult leaves opposite; smooth pink to orange bark weathering gray; ribbed barrel-shaped fruit. Planted at Stanford and elsewhere; reported naturalized in CA.','EUCLID; Ritter 2014']
+  },
+  groups:{bark:'Bark',leaf:'Leaves',bud:'Buds & flowers',fruit:'Fruit'},
+  q:[
+   ['smooth','bark','Trunk mostly smooth-barked? Rough bark, if any, only on the lower trunk','Gums shed bark to a smooth surface.','yyvnyyyynnynnnnyyynyynyynyvyyvynynvnnynyyynvyyvyyyyyn'],
+   ['iron','bark','Trunk bark hard, dark and deeply furrowed (ironbark)?','Very hard; won\'t give under a thumbnail.','nnnynnnnnnnnnnvnnnnnnnnnnnnnnnnnnnnynnnnnnnnnnnnnnnnn'],
+   ['fibrous','bark','Rough bark soft or fibrous, continuing up into the small branches?','Pulls off in strands or feels spongy.','nnnnnnnnyvnyvynnnnynnvnnvnnnnvnvnvvnvnynnnvvnnvnnnnnv'],
+   ['mottled','bark','Smooth bark mottled in patches of several colors?','Cream, gray, yellow, pink, brown together.','vy?nyyn?nnynnnnvvynvy?nvnv?nvnynynnnn?nv?ynnnnnynvyyv'],
+   ['ribbon','bark','Long ribbons of shed bark hanging in the upper trunk or crown?','','y?yn??v?nn?nnnn?nnn??y?yv??yyv??y?vn?yny??n??????vnnn'],
+   ['opp','leaf','Leaves in the mature crown opposite (in pairs)?','Most eucalypts switch to alternate leaves as adults.','nnnnnnnnnnnnnynnnnnyvnnvnnnynnnnnnynnnnvnnnnynnnvynnn'],
+   ['narrow','leaf','Adult leaves very narrow, mostly under about 1 cm wide?','','nnnnnnnnynnnnnnynnnnnnnnnnnvyynnnnnnvnnnnnnnnnnnnnnnn'],
+   ['round','leaf','Crown leaves ovate or roundish rather than long and lance-shaped?','','nnnnvnvnnnnvnynnnnvnvnnvnnv?nnnvnnynnnnvnnnnnnvnvynny'],
+   ['glauc','leaf','Leaves gray-blue or silvery?','','nvnnynnnvvnnnyvvnnnnynn?nvn?nnvnnnvnvnnvnnnnnnvnvynnv'],
+   ['disc','leaf','Leaves clearly paler underneath (two-toned)?','Most gums are the same color both sides.','?nnnnynnnnny??nnnnyynvyvnnnnnnnynnvynnynynynnnnnnnyyn'],
+   ['gloss','leaf','Adult leaves distinctly glossy?','','yvvnnyvvnnvyvnnyyvvynyyyynynyvvyvvyyvyyvyyyyyynynnyyn'],
+   ['lemon','leaf','Crushed leaf smells strongly of lemon?','','nnnnnnnnnnnnnnnnynnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn'],
+   ['single','bud','Buds borne singly in the leaf axils?','','ynnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn'],
+   ['three','bud','Buds in groups of 3?','Count buds per cluster.','nnynnnnynnnnnynvyyn?ynnnnnnnnnnnynnnnnnynvnnynnnyynnn'],
+   ['comp','bud','Flower clusters branched, several clusters on a shared stalk?','Compound inflorescence.','nnnnynnnnynnnnnnyyyynnnnnnnnnnnnnnnynnnnnnynnnnnnnvny'],
+   ['horn','bud','Bud cap long and horn-shaped?','Clearly longer than the bud base.','nnnnnnynnnynnnyynnnnnnnnnnnnnnynnnnnnnvnnynynynnnnnnn'],
+   ['beak','bud','Bud cap rounded with a distinct pointed beak?','','nyvvvnnvnvnvnnnnvvnnvvvnvvnnnnnnnnnnnnvnvnnnnnvnnvnnn'],
+   ['red','bud','Flowers red, pink or orange?','','nnnvnnnvnnnnnnynnnynnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn'],
+   ['ramiflor','bud','Flower clusters on older, leafless wood inside the crown?','','nnnnnynnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn'],
+   ['exs','fruit','Fruit valves protrude above the rim?','Look at the top of an opened capsule.','nyynnnvnyvynyvnnnnnnnvvnvyvnnnynynvnnnyvy?n?nnnn?vvnn'],
+   ['joined','fruit','Valve tips stay joined across the fruit opening?','','nnnnnnynnnnynnnnnnnnnnnnnnnnnnnnnnnnnnnnnynynnnnnnnnn'],
+   ['urn','fruit','Fruit urn-shaped, narrowed at the mouth?','','nnnnnvnnnvnnnnnnvvynvnnnnnnnnnnnnnnnnnnnnnynnnnnnnnnn'],
+   ['big','fruit','Fruit (or fruit head) over 1.5 cm wide?','','ynnnnnynnnnnnnnnnnyvnnnnnnnnnnnnnnnnnnnnnyynynnnynnnn'],
+   ['ribbed','fruit','Fruit with lengthwise ribs?','','ynnnnvnnnnnnnnvnnnnyv??v???????v??vv??????n?v???n????'],
+   ['fused','fruit','Fruits fused together into a woody ball?','','nnnnnnynnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn'],
+   ['powder','bark','Smooth bark powdery, leaving white dust on your hand?','','nnvnnvnnnnnnnnnnvnnnnnynnynnnnnnvnnnnnnvnnnnnnnnnnnnn'],
+   ['stalk','bud','Buds and fruit on distinct little stalks (pedicels)?','','n?v???n?y?y?y??y?????yvnv?ynyv?n??n?y?y??n?n?y???v???'],
+   ['many','bud','Buds 9 or more per cluster?','Count a full cluster; some buds may have dropped.','nvnnnvvnnnvyvnnnnnn?nyvnnnnnyyvvnyvnyyvnvnnynynynnnnn'],
+   ['yellow','bud','Flowers yellow or greenish-yellow?','','nnnvnnynnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnynyyynnynnnn'],
+   ['parallel','leaf','Leaf veins running nearly parallel from the base?','Like a snow gum.','nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnynnnnn'],
+   ['warty','bud','Bud caps warty?','','ynnnnnnnnnnnnnnvnnnnnnnnnnnvnnnnnnnnnnnnnynnnnnnnnnnn'],
+   ['mallee','bark','Usually a multi-stemmed mallee or shrub under about 10 m?','','nnnnnn?nnnnnnnn??nnnnnnvnnnnnnnnnnvnnnnnnvnvvynvyvnnv'],
+  ]
+ },
+ 'Willows':{
+  label:'Willows (Salix)',note:'Willow values come from the Jepson eFlora vegetative and pistillate keys (via KeyBase) and Argus 1997; leaf sizes are the largest mid-shoot blades from Flora of North America vol. 7 or the Jepson keys; three garden willows from Trees and Shrubs Online. A ? means the source does not say, so that species is never ruled out by that question. Many willows hybridize; expect some trees to fit two species.',
+  tags:['Horticultural','CA native','Naturalized'],only:'Natives only',
+  order:'al ba pp xs mt cp be bo br bw dn dr ea ex ge go ho je lv la lp le li lu me ni or pe pl pr sc si tr'.split(' '),
+  sp:{
+   al:['Salix alba','White willow',2,'Tree with silky leaves and petiole glands; twigs erect to spreading. Golden willow (var. vitellina) has yellow twigs; weeping golden forms exist.','Jepson keys; Argus 1997'],
+   ba:['Salix babylonica','Weeping willow',2,'Tree with hanging twigs; petiole glands; leaves whitish below. Catkins under ~2 cm, nearly stalkless.','Jepson keys; Argus 1997'],
+   pp:['Salix purpurea','Purple osier',2,'The only willow here with some leaves and catkins nearly opposite; bracts dark; ovary hairy.','Jepson eFlora keys (KeyBase)'],
+   xs:['Salix ×sepulcralis','Hybrid weeping willow',0,'The weeping willow most sold in nurseries (e.g. \'Chrysocoma\', yellow twigs). Less weeping and sturdier than S. babylonica; leaves blue-white below; catkins with the leaves, ovary glabrous.','Trees and Shrubs Online'],
+   mt:['Salix matsudana \'Tortuosa\'','Corkscrew willow',0,'Contorted twigs and branches; narrow leaves glaucous below, finely toothed. Very close to S. babylonica.','Trees and Shrubs Online'],
+   cp:['Salix caprea','Goat willow (pussy willow)',0,'Broad oval leaves 6–10 cm, wrinkled gray-green above, gray-woolly below with prominent veins; silky catkins on bare twigs in early spring.','Trees and Shrubs Online'],
+   be:['Salix bebbiana','Bebb willow',1,'Leaves with raised net veins beneath, dull above; stipules leaf-like or vestigial; twigs shaggy. Modoc Plateau, 1000–1400 m.','Jepson eFlora keys (KeyBase)'],
+   bo:['Salix boothii','Booth willow',1,'Mountain shrub; leaves not whitish below, highly glossy above; young leaves shaggy-hairy; ovary generally glabrous.','Jepson eFlora keys (KeyBase)'],
+   br:['Salix brachycarpa','Short-fruited willow',1,'Rare low subalpine shrub under 0.5 m (Mono Co.); small 1–2 cm shiny leaves, whitish below; nearly stalkless hairy ovary.','Jepson eFlora keys (KeyBase)'],
+   bw:['Salix breweri','Brewer willow',1,'Serpentine streams; leaves densely felted below, margins somewhat rolled; twigs velvety; catkins before leaves.','Jepson eFlora keys (KeyBase)'],
+   dn:['Salix delnortensis','Del Norte willow',1,'Serpentine in the northwest Klamath Ranges; elliptic to obovate leaves densely felted below; dark bracts.','Jepson eFlora keys (KeyBase)'],
+   dr:['Salix drummondiana','Drummond willow',1,'Mountain shrub; twigs strongly glaucous and brittle at base; leaves very densely white-silky below.','Jepson eFlora keys (KeyBase)'],
+   ea:['Salix eastwoodiae','Eastwood willow',1,'Mountain shrub; gray-green leaves hairy on both sides, dull, not whitish below; catkins with the leaves.','Jepson eFlora keys (KeyBase)'],
+   ex:['Salix exigua','Narrowleaf (sandbar) willow',1,'Forms thickets from root sprouts; linear leaves 10–23× as long as wide, short-silky; deciduous tan bracts.','Jepson eFlora keys (KeyBase)'],
+   ge:['Salix geyeriana','Geyer willow',1,'Mountain shrub; twigs glaucous; leaves persistently silky; stipules absent or vestigial; small round catkins 8–21 mm.','Jepson eFlora keys (KeyBase)'],
+   go:['Salix gooddingii','Goodding\'s black willow',1,'Tree; bud scale edges free; leaves NOT whitish below; twigs yellowish to tan; young leaves white-hairy.','Jepson eFlora keys (KeyBase)'],
+   ho:['Salix hookeriana','Coastal willow',1,'Coastal; twigs thinly glaucous; broad leaves 18–55 mm wide, woolly or shaggy below, glossy above; stout catkins before the leaves.','Jepson eFlora keys (KeyBase)'],
+   je:['Salix jepsonii','Jepson willow',1,'Mountain shrub; twigs very brittle at base; leaves densely silky below, dark green above.','Jepson eFlora keys (KeyBase)'],
+   lv:['Salix laevigata','Red willow',1,'Tree; bud scale edges free; leaves whitish below; twigs tan; young leaves glabrous or white- or rusty-hairy.','Jepson eFlora keys (KeyBase)'],
+   la:['Salix lasiandra','Pacific (shining) willow',1,'Shrub to tree with glands at the top of the petiole and conspicuously glandular stipules; white and rusty hairs; tan deciduous bracts.','Jepson eFlora keys (KeyBase)'],
+   lp:['Salix lasiolepis','Arroyo willow',1,'The common lowland willow. Leaves whitish below, often glossy above, margins often rolled; dark rounded bracts; catkins often before leaves.','Jepson eFlora keys (KeyBase)'],
+   le:['Salix lemmonii','Lemmon willow',1,'Mountain shrub; leaves 44–110 mm, short rusty hairs or glabrous in age; petiole 5–16 mm; stipules leaf-like on later leaves.','Jepson eFlora keys (KeyBase)'],
+   li:['Salix ligulifolia','Strapleaf willow',1,'Strap-shaped to narrowly elliptic leaves 2.9–6.4× as long as wide; tan, peeling twigs; prominent stipules.','Jepson eFlora keys (KeyBase)'],
+   lu:['Salix lutea','Yellow willow',1,'Leaf base rounded to heart-shaped, dull above; twigs yellow-gray to brown, not peeling; prominent stipules.','Jepson eFlora keys (KeyBase)'],
+   me:['Salix melanopsis','Dusky willow',1,'Thicket-forming from root sprouts; narrow leaves 2.8–8.5× as long as wide, not whitish below, margins flat; reddish styles.','Jepson eFlora keys (KeyBase)'],
+   ni:['Salix nivalis','Snow willow',1,'Alpine mat from rhizomes; tiny glabrous leaves 6–22 mm, strongly net-veined beneath; few-flowered catkins.','Jepson eFlora keys (KeyBase)'],
+   or:['Salix orestera','Sierra willow',1,'Subalpine shrub; twigs glaucous, flexible; leaves silky, dull above; brown bracts; catkins with the leaves.','Jepson eFlora keys (KeyBase)'],
+   pe:['Salix petrophila','Alpine willow',1,'Alpine mat rooting along stems; leaves 19–44 mm, sparsely hairy, not strongly net-veined; catkins about 50-flowered.','Jepson eFlora keys (KeyBase)'],
+   pl:['Salix planifolia','Diamondleaf willow',1,'High-elevation shrub (2500–4000 m); leaves highly glossy above, glabrous to sparsely silky below; dark bracts.','Jepson eFlora keys (KeyBase)'],
+   pr:['Salix prolixa','Mackenzie willow',1,'Leaves narrowly oblong to obovate, 2.4–4.5× as long as wide, base rounded to heart-shaped; tan, peeling twigs.','Jepson eFlora keys (KeyBase)'],
+   sc:['Salix scouleriana','Scouler willow',1,'Shrub to small tree, the common upland willow; leaves whitish below, often with white and rusty hairs, shiny above.','Jepson eFlora keys (KeyBase)'],
+   si:['Salix sitchensis','Sitka willow',1,'Leaves very densely silky beneath with a satiny sheen, dull above, margins strongly rolled under; coastal and northwestern.','Jepson eFlora keys (KeyBase)'],
+   tr:['Salix tracyi','Tracy willow',1,'Northwestern streams; like arroyo willow but stipule tips rounded and young leaves thin and reddish; ovary glabrous.','Jepson eFlora keys (KeyBase)'],
+  },
+  groups:{habit:'Habit & habitat',twig:'Twigs & buds',size:'Leaf size',leaf:'Leaves',cat:'Catkins'},
+  q:[
+   ['mat','habit','Dwarf alpine shrub under 20 cm, forming mats?','','nnnnnnnnnnnnnnnnnnnnnnnnnynynnnnn'],
+   ['high','habit','Growing high in the mountains (subalpine or alpine)?','Roughly above 2000 m.','nnnnnnnyynn?vnvnnvnvvv???yyyy?vnn'],
+   ['clon','habit','Forms thickets from root sprouts?','Clonal colonies of many stems.','nnnnnnnnnnnnnynnnnnnnnnnynnnnnnnn'],
+   ['serp','habit','Growing on serpentine?','','nnnnnnnnnyynnnnnnnnnvnnnnnnnnnnnn'],
+   ['pend','twig','Twigs hanging (weeping)?','','nynynnnnnnnnnnnnnnnnnnnnnnnnnnnnn'],
+   ['cont','twig','Twigs and branches twisted or corkscrewed?','','nnnnynnnnnnnnnnnnnnnnnnnnnnnnnnnn'],
+   ['budfree','twig','Bud scale with free, overlapping edges (not a closed cap)?','Hand lens on a winter bud.','nnnnnnnnnnnnnnnynnynnnnnnnnnnnnnn'],
+   ['brit','twig','Twigs snap off cleanly at the base?','','vv?????????yn????y?v??????n????v?'],
+   ['tglauc','twig','Twigs with a whitish waxy bloom?','Rubs off with a finger.','??????n???nyn?y?yn??nnnn??y??nnnn'],
+   ['peel','twig','Twigs tan with peeling bark?','','??????????????????????yn?????y???'],
+   ['w15','size','Largest leaves under about 1.5 cm (⅝ in) wide?','Measure the widest leaves from mid-shoot.','vvvvyn?vy???vy?vnvvvv????y????vn?'],
+   ['w25','size','Largest leaves over about 2.5 cm (1 in) wide?','','nnnnny?vn???vn?nvvvvv????n????vv?'],
+   ['r5','size','Leaves more than 5 times as long as wide?','A 10 cm leaf narrower than 2 cm.','vy???nnv??n?vy?vnvvvv?v?v????nnn?'],
+   ['l4','size','Largest leaves under about 4 cm (1½ in) long?','','nnvnnn?vy???vvvn??nnvn???yvvv?v??'],
+   ['opp','leaf','Some leaves (and catkins) nearly opposite?','','nnynnnnnnnnnnnnnnnnnnnnnnnnnnnnnn'],
+   ['lin','leaf','Leaves linear, about 10 or more times as long as wide?','','nnnnnnnnnnnnnynnnnnnnnnnnnnnnnnnn'],
+   ['heart','leaf','Leaf base rounded to heart-shaped?','','?????v??????v?????????vy?????y???'],
+   ['pgl','leaf','Glands at the top of the petiole, where the blade starts?','Small bumps; hand lens.','yyn???nnnnnnnnnvnn?ynnnnnnnnnnnnn'],
+   ['stip','leaf','Prominent leaf-like stipules on most leaves?','','??????v???????n????yvvyy?????y???'],
+   ['glauc','leaf','Leaf underside whitish (glaucous)?','Waxy bloom, not just hairs.','?yyyy?ynyyyynvynyny?yyyyn?y?yyyny'],
+   ['dense','leaf','Leaf underside densely hairy (silky, woolly or felted)?','Hairs hide the surface.','yn?nnynvvyyyvvynyynnvnnnvnvvnnvyv'],
+   ['rusty','leaf','Some rusty (reddish-brown) hairs on the leaves?','Often mixed with white hairs.','nnnnnnn????v?nvnnnvyvynnnnn?nnvnv'],
+   ['roll','leaf','Leaf margins strongly rolled under?','Especially near the base.','??????nn?v??nvn?nn??vnnnn?n?nnvyn'],
+   ['gloss','leaf','Upper leaf surface highly glossy?','','?????nnyv??vn?v?yn??vvnn??n?ynvn?'],
+   ['net','leaf','Underside with raised, net-like veins?','','nnnnnvynnnnnnnnnnnnnnnnnnynnnnnnn'],
+   ['catshoot','cat','Female catkins on distinct leafy shoots and over about 2 cm?','Weeping willows: S. babylonica\'s are shorter and nearly stalkless.','?n?y?????????????????????????????'],
+   ['stiptip','leaf','Stipule tips rounded rather than pointed?','','?????????y??????????n?v??????y?ny'],
+   ['before','cat','Catkins open before the leaves, on bare twigs?','','??yn?yvvnyyyn?v?yn???v????n?v??v?'],
+   ['ovh','cat','Ovary or young fruit hairy?','Female catkins.','nnynvyynyyyyvvyvvynvvynnnyyyyn?yn'],
+   ['dark','cat','Catkin flower bracts dark brown to black?','','nvy???n??nyyvnnny?nnyy??n?y?y??yy']
+  ]
+ },
+ 'Pines':{
+  label:'Pines (Pinus)',note:'Pine values from Flora of North America vol. 2 and the Gymnosperm Database (conifers.org); planted pines from the Gymnosperm Database. Bishop pine and Parry pinyon have only key-level traits because their pages would not load. A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'co sa po je wa ra at mu ct cm to la mo fl al ba lo mp qu pn ca ha br th pi mg ni'.split(' '),
+  sp:{
+   co:['Pinus coulteri','Coulter pine',1,'Needles in 3s, 15–30 cm, dusty gray-green; enormous cones 20–35 cm with long upcurved claws 2.5–3 cm.','Flora of North America vol. 2'],
+   sa:['Pinus sabiniana','Gray pine',1,'Forked or crooked trunk, sparse wispy crown of drooping blue-green needles in 3s, 15–32 cm; cones 15–25 cm with claws up to 2 cm.','Flora of North America vol. 2'],
+   po:['Pinus ponderosa','Ponderosa pine',1,'Yellow- to red-brown plated bark; needles mostly 3 in California, 7–25 cm; cones 5–15 cm with outward prickles; scale rosettes left on branches.','Flora of North America vol. 2'],
+   je:['Pinus jeffreyi','Jeffrey pine',1,'Cinnamon puzzle bark; needles in 3s, 12–22 cm, gray- to yellow-green; twigs often glaucous; cones mostly 15–30 cm, prickles bent inward ("gentle Jeffrey").','Flora of North America vol. 2'],
+   wa:['Pinus washoensis','Washoe pine',1,'Like ponderosa but cones only 6–10 cm and less prickly; needles 2–3, 10–15 cm, gray-green. Very local (Warner Mts and near Mt. Rose).','Gymnosperm Database'],
+   ra:['Pinus radiata','Monterey pine',1,'Needles usually 3, 9–15 cm, deep yellow-green; very lopsided cones 7–14 cm, often staying closed on branches 6–20 years. Widely planted.','Flora of North America vol. 2'],
+   at:['Pinus attenuata','Knobcone pine',1,'Lopsided, knobby cones 8–15 cm in whorls, closed for 20+ years until fire; sharp upcurved umbos; needles in 3s, yellow-green.','Flora of North America vol. 2'],
+   mu:['Pinus muricata','Bishop pine',1,'Closed-cone coastal pine: needles in 2s; lopsided cones in whorls staying closed for years. (Full description could not be loaded.)','FNA key'],
+   ct:['Pinus contorta subsp. contorta','Shore pine',1,'Contorted coastal pine; twisted needles in 2s, 2–7 cm; small, strongly lopsided cones 3–6 cm, persistent or closed.','Gymnosperm Database'],
+   cm:['Pinus contorta subsp. murrayana','Lodgepole pine',1,'Mountain lodgepole: twisted needles in 2s, 5–8 cm; small nearly symmetric cones 3–6 cm that open and fall; thin scaly bark.','Gymnosperm Database'],
+   to:['Pinus torreyana','Torrey pine',1,'Rare (Torrey Pines, Santa Rosa Island); needles in 5s, 15–30 cm, dull gray-green; heavy symmetric cones 10–15 cm; often leaning.','Flora of North America vol. 2'],
+   la:['Pinus lambertiana','Sugar pine',1,'Needles in 5s, 5–10 cm, blue-green; huge hanging cones 25–50 cm on stalks 6–15 cm; sheath shed early.','Flora of North America vol. 2'],
+   mo:['Pinus monticola','Western white pine',1,'Needles in 5s, 4–10 cm, blue-green; slender cones 10–25 cm on short stalks; gray, distinctly platy bark.','Flora of North America vol. 2'],
+   fl:['Pinus flexilis','Limber pine',1,'High desert mountains; pliant needles in 5s, 3–7 cm; cones 7–15 cm that open; seeds wingless or nearly so.','Flora of North America vol. 2'],
+   al:['Pinus albicaulis','Whitebark pine',1,'Timberline, often krummholz; pale whitish bark; needles in 5s, 3–7 cm; purple cones 4–8 cm that never open; nutcrackers pull them apart.','Gymnosperm Database'],
+   ba:['Pinus balfouriana','Foxtail pine',1,'Klamath and southern Sierra; short needles in 5s, 1.5–4 cm, kept 10–30 years (foxtail branches); cone prickles absent or weak.','Gymnosperm Database'],
+   lo:['Pinus longaeva','Great Basin bristlecone pine',1,'White Mts; needles in 5s, 1.5–3.5 cm, kept 10–43 years; cones 6–9.5 cm with slender prickles 1–6 mm.','Gymnosperm Database'],
+   mp:['Pinus monophylla','Single-leaf pinyon',1,'The only pine with single needles (2–6 cm, gray-green); small rounded cones 4–6 cm; large wingless edible seeds.','Flora of North America vol. 2'],
+   qu:['Pinus quadrifolia','Parry pinyon',1,'Southern California pinyon with needles in 3s–4s and wingless seeds. (Full description could not be loaded.)','FNA key'],
+   pn:['Pinus pinea','Italian stone pine',0,'Broad flat-topped umbrella crown; orange-red plated bark; needles in 2s, 10–18 cm; heavy round cones 8–12 cm with large edible pine nuts.','Gymnosperm Database'],
+   ca:['Pinus canariensis','Canary Island pine',0,'Long drooping needles in 3s, 15–28 cm, bright green; cones 10–20 cm, unarmed; trunk may sprout after fire or frost damage.','Gymnosperm Database'],
+   ha:['Pinus halepensis','Aleppo pine',0,'Open crown; needles in 2s (sometimes 3), 5–12 cm, slender and twisted; cones 6–12 cm on stalks about 11 mm, pointing back toward the trunk, kept for years; bark silvery gray when young.','Gymnosperm Database'],
+   br:['Pinus brutia var. eldarica','Afghan (Mondell) pine',0,'Dense, erect crown; needles in 2s, 8–13 cm; cones 6–10 cm on very short stalks, pointing toward the branch tip; no prickles.','Gymnosperm Database'],
+   th:['Pinus thunbergii','Japanese black pine',0,'White winter buds; dark green needles in 2s, 7–12 cm, often twisted; small cones 4–7 cm with short points; often divided trunk.','Gymnosperm Database'],
+   pi:['Pinus pinaster','Maritime pine',0,'Very stout, stiff needles in 2s, 12–25 cm; glossy chestnut cones 9–18 cm, some staying closed for years; thick red-brown and black plated bark.','Gymnosperm Database'],
+   mg:['Pinus mugo','Mugo pine',0,'Shrub 1–3 m with curved trunks; needles in 2s, 2–7.5 cm; small cones 2–5.5 cm.','Gymnosperm Database'],
+   ni:['Pinus nigra','Austrian (black) pine',0,'Austrian pine (subsp. nigra): thick, nearly black, deeply fissured bark; stiff dark green needles in 2s, usually 8–16 cm; red-brown buds with gray-white resin; cones usually 5–10 cm, unarmed or with a tiny prickle, falling soon after opening.','Gymnosperm Database'],
+  },
+  groups:{ndl:'Needles',cone:'Cones & seeds',bark:'Bark, form & buds'},
+  q:[
+   ['n1','ndl','Needles single, 1 per bundle?','','nnnnnnnnnnnnnnnnnynnnnnnnnn'],
+   ['n2','ndl','Needles in bundles of 2?','Check several bundles.','nnvnvvnyyynnnnnnnnnynyyyyyy'],
+   ['n3','ndl','Needles in bundles of 3?','','yyvyvyynnnnnnnnnnnvnyvvnvnn'],
+   ['n5','ndl','Needles in bundles of 5?','','nnnnnnnnnnyyyyyyynnnnnnnnnn'],
+   ['sheath','ndl','Papery sheath at the base of each bundle stays on?','Look at older bundles.','yyyyyyyyyyynnnnnnnnyyyyyyyy'],
+   ['n8','ndl','Needles over 8 cm (3 in) long?','','yyvyyvvynnyvvnnnnn?yyvvvynv'],
+   ['c10','cone','Cones under 10 cm (4 in) long?','','nnvnyvv?yynnnvyvyy?vnvyyvyv'],
+   ['c25','cone','Cones over 25 cm (10 in) long?','','vnnvnnnnnnnynnnnnnnnnnnnnnn'],
+   ['back','cone','Cones on stalks about 1 cm, pointing back toward the trunk?','Aleppo vs. Afghan pine.','?????????????????????yn????'],
+   ['long','ndl','Needles over 15 cm (6 in) long?','','yyvvnvn?nnynnnnnnnnvynnnvnv'],
+   ['short','ndl','Needles under 5 cm (2 in) long?','','????????vv?nvvvyyv???????v?'],
+   ['gray','ndl','Needles gray-green or blue-green?','Not bright or yellow-green.','yynvynn???yyy????y?nn?nn??n'],
+   ['twist','ndl','Needles noticeably twisted?','','????????yy???????????y?v???'],
+   ['stout','ndl','Needles very stout and stiff (about 2 mm thick)?','','nnnnnnnnnnnnnnnnnnnnnnnnynv'],
+   ['fox','ndl','Needles kept 10+ years, branch ends like bottlebrushes?','Foxtail look.','nnnnnnnnnnnnnnnyynnnnnnnnnn'],
+   ['big','cone','Cones over 15 cm (6 in) long?','','yynvnnn?nnnyvnnnnnnnvnnnvnn'],
+   ['small','cone','Cones under 6 cm (2½ in) long?','','??v?????yy???nv??v?nnnnvnyv'],
+   ['claw','cone','Cone scales with long, hooked claws?','Heavy, dangerous cones.','yynnnnnnnnnnnnnnnnnnnnnnnnn'],
+   ['prick','cone','Cone scales with sharp outward prickles (prickly to grip)?','Jeffrey: prickles turn in.','nnynvny?vvnnnnnnyn?nnnnvnnn'],
+   ['asym','cone','Cones lopsided, clustered on branches and staying closed for years?','Closed-cone pines.','nnnnnyyyynnnnnnnnn?nnnnnnnn'],
+   ['hang','cone','Cones on long stalks, hanging from branch tips?','','nnnnnnnnnnnyvnnnnnnnnnnnnnn'],
+   ['closed','cone','Cones never open; birds tear them apart?','','nnnnnnnnnnnnnnynnnnnnnnnnnn'],
+   ['nut','cone','Seeds large and wingless (pine nuts)?','','nnnnnnnnnnnnnyynnyyynnnnnnn'],
+   ['droop','ndl','Long needles drooping in loose tassels?','Jeffrey\'s spread and point upward.','?y?n????????????????y??????'],
+   ['dark','bark','Bark dark gray to nearly black, thick and deeply fissured?','','yynnnvn??n?nn????????nnvn?y'],
+   ['plate','bark','Bark in large orange to cinnamon plates (puzzle bark)?','','nnyyynn?nn?vn??????vvnvnvnn'],
+   ['pale','bark','Bark pale gray to whitish and fairly smooth?','','?????????????vy??????v?????'],
+   ['fork','bark','Trunk often forked or leaning, crown sparse and wispy?','','nynnnnnnnnvnnnnnnnnnnnnnnnn'],
+   ['umb','bark','Crown a broad, flat-topped umbrella?','','nnnnnnnnnnvnnnnnnnnynvnvnnn'],
+   ['shrub','bark','Usually a shrub or multi-trunked under 5 m?','','nnnnnnnnnnnnnnvnvnnnnnnnnyn'],
+   ['glt','bark','Young twigs with a whitish bloom?','','yyny?v?????????????????????'],
+   ['wbud','bark','Winter buds white?','','nnnnnnnnnnnnnnnnnnnnnnnynnn']
+  ]
+ },
+ 'Ashes':{
+  label:'Ashes (Fraxinus)',note:'Native ash traits from the Jepson eFlora key (via KeyBase); planted ashes and extra detail from Trees and Shrubs Online; Shamel ash from EDDMapS, Stanford Trees and the Arizona Arboretum. A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'la ve dp an py uh ag pe am ex or'.split(' '),
+  sp:{
+   la:['Fraxinus latifolia','Oregon ash',1,'Tree; 5–9 broad leaflets, side leaflets stalkless, entire or obscurely toothed, densely downy below; samara 3–5 cm with the wing running nearly to the base of the body.','Jepson key (KeyBase); Trees and Shrubs Online'],
+   ve:['Fraxinus velutina','Velvet ash (incl. \'Modesto\')',1,'Tree; usually 3–5 leaflets, 2–7.5 cm, side leaflets generally stalked, blunt teeth on the upper part, usually downy below; twigs woolly. \'Modesto\' ash is a clone of this species.','Jepson key (KeyBase); Trees and Shrubs Online'],
+   dp:['Fraxinus dipetala','California (flowering) ash',1,'Many-stemmed shrub or small tree; leaves 7–18 cm with (3)5–7(9) small toothed leaflets; showy white flowers with 2 petals.','Jepson key (KeyBase)'],
+   an:['Fraxinus anomala','Singleleaf ash',1,'Desert-mountain shrub or small tree; leaves simple or with 3(5) leaflets; flowers usually without petals.','Jepson key (KeyBase)'],
+   py:['Fraxinus parryi','Chaparral ash',1,'Shrub of southern California; small leaves 2–5 cm, simple and/or 3 leaflets, generally entire; white petals fused to filaments at base.','Jepson key (KeyBase)'],
+   uh:['Fraxinus uhdei','Shamel (evergreen) ash',0,'Large fast tree, evergreen to semi-evergreen in mild areas; 5–9 glossy, dark green, narrow toothed leaflets about 10 cm; smooth shoots; petal-less flowers. Introduced to California in the 1920s.','EDDMapS; Stanford Trees; AZ Arboretum'],
+   ag:['Fraxinus angustifolia \'Raywood\'','Raywood (claret) ash',0,'Narrow-leaved ash; Raywood has 7–9 sharply toothed, glabrous leaflets, mostly in whorls of 3; brown buds; usually plum-purple fall color.','Trees and Shrubs Online'],
+   pe:['Fraxinus pennsylvanica','Green ash',0,'Tree; usually 7–9 stalked leaflets, 7.5–15 cm, obscurely toothed or entire, pale-downy below; downy twigs; samara wing runs halfway or more down the body.','Trees and Shrubs Online'],
+   am:['Fraxinus americana','White ash',0,'Tree; usually 7–9 stalked leaflets, 10–15 cm, often whitish beneath; polished hairless twigs; leaf scars concave at the top; samara wing only about a third down the body.','Trees and Shrubs Online'],
+   ex:['Fraxinus excelsior','European ash',0,'Large tree; black buds; usually 9–11 toothed leaflets, side ones barely stalked, brown down along the lower midrib beneath.','Trees and Shrubs Online'],
+   or:['Fraxinus ornus','Manna (flowering) ash',0,'Tree with gray rough buds; 5–9 shallowly round-toothed leaflets; abundant fragrant white flower panicles in spring with narrow petals.','Trees and Shrubs Online'],
+  },
+  groups:{habit:'Habit',leaf:'Leaves',twig:'Twigs & buds',fruit:'Flowers & fruit'},
+  q:[
+   ['shrub','habit','Shrub or small tree with many stems?','','nnyyynnnnnn'],
+   ['ever','habit','Keeps most leaves through winter (evergreen to semi-evergreen)?','In mild areas.','nnnnnynnnnn'],
+   ['simple','leaf','Some leaves simple (undivided)?','','nnnyynnnnnn'],
+   ['l35','leaf','Leaves usually with only 3–5 leaflets?','','nyvvynnnnnn'],
+   ['l9','leaf','Leaves usually with 9 or more leaflets?','','vnnnnvvvvyv'],
+   ['small','leaf','Leaflets mostly under 5 cm (2 in) long?','','nvyyynvnnnn'],
+   ['sess','leaf','Side leaflets stalkless or nearly so?','Only the end leaflet stalked.','yv????ynny?'],
+   ['tooth','leaf','Leaflets clearly toothed?','','nvy?nyyvvyv'],
+   ['down','leaf','Leaflet undersides densely downy or velvety?','','yv???nnynnn'],
+   ['white','leaf','Leaflet undersides whitish?','Fine papillae; hand lens.','????????y??'],
+   ['whorl','leaf','Leaves often in whorls of 3 on strong shoots?','','nnnnnnynnnn'],
+   ['purple','leaf','Fall color plum-purple?','','??????v????'],
+   ['thair','twig','Young twigs hairy or velvety?','','yy???n?yn??'],
+   ['black','twig','Winter buds black?','','??????n??yn'],
+   ['grey','twig','Winter buds gray and rough?','','??????n??ny'],
+   ['petal','fruit','Flowers with white petals, in showy clusters?','Most ashes have tiny petal-less flowers.','nnynynnnnny'],
+   ['wing','fruit','Samara wing runs halfway or more down the seed body?','','yn?????yn??'],
+   ['long','fruit','Samaras over about 3 cm (1¼ in) long?','','vv????vvvyn']
+  ]
+ },
+ 'Maples':{
+  label:'Maples (Acer)',note:'Traits from Trees and Shrubs Online, with winter-bud and hairiness traits from Virginia Tech Dendrology, Oregon State Landscape Plants, Utah State Extension and De Langhe\'s vegetative Acer key. A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'ma ne ci gl ru sc pa pl ps bu ca gr px sa fr gi'.split(' '),
+  sp:{
+   ma:['Acer macrophyllum','Bigleaf maple',1,'Huge 5-lobed leaves 14–30 cm, remotely blunt-toothed; sources disagree on milky sap in the leafstalk; long hanging yellow-green flower clusters; samaras 3–4 cm with bristly seeds.','Trees and Shrubs Online'],
+   ne:['Acer negundo','Box elder',1,'Compound leaves of 3–7 (up to 9) toothed leaflets; twigs green, reddish or waxy; male and female trees; petal-less flowers hanging from leaf axils.','Trees and Shrubs Online'],
+   ci:['Acer circinatum','Vine maple',1,'Many-stemmed shrub or small tree; round leaves 5–13 cm with 7–9 lobes cut about halfway; flowers with red-purple sepals and white petals; wings broadly spreading.','Trees and Shrubs Online'],
+   gl:['Acer glabrum','Rocky Mountain maple',1,'Shrub or small tree; small leaves 3–14 cm, 3-parted or 3–5-lobed, doubly toothed; twigs often bright red to purple; samaras spreading at a narrow angle.','Trees and Shrubs Online'],
+   ru:['Acer rubrum','Red maple',0,'Leaves 5–18 cm, unlobed or 3–5-lobed, sharply toothed, often waxy-white below; red petioles common; red flowers before the leaves.','Trees and Shrubs Online'],
+   sc:['Acer saccharinum','Silver maple',0,'Leaves 14–20 cm with 5 deep, narrow-sinused lobes, silvery-white below; flowers in midwinter before leaves; samaras 3–7.5 cm; weak, brittle wood.','Trees and Shrubs Online'],
+   pa:['Acer palmatum','Japanese maple',0,'Small rounded tree; leaves 5–10 cm with 5–7 (to 9) lobes cut two-thirds to the base, sharply double-toothed; small purple flowers; samaras 1–1.5 cm.','Trees and Shrubs Online'],
+   pl:['Acer platanoides','Norway maple',0,'Leaves 10–25 cm, 5–7 lobes with a few long, pointed teeth; milky sap in the leafstalk; upright yellow-green flower clusters before leaves; wings nearly in a straight line.','Trees and Shrubs Online'],
+   ps:['Acer pseudoplatanus','Sycamore maple',0,'Leaves 6–20 cm, (3–)5-lobed, coarsely toothed; long hanging flower clusters after the leaves; bark plated, peeling with age.','Trees and Shrubs Online'],
+   bu:['Acer buergerianum','Trident maple',0,'Leaves 5–12 cm, unlobed or 3-lobed with triangular lobes, mostly untoothed, glossy above and whitish below; pale bark flaking in strips.','Trees and Shrubs Online'],
+   ca:['Acer campestre','Hedge maple',0,'Small leaves (mostly 3–8.5 cm) with usually 5 rounded, untoothed lobes; milky sap; twigs often corky-ridged; wings nearly in a straight line.','Trees and Shrubs Online'],
+   gr:['Acer griseum','Paperbark maple',0,'Leaves of 3 coarsely toothed leaflets, grayish-waxy below; orange-brown to cinnamon bark peeling in curls.','Trees and Shrubs Online'],
+   px:['Acer paxii','Evergreen maple',0,'Evergreen or semi-evergreen; leathery leaves 5–11 cm, unlobed or 3-lobed, mostly untoothed, waxy below.','Trees and Shrubs Online'],
+   sa:['Acer saccharum','Sugar maple',0,'Leaves about 20 cm, 3–5 lobes with a few long-pointed teeth; petal-less yellow flowers; samaras 3–3.5 cm, wings at an acute angle.','Trees and Shrubs Online'],
+   fr:['Acer ×freemanii','Freeman maple (\'Autumn Blaze\')',0,'Red × silver maple hybrid; leaves intermediate, usually 5-lobed, closer to silver maple; samaras 3–6 cm. \'Autumn Blaze\' is the common clone.','Trees and Shrubs Online'],
+   gi:['Acer tataricum subsp. ginnala','Amur maple',0,'Usually multi-stemmed; papery leaves 6–10 cm, 3- or 5-lobed, sharply toothed; samaras 2.2–3 cm, often bright red in summer.','Trees and Shrubs Online'],
+  },
+  groups:{habit:'Habit & bark',leaf:'Leaves',twig:'Twigs & winter buds',fruit:'Flowers & fruit'},
+  q:[
+   ['shrub','habit','Usually a many-stemmed shrub or small tree?','','nnyvnnvnnnvnnnnv'],
+   ['ever','habit','Evergreen or semi-evergreen?','','nnnnnnnnnnnnynnn'],
+   ['bark','habit','Bark peeling or flaking (curls, strips or plates)?','','nn??nv?nvy?y????'],
+   ['comp','leaf','Leaves compound, with separate leaflets?','','nynvnnnnnnnynnnn'],
+   ['big','leaf','Leaves over about 15 cm (6 in) across?','','y?nnvvnvvnnnnvvn'],
+   ['small','leaf','Leaves under about 8 cm (3 in) across?','','n?vvvnynvvvvvn?v'],
+   ['lob3','leaf','Leaves unlobed or only 3-lobed?','','nnnvvnnnvyvnyvnv'],
+   ['lob7','leaf','Leaves with 7 or more lobes?','','nnynvnvvnnvnnnnn'],
+   ['deep','leaf','Lobes cut more than halfway to the base?','','??v?nyynnn??nnv?'],
+   ['entire','leaf','Lobe edges mostly smooth, not toothed?','','nnnnnnnnnyynynnn'],
+   ['milky','leaf','Broken leafstalk oozes milky sap?','Snap a petiole.','???????y?ny?nnn?'],
+   ['white','leaf','Leaf underside silvery-white or waxy (glaucous)?','','n?n?vynnny?yynv?'],
+   ['twigred','leaf','Young twigs bright red to purple?','','?v?v????????????'],
+   ['budhair','twig','Winter buds white and woolly-hairy?','','?y?nn??nn????n??'],
+   ['budpair','twig','Bud shows only one pair of outer scales?','The scales meet edge to edge rather than shingling.','ny?yn??n?????n??'],
+   ['budsharp','twig','Terminal bud brown, sharp-pointed, with many shingled scales?','Sugar maple has about 8 pairs of scales.','?n?nnn?nn????y??'],
+   ['budgreen','twig','Terminal bud green and large (over 5 mm)?','','?n?n???ny????n??'],
+   ['budred','twig','Winter buds bright red?','','?n?yy??vn????n??'],
+   ['budclus','twig','Fat flower buds crowded in dense clusters on winter twigs?','','????vy??????????'],
+   ['odor','twig','Crushed twig smells unpleasant?','','????ny??????????'],
+   ['hairless','leaf','Leaves and leafstalks completely hairless?','Check vein angles underneath.','nv?yn??n??nnyv??'],
+   ['redfl','fruit','Red flowers on bare twigs in late winter?','','nnv?y?nnn????n??'],
+   ['before','fruit','Flowers open before the leaves?','','yv??yy?yn????v??'],
+   ['petal','fruit','Flowers with white petals?','Most maples have tiny greenish, yellow, red or purple flowers.','nny?n?nnn????n??'],
+   ['hang','fruit','Flowers in long hanging clusters?','','yv??nnnny?????n?'],
+   ['horiz','fruit','Samara wings spread nearly in a straight line?','Like a propeller.','nnvnnvnyvvynvnvn'],
+   ['ssmall','fruit','Samaras under about 2.5 cm (1 in) long?','','nv?vvnyn?vvn?nnv'],
+   ['bristle','fruit','Seed end covered in stiff, prickly hairs?','','y????????????n??'],
+   ['redfr','fruit','Samaras bright red in summer?','','nnnnnnnnnnnnnnny']
+  ]
+ },
+ 'Prunus':{
+  label:'Cherries, plums & laurels (Prunus)',note:'Traits from Flora of North America, Trees and Shrubs Online, Virginia Tech Dendrology, NC State Extension and others (each species lists its source). A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'il ly vd em sb cf do sl av cs ar pe du sr ye sh la lu cr bl'.split(' '),
+  sp:{
+   il:['Prunus ilicifolia','Hollyleaf cherry',1,'Evergreen shrub or small tree; glossy, wavy leaves with spiny holly-like teeth; white flowers in racemes; red fruit 12–18 mm.','Wikipedia (Jepson-based); SDSU'],
+   ly:['Prunus ilicifolia subsp. lyonii','Catalina cherry',1,'Channel Islands native, widely planted. Evergreen; leaves 5.5–10 cm, entire to remotely toothed, not spiny; petiole 14–26 mm, no glands; racemes of 25–40+ flowers; blue-black fruit 15–25 mm; leaves almond-scented when crushed.','UCLA/Santa Monica Mtns flora; CSULB; Stanford Trees'],
+   vd:['Prunus virginiana var. demissa','Western chokecherry',1,'Thicket-forming shrub or small tree; leaves 5–10 cm, finely sharp-toothed; small glands near top of petiole; white flowers in racemes at ends of leafy shoots, after leaves; dark purple fruit 6–12 mm; bruised twigs smell strongly of bitter almond.','NRCan; Virginia Tech; Oregon State'],
+   em:['Prunus emarginata','Bitter cherry',1,'Deciduous; leaves 2–6 cm with blunt glandular teeth, rounded tips; petiole usually without glands; 6–12 white flowers in corymbs or short racemes at leaf emergence; petals 3–8 mm.','Flora of North America'],
+   sb:['Prunus subcordata','Sierra plum',1,'Thicket-forming shrub or small tree; leaves 2.5–6 cm, broadly ovate, rounded to slightly heart-shaped base, sharply toothed; petiole glandular; thorn-like spur shoots; white flowers in stalkless umbels of 2–4 before leaves; dark red or yellow fruit.','Trees and Shrubs Online; Virginia Tech; Las Pilitas'],
+   cf:['Prunus cerasifera','Cherry plum (incl. purple-leaf plum)',0,'Small tree, slightly thorny or not; leaves 3–7 cm, doubly crenate-serrate; flowers single (sometimes paired) before leaves, white or pink in cultivars; fruit 15–30 mm, red-purple to yellow. Purple-leaf forms are common street trees and it naturalizes.','Flora of North America'],
+   do:['Prunus domestica','European plum, prune',0,'Twigs usually hairy; leaves 4–9 cm; petiole sometimes with 1–3 glands; flowers single or paired, white, before or with leaves; fruit 15–35 mm, blue-black or green, yellow, red.','Flora of North America'],
+   sl:['Prunus salicina','Japanese plum',0,'Hairless dark young wood; leaves 7.5–11 cm, doubly round-toothed, tufts in vein axils; white flowers usually in threes from each bud; fruit 3.5–7 cm, yellow or red, glaucous.','Trees and Shrubs Online; Flora of China'],
+   av:['Prunus avium','Sweet cherry',0,'Leaves 7–14 cm on long petioles (20–40 mm) with 1–3 glands; white flowers in umbels at leaf emergence, pedicels 25–52 mm, hairless; bud-scales not leaf-like.','Flora of North America'],
+   cs:['Prunus cerasus','Sour cherry',0,'Suckering shrub or tree; leaves 4–6 cm, hairless; petiole usually without glands; 1–4 white flowers at leaf emergence; scales at pedicel bases leaf-tipped; bright red fruit 13–20 mm.','Flora of North America'],
+   ar:['Prunus armeniaca','Apricot',0,'Leaves 3–9 cm, broadly ovate to nearly round, abruptly short-pointed; petiole 12–45 mm with glands; single white flowers (pink in bud) on short hairy stalks before leaves; velvety orange fruit 25–60 mm; stone flattened, not pitted.','Flora of North America'],
+   pe:['Prunus persica','Peach, nectarine',0,'Leaves lance-shaped, often curved, 5–15 cm; short petiole; dark pink flowers nearly stalkless, before leaves; fuzzy fruit 4–8 cm (hairless in nectarine); stone deeply pitted.','Flora of North America'],
+   du:['Prunus dulcis','Almond',0,'Leaves lance-shaped, 2.5–10 cm; petiole usually glandular; pink to nearly white flowers 1–2 per bud, before leaves; velvety gray-green fruit whose leathery husk splits; stone pitted.','Flora of North America'],
+   sr:['Prunus serrulata','Japanese flowering cherry (\'Kwanzan\')',0,'Shoots hairless; finely toothed leaves with distinct red glands at the petiole base; flowers in corymbs on a short common stalk; many cultivars double pink, like \'Kanzan\'.','Trees and Shrubs Online; Portland Urban Forestry; Kuitert'],
+   ye:['Prunus ×yedoensis','Yoshino cherry',0,'Flowers single, pale blush, before the leaves (precocious), in umbels from one point (no common stalk).','Kuitert, Japanese Flowering Cherries'],
+   sh:['Prunus ×subhirtella','Higan cherry (incl. \'Autumnalis\', weeping)',0,'Twiggy small tree; branchlets hairy; leaves 4–7.5 cm, sharply often doubly toothed, downy on veins below; petiole hairy; umbels with hairy pedicels and urn-shaped calyx. Some forms flower in fall/winter.','Trees and Shrubs Online; Kuitert'],
+   la:['Prunus laurocerasus','English laurel, cherry laurel',0,'Evergreen shrub or small tree; large leathery leaves with 2–8 glands on underside near base by the midrib; green petioles; dense upright axillary racemes to 10 cm; purple-black fruit.','NC State Extension; Flora of New Zealand'],
+   lu:['Prunus lusitanica','Portugal laurel',0,'Evergreen; leaves 7–14 cm, crenate-serrate, glossy both sides; purplish petioles 15–25 mm; erect racemes 23–30 cm of 47–77 flowers; glossy purplish-black fruit 10–12 mm.','Flora of New Zealand; NZPCN'],
+   bl:['Prunus ×blireiana','Blireiana plum (double flowering plum)',0,'Purple-leaf plum × Japanese apricot (P. mume) hybrid. Leaves 3–9.5 cm, red-purple at first, greening over summer; finely toothed; flowers single or paired on short reddish stalks, double, rosy pink, about 3 cm, fragrant, in late winter to early spring; sets little or no fruit; trunk often warty and burled.','Horticultural Flora of SE Australia (Spencer 2002); Oregon State; RHS; NC State Extension'],
+   cr:['Prunus caroliniana','Carolina laurel cherry',0,'Evergreen; leaves entire to prickly (young growth spiny), maraschino-cherry scent when crushed; petiole short (3–8 mm), often reddish; 2 glands on blade underside near base; drooping racemes; black fruit.','NC State Extension; Florida Plant Atlas'],
+  },
+  groups:{habit:'Habit & twigs',leaf:'Leaves',flower:'Flowers',fruit:'Fruit & stone'},
+  q:[
+   ['ever','habit','Evergreen?','','yynnnnnnnnnnnnnnyyyn'],
+   ['thorn','habit','Short spur shoots stiff and thorn-like?','','nnnnyvvnnn???nnnnnnn'],
+   ['hairtw','habit','Young twigs hairy?','','??v???vn?n???n?y????'],
+   ['odor','habit','Crushed leaves or twigs smell of bitter almond or maraschino cherry?','','?yy???????????????y?'],
+   ['spiny','leaf','Leaf edges with spiny, holly-like teeth?','','ynnnnnnnnnnnnnnnnnvn'],
+   ['entire','leaf','Leaf edges mostly smooth, not toothed?','','nvnnnnnnnnnnnnnnvnvn'],
+   ['lance','leaf','Leaves narrow and lance-shaped (3× or more as long as wide)?','','nnnnnnnnnnnyynnnnnnn'],
+   ['round','leaf','Leaf blade nearly round to broadly ovate, base rounded or slightly heart-shaped?','','???nyn????ynn???nnnv'],
+   ['big','leaf','Leaf blades often over 10 cm (4 in) long?','','?v?nnn?yyn?v???nyy?n'],
+   ['purple','leaf','Leaves purple all season?','','nnnnnvnnnnnnnnnnnnnn'],
+   ['redpet','leaf','Leafstalks purplish-red?','','?n??????????????nyy?'],
+   ['petgl','leaf','Small glands on the leafstalk near the blade?','Look just below where the blade starts.','?nyny?v?ynyvyy??????'],
+   ['blgl','leaf','Glands on the underside of the blade near its base?','','????????????????y?yn'],
+   ['raceme','flower','Flowers in long spikes (racemes) of many flowers?','','yyyvnnnnnnnnnnnnyyyn'],
+   ['erect','flower','Flower spikes held upright?','','????????????????yyn?'],
+   ['solo','flower','Flowers single or in pairs at each bud?','','nnnnnyynnvyyynnnnnny'],
+   ['before','flower','Flowers open before the leaves?','','nnnnyyv?nnyyy?y?nnnv'],
+   ['pink','flower','Flowers pink?','','nnnn?vnnnnnyvv??nnny'],
+   ['double','flower','Flowers double (many petals)?','','nnnnnnnnnnnvnvn?nnny'],
+   ['pedunc','flower','Flower cluster on a short common stalk, not all from one point?','Japanese flowering cherries have corymbs; Yoshino and higan cherries have umbels.','???????nn????ynn????'],
+   ['hairped','flower','Flower stalks hairy?','','???????nn?yn???y????'],
+   ['leafbr','flower','Leaf-like tips on the scales at the base of the flower stalks?','','????nnnnny??????????'],
+   ['many','flower','Clusters of 6 or more flowers (not counting long spikes)?','','yyyynnnnnnnnn???yyyn'],
+   ['longped','flower','Individual flower stalks over 2.5 cm (1 in)?','','????n??nyvnn???????n'],
+   ['fade','leaf','Leaves purple in spring, fading greener by summer?','','nnnnn?nnnnnnnnnnnnny'],
+   ['fruitless','fruit','Tree sets little or no fruit?','','nnnnnnnnnnnnnv??nnny'],
+   ['warts','habit','Trunk with warty bumps or burls?','','???????????????????y'],
+   ['velvet','fruit','Fruit velvety or fuzzy?','','nnnnnnnnnnyvynnnnnnn'],
+   ['dry','fruit','Fruit husk dry and leathery, splitting open?','','nnnnnnnnnnnnynnnnnnn'],
+   ['bigfr','fruit','Fruit often over 4 cm (1.5 in)?','','nnnnnnnvnnvynnnnnnnn'],
+   ['dark','fruit','Ripe fruit black or dark purple?','','nyy??vvv?nnnn???yyy?'],
+   ['flat','fruit','Stone strongly flattened?','','???nyyyvnnyyynnn????'],
+   ['pitted','fruit','Stone deeply pitted or furrowed?','','???????nnnnyy???????']
+  ]
+ },
+ 'Malus':{
+  label:'Apples & crabapples (Malus)',note:'Traits from Trees and Shrubs Online (Sutton & Dunn 2021) and Flora of North America; Bechtel crab also from the Horticultural Flora of SE Australia and SelecTree. Crabapple cultivars are mostly hybrids: key to the nearest parent group. A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'fu do sy fl ba hu to zu pu io'.split(' '),
+  sp:{
+   fu:['Malus fusca','Oregon (Pacific) crabapple',1,'North Coast native; small tree or large shrub with thorn-like spurs; leaves 3–9 cm, often 3-lobed on long shoots, hairless beneath; 6–12 small white to blush flowers 15–20 mm; 3 styles; sepals usually fall; oblong yellow to purplish-red fruit 6–13 mm.','Trees and Shrubs Online'],
+   do:['Malus domestica','Apple (orchard and escaped)',0,'Leaves 2–10 cm, unlobed, bluntly toothed, hairier than European crab; flowers white to pink, pink in bud; sepals persist, erect on the fruit; fruit 2–5 (–7) cm.','Flora of North America'],
+   sy:['Malus sylvestris','European crabapple',0,'Often spiny; mature leaves hairless; flowers 3–4 cm, white or pink, few per cluster; sepals hairy on the inner face; sour yellow-green fruit 2–3 cm. Hybridizes freely with apple.','Trees and Shrubs Online'],
+   fl:['Malus ×floribunda','Japanese flowering crabapple',0,'Wide-spreading; leaves 4–8 cm, sharply toothed, downy below, sometimes 3–5-lobed on long shoots; 4–7 flowers on hairy purple stalks, carmine buds opening pale pink and fading white; sepals fall; fruit 6–9 mm, yellowish to red.','Trees and Shrubs Online'],
+   ba:['Malus baccata','Siberian crabapple',0,'Leaves 3–8 cm, unlobed, hairless or nearly (var. mandshurica hairier); 4–6 fragrant white flowers 3–3.5 cm; 4–5 styles; sepals fall; fruit 8–10 mm, bright red or yellow.','Trees and Shrubs Online'],
+   hu:['Malus hupehensis','Tea crabapple',0,'Stiff, vase-shaped crown; leaves 5–10 cm, unlobed, leathery, nearly hairless; 4–6 flowers, pink buds opening white; usually 3 styles; sepals fall; fruit about 1 cm, yellowish green, sometimes red.','Trees and Shrubs Online'],
+   to:['Malus toringo (incl. var. sargentii)','Toringo / Sargent crabapple',0,'Small tree or shrub 2–6 m, purple branchlets; leaves 3–7.5 cm, later leaves on long shoots 3–5-lobed; 4–8 flowers 2–3 cm; sepals fall; fruit 5–8 mm. Sargent: dense thorny shrub to 2.5 m, white flowers, red fruit.','Trees and Shrubs Online'],
+   zu:['Malus ×zumi (incl. \'Calocarpa\')','Zumi crabapple',0,'Leaves tawny, hairy or becoming nearly hairless, nearly always unlobed (weakly lobed on strong shoots); fruit profuse, 1.1–1.7 cm long, yellow-green turning red; sepals fall.','Trees and Shrubs Online'],
+   pu:['Malus ×purpurea and purple-leaf hybrids','Purple crabapple (\'Lemoinei\', \'Aldenhamensis\', etc.)',0,'Purple-tinted young shoots and leaves fading to dark green; leaves sometimes slightly lobed; ruby buds, wine-red flowers in clusters of 6–7; sepals stay on the fruit; dark wine-red fruit under 2 cm on 2.5 cm stalks. Many modern purple crabs (e.g. \'Prairifire\') key here.','Trees and Shrubs Online'],
+   io:['Malus ioensis \'Plena\'','Bechtel crabapple',0,'Small tree with scaly, peeling bark; leaves toothed or shallowly lobed, felted below; double, fragrant pale pink flowers about 6 cm; rarely fruits, fruit green about 3 cm when present.','Horticultural Flora of SE Australia; Trees and Shrubs Online; SelecTree'],
+  },
+  groups:{habit:'Habit & bark',leaf:'Leaves',flower:'Flowers',fruit:'Fruit'},
+  q:[
+   ['thorn','habit','Spur shoots stiff and thorn-like?','','y?y???v???'],
+   ['shrub','habit','Usually a dense shrub under about 3 m?','','vnnnnnvnnn'],
+   ['peel','habit','Mature bark scaly and peeling?','','v????????y'],
+   ['lobed','leaf','Some leaves lobed, especially on vigorous long shoots?','Spur leaves are often unlobed even in lobed species.','ynnvnnyvvv'],
+   ['purple','leaf','Young leaves purple or burgundy?','','nnnnnnnnyn'],
+   ['hairy','leaf','Mature leaf undersides downy or felted?','','nynyvn?v?y'],
+   ['bigleaf','leaf','Leaf blades often over 8 cm (3 in)?','','vvnnnvn???'],
+   ['double','flower','Flowers double?','','nnnnnnnnvy'],
+   ['budwhite','flower','Deep pink or carmine buds opening pale pink to white?','','nv?ynyv?nn'],
+   ['red','flower','Open flowers wine-red to deep rose?','','nnnnnnnnyn'],
+   ['smallfl','flower','Flowers under about 2.5 cm (1 in) across?','','ynnnn?v?nn'],
+   ['many','flower','6 or more flowers per cluster?','','y?nvnnv?y?'],
+   ['styles3','flower','Usually 3 styles in the flower center?','Hand lens.','y???ny????'],
+   ['calyx','fruit','Dried sepals still on the end of the ripe fruit?','A calyx scar or a clean dimple means they fell.','ny?nnnnny?'],
+   ['bigfr','fruit','Fruit over 2 cm (¾ in) across?','','nyynnnnnny'],
+   ['apple','fruit','Fruit over 5 cm (2 in) across?','','nvnnnnnnnn'],
+   ['green','fruit','Ripe fruit green to yellow-green?','','nvynnvn?ny'],
+   ['oblong','fruit','Fruit oblong or egg-shaped, longer than wide?','','yv?nn?nv??'],
+   ['dark','fruit','Fruit dark wine-red or purplish?','','vnnnnnnnyn'],
+   ['nofr','fruit','Tree sets little or no fruit?','','nnnnnnnnny']
+  ]
+ },
+ 'Celtis':{
+  label:'Hackberries (Celtis)',note:'Traits from Flora of North America, Trees and Shrubs Online and Virginia Tech Dendrology. Ripe fruit color cross-checked against Flora Europaea, Flora of China, VicFlora, Oregon State and UF/IFAS. A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'re oc la au si eh'.split(' '),
+  sp:{
+   re:['Celtis reticulata','Netleaf hackberry',1,'California\'s native hackberry. Tree or shrub 1–16 m; gray bark with corky ridges; thick, rigid leaves 2–4.5 cm, entire or toothed above the middle, rough above with raised net veins below; fruit reddish to reddish-black, 5–10 mm, on stalks 4–14 mm.','Flora of North America; Virginia Tech'],
+   oc:['Celtis occidentalis','Common hackberry',0,'Leaves 5–12 cm, ovate, lopsided base, sharply toothed well below the middle; tip acuminate; somewhat hairy below; bark gray with prominent corky warts becoming ridges; fruit dark red to purple on a long stalk. Nipple galls and witches\' broom common.','Flora of North America key; Virginia Tech; UVM'],
+   la:['Celtis laevigata','Sugarberry',0,'Leaves 5–12 cm, long-pointed tip, toothed only on the upper half or entire, smoother than common hackberry; bark gray, smooth with corky warts but no ridges; fruit orange-red turning purple, on short stalks.','Flora of North America key; Virginia Tech; UF/IFAS'],
+   au:['Celtis australis','European hackberry (nettle tree)',0,'Smooth gray, beech-like bark; leaves lanceolate, 5–12 cm, coarsely toothed, with a long tail-like tip; rough above, softly downy beneath; fruit about 1 cm, yellow to reddish-purple, ripening dark purple to brownish-black, on very slender stalks 1.5–3.5 cm.','Trees and Shrubs Online; Flora Europaea; VicFlora; UF/IFAS'],
+   si:['Celtis sinensis','Chinese hackberry',0,'Common California street tree. Leaves 3–10 cm, ovate, hard-textured and very glossy above, toothed toward the tip or nearly entire; hairs below only on veins or in vein-axil tufts; smooth gray bark; fruit 5–8 mm, ripening dark orange (some sources say it can darken toward black), on short stout stalks 0.4–1 cm.','Trees and Shrubs Online; Oregon State; UF/IFAS; Smithsonian Gardens; Flora of China'],
+   eh:['Celtis ehrenbergiana','Desert (spiny) hackberry',0,'Southwestern desert shrub to about 4.5 m, planted in desert landscapes; stout thorns to 2.5 cm; small semi-evergreen leaves about 2–4 cm, toothed on the upper half or nearly entire, somewhat rough; bright orange fruit about 6 mm.','Virginia Tech; Oregon State; Arizona Arboretum'],
+  },
+  groups:{habit:'Habit',bark:'Bark',leaf:'Leaves',fruit:'Fruit'},
+  q:[
+   ['thorn','habit','Stout thorns at the leaf bases?','','nnnnny'],
+   ['shrub','habit','Usually a dense shrub?','','vnnnny'],
+   ['semi','habit','Semi-evergreen, holding many leaves in winter?','','nnnn?y'],
+   ['corky','bark','Bark with corky warts or ridges?','Look at the trunk, not young limbs.','yyynnn'],
+   ['ridge','bark','Warts merging into continuous corky ridges?','Sugarberry keeps isolated warts.','yynnnn'],
+   ['small','leaf','Most leaves under about 4.5 cm (1¾ in) long?','','ynnn?y'],
+   ['entire','leaf','Leaf edges smooth, or toothed only toward the tip?','','ynynyv'],
+   ['lance','leaf','Leaves narrow, about 2.5× or more as long as wide?','','nnvynn'],
+   ['tail','leaf','Leaf tip long and tail-like?','','nvyy?n'],
+   ['rough','leaf','Upper leaf surface rough like sandpaper?','','vvnyny'],
+   ['glossy','leaf','Upper leaf surface glossy dark green?','','nnnny?'],
+   ['downy','leaf','Underside softly downy all over?','Not just on the veins or in vein angles.','vnnyn?'],
+   ['net','leaf','Underside with conspicuous raised net-like veins?','','ynnnn?'],
+   ['orange','fruit','Ripe fruit orange?','Most hackberries ripen red-purple to nearly black.','nnnnyy'],
+   ['dark','fruit','Ripe fruit dark purple to brownish-black?','Fruits pass through yellow, orange or red first; judge fully ripe fruit.','vyyy?n'],
+   ['longped','fruit','Fruit stalk clearly longer than the leafstalk?','','vynyn?']
+  ]
+ },
+ 'Conifers':{
+  label:'Conifer genera (gymnosperms)',rank:'genus',note:'Genus-level key built from the UBC conifer key, the Jepson eFlora family key (KeyBase) and Flora of North America family keys. Native means at least one species of the genus is native to California. A ? never rules a genus out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'pi ce lx ab ps pc ts sq sd me tx cr ca cu ju th ch pl ty to po ar gi'.split(' '),
+  sp:{
+   pi:['Pinus','Pine',1,'Needles in bundles of 2–5 (1 in single-leaf pinyon) with a papery sheath at the base; woody cones with scale tips often thickened or armed.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   ce:['Cedrus','True cedar (deodar, Atlas, cedar of Lebanon)',0,'Evergreen needles in dense tufts on short spur shoots, plus single needles on long shoots; barrel-shaped cones upright on top of branches, shattering in place. Deodar has a drooping leader.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   lx:['Larix','Larch',0,'Like a deciduous cedar: soft needles in tufts of many on spur shoots, turning gold and falling in autumn; small upright cones that stay on the twig.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   ab:['Abies','Fir',1,'Single flat needles with a suction-cup-like base that leaves a smooth round scar; rounded, resinous buds; cones upright on top branches, shattering on the tree; young bark with resin blisters.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   ps:['Pseudotsuga','Douglas-fir',1,'Single flat needles on a very short stalk, leaving a slightly raised oval scar; sharp, shiny brown cigar-shaped buds; hanging cones with 3-pronged bracts sticking out; crushed foliage fruity or citrus-scented.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   pc:['Picea','Spruce',1,'Single sharp needles, usually 4-sided, each on a woody peg that stays when the needle falls, leaving the twig rough; hanging cones that fall whole.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   ts:['Tsuga','Hemlock',1,'Short blunt flat needles of mixed lengths on short stalks over small pegs; drooping leader; small hanging cones under 3 cm.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   sq:['Sequoia','Coast redwood',1,'Flat needles in 2 rows with white bands below, plus small scale leaves near shoot tips; dead branchlets fall with needles attached; small round cones with shield-shaped scales; thick fibrous red bark.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   sd:['Sequoiadendron','Giant sequoia',1,'Awl-like scale leaves pressed around the twig; egg-shaped cones 4–9 cm with shield-shaped scales; massive spongy cinnamon bark.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   me:['Metasequoia','Dawn redwood',0,'Deciduous; soft flat needles in opposite pairs on branchlets that fall whole; fibrous red-brown bark; small round long-stalked cones.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   tx:['Taxodium','Bald cypress',0,'Deciduous; soft flat needles alternate in 2 rows on branchlets that fall whole; round cones that break apart; knees in wet ground.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   cr:['Cryptomeria','Japanese cedar (sugi)',0,'Awl-shaped needles curving forward, spiraling around the twig; small round cones with spiky-tipped scales; fibrous red bark.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   ca:['Calocedrus','Incense cedar',1,'Flattened sprays of scale leaves that look whorled in 4, each segment longer than wide; cones with 3 pairs of scales that open like a duck\'s bill; fibrous cinnamon bark.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   cu:['Hesperocyparis / Cupressus','Cypress (Monterey, Italian, Leyland)',1,'Scale leaves on 3-dimensional (not flat) or loosely flattened sprays; round woody cones with shield-shaped scales meeting at the edges. Includes Monterey, Arizona and Italian cypress; Leyland cypress (×Cuprocyparis) also keys here.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   ju:['Juniperus','Juniper',1,'Scale leaves (often with needle-like juvenile leaves, sometimes in whorls of 3) on round twigs; berry-like fleshy cones with fused scales.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   th:['Thuja','Arborvitae, western redcedar',1,'Flattened horizontal sprays of scale leaves, often whitish beneath; small oblong cones with thin, overlapping scales.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   ch:['Chamaecyparis','False cypress (Port Orford cedar, hinoki)',1,'Flattened sprays of scale leaves, often with white markings beneath; tiny round cones with shield-shaped scales.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   pl:['Platycladus','Oriental arborvitae',0,'Flattened sprays held vertically, green on both sides; cones with thick scales bearing hooked horns.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   ty:['Taxus','Yew',1,'Flat needles in 2 rows, dark green above, paler green below without white bands, on short stalks; single seeds in a red fleshy cup.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   to:['Torreya','California nutmeg',1,'Stiff, flat needles in 2 rows with a sharp spine tip and narrow pale bands below; pungent when crushed; olive-like fleshy seeds.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   po:['Podocarpus','Yew pine (podocarp)',0,'Long, flat, leathery leaves with one midrib, spiraled; fleshy seeds on a swollen stalk.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   ar:['Araucaria','Monkey puzzle, Norfolk Island pine, bunya',0,'Branches in strict, regular tiers; leaves awl-like (Norfolk Island pine) or broad, stiff and sharp (monkey puzzle, bunya); very large round cones.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+   gi:['Ginkgo','Ginkgo',0,'Fan-shaped leaves on spur shoots, gold in fall, deciduous; fleshy, foul-smelling seeds on female trees.','UBC conifer key; Jepson (KeyBase); Flora of North America family keys'],
+  },
+  groups:{leaf:'Leaves & twigs',habit:'Habit, buds & bark',cone:'Cones & seeds'},
+  q:[
+   ['bundle','leaf','Needles in bundles of 2–5 with a papery sheath at the base?','','ynnnnnnnnnnnnnnnnnnnnnn'],
+   ['tufts','leaf','Needles in dense tufts of many on short spur shoots?','','nyynnnnnnnnnnnnnnnnnnnn'],
+   ['decid','leaf','Drops all its leaves in winter?','','nnynnnnnnyynnnnnnnnnnny'],
+   ['fan','leaf','Leaves broad and fan-shaped?','','nnnnnnnnnnnnnnnnnnnnnny'],
+   ['scale','leaf','Adult leaves tiny scales or awls pressed close to the twig?','Under about 12 mm.','nnnnnnnvynnvyyvyyynnnvn'],
+   ['spray','leaf','Twigs in flattened, fern-like sprays?','','????????n???yvnyyy?????'],
+   ['vert','leaf','Flattened sprays held vertically, green on both sides?','','???????????????nny?????'],
+   ['whorl4','leaf','Scale leaves look whorled in 4, each segment longer than wide?','','????????n???ynnnnn?????'],
+   ['single','leaf','Needles borne singly, flat?','','nvvyyvyynyyvnnvnnnyyyvn'],
+   ['peg','leaf','Bare twigs rough with woody pegs where needles fell?','','???nnyy????????????????'],
+   ['disc','leaf','Needle base a flat round disc, leaving a smooth round scar?','Pull a needle off.','???ynnn????????????????'],
+   ['stalk','leaf','Needles narrowed to a short leafstalk?','','???nyny???????????y????'],
+   ['square','leaf','Needles 4-sided, rolling easily between your fingers?','','???nnyn????????????????'],
+   ['spine','leaf','Needles stiff with a sharp spine tip?','','???nnvnn?nnv??v???ny?v?'],
+   ['rows','leaf','Needles spread in 2 flat rows along the twig?','','nnnvvnvynyynnnnnnnyy??n'],
+   ['opp','leaf','Needles in opposite pairs?','','???????n?yn???????nn???'],
+   ['white','leaf','Two white bands under the needles?','','???yy?yy??????????nvn??'],
+   ['broad','leaf','Leaves long, flat and leathery (5+ cm) with one midrib?','','nnnnnnnnnnnnnnnnnnnnyvn'],
+   ['droop','habit','Top of the tree (leader) droops?','','?v?nnny????????????????'],
+   ['tier','habit','Branches in strict, regular tiers?','','nnnnnnnnnnnnnnnnnnnnnyn'],
+   ['citrus','habit','Crushed needles smell fruity or citrus-like?','','????yn?????????????????'],
+   ['cigar','habit','Buds sharp, shiny brown and cigar-shaped?','','???nynn????????????????'],
+   ['fibrous','habit','Bark red-brown, fibrous and stringy?','','nnnnnnnyyyyyyvvyvv???nn'],
+   ['blister','habit','Smooth young bark with resin blisters?','','???yv??????????????????'],
+   ['upright','cone','Cones upright on top of branches, falling apart on the tree?','You find scales and central spikes, not whole cones, below.','nynynnn????????????????'],
+   ['bract','cone','Hanging cones with 3-pronged bracts sticking out between the scales?','','nnnnynnnnnnnnnnnnnnnnnn'],
+   ['fleshy','cone','Seeds in a fleshy berry, cup or plum-like covering?','','nnnnnnnnnnnnnnynnnyyyny'],
+   ['redcup','cone','A single seed sitting in a red fleshy cup?','','??????????????n???ynv?n'],
+   ['peltate','cone','Woody cone scales shield-shaped, meeting at their edges?','Like a soccer ball.','???????yyyyvny?nyn?????'],
+   ['egg','cone','Seed cones egg-shaped, about 4–9 cm long, with shield-shaped scales?','Giant sequoia; cypress cones are round and smaller.','???????nynn??n??n??????'],
+   ['tiny','cone','Seed cones under about 1.5 cm?','','???????vn???nnyyyn?????'],
+   ['huge','cone','Cones over about 10 cm, heavy and round?','','nnnnnnnnnnnnnnnnnnnnnyn'],
+   ['horn','cone','Cone scales thick with hooked horns?','','????????????n??nny?????'],
+   ['duck','cone','Cone with 3 pairs of scales, opening like a duck\'s bill?','','????????????yn?nnn?????'],
+   ['spiky','cone','Round cones with spiky-tipped scales?','','nnnnnnnnnnnynnnnnnnnnnn']
+  ]
+ },
+ 'Populus':{
+  label:'Cottonwoods, poplars & aspen (Populus)',note:'Native species from the Jepson eFlora key; character values from Flora of North America vol. 7 (Eckenwalder) and Trees and Shrubs Online, with Natural Resources Canada and Virginia Tech Dendrology for buds and resin. Poplars hybridize freely, and leaves vary a lot on one tree (early vs. late leaves, suckers vs. crown): judge mature crown leaves from mid-shoot. A ? never rules a species out.',
+  tags:['Planted','CA native','Naturalized in CA'],only:'Natives only',
+  order:'fr tc tm an py al it ca de'.split(' '),
+  sp:{
+   fr:['fremontii','Fremont cottonwood',1,'The common lowland cottonwood of valley creeks and floodplains. Broadly triangular leaves, yellowish green on both sides, with coarse rounded teeth and a fringe of tiny hairs; leafstalk long (1–6 cm) and flattened near the blade; no glands at the blade base. Buds resinous with yellow resin; FNA calls them usually densely stiffly hairy, but other floras describe them as finely hairy and becoming smooth, and in winter they often look shiny with resin, so don\'t rely on bud hair. Pale tan, deeply furrowed bark. Capsules about 5–11 mm, smooth, in 2–4 parts.','Jepson eFlora key; Flora of North America vol. 7; Santa Monica Mountains flora (UCLA)'],
+   tc:['trichocarpa','Black cottonwood',1,'Ovate leaves, longer than wide, with many fine even teeth; underside whitish with rusty resin smears; leafstalk round, not flattened. Large, sticky, sweetly balsam-scented buds. Capsules round, often hairy, in 3–4 parts. Hybridizes with Fremont cottonwood (P. ×parryi).','Flora of North America vol. 7; NRCan; Virginia Tech'],
+   tm:['tremuloides','Quaking aspen',1,'A mountain tree in California. Small, nearly round leaves with fine teeth on flattened leafstalks about as long as the blade, so they tremble in any breeze. Smooth greenish white to gray bark. Shiny, slightly resinous buds. Small capsules in 2 parts. Forms clonal stands from root sprouts.','Jepson eFlora key; Flora of North America vol. 7'],
+   an:['angustifolia','Narrowleaf cottonwood',1,'Willow-like, lance-shaped leaves with fine even teeth, on very short round leafstalks (an eighth to a fifth of the blade). Shiny resinous buds; small smooth capsules in 2 parts. Rare in California (CNPS rank 2B.2, east of the Sierra). Flora of North America says California reports are narrow-leaved black cottonwood or hybrids; Jepson and Calflora keep it.','Jepson eFlora key; Flora of North America vol. 7; Calflora'],
+   py:['×parryi','Parry cottonwood (Fremont × black)',1,'Natural hybrid of Fremont and black cottonwood, common in moist places where the two grow together. Expect a mix of the parents\' traits; the key marks most characters as either or unknown.','Flora of North America vol. 7; USFS Silvics of North America'],
+   al:['alba','White poplar',2,'Escaped cultivar. Leaves on strong shoots maple-like, 3–5-lobed; short-shoot leaves roundish and wavy-edged; leaf undersides and young twigs covered in white wool. Smooth pale bark with dark diamond marks. Suckers heavily. Large "white poplars" are often grey poplar (P. ×canescens), which this key does not cover. \'Pyramidalis\' (Bolle\'s poplar) is narrow and columnar.','Trees and Shrubs Online; Calflora; VicFlora; KPU Plant Database'],
+   it:['Populus nigra \'Italica\'','Lombardy poplar',0,'Narrow columnar male clone with a buttressed trunk; often loses its lower crown to leaf-spot disease. Leaves triangular to diamond-shaped, wider than long, green on both sides, hairless, with no marginal hairs and no glands at the blade base; flattened leafstalk. Sticky buds; black poplar trunks often carry big burls.','Trees and Shrubs Online'],
+   ca:['×canadensis','Carolina (Canadian) poplar',0,'Hybrids of eastern cottonwood and black poplar. Triangular leaves on flattened stalks; usually some leaves with basal glands and hair-fringed edges, from the cottonwood parent. Many clones: \'Eugenei\', sold in the U.S. as Carolina poplar, is narrow and columnar; others are vase-shaped or rounded.','Trees and Shrubs Online'],
+   de:['deltoides','Eastern (plains) cottonwood',0,'Planted; uncommon in California. Like Fremont cottonwood, but leaves usually have glands at the blade base, and capsules are larger (mostly 8–11 mm) in 3–4 parts; buds resinous, smooth or stiffly hairy.','Flora of North America vol. 7']
+  },
+  groups:{habit:'Habit',bark:'Bark',twig:'Twigs & buds',leaf:'Leaves',fruit:'Fruit'},
+  q:[
+   ['white','leaf','Leaf underside covered in dense white wool?','The felt stays even after the top turns smooth and green.','nnnnnynnn'],
+   ['lobed','leaf','Some leaves maple-like, with 3–5 lobes?','Check vigorous long shoots and suckers.','nnnnnynnn'],
+   ['flat','leaf','Leafstalk flattened side to side near the blade, so leaves flutter?','Roll it between your fingers: a thin ribbon, not a round stalk.','ynyvvvyyy'],
+   ['lance','leaf','Leaves narrow and willow-like, over twice as long as wide?','Judge crown leaves, not suckers.','nvny?nnnn'],
+   ['round','leaf','Leaves nearly round, mostly under 7 cm (3 in), with fine even teeth?','','nnynnnnnn'],
+   ['tri','leaf','Leaves broadly triangular, about as wide as long?','The classic cottonwood shape.','ynnnvnyyy'],
+   ['coarse','leaf','Leaf edge with coarse rounded teeth, about 15 or fewer per side?','Count on an early spring leaf.','ynnnv???y'],
+   ['cilia','leaf','Leaf edge fringed with tiny hairs?','Hand lens, held against the light.','ynnn??nvy'],
+   ['glands','leaf','Small glands at the base of the blade, where the leafstalk joins?','Tiny bumps; hand lens.','nvvn??nvv'],
+   ['resin','leaf','Underside whitish with rusty or orange resin smears?','','nynvvnn?n'],
+   ['pale','leaf','Underside clearly paler than the top?','Whitish, silvery or gray-green.','nyyy?yn?n'],
+   ['shortpet','leaf','Leafstalk short, under about a quarter of the blade length?','','nnny??nnn'],
+   ['balsam','twig','Buds sticky with strongly fragrant balsam resin?','Squeeze a bud and smell it.','?yn??n???'],
+   ['wool','twig','Young twigs and buds covered in white wool?','','nnnnnynnn'],
+   ['hairybud','twig','Winter buds hairy?','Hairs wear off and resin can hide them; check young buds with a hand lens.','vvnn?yn?v'],
+   ['column','habit','Narrow columnar tree, branches held tightly upright?','','nnnnnvyvn'],
+   ['sucker','habit','Dense thickets of root suckers around the tree?','','vvyv?yvv?'],
+   ['whitebark','bark','Trunk bark smooth and greenish white to chalky white?','Often with dark diamond-shaped marks.','nnynnynnn'],
+   ['burr','bark','Trunk with big burls and a fluted, buttressed base?','','nnnn?nyv?'],
+   ['hairycap','fruit','Seed capsules hairy?','Young fruit on female catkins.','nvnnv???n'],
+   ['valves2','fruit','Capsules split into only 2 parts?','Count the valves on an opened capsule.','vnyyvy??n'],
+   ['bigcap','fruit','Capsules over about 6 mm long?','','vynn?n??y']
+  ]
+ },
+ 'Alnus':{
+  label:'Alders (Alnus)',note:'Native alders from the revised Flora of the Pacific Northwest Alnus key and Flora of North America vol. 3; planted alders and extra detail from Trees and Shrubs Online; buds and twigs also from Virginia Tech Dendrology, Natural Resources Canada and Oregon State. Not included: evergreen alder (A. acuminata / A. jorullensis). A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'rh ru te si co gl'.split(' '),
+  sp:{
+   rh:['rhombifolia','White alder',1,'The common alder of valley creeks, and a frequent park and street tree. Leaves 4–12 cm, elliptic to diamond-shaped, finely toothed (sometimes doubly or with shallow lobes), edges flat, not rolled; underside light green, hairy along the veins; leafstalk under about 1.5 cm. New twigs and leafstalks hairy. Smooth pale gray bark, scaly with age. Catkins in winter before the leaves; cones 1–2.2 cm. Stressed trees are killed by the alder flatheaded borer.','Flora of the Pacific Northwest (revised); Trees and Shrubs Online; Virginia Tech'],
+   ru:['rubra','Red alder',1,'Coastal alder. Leaf edges strongly rolled under, the trait that sets it apart from all other alders here; coarse, irregular double teeth on a wavy edge; underside rusty-gray. Gray, mottled bark. New twigs not hairy. Large, heavy cones up to about 3.4 cm.','Flora of the Pacific Northwest (revised); Flora of North America vol. 3; Trees and Shrubs Online'],
+   te:['Alnus incana subsp. tenuifolia','Mountain alder',1,'Thicket-forming mountain shrub or small tree. Thin, dull leaves 3–10 cm, deeply doubly toothed or lobed, edges flat; new twigs and leafstalks velvety. Smooth bark with conspicuous pale horizontal lenticels, scaly on old stems. Seeds nearly wingless.','Flora of the Pacific Northwest (revised); Flora of North America vol. 3; Virginia Tech'],
+   si:['Alnus alnobetula subsp. sinuata','Sitka alder',1,'Shrub of moist mountain slopes and streams, south into California. Thin, shiny yellow-green leaves, doubly toothed and wavy; young leaves and twigs sticky. The only alder here with stalkless, pointed buds of several overlapping scales, catkins that open with the leaves, and seeds with a broad wing. Also called A. viridis subsp. sinuata.','Flora of the Pacific Northwest (revised); NRCan; Oregon State'],
+   co:['cordata','Italian alder',0,'Common street tree with a straight single trunk and an upright, oval to conical crown. Glossy, leathery leaves 2–11 cm with a heart-shaped base and tiny forward-pointing teeth; leafstalks 2–4 cm; sticky, silvery gray twigs. The largest cones here, 1.5–4 cm.','Trees and Shrubs Online'],
+   gl:['glutinosa','Black (European) alder',0,'Leaves rounded to obovate with a blunt or slightly notched tip, doubly toothed, matt above, with hair tufts in the vein angles beneath; leafstalks 2–5 cm. Sticky, hairless twigs. Bark dark gray-brown, fissured with age. Small cones 0.8–1.2 cm.','Trees and Shrubs Online']
+  },
+  groups:{habit:'Habit',bark:'Bark',twig:'Twigs & buds',leaf:'Leaves',fruit:'Catkins & cones'},
+  q:[
+   ['shrub','habit','Usually a thicket-forming shrub under about 6 m (20 ft)?','','nnvynn'],
+   ['fissured','bark','Bark dark and fissured on older trunks?','Most alders keep smooth gray bark.','nnnn?y'],
+   ['sessile','twig','Winter buds stalkless and pointed, with 3 or more overlapping scales?','Most alders have buds on a short stalk, with 2 scales meeting edge to edge.','nnnynn'],
+   ['hairytwig','twig','New twigs and leafstalks clearly hairy or velvety?','','ynyvvn'],
+   ['sticky','twig','Young twigs sticky?','','v??yyy'],
+   ['revolute','leaf','Leaf edges rolled under?','Run a finger along the underside of the edge.','nynn?n'],
+   ['cordate','leaf','Leaf base heart-shaped?','','nnnnyn'],
+   ['notch','leaf','Leaf tip blunt with a small notch?','','nnnnny'],
+   ['glossy','leaf','Leaves thick, leathery and glossy above?','','v?nvyn'],
+   ['thin','leaf','Leaves thin and papery?','','nnyynn'],
+   ['double','leaf','Leaf edge doubly toothed, big teeth carrying smaller ones?','','vyyyny'],
+   ['rusty','leaf','Underside rusty or rusty-gray?','','nynnnn'],
+   ['tufts','leaf','Hair tufts in the vein angles beneath?','','?v?nvy'],
+   ['longpet','leaf','Leafstalks over about 2 cm (¾ in) long?','','nv??yy'],
+   ['veins','leaf','More than 10 pairs of side veins?','','vv?nnn'],
+   ['before','fruit','Catkins open before the leaves, on last year\'s twigs?','Late winter.','yyynvy'],
+   ['bigcone','fruit','Cones over about 2.5 cm (1 in) long?','','nvnnvn'],
+   ['wing','fruit','Seeds with a wing at least half as wide as the seed?','Hand lens on a seed from an opened cone.','nnny?n']
+  ]
+ },
+ 'Platanus':{
+  label:'Sycamores & planes (Platanus)',note:'Values from Flora of North America vol. 3 (Kaul) and Trees and Shrubs Online, with NC State Extension and UConn for London plane. Planes hybridize: London plane is itself a hybrid, its seedlings vary, and it crosses with California sycamore, so some trees will end as a pair. Check several fruiting stalks and sun leaves. A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'rc wr hi oc or'.split(' '),
+  sp:{
+   rc:['racemosa','California (western) sycamore',1,'Native along streams and canyons. Leaves 3–5-lobed with deep, narrow sinuses; lobes lance-shaped, entire or with a few teeth; underside with a yellowish felt that lasts into summer. Fruit balls about 2–2.5 cm, 2–7 strung along one stalk, the side ones stalkless. Bark flaking in fine scales, often whitish. Hybridizes with London plane, and some nursery "California sycamores" may be hybrids, so expect in-between trees.','Trees and Shrubs Online; Flora of North America vol. 3'],
+   wr:['wrightii','Arizona sycamore',0,'Southwestern native, sometimes planted. Like California sycamore, but leaves are lobed past the middle and nearly hairless, basal lobes spread rather than bend back, and fruit balls are under 2 cm, (1–)2–4 per stalk. Some botanists treat it as a variety of California sycamore; intermediates are reported in southern California.','Flora of North America vol. 3; Trees and Shrubs Online'],
+   hi:['×hispanica','London plane (incl. \'Bloodgood\', \'Columbia\', \'Liberty\', \'Yarwood\')',0,'Hybrid of Oriental plane and American sycamore, and the usual street plane. Leaves 3–5-lobed with sinuses of varying depth, lobes toothed; underside with fine star-shaped hairs that partly persist. Fruit balls about 3 cm, usually 2–4 per stalk, sometimes single, with style stubs about 5–7 mm that often break off by winter. Bark flakes in brown, beige and pale gray. This key can\'t tell the cultivars apart.','Trees and Shrubs Online; NC State Extension'],
+   oc:['occidentalis','American sycamore',0,'Eastern U.S. species, uncommon here. Leaves often wider than long, with broad, shallow lobes (sinuses less than halfway), basal lobes often bent back; hairy beneath mostly along the veins. Fruit balls 2.5–3 cm, single (rarely 2) on a long stalk, looking smooth because the style stubs are only about 1 mm. White inner bark shows on the upper trunk and limbs.','Flora of North America vol. 3; Trees and Shrubs Online; UConn Plant Database'],
+   or:['orientalis','Oriental plane',0,'Leaves deeply 5–7-lobed with narrow sinuses, each lobe with 1–3 pairs of large teeth; young foliage strongly aromatic, felted at first, soon smooth. Fruit balls 2–2.5 cm, (2–)3–6 per stalk and never single, spiky with persistent styles about 7 mm. Bark flaking brown and whitish.','Trees and Shrubs Online']
+  },
+  groups:{habit:'Setting',bark:'Bark',leaf:'Leaves',fruit:'Fruit balls'},
+  q:[
+   ['wild','habit','Growing wild along a stream or in a canyon?','Planted trees and hybrids turn up by streams too, so don\'t lean on this alone.','ynvnn'],
+   ['whitebark','bark','Upper trunk and limbs smooth and chalky white where the bark has flaked?','','y?nyn'],
+   ['deep','leaf','Leaf sinuses cut past halfway to the leaf base?','Use a mature, sun-exposed leaf.','yyvny'],
+   ['entire','leaf','Lobe edges smooth, or with only a few small teeth?','','yynvn'],
+   ['felt','leaf','Underside felted with yellowish hairs that last into summer?','Not just hairs along the veins.','ynvnn'],
+   ['reflex','leaf','Small basal lobes bent back toward the leafstalk?','','?n?y?'],
+   ['aroma','leaf','Young leaves strongly aromatic when crushed?','','??v?y'],
+   ['single','fruit','Fruit balls mostly one per stalk?','Check several stalks.','nnvyn'],
+   ['many','fruit','Usually 3 or more fruit balls per stalk?','','vvvny'],
+   ['rachis','fruit','Fruit balls strung along the stalk like beads, the side ones stalkless?','','yv?n?'],
+   ['bigball','fruit','Fruit balls about 2.5 cm (1 in) or wider?','','vnyyn'],
+   ['spiky','fruit','Fruit balls spiky, with stiff style tips about 5 mm or longer?','American sycamore balls look smooth.','??vny']
+  ]
+ },
+ 'Cypresses':{
+  label:'Cypresses & false cypresses (Hesperocyparis, Cupressus, Chamaecyparis)',note:'Native cypresses from the Jepson eFlora (key and species pages) and Flora of North America vol. 2; planted species from the Gymnosperm Database and Trees and Shrubs Online; Leyland and Nootka cypress also from Virginia Tech, HortFlora and USFS Silvics. Covers the cypresses likely on Bay Area sites plus Lawson, hinoki and sawara false cypresses; rare southern and far-northern natives (Tecate, Cuyamaca, Piute, Baker, pygmy) are left out. False cypress cultivars vary a lot in color and form. A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'mc ab gv sg mn az se ly ch ob pi nk'.split(' '),
+  sp:{
+   mc:['Hesperocyparis macrocarpa','Monterey cypress',1,'Native to two groves on the Monterey Peninsula but planted everywhere, especially near the coast. Broad, often wind-shaped crown with big limbs low on the trunk. Bright to dark green foliage, not glaucous; leaf glands absent or faint, never with a resin drop. Rough, fibrous bark. The largest cones here, oblong, 2.5–4 cm, scales nearly flat.','Jepson eFlora; Gymnosperm Database'],
+   ab:['Hesperocyparis abramsiana','Santa Cruz cypress',1,'Rare endemic of the Santa Cruz Mountains. Bark fibrous, smooth or rough; leaves not glaucous, gland absent or not producing resin. Cones about 1.6–2.5 cm. Long treated as intermediate between Gowen and Sargent cypress.','Gymnosperm Database; Jepson eFlora'],
+   gv:['Hesperocyparis goveniana','Gowen cypress',1,'Small tree 5–7 m of the Monterey Peninsula. Bright to yellow-green foliage without resin; fibrous bark peeling in strips. Round cones 1.4–2 cm, held on the tree for many years.','Jepson eFlora; Elkhorn Slough Coastal Training Program'],
+   sg:['Hesperocyparis sargentii','Sargent cypress',1,'Coast Range cypress, usually in pure stands on serpentine, including Cedar Mountain in Alameda County. Dull, dusty gray-green foliage with inactive leaf glands; bark gray-brown to black, thick and fibrous. Hybridizes with McNab cypress in the inner North Coast Ranges.','Trees and Shrubs Online; Gymnosperm Database; Jepson eFlora'],
+   mn:['Hesperocyparis macnabiana','McNab cypress',1,'Shrubby tree of the inner North Coast Ranges and northern Sierra foothills, often on serpentine. The only native cypress with flat sprays; foliage sticky with resin, each leaf with a conspicuous gland that makes a resin drop. Rough, fibrous bark. Cones 1.5–2.5 cm with erect, horn-like points on the scales.','Flora of North America vol. 2; Jepson eFlora key; Gymnosperm Database'],
+   az:['Hesperocyparis arizonica','Arizona cypress (incl. smooth-bark forms)',0,'Planted for its blue-gray foliage; some botanists include the native Cuyamaca and Piute cypresses here. Leaves usually with a conspicuous gland that makes a white resin drop, often very glaucous. Bark smooth, flaking to cherry-red in smooth forms, or rough and fibrous. Cones mostly 2–3 cm, sometimes with conic points.','Flora of North America vol. 2; Oregon State; Gymnosperm Database'],
+   se:['Cupressus sempervirens','Italian cypress',0,'Commonly planted, usually in its narrow columnar form. Dark green foliage radiating in all directions. Bark thin, smooth and gray for a long time, later furrowed. Glossy brown to gray cones 2–3 cm with 8–14 scales, each with a small point.','Gymnosperm Database; Flora of North America vol. 2'],
+   ly:['×Cuprocyparis leylandii','Leyland cypress',0,'Hybrid of Monterey and Nootka cypress, planted for fast screens. Narrow-conical habit; foliage in flat sprays, green to blue-green and the same color on both sides; leaves slightly spreading and ridged. Red-brown bark with gray strips. Cones rare, 1.5–2 cm, 8 scales with a central spine. The top leans but doesn\'t droop the way Lawson cypress does.','Virginia Tech; HortFlora (Spencer); NC State Extension; Tree Guide UK'],
+   ch:['Chamaecyparis lawsoniana','Port Orford cedar (Lawson cypress)',1,'Native to the far northwest corner of California; many garden cultivars. Flattened, frond-like sprays in horizontal ranks, drooping at the ends; leaves with tiny abrupt points, usually glandular beneath; foliage deep green to glaucous. Reddish brown, stringy bark. Small round cones 8–12 mm, glaucous when young, about 8 scales.','Trees and Shrubs Online; Gymnosperm Database'],
+   ob:['Chamaecyparis obtusa','Hinoki cypress',0,'Japanese false cypress, mostly as compact cultivars. Flat sprays of blunt, rounded scale leaves, dark green above with white marks beneath; side leaves clearly longer than the top and bottom ones. Cones 8–12 mm.','Gymnosperm Database; Trees and Shrubs Online'],
+   pi:['Chamaecyparis pisifera','Sawara cypress',0,'Japanese false cypress with many cultivars: \'Filifera\' (hanging, cord-like shoots), \'Squarrosa\' and \'Plumosa\' (soft, juvenile, needle-like foliage). Adult leaves sharply pointed, with a bluish-gray waxy patch at the base of each leaf beneath. Pea-sized cones of 10–12 scales.','Trees and Shrubs Online'],
+   nk:['Callitropsis nootkatensis','Nootka cypress (Alaska yellow cedar)',1,'Reaches California only in isolated stands in the Siskiyou Mountains; also a parent of Leyland cypress. Shaggy, conical crown of hanging, frond-like branches; flat, drooping sprays. Yellow- to blue-green leaves with no bloom, tips spreading, so shoots feel prickly stroked backward. Bark thin and purplish when young, flaky and gray later.','Virginia Tech; USFS Silvics of North America; Native Plants PNW']
+  },
+  groups:{habit:'Habit & setting',bark:'Bark',leaf:'Foliage',fruit:'Seed cones'},
+  q:[
+   ['serp','habit','Growing wild on serpentine?','','nnnyvnnn?nnn'],
+   ['column','habit','Very narrow, columnar crown?','','nnnnnnvvnnnn'],
+   ['droop','habit','Sprays and branch ends hanging, crown shaggy?','','nnnnnnn?v?vy'],
+   ['smoothred','bark','Bark smooth, flaking to cherry-red or red-brown patches?','','nvvnnvnnn??n'],
+   ['fibrous','bark','Bark fibrous and stringy, in long vertical strips?','','yvyyyvvvy??v'],
+   ['flat','leaf','Branchlets in flat, fern-like sprays?','Most true cypresses bristle in all directions.','nnnnynnyyyyy'],
+   ['glauc','leaf','Foliage blue-gray to silvery (glaucous)?','','nnnvvynvvnvn'],
+   ['yellowgreen','leaf','Foliage bright to yellowish green?','','v?ynnnnv?nvv'],
+   ['resinwhite','leaf','Leaves with an active gland showing a white dot or drop of resin?','Hand lens on the back of the scale leaves.','nnnnyy??????'],
+   ['sticky','leaf','Foliage sticky with copious resin when fresh?','','nnnnyn??????'],
+   ['white','leaf','Underside of sprays with distinct white or bluish-white marks?','Flip a spray over.','nnnnnnnn?yyn'],
+   ['sharp','leaf','Scale leaf tips sharp and spreading, prickly when stroked backward?','','nnnnnnnvnnyy'],
+   ['bigcone','fruit','Seed cones over about 2.5 cm (1 in)?','','ynn?nvvnnnnn'],
+   ['tinycone','fruit','Seed cones under about 1.3 cm (½ in), pea-sized?','','nnnnnnnvyyy?'],
+   ['horns','fruit','Cone scales with erect, horn-like points 2 mm or longer?','','n???yvnv?nn?']
+  ]
+ },
+ 'Abies':{
+  label:'Firs (Abies)',note:'Native firs from the Jepson eFlora key and species pages and Flora of North America vol. 2; planted firs from Trees and Shrubs Online; extra detail from the Gymnosperm Database and Virginia Tech. Jepson includes Sierra white fir (A. lowiana) in white fir and Shasta red fir in red fir; noble fir is not in Jepson\'s list for California and is left out. Douglas-fir is not a true fir: see the conifer genus key. A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'co gr ma br am la ps no ko'.split(' '),
+  sp:{
+   co:['Abies concolor','White fir',1,'The common fir of California mountains. Long, flat, blue-green needles 3–9 cm, two-ranked on lower branches and twisted upward higher up, tips blunt or acute. Twigs hairless; buds resinous. Bark white-gray when young, later thick, gray-brown to nearly black and deeply furrowed. Cones 7–13 cm, bracts hidden.','Jepson eFlora; Flora of North America vol. 2'],
+   gr:['Abies grandis','Grand fir',1,'North Coast and Klamath fir. Glossy green needles in two flat rows, alternating shorter and longer on each side, tips distinctly notched; upper surface without stomata or with only a few near the tip; pungent smell. Intergrades with white fir where their ranges meet.','Jepson eFlora; Gymnosperm Database'],
+   ma:['Abies magnifica','California red fir (incl. Shasta red fir)',1,'High-elevation fir. Short blue-green to silvery needles under 3.5 cm, 3–4-sided on upper branches with a whitish band above, often curved at the base like a hockey stick; twigs reddish-hairy. Old bark deeply furrowed with reddish plates. Large cones 9–23 cm, purple at first; bracts hidden, or sticking out in Shasta red fir of northern California.','Jepson eFlora; Flora of North America vol. 2; Virginia Tech'],
+   br:['Abies bracteata','Santa Lucia (bristlecone) fir',1,'The rarest fir, confined to the Santa Lucia Mountains; occasionally planted. Stiff, sharp-pointed needles 2.5–6 cm, glossy dark green above with two bright white bands below. Large, pointed, spindle-shaped buds 1.2–2.5 cm, not resinous. Cones 7–10 cm, the bracts ending in long bristles 3–5 cm.','Flora of North America vol. 2; Jepson eFlora; Trees and Shrubs Online'],
+   am:['Abies amabilis','Pacific silver fir',1,'Rare in California (Klamath Ranges). Dark green needles under 3 cm, crowded on the upper side of the twig; twigs hairy; bark ash-gray.','Jepson eFlora'],
+   la:['Abies lasiocarpa','Subalpine fir',1,'Six populations in western Siskiyou County. Flat needles under 3 cm with whitish bands above, tips notched or blunt. Cones under 10 cm, bracts hidden.','Jepson eFlora'],
+   ps:['Abies pinsapo','Spanish fir',0,'Planted. Short, stiff gray-green needles 0.6–1.5 cm set all around the shoot like a bottlebrush, with faint stomatal rows on top as well as two bands beneath. Hairless twigs. Cones 9–14 cm, bracts hidden. Bark smooth dark gray, scaly with age.','Trees and Shrubs Online'],
+   no:['Abies nordmanniana','Nordmann fir',0,'Planted, and a common Christmas tree. Glossy dark green needles 1.5–3.5 cm with two silvery bands beneath, swept forward and hiding the top of the shoot; tips notched or blunt. Twigs with brown hairs in their grooves; buds not resinous. Cones 10–16 cm with long, bent-back bracts.','Trees and Shrubs Online'],
+   ko:['Abies koreana','Korean fir',0,'Small, compact garden fir that cones young, sometimes under 1 m tall. Short needles 1–2 cm, radiating, blunt or notched, with two broad, bright white bands beneath. Very resinous buds. Cones 4–7 cm, often violet-blue to reddish-purple, bracts sticking out at first.','Trees and Shrubs Online']
+  },
+  groups:{bark:'Bark',twig:'Twigs & buds',leaf:'Needles',fruit:'Cones'},
+  q:[
+   ['redbark','bark','Old bark deeply furrowed with reddish plates?','','n?ynn?nn?'],
+   ['hairtwig','twig','Young twigs hairy?','','n?yny?nyv'],
+   ['bigbud','twig','Buds large (over 1 cm), pointed and not resinous?','','nnnynnnnn'],
+   ['resinbud','twig','Buds coated in resin?','','y?vn??vny'],
+   ['spine','leaf','Needles stiff with a sharp, spine-like tip?','','nnnynn?nn'],
+   ['radial','leaf','Needles short and set all around the shoot like a bottlebrush?','','nnnnnnynv'],
+   ['tworank','leaf','Needles in two flat rows, alternating longer and shorter on each side?','Check a lower, shaded branch.','nynnnn???'],
+   ['long','leaf','Needles mostly over 3.5 cm (1⅜ in) long?','','y?nynnnnn'],
+   ['angled','leaf','Needles 4-sided, rolling between your fingers, at least on upper branches?','Red fir needles are flat on lower branches.','nnynnnnnn'],
+   ['whiteup','leaf','Upper needle surface with whitish stripes or bloom?','Look at the top side, not the underside.','vnynnyvn?'],
+   ['glossy','leaf','Upper surface glossy dark green?','','nynyy?ny?'],
+   ['notch','leaf','Needle tips clearly notched?','Hand lens.','nyvn?v?vv'],
+   ['bract','fruit','Cone bracts sticking out past the scales?','','n?vy?nnyv'],
+   ['bristle','fruit','Cone bracts ending in long bristles 3 cm or more?','','nnnynnnnn'],
+   ['bigcone','fruit','Cones over about 15 cm (6 in)?','','n?vn?nnvn'],
+   ['smallcone','fruit','Cones under about 7 cm, often on small young trees?','','n?nn?vnny'],
+   ['purplecone','fruit','Young cones purple, violet or blue?','','??yv??vnv']
+  ]
+ },
+ 'Picea':{
+  label:'Spruces (Picea)',note:'Native spruces from Flora of North America vol. 2, with Oregon State and Virginia Tech for field traits; planted spruces from Trees and Shrubs Online, the Gymnosperm Database and Portland Urban Forestry. Blue and dwarf cultivars vary in color and needle length. A ? never rules a species out.',
+  tags:['Planted','CA native'],only:'Natives only',
+  order:'si br en pu ab gl om or'.split(' '),
+  sp:{
+   si:['Picea sitchensis','Sitka spruce',1,'Coastal fog-belt spruce, south into northwestern California. Flattened, very sharp needles 1.5–2.5 cm, darker green on one face and white-banded on the other; hairless pinkish-brown twigs. Cones 5–9 cm with thin, papery, ragged-edged scales.','Flora of North America vol. 2; Gymnosperm Database; Oregon State'],
+   br:['Picea breweriana','Brewer (weeping) spruce',1,'Klamath–Siskiyou endemic. Long, whip-like branchlets hang in curtains. Blunt needles 1.5–3 cm, flattened or triangular, dark green on one side and white-banded on the other; finely hairy twigs. Cones 6.5–12 cm with stiff scales, their tips smooth to slightly ragged.','Flora of North America vol. 2; Virginia Tech'],
+   en:['Picea engelmannii','Engelmann spruce',1,'High-elevation spruce, rare in northern California. Four-sided, bluish green needles about 2.5 cm that point forward and smell rank when crushed; twigs finely hairy. Cones 3–7 cm with thin, flexible, ragged-tipped scales.','Flora of North America vol. 2; Oregon State; Virginia Tech'],
+   pu:['Picea pungens','Colorado blue spruce',0,'Rocky Mountain spruce, often planted in blue cultivars. Stiff, four-sided needles 1.6–3 cm with spine tips and stomata on all sides, blue-green to green; hairless twigs. Cones 6–11 cm with thin, ragged scale tips.','Flora of North America vol. 2; UVM'],
+   ab:['Picea abies','Norway spruce',0,'European spruce, planted, including many dwarf cultivars. On older trees the side branchlets hang in curtains. Glossy dark green, four-sided needles 0.8–2 cm; orange or red-brown twigs, hairy at first. The longest cones here, 6–16 cm, with smooth, glossy scales.','Trees and Shrubs Online; Portland Urban Forestry'],
+   gl:['Picea glauca','White spruce (incl. dwarf Alberta spruce)',0,'Mostly seen as dwarf Alberta spruce (\'Conica\'), a dense, cone-shaped shrub with short needles. Four-sided, glaucous to bluish green needles 0.8–2 cm that smell of blackcurrant when crushed; hairless twigs. Small cones 3–6 cm.','Trees and Shrubs Online; Portland Urban Forestry'],
+   om:['Picea omorika','Serbian spruce',0,'Very narrow, spire-like tree with short drooping branches that turn up at the tips. Flattened needles 0.8–2.2 cm, glossy dark green above with two white bands beneath, tips blunt; twigs hairy at first. Cones 4–6.5 cm, dark blue to purplish when young.','Trees and Shrubs Online'],
+   or:['Picea orientalis','Oriental (Caucasian) spruce',0,'The shortest needles of any spruce here, 6–10 mm, glossy dark green and blunt; finely hairy twigs. Dense, narrow crown. Slender cones 4.5–10 cm.','Trees and Shrubs Online']
+  },
+  groups:{habit:'Habit',twig:'Twigs',leaf:'Needles',fruit:'Cones'},
+  q:[
+   ['weep','habit','Branchlets hanging in long curtains (weeping)?','','nynnvnvn'],
+   ['spire','habit','Very narrow, spire-like crown?','','nnvnnnyn'],
+   ['dwarf','habit','Dwarf, dense cone-shaped shrub under about 2 m (6 ft)?','Dwarf Alberta spruce and dwarf Norway spruces.','nnnnvvnn'],
+   ['hair','twig','Young twigs hairy?','Hand lens on this year\'s shoot.','nyynvnyy'],
+   ['flat','leaf','Needles flattened, hard to roll between your fingers?','','yvnnnnyn'],
+   ['short','leaf','Needles mostly under 1 cm (⅜ in), glossy and blunt?','','nnnnnnny'],
+   ['spinetip','leaf','Needles very sharp, painful to grasp?','','ynvyvnnn'],
+   ['bluegray','leaf','Foliage blue-gray to silvery all over?','','nnvvnvnn'],
+   ['whitebelow','leaf','Needles dark green on one face and white-striped on the other?','Compare the two faces of a needle.','yy?nn?yn'],
+   ['skunk','leaf','Crushed needles smell strong and rank (skunky or catty)?','','??y??y??'],
+   ['bigcone','fruit','Cones over about 10 cm (4 in) long?','','nvnvynnn'],
+   ['smallcone','fruit','Cones under about 6 cm (2½ in)?','','nnvnnyyv'],
+   ['ragged','fruit','Cone scale tips thin and ragged or wavy?','','ynyyvvvv'],
+   ['purplecone','fruit','Young cones dark blue to purple?','','nv?vnnyn']
+  ]
+ },
+ 'Ulmus':{
+  label:'Elms (Ulmus)',note:'No elms are native to California; Jepson lists field, Chinese and Siberian elm as naturalized. Species traits from Trees and Shrubs Online; cultivar traits from the US National Arboretum, Morton Arboretum and university arboreta. Disease-resistant street-tree selections are included; American elm cultivars (\'Princeton\', \'Valley Forge\', \'American Liberty\') key as American elm. A ? never rules a species out.',
+  tags:['Planted','Naturalized in CA'],only:'Naturalized only',
+  order:'pv pu mi am pr gl fr ac tr pro ho'.split(' '),
+  sp:{
+   pv:['Ulmus parvifolia','Chinese (lacebark) elm',1,'Naturalized in California. Bark peeling and flaking in multicolored patches; small leathery leaves 2–6 cm, lustrous above, evenly toothed, base unequal; holds leaves late into winter; flowers September–October; small hairless samaras about 8 mm with the seed in the center.','Trees and Shrubs Online; Jepson (naturalized status)'],
+   pu:['Ulmus pumila','Siberian elm',1,'Naturalized in California, often weedy. Small leaves 2–6 cm with a nearly equal, tapered or rounded base, coarsely toothed except near the base, hairless beneath except vein-axil tufts; flowers on bare shoots in spring; samara round, about 1.3 cm, deeply notched, seed near the middle.','Trees and Shrubs Online; Jepson (naturalized status)'],
+   mi:['Ulmus minor','Field (smooth-leaved) elm',1,'Naturalized in California. Suckers freely; some forms have corky-winged twigs; leaves 4–10 cm, oblique, doubly toothed, glossy and hairless above, downy below only in vein axils or along the midrib; hairless notched samara with the seed close to the notch.','Trees and Shrubs Online; Jepson (naturalized status)'],
+   am:['Ulmus americana','American elm',0,'Vase-shaped with arching, drooping branch ends; ashy gray furrowed bark; leaves 10–15 cm, doubly toothed, base unequal, smooth or rough above; flowers before the leaves; samara about 1.2 cm with a fringe of pale hairs, on slender hanging stalks about 2.5 cm.','Trees and Shrubs Online'],
+   pr:['Ulmus procera','English elm',0,'Suckers freely and seldom sets fertile seed; old branchlets may carry corky wings; roundish leaves 5–9 cm, coarsely doubly toothed, very harsh above, downy all over beneath, base very unequal; samara round, hairless, seed close to the notch.','Trees and Shrubs Online'],
+   gl:['Ulmus glabra','Wych elm',0,'No root suckers; bark smooth for many years; big leaves 7.5–18 cm, very rough above, downy beneath, base very unequal, leafstalk so short it hides under the leaf base; some leaves 3-lobed near the tip; large samaras 2–2.5 cm with the seed in the middle.','Trees and Shrubs Online'],
+   fr:['Ulmus \'Frontier\'','Frontier elm',0,'Field elm × Chinese elm (USDA, 1990). Upright, pyramidal to vase-shaped; leaves 6.5–11 cm, reddish when young, glossy dark green, base unequal, serrate; unusual red-purple to burgundy fall color; twigs downy; rarely flowers (September) and sets no seed.','US National Arboretum; Oregon State; Stanford Trees'],
+   ac:['Ulmus \'Morton\' (Accolade)','Accolade elm',0,'Japanese elm × Wilson\'s elm (Morton Arboretum). Vase-shaped with arching branches like American elm; leaves 3–10 cm, glossy dark green and smooth above, doubly toothed, base unequal, about 12 vein pairs; yellow fall color; flowers in early spring before the leaves. Often grafted onto Siberian elm, so suckers from the base may be Siberian elm.','Oregon State; Univ. of Minnesota; Purdue Arboretum'],
+   tr:['Ulmus \'Morton Glossy\' (Triumph)','Triumph elm',0,'Accolade × Vanguard (Morton Arboretum). Upright oval to vase-shaped, branches arching with age; leaves under 10 cm, deep glossy green but rough on the upper surface, finely toothed; yellow fall color.','Purdue Arboretum; Morton Arboretum'],
+   pro:['Ulmus davidiana var. japonica \'Prospector\'','Prospector elm',0,'Japanese (Wilson\'s) elm selection (USDA). Vase-shaped like a small American elm; obovate leaves up to about 11 cm, emerging orange-red, maturing glossy dark green, yellow in fall; bark gray, ridged and furrowed; flowers in early spring before the leaves.','US National Arboretum; Morton Arboretum'],
+   ho:['Ulmus \'Homestead\'','Homestead elm',0,'Complex hybrid of field, Dutch and Siberian elm (USDA). Symmetrical pyramidal to oval crown; dark green leaves 5–10 cm, oblique, doubly toothed, finely hairy beneath; pale yellow fall color; dark gray ridged bark.','NC State Extension; Purdue Arboretum; Morton Arboretum'],
+  },
+  groups:{habit:'Habit',bark:'Bark',twig:'Twigs',leaf:'Leaves',fruit:'Flowers & fruit'},
+  q:[
+   ['vase','habit','Tall vase shape, branch ends arching and drooping?','','nn?ynnvyvyn'],
+   ['sucker','habit','Root suckers coming up around the tree?','','??y?yn?????'],
+   ['mottle','bark','Bark flaking in multicolored patches?','','ynnnnnnn?nn'],
+   ['cork','twig','Older twigs with corky wings?','','??v?yn?????'],
+   ['small','leaf','Most leaves under about 6 cm (2½ in)?','','yynnnnn??nn'],
+   ['big','leaf','Most leaves over about 10 cm (4 in)?','','nn?ynyvnnvn'],
+   ['equal','leaf','Leaf base nearly equal-sided?','Most elms have one side of the base lower than the other.','nynnnnnnnnn'],
+   ['double','leaf','Leaf edges doubly toothed?','Big teeth carrying smaller teeth.','??yyyy?y??y'],
+   ['rough','leaf','Upper surface rough like sandpaper?','','vnnvyy?ny??'],
+   ['glossy','leaf','Upper surface glossy and smooth?','','v?yvnnyynyy'],
+   ['downy','leaf','Underside downy all over?','Not just tufts in the vein angles.','nnnvyy?n??v'],
+   ['hide','leaf','Leafstalk very short, hidden by the rounded half of the leaf base?','','nn?n?y?????'],
+   ['lobe3','leaf','Some leaves with 3 small lobes near the tip?','','nnnnnv?????'],
+   ['fall','fruit','Flowers and fruit in late summer to fall?','Frontier rarely flowers; other elms here flower in late winter or spring.','ynnnnnvnnnn'],
+   ['fringe','fruit','Samara edge fringed with pale hairs?','','nnnynnn????'],
+   ['notch','fruit','Seed sitting close to the notch at the top of the samara?','Not in the middle.','nny?yn?????'],
+   ['deep','fruit','Samara round and deeply notched at the top?','','nynnnnn????'],
+   ['hang','fruit','Fruits hanging on slender stalks about 2.5 cm (1 in)?','','nn?y???????'],
+   ['bigfr','fruit','Samaras about 2 cm (¾ in) or longer?','','nnnnny?????'],
+   ['redflush','leaf','New leaves emerging red, orange-red or bronze?','','??????y??y?'],
+   ['redfall','leaf','Fall color red-purple to burgundy?','Most elms turn yellow.','??????ynnnn'],
+   ['nofr','fruit','Sets little or no seed?','','nnnnynyn???']
+  ]
+ }
+};
+const GL=[
+['acuminate','Acuminate','Tapering gradually into a long, drawn-out point.',['acuminate']],
+['acute','Acute','Ending in a sharp angle of less than 90°, but not drawn out into a long point.',['acute']],
+['obtuse','Obtuse','Blunt; the tip or base forms an angle wider than 90°.',['obtuse']],
+['cordate','Cordate (heart-shaped)','A leaf base with two rounded lobes, one on each side of the leafstalk, like the top of a heart.',['cordate','heart-shaped','subcordate']],
+['cuneate','Cuneate (wedge-shaped)','A leaf base that narrows in straight lines to the leafstalk, like a wedge.',['cuneate','wedge-shaped']],
+['serrate','Serrate','Edged with saw-like teeth that point forward toward the tip. Serrulate means finely so; doubly serrate means big teeth carrying smaller ones.',['serrate','serrated','serrulate','doubly serrate','double-toothed','doubly toothed']],
+['crenate','Crenate','Edged with rounded, scalloped teeth instead of sharp ones.',['crenate','round-toothed','scalloped']],
+['dentate','Dentate','Edged with teeth that point straight outward rather than forward.',['dentate']],
+['entire','Entire','A leaf edge that is smooth all the way around, with no teeth or lobes.',['entire','untoothed','smooth-edged']],
+['lobe','Lobe','A rounded or pointed bulge of the leaf blade, separated from the next by a gap (sinus).',['lobe','lobes','lobed','lobing']],
+['sinus','Sinus','The gap or notch between two leaf lobes.',['sinus','sinuses']],
+['glaucous','Glaucous','Covered with a whitish or bluish waxy bloom that rubs off with a finger.',['glaucous','waxy bloom','bloom','bloomy']],
+['pubescent','Pubescent (downy)','Covered with short, soft hairs.',['pubescent','downy','puberulent']],
+['tomentose','Tomentose (felted, woolly)','Covered with dense, matted hairs, like felt or wool.',['tomentose','felted','woolly','felty']],
+['glabrous','Glabrous','Without hairs; smooth. Glabrescent means losing its hairs with age.',['glabrous','hairless','glabrescent']],
+['scabrous','Scabrous','Rough to the touch from tiny stiff hairs or bumps, like sandpaper.',['scabrous','sandpaper','sandpapery']],
+['tuft','Tufts (vein-axil tufts)','Small clumps of hairs in the angles where side veins leave the midrib, on the leaf underside.',['tuft','tufts']],
+['petiole','Petiole (leafstalk)','The stalk that joins a leaf blade to the twig.',['petiole','petioles','leafstalk','leafstalks']],
+['pedicel','Pedicel','The stalk of a single flower, and later of its fruit.',['pedicel','pedicels','flower stalk','flower stalks','fruit stalk','fruit stalks']],
+['peduncle','Peduncle (common stalk)','The main stalk that carries a whole cluster of flowers.',['peduncle','common stalk']],
+['stipule','Stipule','A small leaf-like or scale-like appendage at the base of a leafstalk, often in pairs and often dropping early.',['stipule','stipules']],
+['axil','Axil','The angle between a leaf and the stem, or between a side vein and the midrib.',['axil','axils','vein axils','vein angles']],
+['midrib','Midrib','The central main vein running down the length of a leaf.',['midrib']],
+['blade','Blade','The flat, expanded part of a leaf, as opposed to its stalk.',['blade','blades','lamina']],
+['net','Reticulate (net-veined)','With small veins joining into a visible network, often raised on the underside.',['reticulate','net-like','net veins','net-veined']],
+['calyx','Calyx','All the sepals of a flower together. On some fruits (apples) the dried calyx stays on the end of the fruit.',['calyx']],
+['sepal','Sepal','One of the outer, usually green parts of a flower that enclose the bud.',['sepal','sepals']],
+['petal','Petal','One of the inner, usually colored parts of a flower.',['petal','petals']],
+['style','Style','The slender stalk on top of the ovary that carries the stigma. In apples and crabapples, counting styles with a hand lens helps separate species.',['style','styles']],
+['stamen','Stamen','The pollen-bearing part of a flower: a stalk (filament) topped by an anther.',['stamen','stamens']],
+['ovary','Ovary','The base of the female part of a flower, which becomes the fruit.',['ovary']],
+['hypanthium','Hypanthium','A cup or tube formed by the fused bases of the sepals, petals and stamens, as in the rose family.',['hypanthium']],
+['samara','Samara','A dry fruit with a papery wing, like a maple key or an ash seed.',['samara','samaras']],
+['nutlet','Nutlet (seed end)','The hard, seed-bearing end of a samara, opposite the wing.',['nutlet']],
+['drupe','Drupe','A fleshy fruit with one hard stone around the seed, like a cherry, plum or hackberry.',['drupe','drupes']],
+['stone','Stone (pit)','The hard inner layer of a drupe that encloses the seed.',['stone','stones','pit']],
+['pome','Pome','An apple-type fruit, with fleshy tissue around a papery core.',['pome','pomes']],
+['catkin','Catkin','A dense spike of tiny flowers without petals, often drooping, as in willows and oaks.',['catkin','catkins']],
+['raceme','Raceme','An unbranched, elongated flower cluster with stalked flowers along a central axis.',['raceme','racemes']],
+['corymb','Corymb','A flat-topped flower cluster whose stalks start at different points but reach about the same height.',['corymb','corymbs']],
+['umbel','Umbel','A cluster whose flower stalks all start from one point, like the ribs of an umbrella.',['umbel','umbels']],
+['panicle','Panicle','A branched flower cluster, like a raceme of racemes.',['panicle','panicles']],
+['bract','Bract','A small modified leaf below a flower or flower cluster, or the scale-like piece below each scale of a cone.',['bract','bracts']],
+['aril','Aril','A fleshy covering that partly wraps a seed, like the red cup of a yew.',['aril']],
+['double','Double flower','A flower with many more petals than normal, often bred in ornamental cherries and crabapples.',['double']],
+['bundle','Fascicle (needle bundle)','A tight bundle of needles from one point; in pines, held together by a papery sheath.',['fascicle','fascicles','bundle','bundles']],
+['sheath','Sheath','The papery wrapper at the base of a pine needle bundle.',['sheath']],
+['umbo','Umbo','The raised knob or point on the exposed face of a pine cone scale.',['umbo','umbos']],
+['peltate','Peltate (shield-shaped)','Attached at the center underneath, like a shield or an umbrella; cypress and redwood cone scales are peltate.',['peltate','shield-shaped']],
+['serotinous','Closed-cone (serotinous)','Cones that stay closed on the tree for years until heat, usually fire, opens them.',['closed-cone','serotinous']],
+['scaleleaf','Scale leaves','Tiny, overlapping leaves pressed flat against the twig, as in cypress, juniper and arborvitae.',['scale leaves','scale-like','scale leaf']],
+['awl','Awl-like','Short, stiff and narrow, tapering to a sharp point, like an awl (a leatherworker’s tool: a thin steel spike for punching holes). Giant sequoia and Norfolk Island pine have awl-like leaves.',['awl-like','awl-shaped','awls']],
+['spray','Spray','A flattened, fern-like branch system of a scale-leaved conifer.',['spray','sprays']],
+['peg','Peg (sterigma)','A small woody peg on the twig that each needle sits on, left behind when the needle falls (spruce, hemlock).',['peg','pegs','sterigma','sterigmata']],
+['leader','Leader','The main top shoot of a tree.',['leader']],
+['spur','Spur shoot','A very short, slow-growing side shoot that bears crowded leaves or flowers year after year.',['spur shoot','spur shoots','spurs']],
+['lenticel','Lenticel','A small corky pore on bark or twigs that lets air in.',['lenticel','lenticels']],
+['budscale','Bud scales','The small protective scales covering a winter bud.',['bud scale','bud scales']],
+['terminalbud','Terminal bud','The bud at the very tip of a twig.',['terminal bud']],
+['leafscar','Leaf scar','The mark left on a twig where a leaf or needle has fallen.',['leaf scar','leaf scars','scar']],
+['whorl','Whorl','Three or more leaves or branches attached at the same level around the stem.',['whorl','whorls','whorled']],
+['opposite','Opposite','Leaves or buds in pairs, one on each side of the stem at the same node.',['opposite']],
+['compound','Compound leaf','A leaf divided into separate leaflets on a shared stalk.',['compound','leaflet','leaflets']],
+['ovate','Ovate','Egg-shaped in outline, widest below the middle.',['ovate','egg-shaped']],
+['obovate','Obovate','Egg-shaped but widest above the middle, toward the tip.',['obovate']],
+['elliptic','Elliptic','Oval, widest at the middle and tapering about equally to both ends.',['elliptic','elliptical']],
+['lanceolate','Lanceolate','Lance-shaped: much longer than wide, widest below the middle and tapering to the tip.',['lanceolate','lance-shaped']],
+['oblanceolate','Oblanceolate','Reverse lance-shaped: widest above the middle, tapering to the base.',['oblanceolate']],
+['linear','Linear','Long and narrow, with nearly parallel sides.',['linear']],
+['deciduous','Deciduous','Dropping all its leaves for part of the year.',['deciduous']],
+['evergreen','Evergreen','Keeping green leaves through the year. Semi-evergreen plants keep some, depending on the winter.',['evergreen','semi-evergreen']],
+['dioecious','Dioecious','With male and female flowers on separate plants.',['dioecious','male and female trees']],
+['juvenile','Juvenile leaves','Leaves on seedlings, sprouts or young growth that differ in shape from adult leaves, as in many eucalypts.',['juvenile']],
+['mallee','Mallee','A eucalypt growth form with several stems from a woody swelling at ground level.',['mallee']],
+['budcap','Bud cap (operculum)','The lid that covers a eucalypt flower bud and falls off as the flower opens.',['bud cap','bud caps','operculum']],
+['valve','Valves','The flaps at the top of a eucalypt fruit that open to release the seed.',['valve','valves']],
+['ironbark','Ironbark','Hard, dark, deeply furrowed eucalypt bark that persists for years.',['ironbark']],
+['gland','Gland','A small bump or dot that secretes oil, nectar or resin.',['gland','glands','glandular']],
+['corky','Corky bark','Bark with a spongy, cork-like texture, often in warts or ridges.',['corky']],
+['cultivar','Cultivar','A cultivated variety, often a clone, propagated to keep particular traits. Named in single quotes, like \'Kanzan\'.',['cultivar','cultivars','clone']],
+['hybrid','Hybrid','A cross between two species, often written with ×, as in Acer ×freemanii.',['hybrid','hybrids','hybridizes']],
+['ribbon','Ribbons (bark)','Long strips of shed bark hanging from the trunk or branches, typical of many smooth-barked gums.',['ribbon','ribbons']]
+];
+const glMap={};GL.forEach(e=>e[3].forEach(a=>glMap[a.toLowerCase()]=e[0]));
+const glRe=new RegExp('\\b('+Object.keys(glMap).sort((a,b)=>b.length-a.length).map(s=>s.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')\\b','gi');
+const glT=t=>esc(t).replace(glRe,m=>{const k=glMap[m.toLowerCase()];return k?`<button type="button" class="gl" data-gl="${k}">${m}</button>`:m});
+const glFind=k=>GL.find(e=>e[0]===k);
+const glTerms=t=>{const s=new Set();(String(t).match(glRe)||[]).forEach(m=>{const k=glMap[m.toLowerCase()];if(k)s.add(k)});return [...s].map(glFind)};
+let expOpen=null;
+const exBlock=q=>{const T=glTerms(q[2]+' '+(q[3]||''));if(!T.length)return '';const o=expOpen===q[0];return `<button type="button" class="exb" data-ex="${q[0]}" aria-expanded="${o}">${o?'Hide plain-language notes':'What do these terms mean?'}</button>`+(o?`<dl class="exd">${T.map(e=>`<dt>${esc(e[1])}</dt><dd>${esc(e[2])}</dd>`).join('')}</dl>`:'')};
+const SECS=[['habit','Habit & form'],['bark','Bark'],['twig','Twigs & buds'],['leaf','Leaves'],['flower','Flowers & flower buds'],['fruit','Fruit, cones & seeds']];
+const SECMAP={surf:'leaf',size:'leaf',ndl:'leaf',cat:'flower',bud:'flower',cone:'fruit'};
+const OVR={Pines:{fork:'habit',umb:'habit',shrub:'habit',glt:'twig',wbud:'twig'},Ashes:{petal:'flower'},Maples:{bark:'bark',twigred:'twig',redfl:'flower',before:'flower',petal:'flower',hang:'flower'},Prunus:{thorn:'twig',hairtw:'twig',odor:'twig',warts:'bark'},Malus:{thorn:'twig',peel:'bark'},Celtis:{thorn:'twig'},Conifers:{peg:'twig',cigar:'twig',fibrous:'bark',blister:'bark',citrus:'leaf'},'Gum trees':{mallee:'habit'}};
+const sec=q=>(OVR[S.genus]||{})[q[0]]||SECMAP[q[1]]||q[1];
+const KEY='plantid.v1';
+let fShow=false;
+let S={genus:'Quercus',ans:{},off:{},order:'part',open:null,v3:1};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&G[s.genus])S={...S,...s}}catch(e){}
+if(!S.v3){S.order='part';S.v3=1}
+const $=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const L={y:'Yes',n:'No',v:'Either',' ?':'Unknown'};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const g=()=>G[S.genus];
+const full=ep=>ep.includes(' ')||g().rank==='genus'?ep:S.genus+' '+ep;
+const ab=ep=>g().rank==='genus'?ep:full(ep).replace(/^(\w)\w+ /,'$1. ');
+const ans=()=>(S.ans[S.genus]||={});
+const off=()=>(S.off[S.genus]||={});
+const val=(q,s)=>q[4][g().order.indexOf(s)]||'?';
+
+function render(){
+ const d=g(),A=ans(),O=off();
+ const active=d.order.filter(s=>!O[s]);
+ const kills={};
+ active.forEach(s=>kills[s]=d.q.filter(q=>A[q[0]]&&(val(q,s)==='y'||val(q,s)==='n')&&val(q,s)!==A[q[0]]));
+ const alive=active.filter(s=>!kills[s].length);
+ $('left').textContent=alive.length;
+ $('fN').textContent=alive.length;
+ $('fTxt').textContent=`of ${active.length} left`;
+ $('fNames').textContent=alive.length&&alive.length<=4?alive.map(s=>d.sp[s][1]).join(', '):'';
+ $('float').className='float'+(fShow?' show':'')+(alive.length===1?' one':alive.length===0&&active.length?' none':'');
+ $('fUndo').hidden=!(S.hist&&S.hist[S.genus]&&S.hist[S.genus].length);
+ $('leftTxt').textContent=`of ${active.length} species still possible`;
+ $('msg').innerHTML=alive.length===1?`<div class="msg one">Down to one: <i>${esc(full(d.sp[alive[0]][0]))}</i></div>`:alive.length===0&&active.length?'<div class="msg none">Nothing fits. Recheck an answer, or a character value may be off.</div>':'';
+ const sorted=[...alive,...active.filter(s=>kills[s].length)];
+ $('spList').innerHTML=sorted.map(s=>{const [ep,cn,nat,note,src]=d.sp[s],dead=kills[s].length;
+  const prof=S.open===s?`<div class="prof"><p>${esc(note)}</p><p style="font-size:13px;color:var(--mute)">Source: ${esc(src||'')}</p>${refLinks(ep)}<dl>${d.q.map(q=>`<dt>${esc(q[2].split('?')[0])}</dt><dd>${L[val(q,s)]||'Unknown'}</dd>`).join('')}</dl></div>`:'';
+  return `<li class="${dead?'dead':alive.length===1?'win':''}"><button type="button" data-sp="${s}" aria-expanded="${S.open===s}"><span><i>${esc(ab(ep))}</i><br><span style="font-size:14px">${esc(cn)}</span></span><span class="tag">${esc(d.tags[nat])}</span><small>${dead?'Ruled out by: '+esc(kills[s].map(q=>q[0]).join(', ')):''}</small></button>${prof}</li>`}).join('');
+ // question usefulness among survivors
+ const score=q=>{const yk=alive.filter(s=>val(q,s)!=='n').length,nk=alive.filter(s=>val(q,s)!=='y').length;return [alive.length-yk,alive.length-nk]};
+ const row=q=>{const [ey,en]=score(q),a=A[q[0]],idle=!a&&ey===0&&en===0;
+  return `<div class="q${idle?' idle':''}"><div class="t">${esc(q[2])}</div>${q[3]?`<div class="h">${esc(q[3])}</div>`:''}${exBlock(q)}<div class="s">${a?'':idle?'Won’t narrow the current list':`Yes rules out ${ey} · No rules out ${en}`}</div><div class="yn"><button type="button" data-q="${q[0]}" data-a="y" aria-pressed="${a==='y'}">Yes</button><button type="button" data-q="${q[0]}" data-a="n" aria-pressed="${a==='n'}">No</button></div></div>`};
+ const open=d.q.filter(q=>!A[q[0]]),done=d.q.filter(q=>A[q[0]]);
+ if(S.order==='best'){
+  const m=q=>{const [a,b]=score(q);return Math.min(a,b)*100+Math.max(a,b)};
+  $('qList').innerHTML=[...open].sort((a,b)=>m(b)-m(a)).map(row).join('');
+ }else{
+  const m=q=>{const [a,b]=score(q);return Math.min(a,b)*100+Math.max(a,b)};
+  const known=SECS.map(s=>s[0]),rest=open.filter(q=>!known.includes(sec(q)));
+  $('qList').innerHTML=[...SECS,['_','Other']].map(([k,n])=>{const r=(k==='_'?rest:open.filter(q=>sec(q)===k)).sort((a,b)=>m(b)-m(a));return r.length?`<h3 class="grp">${esc(n)}</h3>`+r.map(row).join(''):''}).join('');
+ }
+ $('ansWrap').hidden=!done.length;
+ $('aList').innerHTML=done.map(row).join('');
+ $('oBest').setAttribute('aria-pressed',S.order==='best');$('oPart').setAttribute('aria-pressed',S.order!=='best');
+ $('pickSum').textContent=`Species in play (${active.length} of ${d.order.length})`;
+ $('boxes').innerHTML=d.order.map(s=>`<label><input type="checkbox" data-pick="${s}" ${O[s]?'':'checked'}><span><i>${esc(ab(d.sp[s][0]))}</i> · ${esc(d.sp[s][1])}</span></label>`).join('');
+ lab();$('srcNote').textContent=g().note||'';save();
+}
+
+$('genus').innerHTML=Object.keys(G).map(k=>`<option value="${esc(k)}" ${k===S.genus?'selected':''}>${esc(G[k].label)}</option>`).join('');
+$('genus').onchange=e=>{S.genus=e.target.value;S.open=null;render()};
+const lab=()=>{$('nativeOnly').textContent=g().only};
+document.body.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.ex){expOpen=expOpen===b.dataset.ex?null:b.dataset.ex;render();return}
+ if(b.id==='fUndo'){const H=(S.hist||{})[S.genus]||[],q=H.pop();if(q)delete ans()[q];render();return}
+ if(b.dataset.q){const A=ans(),q=b.dataset.q;S.hist||={};const H=(S.hist[S.genus]||=[]);const i=H.indexOf(q);if(i>-1)H.splice(i,1);if(A[q]!==b.dataset.a)H.push(q);A[q]=A[q]===b.dataset.a?undefined:b.dataset.a;if(!A[q])delete A[q];render()}
+ else if(b.dataset.sp){S.open=S.open===b.dataset.sp?null:b.dataset.sp;render()}
+});
+$('boxes').addEventListener('change',e=>{const s=e.target.dataset.pick;if(s){e.target.checked?delete off()[s]:off()[s]=1;render()}});
+$('allOn').onclick=()=>{S.off[S.genus]={};render()};
+$('nativeOnly').onclick=()=>{const d=g();S.off[S.genus]=Object.fromEntries(d.order.filter(s=>d.sp[s][2]!==1).map(s=>[s,1]));render()};
+$('reset').onclick=()=>{S.ans[S.genus]={};if(S.hist)S.hist[S.genus]=[];render()};
+$('float').addEventListener('click',e=>{if(e.target.closest('button'))return;document.querySelector('.sp').scrollIntoView({behavior:'smooth',block:'start'})});
+try{new IntersectionObserver(es=>{fShow=!es[0].isIntersecting;$('float').classList.toggle('show',fShow)}).observe($('left'))}catch(e){fShow=true}
+$('oBest').onclick=()=>{S.order='best';render()};
+$('oPart').onclick=()=>{S.order='part';render()};
+// ---- Reference links
+const taxon=ep=>full(ep).replace(/\s*\(.*?\)/g,'').replace(/'[^']*'/g,'').split(' / ')[0].replace(/\s+/g,' ').trim();
+function refLinks(ep){const t=taxon(ep),q=encodeURIComponent(t),p=q.replace(/%20/g,'+');
+ const R=[['Jepson eFlora','https://ucjeps.berkeley.edu/eflora/search_eflora.php?name='+p],['CalPhotos','https://calphotos.berkeley.edu/cgi/img_query?where-taxon='+p],['iNaturalist','https://www.inaturalist.org/taxa/search?q='+q],['Trees and Shrubs Online','https://www.treesandshrubsonline.org/?s='+p]];
+ return `<p class="refs">Check it: ${R.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join(' · ')}</p>`}
+render();
+}
+</script>
+</body>
+</html>
