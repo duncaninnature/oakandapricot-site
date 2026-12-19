@@ -2212,7 +2212,7 @@
    "form": [
     "spurred"
    ],
-   "pet": null,
+   "pet": "5",
    "fs": [
     "m"
    ],
@@ -2242,7 +2242,7 @@
    "life": [
     "p"
    ],
-   "clue": "Tall spikes of deep blue-purple flowers, each with a long spur pointing back. Leaves cut like fingers, mostly near the base."
+   "clue": "Tall spikes of deep blue-purple flowers, each with a long spur pointing back. Leaves cut like fingers, mostly near the base. The five colored 'petals' are really sepals; the true petals are small, in the center."
   },
   {
    "slug": "royal-larkspur",
@@ -2255,7 +2255,7 @@
    "form": [
     "spurred"
    ],
-   "pet": null,
+   "pet": "5",
    "fs": [
     "m",
     "l"
@@ -2284,7 +2284,7 @@
    "life": [
     "p"
    ],
-   "clue": "A few large, deep royal-blue spurred flowers on a short stem, the upper petals often pale. Leaves mostly at the base."
+   "clue": "A few large, deep royal-blue spurred flowers on a short stem, the upper petals often pale. Leaves mostly at the base. The five colored 'petals' are really sepals; the true petals are small, in the center."
   },
   {
    "slug": "zigzag-larkspur",
@@ -2297,7 +2297,7 @@
    "form": [
     "spurred"
    ],
-   "pet": null,
+   "pet": "5",
    "fs": [
     "m"
    ],
@@ -2326,7 +2326,7 @@
    "life": [
     "p"
    ],
-   "clue": "Loose spikes of blue-purple spurred flowers on a stem that often bends at each flower. Smooth, fingered leaves."
+   "clue": "Loose spikes of blue-purple spurred flowers on a stem that often bends at each flower. Smooth, fingered leaves. The five colored 'petals' are really sepals; the true petals are small, in the center."
   },
   {
    "slug": "blue-dicks",
