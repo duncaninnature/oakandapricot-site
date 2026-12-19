@@ -1,4 +1,12 @@
 {
+"broadleaf-stonecrop":{
+"t":"c",
+"sun":"ps",
+"w":1,
+"h":0.3,
+"b":"su",
+"c":"wk"
+},
 "coast-live-oak":{
 "t":"t",
 "sun":"f",

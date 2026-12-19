@@ -70,12 +70,12 @@
     <input type="search" id="q" placeholder="Search by common, scientific or variety name" aria-label="Search species">
     <div class="filter" role="group" aria-label="Filter by origin">
       <button type="button" data-o="all" aria-pressed="true">All</button>
-      <button type="button" data-o="native" aria-pressed="false">Native 168</button>
+      <button type="button" data-o="native" aria-pressed="false">Native 169</button>
       <button type="button" data-o="naturalized" aria-pressed="false">Naturalized 31</button>
       <button type="button" data-o="invasive" aria-pressed="false">Invasive 14</button>
       <button type="button" data-o="planted" aria-pressed="false">Planted 676</button>
     </div>
-    <label class="seenbox"><input type="checkbox" id="photo"> Only plants with photos (5)</label>
+    <label class="seenbox"><input type="checkbox" id="photo"> Only plants with photos (6)</label>
     <label class="seenbox"><input type="checkbox" id="nurs"> Only plants listed by local nurseries (595)</label>
     <label class="seenbox"><input type="checkbox" id="veg"> Only vegetables and herbs (71)</label>
     <label class="seenbox"><input type="checkbox" id="ann"> Only garden annuals (54)</label>
@@ -202,6 +202,7 @@
       <li data-o="planted" data-ph="0" data-n="0" data-e="0" data-a="0" data-s="brazilian pepper tree schinus terebinthifolia cashew family (anacardiaceae) "><a href="/nature/brazilian-pepper-tree/"><b>Brazilian pepper tree</b><span class="az-sci"><i>Schinus terebinthifolia</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-ph="0" data-n="1" data-e="0" data-a="0" data-s="breath of heaven coleonema pulchellum rue family (rutaceae) &#x27;sunset gold&#x27;  &#x27;blondie&#x27;  &#x27;compact form&#x27;  &#x27;monterey rose&#x27; "><a href="/nature/breath-of-heaven/"><b>Breath of heaven</b><span class="az-sci"><i>Coleonema pulchellum</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-ph="0" data-n="1" data-e="0" data-a="0" data-s="brisbane box lophostemon confertus myrtle family (myrtaceae) "><a href="/nature/brisbane-box/"><b>Brisbane box</b><span class="az-sci"><i>Lophostemon confertus</i></span></a><span class="tag planted">Planted</span></li>
+      <li data-o="native" data-ph="1" data-n="0" data-e="0" data-a="0" data-s="broadleaf stonecrop sedum spathulifolium stonecrop family (crassulaceae) "><a href="/nature/broadleaf-stonecrop/"><b>Broadleaf stonecrop</b><span class="az-sci"><i>Sedum spathulifolium</i></span></a><span class="tag native">Native</span></li>
       <li data-o="planted" data-ph="0" data-n="0" data-e="1" data-a="0" data-s="broccoli brassica oleracea italica group mustard family (brassicaceae) belstar  aspabroc  calabrese  di cicco  gypsy  premium crop  waltham 29 "><a href="/nature/broccoli/"><b>Broccoli</b><span class="az-sci"><i>Brassica oleracea Italica Group</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-ph="0" data-n="1" data-e="0" data-a="0" data-s="bronze loquat eriobotrya deflexa rose family (rosaceae) "><a href="/nature/bronze-loquat/"><b>Bronze loquat</b><span class="az-sci"><i>Eriobotrya deflexa</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-ph="0" data-n="0" data-e="0" data-a="1" data-s="broom corn sorghum bicolor grass family (poaceae) amish rainbow "><a href="/nature/broom-corn/"><b>Broom corn</b><span class="az-sci"><i>Sorghum bicolor</i></span></a><span class="tag planted">Planted</span></li>
@@ -1052,7 +1053,7 @@
         document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
         document.querySelectorAll("ul.az li").forEach(li => { const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!photoOnly() || li.dataset.ph === "1") && (!nb.checked || li.dataset.n === "1") && (!vb.checked || li.dataset.e === "1") && (!ab.checked || li.dataset.a === "1"); li.classList.toggle("hide", !ok); if (ok) n++; });
         document.querySelectorAll("ul.az").forEach(ul => { const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); });
-        document.getElementById("shown").textContent = n + " of 889 species";
+        document.getElementById("shown").textContent = n + " of 890 species";
       }
       document.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => { const o = b.dataset.o; if (o === "all") picked.clear(); else picked.has(o) ? picked.delete(o) : picked.add(o); apply(); }));
       q.addEventListener("input", apply); apply();

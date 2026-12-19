@@ -3596,6 +3596,17 @@
    "seen": true
   },
   {
+   "slug": "broadleaf-stonecrop",
+   "sci": "Sedum spathulifolium",
+   "common": "Broadleaf stonecrop",
+   "kingdom": "Plants",
+   "family": "Stonecrop family (Crassulaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small native succulent of shaded rock outcrops, mossy banks and road cuts in the hills, forming mats of flat, spoon-shaped rosettes dusted with a pale waxy bloom and often flushed purple-red. Starry yellow flowers rise on short stalks in late spring and early summer. Its gray-leaved selection 'Cape Blanco' is a common nursery groundcover.",
+   "wf": true
+  },
+  {
    "slug": "white-globe-lily",
    "sci": "Calochortus albus",
    "common": "White globe lily",

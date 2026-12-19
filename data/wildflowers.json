@@ -2517,6 +2517,48 @@
    "clue": "Three broad, golden petals forming a cup, marked inside with red-brown lines and a dark blotch. Three broad petals, with three narrow green sepals showing between them."
   },
   {
+   "slug": "broadleaf-stonecrop",
+   "obs": 153,
+   "col": [
+    "yellow"
+   ],
+   "tt": "0",
+   "form": [
+    "open"
+   ],
+   "pet": "5",
+   "fs": [
+    "s"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "s",
+    "m"
+   ],
+   "ht": [
+    "low"
+   ],
+   "mo": [
+    4,
+    7
+   ],
+   "hab": [
+    "w",
+    "c",
+    "s"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Mats of flat, spoon-shaped succulent rosettes with a pale waxy bloom, often tinged purple-red, on mossy rocks and banks. Starry five-petaled yellow flowers on short stalks."
+  },
+  {
    "slug": "white-globe-lily",
    "obs": 2002,
    "col": [
