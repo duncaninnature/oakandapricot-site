@@ -61,6 +61,8 @@ h2{font-size:24px;margin-bottom:8px}
 .prof p{margin:0 0 6px}
 .prof dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0}
 .prof dt{color:var(--mute)}.prof dd{margin:0}
+.xlink{display:block;margin:8px 0;padding:10px 12px;border-radius:10px;background:var(--accent);color:#18211a;font-weight:700;text-decoration:none}
+.msg .xlink{margin:8px 0 0;background:#fff}
 .msg{padding:12px 14px;border-radius:12px;margin-bottom:10px;font-weight:500}
 .msg.one{background:var(--accent);color:#18211a}.msg.none{background:var(--acorn);color:#fff}
 details.pick{margin-top:14px;border:1px solid var(--line);border-radius:12px;padding:0 12px}
@@ -1055,6 +1057,9 @@ const SECMAP={surf:'leaf',size:'leaf',ndl:'leaf',cat:'flower',bud:'flower',cone:
 const OVR={Pines:{fork:'habit',umb:'habit',shrub:'habit',glt:'twig',wbud:'twig'},Ashes:{petal:'flower'},Maples:{bark:'bark',twigred:'twig',redfl:'flower',before:'flower',petal:'flower',hang:'flower'},Prunus:{thorn:'twig',hairtw:'twig',odor:'twig',warts:'bark'},Malus:{thorn:'twig',peel:'bark'},Celtis:{thorn:'twig'},Conifers:{peg:'twig',cigar:'twig',fibrous:'bark',blister:'bark',citrus:'leaf'},'Gum trees':{mallee:'habit'}};
 const sec=q=>(OVR[S.genus]||{})[q[0]]||SECMAP[q[1]]||q[1];
 const KEY='plantid.v1';
+// ---- Links to other O&A pages, from the shared /plants.json
+let XL={};
+const xl=(s,cls)=>{const e=XL[S.genus+'|'+s];return e?`<a class="xlink" href="/ethnobotany/${esc(e.page)}/">Edible ${esc(e.label)}: see the South Bay Ethnobotany profile →</a>`:''};
 let fShow=false;
 let S={genus:'Quercus',ans:{},off:{},order:'part',open:null,v3:1};
 try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s&&G[s.genus])S={...S,...s}}catch(e){}
@@ -1083,10 +1088,10 @@ function render(){
  $('float').className='float'+(fShow?' show':'')+(alive.length===1?' one':alive.length===0&&active.length?' none':'');
  $('fUndo').hidden=!(S.hist&&S.hist[S.genus]&&S.hist[S.genus].length);
  $('leftTxt').textContent=`of ${active.length} species still possible`;
- $('msg').innerHTML=alive.length===1?`<div class="msg one">Down to one: <i>${esc(full(d.sp[alive[0]][0]))}</i></div>`:alive.length===0&&active.length?'<div class="msg none">Nothing fits. Recheck an answer, or a character value may be off.</div>':'';
+ $('msg').innerHTML=alive.length===1?`<div class="msg one">Down to one: <i>${esc(full(d.sp[alive[0]][0]))}</i>${xl(alive[0])}</div>`:alive.length===0&&active.length?'<div class="msg none">Nothing fits. Recheck an answer, or a character value may be off.</div>':'';
  const sorted=[...alive,...active.filter(s=>kills[s].length)];
  $('spList').innerHTML=sorted.map(s=>{const [ep,cn,nat,note,src]=d.sp[s],dead=kills[s].length;
-  const prof=S.open===s?`<div class="prof"><p>${esc(note)}</p><p style="font-size:13px;color:var(--mute)">Source: ${esc(src||'')}</p>${refLinks(ep)}<dl>${d.q.map(q=>`<dt>${esc(q[2].split('?')[0])}</dt><dd>${L[val(q,s)]||'Unknown'}</dd>`).join('')}</dl></div>`:'';
+  const prof=S.open===s?`<div class="prof"><p>${esc(note)}</p><p style="font-size:13px;color:var(--mute)">Source: ${esc(src||'')}</p>${refLinks(ep)}${xl(s)}<dl>${d.q.map(q=>`<dt>${esc(q[2].split('?')[0])}</dt><dd>${L[val(q,s)]||'Unknown'}</dd>`).join('')}</dl></div>`:'';
   return `<li class="${dead?'dead':alive.length===1?'win':''}"><button type="button" data-sp="${s}" aria-expanded="${S.open===s}"><span><i>${esc(ab(ep))}</i><br><span style="font-size:14px">${esc(cn)}</span></span><span class="tag">${esc(d.tags[nat])}</span><small>${dead?'Ruled out by: '+esc(kills[s].map(q=>q[0]).join(', ')):''}</small></button>${prof}</li>`}).join('');
  // question usefulness among survivors
  const score=q=>{const yk=alive.filter(s=>val(q,s)!=='n').length,nk=alive.filter(s=>val(q,s)!=='y').length;return [alive.length-yk,alive.length-nk]};
@@ -1132,7 +1137,12 @@ const taxon=ep=>full(ep).replace(/\s*\(.*?\)/g,'').replace(/'[^']*'/g,'').split(
 function refLinks(ep){const t=taxon(ep),q=encodeURIComponent(t),p=q.replace(/%20/g,'+');
  const R=[['Jepson eFlora','https://ucjeps.berkeley.edu/eflora/search_eflora.php?name='+p],['CalPhotos','https://calphotos.berkeley.edu/cgi/img_query?where-taxon='+p],['iNaturalist','https://www.inaturalist.org/taxa/search?q='+q],['Trees and Shrubs Online','https://www.treesandshrubsonline.org/?s='+p]];
  return `<p class="refs">Check it: ${R.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join(' · ')}</p>`}
+{const P=new URLSearchParams(location.search),pg=P.get('g'),ps=P.get('sp');
+ if(pg&&G[pg]){S.genus=pg;$('genus').value=pg;S.open=ps&&G[pg].sp[ps]?ps:null;if(S.open){(S.off[pg]||={});delete S.off[pg][S.open]}
+  history.replaceState(null,'',location.pathname);
+  if(S.open)setTimeout(()=>{const b=document.querySelector(`#spList button[data-sp="${S.open}"]`);if(b)b.scrollIntoView({block:'center'})},50)}}
 render();
+fetch('/plants.json').then(r=>r.json()).then(j=>{j.plants.forEach(p=>{if(p.key&&p.eth)XL[p.key.g+'|'+p.key.sp]=p.eth});render()}).catch(()=>{});
 }
 </script>
 </body>
