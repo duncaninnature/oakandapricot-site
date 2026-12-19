@@ -96,7 +96,7 @@ const $=id=>document.getElementById(id);
 const COLORS={white:"#f7f5ee",yellow:"#f2c94c",orange:"#ee8a2e",pink:"#e46fae",red:"#c8352f",purple:"#8a4fb3",blue:"#4f82d6"};
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const Q=[
- {k:"col",t:"What color is the flower?",hint:"Pick the main color. Cream counts as white, magenta as pink.",o:Object.keys(COLORS).map(c=>[c,c[0].toUpperCase()+c.slice(1)]),sw:true},
+ {k:"col",t:"What color is the flower?",hint:"Pick one, or two if you're torn (blue or purple, say). Cream counts as white, magenta as pink.",o:Object.keys(COLORS).map(c=>[c,c[0].toUpperCase()+c.slice(1)]),sw:true},
  {k:"tt",t:"Is it two-toned?",hint:"A contrasting tip, band, eye, spot or second color on the petals.",o:[["1","Yes, two-toned"],["0","No, one color"]]},
  {k:"form",t:"What shape is the flower?",o:[["daisy","Daisy: petals ringing a center"],["dandelion","Dandelion-like: all strap petals"],["button","Button or thistle head, no rays"],["pea","Pea-like: banner and keel"],["lipped","Two-lipped, like a snapdragon"],["open","Open bowl, cup or star"],["bell","Bell or tube"],["spurred","Spurred, like a larkspur"],["reflexed","Petals swept back, like a shooting star"],["spike","Dense spike of small flowers"],["head","Tight round head of tiny flowers"],["coil","Along a coiled, fiddleneck stem"],["cluster","Flat or loose cluster (umbel) of flowers"]]},
  {k:"pet",t:"How many petals or lobes?",hint:"For open, bowl, star or bell flowers. Lilies and their kin have 6.",o:[["3","3"],["4","4"],["5","5"],["6","6 or more"]]},
@@ -115,8 +115,9 @@ const ans={};let open=null,seenOnly=false;
 function val(s,k){if(k==="tt")return s.tt==="b"?["1","0"]:[s.tt];if(k==="sc")return[String(s.sc)];if(k==="pet")return s.pet?[s.pet]:[];
  if(k==="orig")return[s.origin==="native"?"native":"non"];if(k==="mo")return months(s).map(String);return s[k]}
 const months=s=>{const a=[];let m=s.mo[0];for(let i=0;i<12;i++){a.push(m);if(m===s.mo[1])break;m=m%12+1}return a};
-const fits=(s,k,v)=>val(s,k).includes(v);
-function why(s){for(const q of Q){const v=ans[q.k];if(v&&!fits(s,q.k,v)){const o=q.o.find(x=>x[0]===v);return q.k==="mo"?"Not in bloom in "+o[1]:"Not "+o[1].split(":")[0].toLowerCase()}}return seenOnly&&!s.seen?"Not seen by Duncan yet":""}
+const fits=(s,k,v)=>v.split(",").some(x=>val(s,k).includes(x));
+const sel=(k,v)=>!!ans[k]&&ans[k].split(",").includes(v);
+function why(s){for(const q of Q){const v=ans[q.k];if(v&&!fits(s,q.k,v)){const o=v.split(",").map(x=>q.o.find(y=>y[0]===x)[1].split(":")[0].toLowerCase());return q.k==="mo"?"Not in bloom in "+o[0][0].toUpperCase()+o[0].slice(1):"Not "+o.join(" or ")}}return seenOnly&&!s.seen?"Not seen by Duncan yet":""}
 const ok=(s,skip)=>Q.every(q=>q.k===skip||!ans[q.k]||fits(s,q.k,ans[q.k]))&&(!seenOnly||s.seen);
 function esc(t){return String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function buildQs(){let h="";for(const q of Q){h+=`<fieldset data-k="${q.k}"><legend>${q.t}<button type="button" data-clear="${q.k}" hidden>clear</button></legend><div class="chips${q.months?" months":""}">`;
@@ -139,18 +140,18 @@ function render(){const fit=WF.filter(s=>ok(s)),out=WF.filter(s=>!ok(s));
  $("fit").innerHTML=fit.map(s=>card(s,false)).join("")||'<li class="hint">Nothing fits every answer. Try clearing the one you are least sure of.</li>';
  $("ruled").innerHTML=out.map(s=>card(s,true)).join("");$("ruledBox").hidden=!out.length;$("ruledSum").textContent=`Ruled out (${out.length})`;
  document.querySelectorAll(".chips button[data-v]").forEach(b=>{const k=b.dataset.k,v=b.dataset.v,n=WF.filter(s=>ok(s,k)&&fits(s,k,v)).length;
-  b.setAttribute("aria-pressed",ans[k]===v);b.querySelector("small").textContent=n;b.classList.toggle("zero",!n&&ans[k]!==v)});
+  b.setAttribute("aria-pressed",sel(k,v));b.querySelector("small").textContent=n;b.classList.toggle("zero",!n&&!sel(k,v))});
  document.querySelectorAll("[data-clear]").forEach(b=>b.hidden=!ans[b.dataset.clear]);
  const p=new URLSearchParams();for(const k in ans)p.set(k,ans[k]);if(open)p.set("sp",open);history.replaceState(null,"",p.toString()?"?"+p:location.pathname)}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
- if(b.dataset.v){const k=b.dataset.k;ans[k]=ans[k]===b.dataset.v?undefined:b.dataset.v;if(!ans[k])delete ans[k];render()}
+ if(b.dataset.v){const k=b.dataset.k,v=b.dataset.v;if(k==="col"){let a=ans.col?ans.col.split(","):[];a=a.includes(v)?a.filter(x=>x!==v):[...a,v].slice(-2);ans.col=a.join(",")}else ans[k]=ans[k]===v?"":v;if(!ans[k])delete ans[k];render()}
  else if(b.dataset.now){ans.mo=String(new Date().getMonth()+1);render()}
  else if(b.dataset.clear){delete ans[b.dataset.clear];render()}
  else if(b.dataset.sp){open=open===b.dataset.sp?null:b.dataset.sp;render()}
  else if(b.id==="reset"){for(const k in ans)delete ans[k];open=null;render()}});
 document.addEventListener("change",e=>{if(e.target.id==="seen"){seenOnly=e.target.checked;render()}});
 WF.sort((a,b)=>b.obs-a.obs);buildQs();
-const P=new URLSearchParams(location.search);for(const q of Q)if(P.get(q.k)&&q.o.some(o=>o[0]===P.get(q.k)))ans[q.k]=P.get(q.k);
+const P=new URLSearchParams(location.search);for(const q of Q){const v=P.get(q.k);if(v&&v.split(",").every(x=>q.o.some(o=>o[0]===x))&&(q.k==="col"||!v.includes(",")))ans[q.k]=v.split(",").slice(0,2).join(",")}
 if(P.get("sp")&&WF.some(s=>s.slug===P.get("sp")))open=P.get("sp");
 render();if(open){const el=$("sp-"+open);if(el){if(el.classList.contains("out"))$("ruledBox").open=true;el.scrollIntoView({block:"center"})}}
 </script>
