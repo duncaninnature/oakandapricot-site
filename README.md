@@ -37,3 +37,4 @@ Species with `"nursery"` in `plants.json` were listed by a local nursery (`ocf` 
 `wt` in `"nursery"` marks plants found in a regional wholesale availability list (December 2026); the supplier is not named on the site, and no prices, sizes or quantities were kept.
 Perennials, grasses and vines from the same list carry `"habit"` (`perennial`, `grass` or `vine`); the import lives outside the repo and was run once (December 2026).
 Vegetables and herbs carry `"habit"` (`vegetable` or `herb`), `"plant"` (when to plant), `"mg"` (the UC Master Gardeners of Santa Clara County page the entry draws on) and `"varieties"` (their recommended and plant-sale varieties). Summaries are Oak & Apricot's own.
+The ethnobotany guide covers only native, naturalized and invasive plants (December 2026). Planted-only species have species pages but no profile; removed profiles remain in the git history before this change.

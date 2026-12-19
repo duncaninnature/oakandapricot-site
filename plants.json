@@ -163,8 +163,7 @@
    },
    "seen": true,
    "sjTrees": 1738,
-   "nursery": ["ocf", "wt"],
-   "eth": {"page": "acorns", "label": "acorns"}
+   "nursery": ["ocf", "wt"]
   },
   {
    "slug": "holm-oak",
@@ -181,8 +180,7 @@
    },
    "seen": true,
    "sjTrees": 4988,
-   "nursery": ["wt"],
-   "eth": {"page": "acorns", "label": "acorns"}
+   "nursery": ["wt"]
   },
   {
    "slug": "southern-live-oak",
@@ -770,10 +768,6 @@
     "g": "Pines",
     "sp": "pn"
    },
-   "eth": {
-    "page": "stone-pine",
-    "label": "pine nuts"
-   },
    "seen": true,
    "sjTrees": 471,
    "nursery": ["wt"]
@@ -1114,11 +1108,6 @@
     "g": "Prunus",
     "sp": "ly"
    },
-   "eth": {
-    "page": "catalina-cherry",
-    "label": "fruit",
-    "primary": true
-   },
    "seen": true,
    "sjTrees": 137,
    "nursery": ["ocf", "wt"]
@@ -1159,10 +1148,6 @@
     "g": "Prunus",
     "sp": "do"
    },
-   "eth": {
-    "page": "european-plum",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 231
   },
@@ -1178,10 +1163,6 @@
    "key": {
     "g": "Prunus",
     "sp": "sl"
-   },
-   "eth": {
-    "page": "japanese-plum",
-    "label": "fruit"
    },
    "seen": false,
    "nursery": ["wt"],
@@ -1199,10 +1180,6 @@
    "key": {
     "g": "Prunus",
     "sp": "av"
-   },
-   "eth": {
-    "page": "sweet-cherry",
-    "label": "fruit"
    },
    "seen": true,
    "sjTrees": 89,
@@ -1222,10 +1199,6 @@
     "g": "Prunus",
     "sp": "ar"
    },
-   "eth": {
-    "page": "apricot",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 298,
    "nursery": ["ocf", "wt"],
@@ -1244,10 +1217,6 @@
     "g": "Prunus",
     "sp": "pe"
    },
-   "eth": {
-    "page": "peach",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 1327,
    "nursery": ["ocf", "sw", "wt"],
@@ -1259,8 +1228,8 @@
    "common": "Almond",
    "kingdom": "Plants",
    "family": "Rose family (Rosaceae)",
-   "origin": "planted",
-   "originText": "Planted",
+   "origin": "naturalized",
+   "originText": "Naturalized on roadsides; widely planted",
    "summary": "One of the first trees to bloom pink-white in February. Old yard trees and rural foothill orchards still drop nuts in late summer, when the fuzzy green hulls split open.",
    "key": {
     "g": "Prunus",
@@ -1393,11 +1362,6 @@
     "g": "Malus",
     "sp": "do"
    },
-   "eth": {
-    "page": "apple",
-    "label": "fruit",
-    "primary": true
-   },
    "seen": true,
    "nursery": ["ocf", "wt"],
    "cultivars": [{"name": "'Rome Beauty'", "note": "late red baking apple"}, {"name": "'Anna'"}, {"name": "'Cox's Orange Pippin'"}, {"name": "'Fuji'"}, {"name": "'Gala'"}, {"name": "'Golden Delicious'"}, {"name": "'Granny Smith'"}, {"name": "'Gravenstein'"}, {"name": "'Honeycrisp'"}, {"name": "'McIntosh'"}, {"name": "'Pink Lady'"}, {"name": "'Pink Pearl'"}, {"name": "'Snow'"}]
@@ -1415,10 +1379,6 @@
     "g": "Malus",
     "sp": "fl"
    },
-   "eth": {
-    "page": "apple",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 433
   },
@@ -1435,10 +1395,6 @@
     "g": "Malus",
     "sp": "pu"
    },
-   "eth": {
-    "page": "apple",
-    "label": "fruit"
-   },
    "page": false
   },
   {
@@ -1453,10 +1409,6 @@
    "key": {
     "g": "Celtis",
     "sp": "si"
-   },
-   "eth": {
-    "page": "hackberry",
-    "label": "berries"
    },
    "seen": true,
    "sjTrees": 2230
@@ -1474,10 +1426,6 @@
     "g": "Celtis",
     "sp": "au"
    },
-   "eth": {
-    "page": "hackberry",
-    "label": "berries"
-   },
    "seen": true,
    "sjTrees": 313
   },
@@ -1493,10 +1441,6 @@
    "key": {
     "g": "Celtis",
     "sp": "oc"
-   },
-   "eth": {
-    "page": "hackberry",
-    "label": "berries"
    },
    "seen": true,
    "sjTrees": 406
@@ -1595,10 +1539,6 @@
    "key": {
     "g": "Conifers",
     "sp": "gi"
-   },
-   "eth": {
-    "page": "ginkgo",
-    "label": "seeds, with care"
    },
    "seen": true,
    "sj": true,
@@ -1871,10 +1811,6 @@
     "g": "Celtis",
     "sp": "la"
    },
-   "eth": {
-    "page": "hackberry",
-    "label": "berries"
-   },
    "page": false
   },
   {
@@ -1884,10 +1820,6 @@
    "key": {
     "g": "Celtis",
     "sp": "re"
-   },
-   "eth": {
-    "page": "hackberry",
-    "label": "berries"
    },
    "page": false
   },
@@ -1899,10 +1831,6 @@
     "g": "Malus",
     "sp": "sy"
    },
-   "eth": {
-    "page": "apple",
-    "label": "fruit"
-   },
    "page": false
   },
   {
@@ -1912,10 +1840,6 @@
    "key": {
     "g": "Malus",
     "sp": "ba"
-   },
-   "eth": {
-    "page": "apple",
-    "label": "fruit"
    },
    "page": false
   },
@@ -1927,10 +1851,6 @@
     "g": "Malus",
     "sp": "zu"
    },
-   "eth": {
-    "page": "apple",
-    "label": "fruit"
-   },
    "page": false
   },
   {
@@ -1940,10 +1860,6 @@
    "key": {
     "g": "Malus",
     "sp": "fu"
-   },
-   "eth": {
-    "page": "apple",
-    "label": "fruit"
    },
    "page": false
   },
@@ -2071,10 +1987,6 @@
    "origin": "planted",
    "originText": "Planted, naturalizing",
    "summary": "The white-blossomed street tree that floods valley streets in late winter with a famously unpleasant smell. Its tiny hard pears soften after cold nights into a sweet, mealy snack.",
-   "eth": {
-    "page": "callery-pear",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 8833,
    "nursery": ["wt"],
@@ -2089,10 +2001,6 @@
    "origin": "planted",
    "originText": "Planted (Mediterranean)",
    "summary": "A dense, dark evergreen planted on older streets and in parks. Female trees drop long brown pods with a sweet, chocolate-like pulp that can be chewed or ground into flour and syrup.",
-   "eth": {
-    "page": "carob",
-    "label": "nuts and seeds"
-   },
    "seen": true,
    "sjTrees": 1613
   },
@@ -2197,10 +2105,6 @@
    "origin": "planted",
    "originText": "Planted",
    "summary": "The tough, strap-leaved perennial of medians and office parks. Each trumpet flower lasts one day; buds and flowers are a classic vegetable of Chinese cooking.",
-   "eth": {
-    "page": "daylily",
-    "label": "flowers"
-   },
    "seen": true,
    "nursery": ["wt"],
    "cultivars": [{"name": "'Astolat'"}, {"name": "'Baja'"}, {"name": "'Bell Orange'"}, {"name": "'Bitsy'"}, {"name": "'Cranberry Baby'"}, {"name": "'Evergreen Orange'"}, {"name": "'Evergreen Red'"}, {"name": "'Evergreen Yellow'"}, {"name": "'George Caleb Bingham'"}, {"name": "'Grapette'"}, {"name": "'Happy Returns'"}, {"name": "'Hyperion'"}, {"name": "'Lemon Ice'"}, {"name": "'Lemon Yellow'"}, {"name": "'Little Business'"}, {"name": "'Little Grapette'"}, {"name": "'Little Miss Sunshine'"}, {"name": "'Purple Rain'"}, {"name": "'Purple de Oro'"}, {"name": "'Russian Rhapsody'"}, {"name": "'Stella de Oro'"}, {"name": "Double Yellow"}]
@@ -2229,8 +2133,8 @@
    "common": "Fig",
    "kingdom": "Plants",
    "family": "Fig family (Moraceae)",
-   "origin": "planted",
-   "originText": "Planted, naturalized along creeks",
+   "origin": "naturalized",
+   "originText": "Naturalized along creeks; widely planted",
    "summary": "The broad-leaved tree of old homesteads, backyards and creek banks. Many trees give two crops: a few early brebas in June and the main crop from late summer into fall.",
    "eth": {
     "page": "fig",
@@ -2250,10 +2154,6 @@
    "origin": "planted",
    "originText": "Planted",
    "summary": "Every fuchsia's dangling flowers are followed by berries, and all of them are edible. Some are bland, some peppery-sweet like a kiwi or fig. It's a garden snack hiding in plain sight.",
-   "eth": {
-    "page": "fuchsia",
-    "label": "fruit"
-   },
    "seen": true,
    "nursery": ["wt"],
    "cultivars": [{"name": "F. denticulata"}, {"name": "F. thymifolia"}, {"name": "F. thymifolia 'Variegata'"}]
@@ -2267,10 +2167,6 @@
    "origin": "planted",
    "originText": "Planted",
    "summary": "Fragrant garden and rugosa roses give two harvests: perfumed petals all summer for syrups and teas, and big, vitamin-rich hips in fall.",
-   "eth": {
-    "page": "garden-roses",
-    "label": "flowers"
-   },
    "seen": true,
    "nursery": ["wt"],
    "cultivars": [{"name": "'Arizona'"}, {"name": "'Brilliant Pink Iceberg'"}, {"name": "'Cecile Brunner'"}, {"name": "'Don Juan'"}, {"name": "'Iceberg'"}, {"name": "'John F Kennedy'"}, {"name": "'Joseph's Coat'"}, {"name": "'Mister Lincoln'"}, {"name": "'Nearly Wild'"}, {"name": "'Oklahoma'"}, {"name": "'Perfume Delight'"}, {"name": "'Sally Holmes'"}, {"name": "'Sunsprite'"}, {"name": "Desdemona®"}, {"name": "Ebb Tide"}, {"name": "Flower Carpet Peach"}, {"name": "Flower Carpet® Amber"}, {"name": "Flower Carpet® Coral"}, {"name": "Flower Carpet® Pink"}, {"name": "Flower Carpet® Pink Supreme"}, {"name": "Flower Carpet® Red"}, {"name": "Flower Carpet® Scarlet"}, {"name": "Flower Carpet® White"}, {"name": "Flower Carpet® Yellow"}, {"name": "Lady of Shalott®"}, {"name": "Livin' Easy"}, {"name": "Meidiland® White"}, {"name": "Purple Tiger"}, {"name": "Rio Samba"}, {"name": "Scentimental"}, {"name": "Susan Williams-Ellis®"}, {"name": "Teasing Georgia®"}, {"name": "The Pilgrim®"}, {"name": "Vanessa Bell®"}, {"name": "Veterans' Honor®"}, {"name": "White Knock Out®"}, {"name": "R. banksiae 'Lutea'"}, {"name": "R. rugosa 'Hansa'"}]
@@ -2314,10 +2210,6 @@
    "origin": "planted",
    "originText": "Planted (Mediterranean)",
    "summary": "The purple-spiked shrub of medians, office parks and sunny yards. A light hand with the buds perfumes teas, lemonade and shortbread.",
-   "eth": {
-    "page": "lavender",
-    "label": "tea and seasoning"
-   },
    "seen": true,
    "nursery": ["ocf", "sw", "wt"],
    "cultivars": [{"name": "Lavandula angustifolia", "note": "English lavender"}, {"name": "L. dentata", "note": "French lavender, toothed leaves, blooms nearly all year"}, {"name": "L. stoechas 'Silver Anouk'", "note": "Spanish lavender, silver leaves"}, {"name": "L. allardii 'Meerlo'"}, {"name": "L. angustifolia 'Ellagance Purple'"}, {"name": "L. angustifolia 'Hidcote Blue'"}, {"name": "L. angustifolia 'Munstead'"}, {"name": "L. angustifolia 'SuperBlue'"}, {"name": "L. angustifolia 'Thumbelina Leigh'"}, {"name": "L. angustifolia Platinum Blonde™"}, {"name": "L. dentata 'La Diva Imperial'"}, {"name": "L. dentata var. candicans"}, {"name": "L. ginginsii 'Goodwin Creek Grey'"}, {"name": "L. heterophylla"}, {"name": "L. intermedia 'Alba'"}, {"name": "L. intermedia 'Edelweiss'"}, {"name": "L. intermedia 'Grosso'"}, {"name": "L. intermedia 'Hidcote Giant'"}, {"name": "L. intermedia 'Provence'"}, {"name": "L. intermedia Phenomenal"}, {"name": "L. pinnata"}, {"name": "L. stoechas 'Anouk'"}, {"name": "L. stoechas 'Ghostly Princess'"}, {"name": "L. stoechas 'Madrid Purple'"}, {"name": "L. stoechas 'Otto Quast'"}, {"name": "L. stoechas 'Winter Bee'"}, {"name": "L. stoechas Dedication"}, {"name": "L. stoechas Javelin Deep Purple"}, {"name": "L. stoechas Javelin White Blush"}, {"name": "L. stoechas Pretty Polly"}, {"name": "L. stoechas Primavera"}, {"name": "L. stoechas 'Pretty in Pink'"}],
@@ -2334,10 +2226,6 @@
    "origin": "planted",
    "originText": "Planted",
    "summary": "Street and park trees whose small creamy flowers fill early summer evenings with a honey scent. Dried with their papery bracts, they make the classic French calming tea, tilleul.",
-   "eth": {
-    "page": "linden",
-    "label": "tea and seasoning"
-   },
    "seen": true,
    "sjTrees": 1040,
    "nursery": ["ocf", "wt"],
@@ -2352,10 +2240,6 @@
    "origin": "planted",
    "originText": "Planted (China)",
    "summary": "A common yard and street tree with big, crinkled leaves that blooms in winter and drops golden fruit in spring, the first tree fruit of the year in the valley.",
-   "eth": {
-    "page": "loquat",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 1144,
    "nursery": ["wt"]
@@ -2402,10 +2286,6 @@
    "origin": "planted",
    "originText": "Planted (Asia)",
    "summary": "Fruiting mulberries in older yards and parks drop sweet, blackberry-like fruit in early summer. Most street mulberries are fruitless males planted for shade.",
-   "eth": {
-    "page": "mulberry",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 1406,
    "nursery": ["wt"],
@@ -2435,10 +2315,6 @@
    "origin": "planted",
    "originText": "Planted (South Africa)",
    "summary": "A thorny, glossy hedge shrub with jasmine-scented white flowers and bright red fruit that tastes like a mix of cranberry and raspberry. Only the ripe fruit is edible.",
-   "eth": {
-    "page": "natal-plum",
-    "label": "fruit"
-   },
    "seen": false,
    "nursery": ["wt"],
    "cultivars": [{"name": "'Green Carpet'"}, {"name": "'Tuttle'"}]
@@ -2449,8 +2325,8 @@
    "common": "Olive",
    "kingdom": "Plants",
    "family": "Olive family (Oleaceae)",
-   "origin": "planted",
-   "originText": "Planted (Mediterranean), naturalizing",
+   "origin": "naturalized",
+   "originText": "Naturalized (Mediterranean); widely planted",
    "summary": "The silvery, gnarled tree of mission gardens, old streets and parks. Its fruit is inedibly bitter off the tree but becomes table olives after weeks of curing, a craft the valley's missions brought in the 1700s.",
    "eth": {
     "page": "olive",
@@ -2470,10 +2346,6 @@
    "origin": "planted",
    "originText": "Planted (South America)",
    "summary": "A silver-leaved hedge and street shrub that gives two harvests: sweet, fleshy flower petals in late spring and perfumed green fruit that drops in fall.",
-   "eth": {
-    "page": "pineapple-guava",
-    "label": "fruit"
-   },
    "seen": true,
    "nursery": ["wt"],
    "cultivars": [{"name": "'Nazemetz'"}]
@@ -2487,10 +2359,6 @@
    "origin": "planted",
    "originText": "Planted (Mexico)",
    "summary": "A hummingbird favorite of valley gardens, blooming scarlet just as fall begins. Its leaves smell like ripe pineapple, and both leaves and flowers can be eaten.",
-   "eth": {
-    "page": "pineapple-sage",
-    "label": "tea and seasoning"
-   },
    "seen": true,
    "nursery": ["wt"]
   },
@@ -2518,10 +2386,6 @@
    "origin": "planted",
    "originText": "Planted (South America), naturalizing",
    "summary": "The graceful, weeping pepper tree of old streets, parks and mission grounds. Its rosy berries are the pink peppercorns of the spice shelf: sweet, piney and only mildly hot.",
-   "eth": {
-    "page": "pink-peppercorn",
-    "label": "tea and seasoning"
-   },
    "seen": true,
    "sjTrees": 1086,
    "nursery": ["wt"]
@@ -2582,10 +2446,6 @@
    "origin": "planted",
    "originText": "Planted (eastern US)",
    "summary": "An eastern US redbud with heart-shaped leaves and pink spring flowers, often grown in purple-leaved forms such as ‘Forest Pansy’.",
-   "eth": {
-    "page": "redbud",
-    "label": "flowers"
-   },
    "seen": true,
    "sj": true,
    "sjTrees": 930,
@@ -2601,10 +2461,6 @@
    "origin": "planted",
    "originText": "Planted (Mediterranean)",
    "summary": "The tough, fragrant shrub of medians, hedges and groundcover all over the valley. It's the most useful street herb there is: snip a sprig any day of the year.",
-   "eth": {
-    "page": "rosemary",
-    "label": "tea and seasoning"
-   },
    "seen": true,
    "nursery": ["ocf", "sw", "wt"],
    "cultivars": [{"name": "'Tuscan Blue'", "note": "tall, upright"}, {"name": "'Prostratus'", "note": "trailing groundcover"}, {"name": "'Barbeque'"}, {"name": "'Blue Spires'"}, {"name": "'Boule'"}, {"name": "'Collingwood Ingram'"}, {"name": "'Huntington Carpet'"}, {"name": "'Ken Taylor'"}, {"name": "'Lockwood de Forest'"}, {"name": "'Roman Beauty'"}, {"name": "Chef's Choice®"}, {"name": "Irene"}],
@@ -2621,10 +2477,6 @@
    "origin": "planted",
    "originText": "Planted (South Africa)",
    "summary": "A tough, grassy perennial with lavender star flowers that lines medians and commercial landscapes. Its leaves and flowers taste like mild garlic chives.",
-   "eth": {
-    "page": "society-garlic",
-    "label": "greens"
-   },
    "seen": true,
    "nursery": ["wt"],
    "cultivars": [{"name": "'Silver Lace'"}, {"name": "'Variegata'"}, {"name": "Purpleicious®"}]
@@ -2686,10 +2538,6 @@
    "origin": "planted",
    "originText": "Planted (Brazil)",
    "summary": "A handsome yard shrub with smooth, mottled bark and glossy leaves, bearing small red or yellow guavas with a strawberry-tropical flavor in late summer and fall.",
-   "eth": {
-    "page": "strawberry-guava",
-    "label": "fruit"
-   },
    "seen": false
   },
   {
@@ -2701,10 +2549,6 @@
    "origin": "planted",
    "originText": "Planted (Mediterranean)",
    "summary": "A tough Mediterranean evergreen planted in medians, parking lots and campuses across the valley. Its bumpy red fruit ripens in late fall, right beside the next year's flowers.",
-   "eth": {
-    "page": "strawberry-tree",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 386,
    "nursery": ["ocf", "wt"],
@@ -2719,10 +2563,6 @@
    "origin": "planted",
    "originText": "Planted (Mediterranean)",
    "summary": "The bay leaf of the spice jar, grown as hedges and clipped standards in older yards. It is gentler than our native California bay and seasons soups, stews and custards.",
-   "eth": {
-    "page": "sweet-bay",
-    "label": "tea and seasoning"
-   },
    "seen": true,
    "sjTrees": 1029,
    "nursery": ["ocf", "wt"],
@@ -2774,10 +2614,6 @@
    "origin": "planted",
    "originText": "Planted (East Asia)",
    "summary": "Fuyu and Hachiya persimmons ripen orange in late fall in many Valley yards, often hanging on bare branches into winter.",
-   "eth": {
-    "page": "yard-fruits",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 191,
    "nursery": ["ocf", "wt"],
@@ -2792,10 +2628,6 @@
    "origin": "planted",
    "originText": "Planted (Iran to India)",
    "summary": "A drought-hardy shrub or small tree with red flowers and leathery fruit full of juicy seeds, ripe in fall.",
-   "eth": {
-    "page": "yard-fruits",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 90,
    "nursery": ["wt"],
@@ -2810,10 +2642,6 @@
    "origin": "planted",
    "originText": "Planted (China)",
    "summary": "A thorny, drought-tolerant tree whose small fruits ripen from crisp and apple-like to wrinkled and date-like in fall.",
-   "eth": {
-    "page": "yard-fruits",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 28,
    "nursery": ["wt"],
@@ -2828,10 +2656,6 @@
    "origin": "planted",
    "originText": "Planted (Asia)",
    "summary": "Lemons, oranges, mandarins and limes grow in yards across the Valley thanks to its mild winters.",
-   "eth": {
-    "page": "yard-fruits",
-    "label": "fruit"
-   },
    "seen": true,
    "nursery": ["sw", "wt"],
    "cultivars": [{"group": "Lemons", "name": "'Eureka'"}, {"name": "'Lisbon'"}, {"name": "'Improved Meyer'"}, {"name": "'Variegated Pink'"}, {"name": "'Santa Teresa'"}, {"group": "Limes", "name": "'Bearss' seedless"}, {"name": "Mexican (Key)"}, {"name": "'Rangpur'"}, {"name": "'Palestine Sweet'"}, {"name": "Makrut (Thai)"}, {"group": "Mandarins", "name": "'Owari' satsuma"}, {"name": "'Clementine'"}, {"name": "'Dancy'"}, {"name": "'Kinnow'"}, {"name": "'Pixie'"}, {"name": "'Gold Nugget'"}, {"name": "'Shasta Gold'"}, {"name": "'W. Murcott'"}, {"group": "Oranges", "name": "'Washington' navel"}, {"name": "'Cara Cara' navel"}, {"name": "'Lane Late' navel"}, {"name": "'Robertson' navel"}, {"name": "'Trovita'"}, {"name": "'Valencia'"}, {"name": "'Midknight' Valencia"}, {"name": "'Moro' blood"}, {"name": "'Sanguinelli' blood"}, {"name": "'Seville' sour"}, {"group": "Grapefruit", "name": "'Oroblanco'"}, {"name": "'Rio Red'"}, {"group": "Kumquats", "name": "'Nagami'"}, {"name": "'Nordmann Seedless'"}, {"name": "'Meiwa'"}, {"name": "'Fukushu'"}, {"group": "Others", "name": "'Minneola' tangelo"}, {"name": "Calamondin"}, {"name": "Yuzu"}, {"name": "Buddha's hand citron"}, {"name": "Australian finger lime"}, {"name": "New Zealand lemonade"}, {"name": "Grapefruit 'Star Ruby'"}, {"name": "Mandarin 'Daisy SL'"}, {"name": "Mandarin 'Miho Wase'"}, {"name": "Mandarin 'Page'"}, {"name": "Mandarin 'Tango'"}, {"name": "Mandarin Shiranui Sumo Citrus"}, {"name": "Orange 'Fisher' Navel"}, {"name": "Orange 'Fukumoto'"}, {"name": "Orange 'Tarocco'"}, {"name": "Pummelo 'Tahitian'"}]
@@ -2919,10 +2743,6 @@
    "origin": "planted",
    "originText": "Planted (central and eastern US)",
    "summary": "A light-shaded street and park tree with fine, feathery leaves that turn yellow in fall. Planted forms are thornless, and some drop long, twisting pods with sweet pulp inside.",
-   "eth": {
-    "page": "honey-locust",
-    "label": "pod pulp"
-   },
    "seen": true,
    "sjTrees": 3815
   },
@@ -3045,10 +2865,6 @@
    "origin": "planted",
    "originText": "Planted (southern Africa)",
    "summary": "A weeping evergreen with leaves of three narrow leaflets and dark, rough bark. Female trees bear clusters of small yellow-brown fruit.",
-   "eth": {
-    "page": "african-sumac",
-    "label": "fruit"
-   },
    "seen": true,
    "sjTrees": 395,
    "nursery": ["wt"]
@@ -3076,10 +2892,6 @@
    "origin": "planted",
    "originText": "Planted (China)",
    "summary": "One of the Valley's best fall-color street trees, with feathery leaves of 10 to 12 leaflets that turn scarlet and orange. Female trees bear small red fruit that ripens blue.",
-   "eth": {
-    "page": "chinese-pistache",
-    "label": "young shoots"
-   },
    "seen": true,
    "sj": true,
    "sjTrees": 23503,
@@ -3121,10 +2933,6 @@
    "origin": "planted",
    "originText": "Planted (southeastern US)",
    "summary": "An evergreen with stiff, glossy leaves, often rusty below, and huge white, lemon-scented flowers in summer. The cone-like fruit splits to show red seeds.",
-   "eth": {
-    "page": "southern-magnolia",
-    "label": "flowers"
-   },
    "seen": true,
    "sjTrees": 6849,
    "nursery": ["wt"],
@@ -4370,8 +4178,8 @@
    "common": "Black locust",
    "kingdom": "Plants",
    "family": "Pea family (Fabaceae)",
-   "origin": "planted",
-   "originText": "Planted (eastern US), naturalized",
+   "origin": "naturalized",
+   "originText": "Naturalized (eastern US); also planted",
    "summary": "A thorny, deeply furrowed tree with hanging clusters of fragrant white pea flowers in spring. It suckers from the roots and has naturalized along creeks and old homesteads. The flowers are edible; the bark, leaves and seeds are toxic.",
    "sjTrees": 730,
    "seen": true,
@@ -4456,8 +4264,7 @@
    "sjTrees": 569,
    "seen": true,
    "nursery": ["wt"],
-   "cultivars": [{"name": "'Chandler'"}],
-   "eth": {"page": "english-walnut", "label": "walnuts"}
+   "cultivars": [{"name": "'Chandler'"}]
   },
   {
    "slug": "brisbane-box",
@@ -4597,8 +4404,7 @@
    "sjTrees": 394,
    "seen": true,
    "nursery": ["sw", "wt"],
-   "cultivars": [{"name": "'Hass'", "note": "the standard black-skinned avocado"}, {"name": "'Lamb Hass'", "note": "larger, later Hass type"}, {"name": "'Reed'", "note": "large, round, green, summer"}, {"name": "'Sir Prize'", "note": "early, cold-tolerant Hass type"}, {"name": "'Carmen'", "note": "Hass type that can crop twice a year"}, {"name": "'Fuerte'"}, {"name": "'Gem'"}, {"name": "'Holiday'"}, {"name": "'Mexicola Grande'"}, {"name": "'Mexicola'"}, {"name": "'Nabal'"}, {"name": "'Pinkerton'"}, {"name": "'Stewart'"}, {"name": "'Zutano'"}],
-   "eth": {"page": "avocado", "label": "avocados"}
+   "cultivars": [{"name": "'Hass'", "note": "the standard black-skinned avocado"}, {"name": "'Lamb Hass'", "note": "larger, later Hass type"}, {"name": "'Reed'", "note": "large, round, green, summer"}, {"name": "'Sir Prize'", "note": "early, cold-tolerant Hass type"}, {"name": "'Carmen'", "note": "Hass type that can crop twice a year"}, {"name": "'Fuerte'"}, {"name": "'Gem'"}, {"name": "'Holiday'"}, {"name": "'Mexicola Grande'"}, {"name": "'Mexicola'"}, {"name": "'Nabal'"}, {"name": "'Pinkerton'"}, {"name": "'Stewart'"}, {"name": "'Zutano'"}]
   },
   {
    "slug": "brazilian-pepper-tree",
@@ -4796,8 +4602,7 @@
    "summary": "A blue-green oak native to Southern California, planted here as a drought-tolerant street tree. Leaves are flat, leathery and mostly smooth-edged.",
    "sjTrees": 165,
    "seen": true,
-   "nursery": ["wt"],
-   "eth": {"page": "acorns", "label": "acorns"}
+   "nursery": ["wt"]
   },
   {
    "slug": "blackwood-acacia",
@@ -5034,8 +4839,7 @@
    "originText": "Planted (Channel Islands native)",
    "summary": "A rare evergreen oak native only to the Channel Islands and Guadalupe Island, planted here as a street tree. Its leathery leaves have prominent parallel veins and woolly undersides.",
    "sjTrees": 84,
-   "nursery": ["ocf", "wt"],
-   "eth": {"page": "acorns", "label": "acorns"}
+   "nursery": ["ocf", "wt"]
   },
   {
    "slug": "northern-catalpa",
@@ -5340,8 +5144,7 @@
    "sjTrees": 36,
    "seen": true,
    "nursery": ["ocf", "wt"],
-   "cultivars": [{"name": "'Bartlett'", "note": "the standard summer pear"}, {"name": "'Bosc'"}, {"name": "'D'Anjou'"}, {"name": "'Warren'"}, {"name": "Asian '20th Century'"}, {"name": "Asian 'Hosui'"}],
-   "eth": {"page": "pear", "label": "pears"}
+   "cultivars": [{"name": "'Bartlett'", "note": "the standard summer pear"}, {"name": "'Bosc'"}, {"name": "'D'Anjou'"}, {"name": "'Warren'"}, {"name": "Asian '20th Century'"}, {"name": "Asian 'Hosui'"}]
   },
   {
    "slug": "western-redcedar",
@@ -5886,7 +5689,6 @@
    "originText": "Planted (Southern California native)",
    "summary": "A shrub with broad, white-felted, strongly aromatic leaves and tall wands of white flowers. It is sacred to many Southern California peoples, and wild plants are threatened by poaching for smudge bundles, so buy nursery-grown plants.",
    "nursery": ["ocf", "wt"],
-   "eth": {"page": "white-sage", "label": "leaves"},
    "cultivars": [{"name": "'Compacta'"}]
   },
   {
@@ -5899,8 +5701,7 @@
    "originText": "Planted (Southern California native)",
    "summary": "A gray-green shrub with one of the best fragrances of any California plant, and whorls of blue-violet flowers in early summer.",
    "nursery": ["ocf", "sw", "wt"],
-   "cultivars": [{"name": "'Allen Chickering'", "note": "vigorous hybrid, whorls of lavender-blue"}, {"name": "'Celestial Blue'", "note": "hybrid, deep blue-purple"}, {"name": "'Bee's Bliss'", "note": "gray, wide-spreading groundcover hybrid"}, {"name": "'Pozo Blue'"}, {"name": "'Japatul'"}, {"name": "'Winnifred Gilman'"}],
-   "eth": {"page": "cleveland-sage", "label": "leaves"}
+   "cultivars": [{"name": "'Allen Chickering'", "note": "vigorous hybrid, whorls of lavender-blue"}, {"name": "'Celestial Blue'", "note": "hybrid, deep blue-purple"}, {"name": "'Bee's Bliss'", "note": "gray, wide-spreading groundcover hybrid"}, {"name": "'Pozo Blue'"}, {"name": "'Japatul'"}, {"name": "'Winnifred Gilman'"}]
   },
   {
    "slug": "purple-sage",
@@ -6252,8 +6053,7 @@
    "summary": "The camellia whose young leaves are made into tea: a dense evergreen shrub with small, nodding white flowers in fall.",
    "nursery": [
     "sw"
-   ],
-   "eth": {"page": "tea-plant", "label": "tea leaves"}
+   ]
   },
   {
    "slug": "bigleaf-hydrangea",
@@ -6758,7 +6558,6 @@
    "nursery": [
     "wt"
    ],
-   "eth": {"page": "lemon-verbena", "label": "leaves for tea"},
    "plant": "Perennial.",
    "mg": "https://ucanr.edu/media/260360"
   },
@@ -6975,8 +6774,7 @@
     {
      "name": "DownHome Harvest® Takes The Cake®"
     }
-   ],
-   "eth": {"page": "blueberry", "label": "blueberries"}
+   ]
   },
   {
    "slug": "angels-trumpet",
@@ -7470,8 +7268,7 @@
      "name": "C. colurna",
      "note": "Turkish hazel"
     }
-   ],
-   "eth": {"page": "hazelnut", "label": "hazelnuts"}
+   ]
   },
   {
    "slug": "bearberry-cotoneaster",
@@ -7785,8 +7582,7 @@
    "nursery": [
     "wt"
    ],
-   "cultivars": [{"name": "'Tropic Pink'"}],
-   "eth": {"page": "guava", "label": "guavas"}
+   "cultivars": [{"name": "'Tropic Pink'"}]
   },
   {
    "slug": "kentucky-coffeetree",
@@ -8241,8 +8037,7 @@
    "nursery": [
     "wt"
    ],
-   "cultivars": [{"name": "'Prairifire'"}, {"name": "'Robinson'"}, {"name": "'Spring Snow'"}],
-   "eth": {"page": "apple", "label": "crabapples"}
+   "cultivars": [{"name": "'Prairifire'"}, {"name": "'Robinson'"}, {"name": "'Spring Snow'"}]
   },
   {
    "slug": "honey-bush",
@@ -8922,8 +8717,7 @@
    "summary": "A dense coastal shrub with leathery leaves and sticky red fruits with a sour coating, once soaked to make a tart drink.",
    "nursery": [
     "wt"
-   ],
-   "eth": {"page": "lemonade-berry", "label": "berries for lemonade", "primary": true}
+   ]
   },
   {
    "slug": "sugar-bush",
@@ -8936,8 +8730,7 @@
    "summary": "A large, rounded chaparral shrub with glossy leaves folded like a taco and pink-and-white flower clusters.",
    "nursery": [
     "wt"
-   ],
-   "eth": {"page": "lemonade-berry", "label": "berries for lemonade"}
+   ]
   },
   {
    "slug": "currants",
@@ -8958,8 +8751,7 @@
     {
      "name": "Jostaberry"
     }
-   ],
-   "eth": {"page": "currants", "label": "currants"}
+   ]
   },
   {
    "slug": "golden-currant",
@@ -10010,7 +9802,6 @@
      "name": "'Improved Green Globe'"
     }
    ],
-   "eth": {"page": "artichoke", "label": "flower buds"},
    "plant": "Plant September to October.",
    "mg": "https://ucanr.edu/node/137385",
    "varieties": [{"name": "Violetto Precoce"}, {"name": "Green Globe"}, {"name": "Imperial Star"}]
@@ -10381,8 +10172,7 @@
     {
      "name": "thornless form"
     }
-   ],
-   "eth": {"page": "boysenberry", "label": "berries"}
+   ]
   },
   {
    "slug": "swan-river-daisy",
@@ -11040,8 +10830,7 @@
    "habit": "grass",
    "nursery": [
     "wt"
-   ],
-   "eth": {"page": "lemongrass", "label": "stalks and leaves"}
+   ]
   },
   {
    "slug": "papyrus",
@@ -11872,8 +11661,7 @@
     {
      "name": "'Chaval'"
     }
-   ],
-   "eth": {"page": "wild-strawberries", "label": "strawberries"}
+   ]
   },
   {
    "slug": "blanket-flower",
@@ -12135,8 +11923,7 @@
      "name": "'Pinot Noir'",
      "group": "Wine grapes"
     }
-   ],
-   "eth": {"page": "grape", "label": "grapes"}
+   ]
   },
   {
    "slug": "california-wild-grape",
@@ -13804,8 +13591,7 @@
     {
      "name": "P. manicata 'Linda Escobar'"
     }
-   ],
-   "eth": {"page": "passion-fruit", "label": "passion fruit"}
+   ]
   },
   {
    "slug": "pelargoniums",
@@ -14853,7 +14639,6 @@
      "name": "T. serpyllum 'Pink Chintz'"
     }
    ],
-   "eth": {"page": "thyme", "label": "leaves"},
    "plant": "Perennial.",
    "mg": "https://ucanr.edu/media/260360",
    "varieties": [{"name": "English"}, {"name": "French"}, {"name": "Silver"}, {"name": "Lemon"}, {"name": "Lime"}, {"name": "Caraway"}]
