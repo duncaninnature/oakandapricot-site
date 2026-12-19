@@ -48,6 +48,7 @@ CSS = """
     ul.cv { list-style:none; padding:0; margin:0; } ul.cv li { padding:0.4rem 0; border-bottom:1px solid var(--line); } ul.cv b { color:var(--oak); } ul.cv small { color:var(--muted); font-weight:400; }
     ul.cv li.cg { border:0; padding:0.8rem 0 0.1rem; font-weight:700; color:var(--muted); text-transform:uppercase; font-size:0.8rem; letter-spacing:0.05em; }
     .nurs { color:var(--muted); font-size:0.95rem; }
+    .glance { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:0.6rem 0.8rem; }
     .facts { margin:0.75rem 0 1rem; }
     .photo { margin:0 0 1rem; border-radius:12px; overflow:hidden; }
     .photo img { display:block; width:100%; height:auto; }
@@ -159,6 +160,7 @@ def nursery_line(src):
     if named and "wt" in src: return "Listed by " + " and ".join(named) + ", and sold in the regional wholesale nursery trade (December 2026)."
     if named: return "Listed by " + " and ".join(named) + " (December 2026)."
     return "Sold in the regional wholesale nursery trade (December 2026)."
+MG_VEG_EXIST = {"artichoke", "fennel", "rosemary", "thyme", "sweet-bay", "lavender", "lemon-verbena", "spearmint"}
 SJ_TAG = ' <span class="tag sj">{n:,} San José street trees</span>'
 nat = root / "nature"
 nat.mkdir(exist_ok=True)
@@ -218,6 +220,10 @@ for p in pages:
     {photo}
     <p class="summary">{E(p["summary"])}</p>
 """
+    if p.get("habit") == "annual":
+        body += f"""    <p class="glance"><b>{"Cool" if p["season"] == "cool" else "Warm"}-season annual</b> · {E(p["sun"])} · {E(p["ht"])} · Blooms {E(p["bloom"])}</p>
+""" + ("" if p.get("mg") else f"""    <p><b>When to plant:</b> {E(p["plant"])}</p>
+""")
     if p.get("cultivars"):
         rows, grp = "", None
         for c in p["cultivars"]:
@@ -243,10 +249,10 @@ for p in pages:
             vrows += f'<li><b>{E(c["name"])}</b>{" · " + E(c["note"]) if c.get("note") else ""}</li>'
         body += f"""
     <h2>Growing it in Santa Clara County</h2>
-    <p><b>When to plant:</b> {E(p["plant"])}</p>
-""" + (f"""    <p><b>Varieties that do well here:</b></p>
+""" + (f"""    <p><b>When to plant:</b> {E(p["plant"])}</p>
+""" if p.get("plant") else "") + (f"""    <p><b>Varieties that do well here:</b></p>
     <ul class="cv">{vrows}</ul>
-""" if vrows else "") + f"""    <p class="nurs">Planting times and varieties from the <a href="{E(p["mg"])}" target="_blank" rel="noopener">UC Master Gardeners of Santa Clara County</a>, based on their trials and taste tests. Many other varieties also do well here.</p>
+""" if vrows else "") + f"""    <p class="nurs">{"Grown and trialed here by the" if p.get("habit") not in ("vegetable", "herb") and "varieties" not in p else ("Varieties trialed here by the" if p.get("habit") not in ("vegetable", "herb") and p["slug"] not in MG_VEG_EXIST else "Planting times and varieties from the")} <a href="{E(p["mg"])}" target="_blank" rel="noopener">UC Master Gardeners of Santa Clara County</a>{", based on their trials and taste tests. Many other varieties also do well here." if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST else "."}</p>
 """
     if cards:
         body += f"""
@@ -281,7 +287,7 @@ for L, ps in groups.items():
     lis += f'    <h3 class="letter">{L}</h3>\n    <ul class="az">\n'
     for p in ps:
         hay = E((p["common"] + " " + p["sci"] + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
-        lis += (f'      <li data-o="{p["origin"]}" data-seen="{1 if p.get("seen") else 0}" data-n="{1 if p.get("nursery") else 0}" data-e="{1 if p.get("habit") in ("vegetable", "herb") or p.get("mg") else 0}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
+        lis += (f'      <li data-o="{p["origin"]}" data-seen="{1 if p.get("seen") else 0}" data-n="{1 if p.get("nursery") else 0}" data-e="{1 if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST else 0}" data-a="{1 if p.get("habit") == "annual" else 0}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
                 f'<span class="az-sci">{fmt_sci(p["sci"])}</span></a><span class="tag {p["origin"]}">{E(p["origin"].capitalize())}</span></li>\n')
     lis += "    </ul>\n"
 counts = collections.Counter(p["origin"] for p in pages)
@@ -308,8 +314,10 @@ n = len(pages)
 nseen = sum(1 for p in pages if p.get("seen"))
 nnurs = sum(1 for p in pages if p.get("nursery"))
 NURS_CHIP = f'    <label class="seenbox"><input type="checkbox" id="nurs"> Only plants listed by local nurseries ({nnurs})</label>\n'
-nveg = sum(1 for p in pages if p.get('habit') in ('vegetable', 'herb') or p.get('mg'))
+nveg = sum(1 for p in pages if p.get('habit') in ('vegetable', 'herb') or p['slug'] in MG_VEG_EXIST)
+nann = sum(1 for p in pages if p.get('habit') == 'annual')
 NURS_CHIP += f'    <label class="seenbox"><input type="checkbox" id="veg"> Only vegetables and herbs ({nveg})</label>\n'
+NURS_CHIP += f'    <label class="seenbox"><input type="checkbox" id="ann"> Only garden annuals ({nann})</label>\n'
 SEEN_CHIP = (f'    <label class="seenbox"><input type="checkbox" id="seen"> Only plants I\'ve seen in the county ({nseen})</label>\n' if nseen else "")
 idx_body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
@@ -331,11 +339,11 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
       const picked = new Set(), q = document.getElementById("q"), sb = document.getElementById("seen");
       const seenOnly = () => !!(sb && sb.checked);
       if (sb) sb.addEventListener("change", () => apply());
-      const nb = document.getElementById("nurs"); nb.addEventListener("change", () => apply()); const vb = document.getElementById("veg"); vb.addEventListener("change", () => apply());
+      const nb = document.getElementById("nurs"); nb.addEventListener("change", () => apply()); const vb = document.getElementById("veg"); vb.addEventListener("change", () => apply()); const ab = document.getElementById("ann"); ab.addEventListener("change", () => apply());
       function apply() {{
         const t = q.value.trim().toLowerCase(); let n = 0;
         document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
-        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!seenOnly() || li.dataset.seen === "1") && (!nb.checked || li.dataset.n === "1") && (!vb.checked || li.dataset.e === "1"); li.classList.toggle("hide", !ok); if (ok) n++; }});
+        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!seenOnly() || li.dataset.seen === "1") && (!nb.checked || li.dataset.n === "1") && (!vb.checked || li.dataset.e === "1") && (!ab.checked || li.dataset.a === "1"); li.classList.toggle("hide", !ok); if (ok) n++; }});
         document.querySelectorAll("ul.az").forEach(ul => {{ const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); }});
         document.getElementById("shown").textContent = n + " of {n} species";
       }}

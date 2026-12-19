@@ -3211,7 +3211,9 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A tall, late-spring clarkia of oak woodland, its four petals narrowed to slender stalks like little paddles.",
-   "wf": true
+   "wf": true,
+   "mg": "https://ucanr.edu/node/137241",
+   "varieties": [{"name": "Mountain Garland"}]
   },
   {
    "slug": "winecup-clarkia",
@@ -14052,7 +14054,9 @@
      "name": "R. occidentalis",
      "note": "western coneflower; California mountains"
     }
-   ]
+   ],
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [{"name": "Gloriosa Double Daisy"}, {"name": "Goldilocks"}, {"name": "Indian Summer"}, {"name": "Irish Eyes"}]
   },
   {
    "slug": "creeping-sage",
@@ -14335,7 +14339,9 @@
     {
      "name": "'Pink Mist'"
     }
-   ]
+   ],
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [{"name": "Fama Deep Blue"}, {"name": "Fama White"}]
   },
   {
    "slug": "fan-flower",
@@ -17343,6 +17349,1215 @@
    "habit": "herb",
    "plant": "Perennial.",
    "mg": "https://ucanr.edu/media/260360"
+  },
+  {
+   "slug": "floss-flower",
+   "sci": "Ageratum houstonianum",
+   "common": "Floss flower",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "Fuzzy, powder-blue flower clusters. Low bedding kinds edge borders; tall kinds are grown for cutting.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun to part shade",
+   "ht": "½–3 ft",
+   "bloom": "spring to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Dondo Blue"
+    }
+   ]
+  },
+  {
+   "slug": "amaranth",
+   "sci": "Amaranthus caudatus and relatives",
+   "common": "Ornamental amaranths",
+   "kingdom": "Plants",
+   "family": "Amaranth family (Amaranthaceae)",
+   "origin": "planted",
+   "originText": "Planted (the Americas)",
+   "summary": "Tall, bold annuals with drooping ropes or upright plumes in deep red, bronze and green. They self-sow.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "3–8 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295"
+  },
+  {
+   "slug": "bishops-flower",
+   "sci": "Ammi majus",
+   "common": "Bishop's flower",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Airy white umbels like a refined Queen Anne's lace, grown as a filler for bouquets. It self-sows.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "2–3 ft",
+   "bloom": "spring to fall",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://ucanr.edu/node/137295"
+  },
+  {
+   "slug": "broom-corn",
+   "sci": "Sorghum bicolor",
+   "common": "Broom corn",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Africa)",
+   "summary": "A tall sorghum grown for its stiff, colorful seed heads, the material of traditional brooms.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "5–6 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Amish Rainbow"
+    }
+   ]
+  },
+  {
+   "slug": "celosia",
+   "sci": "Celosia argentea",
+   "common": "Celosia",
+   "kingdom": "Plants",
+   "family": "Amaranth family (Amaranthaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical Africa and Asia)",
+   "summary": "Heat-loving annuals with flame-like plumes or velvety crests in red, orange, yellow and pink.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "2–3 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Forest Fire"
+    },
+    {
+     "name": "Pampas Plume Mix"
+    }
+   ]
+  },
+  {
+   "slug": "cosmos",
+   "sci": "Cosmos bipinnatus",
+   "common": "Cosmos",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "Tall, ferny plants with pink, white and crimson daisies that thrive on poor soil and little water. It self-sows freely.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "3–4 ft",
+   "bloom": "summer",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295"
+  },
+  {
+   "slug": "billy-buttons",
+   "sci": "Craspedia globosa",
+   "common": "Billy buttons",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "Perfect yellow spheres on bare, wiry stems, grown for fresh and dried arrangements.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "2–2½ ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295"
+  },
+  {
+   "slug": "indian-blanket",
+   "sci": "Gaillardia pulchella",
+   "common": "Indian blanket",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (south-central US and Mexico)",
+   "summary": "The annual blanket flower, with red-and-yellow daisies through the hottest months.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "1–2 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Yellow Plume"
+    }
+   ]
+  },
+  {
+   "slug": "globe-amaranth",
+   "sci": "Gomphrena globosa",
+   "common": "Globe amaranth",
+   "kingdom": "Plants",
+   "family": "Amaranth family (Amaranthaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical America)",
+   "summary": "Clover-like, papery flower heads in magenta, pink, white and orange that hold their color when dried.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "1–2 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Fireworks"
+    }
+   ]
+  },
+  {
+   "slug": "kiss-me-over-the-garden-gate",
+   "sci": "Persicaria orientalis",
+   "common": "Kiss-me-over-the-garden-gate",
+   "kingdom": "Plants",
+   "family": "Buckwheat family (Polygonaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "An old cottage-garden giant with arching, rosy-pink tassels. It may reseed in place.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "4–6 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295"
+  },
+  {
+   "slug": "annual-grasses",
+   "sci": "Lagurus ovatus, Briza maxima and others",
+   "common": "Annual ornamental grasses",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean and Africa)",
+   "summary": "Small annual grasses grown for their seed heads in bouquets. Greater quaking grass is already a widespread weed of local grasslands.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun to part shade",
+   "ht": "1–2½ ft",
+   "bloom": "spring to summer",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Bunny tails",
+     "note": "Lagurus ovatus"
+    },
+    {
+     "name": "Frosted Explosion",
+     "note": "Panicum elegans"
+    },
+    {
+     "name": "Greater quaking grass",
+     "note": "Briza maxima; naturalized here"
+    },
+    {
+     "name": "Ruby Silk",
+     "note": "Eragrostis tef"
+    }
+   ]
+  },
+  {
+   "slug": "snapdragon",
+   "sci": "Antirrhinum majus",
+   "common": "Snapdragon",
+   "kingdom": "Plants",
+   "family": "Plantain family (Plantaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Spikes of hinged, two-lipped flowers in nearly every color. It blooms best in cool weather, rests in summer heat and often returns in fall.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "1½–5 ft",
+   "bloom": "spring, and again in fall",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Black Prince"
+    },
+    {
+     "name": "Butterfly Chantilly Mix"
+    },
+    {
+     "name": "Butterfly Chantilly Summer Flame"
+    },
+    {
+     "name": "Lucky Lips"
+    },
+    {
+     "name": "Night and Day"
+    },
+    {
+     "name": "Orange Wonder"
+    },
+    {
+     "name": "Potomac Appleblossom"
+    },
+    {
+     "name": "Potomac Yellow"
+    },
+    {
+     "name": "Tall Maximum Blend"
+    }
+   ]
+  },
+  {
+   "slug": "statice",
+   "sci": "Limonium sinuatum",
+   "common": "Statice",
+   "kingdom": "Plants",
+   "family": "Leadwort family (Plumbaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Stiff, winged stems carrying papery flowers in purple, blue, pink, yellow and white, the classic dried flower.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "2–2½ ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295"
+  },
+  {
+   "slug": "strawflower",
+   "sci": "Xerochrysum bracteatum",
+   "common": "Strawflower",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "Daisies with stiff, shiny, papery bracts in warm colors that keep for years when dried.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "3 ft",
+   "bloom": "spring to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295"
+  },
+  {
+   "slug": "sunflower",
+   "sci": "Helianthus annuus",
+   "common": "Sunflower",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (garden forms); the wild sunflower is native",
+   "summary": "The towering annual of summer gardens, bred from the wild sunflower of western North America into giants, branching cut-flower kinds and knee-high dwarfs.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "2–14 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Mammoth Grey Stripe",
+     "group": "Giant"
+    },
+    {
+     "name": "Mongolian Giant",
+     "group": "Giant"
+    },
+    {
+     "name": "Autumn Beauty Mix",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Birds and Bees",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Chocolate Cherry",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Cinnamon Sun",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Drop Dead Red Mix",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Evening Sun Mix",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Garnet Star",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Goldy Honey Bear",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Lemon Queen",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Shock-O-Lat",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Zohar",
+     "group": "Mid-height"
+    },
+    {
+     "name": "Junior",
+     "group": "Short"
+    },
+    {
+     "name": "Music Box Mix",
+     "group": "Short"
+    },
+    {
+     "name": "Sunspot",
+     "group": "Short"
+    },
+    {
+     "name": "Teddy Bear",
+     "group": "Short"
+    }
+   ]
+  },
+  {
+   "slug": "sweet-sultan",
+   "sci": "Amberboa moschata",
+   "common": "Sweet sultan",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (southwest Asia)",
+   "summary": "Fringed, thistle-like, sweetly scented flowers in lilac, pink, white and yellow.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "2–3 ft",
+   "bloom": "summer",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Imperialis Mix"
+    }
+   ]
+  },
+  {
+   "slug": "mexican-sunflower",
+   "sci": "Tithonia rotundifolia",
+   "common": "Mexican sunflower",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "A big, velvety-leaved annual with vivid orange daisies, among the best butterfly plants for a summer garden.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "2–6 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Fiesta del Sol"
+    },
+    {
+     "name": "Torch"
+    }
+   ]
+  },
+  {
+   "slug": "monarch-of-the-veld",
+   "sci": "Arctotis fastuosa",
+   "common": "Monarch of the veld",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "Silver-leaved plants with large white or orange daisies ringed in black around a dark center. It self-sows.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "3 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Zulu Prince"
+    }
+   ]
+  },
+  {
+   "slug": "zinnia",
+   "sci": "Zinnia elegans",
+   "common": "Zinnia",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "The easiest summer cut flower: the more it is picked, the more it blooms. It needs heat, and mildews in cool, damp weather.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "1½–4 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://ucanr.edu/node/137295",
+   "varieties": [
+    {
+     "name": "Benary's Giant Brightside Mix"
+    },
+    {
+     "name": "Benary's Giant Darkside Mix"
+    },
+    {
+     "name": "Cool Crayon Colors"
+    },
+    {
+     "name": "Envy"
+    },
+    {
+     "name": "Fireball Blend"
+    },
+    {
+     "name": "Hot Crayon Colors"
+    },
+    {
+     "name": "Lilliput Mix"
+    },
+    {
+     "name": "Meteor"
+    },
+    {
+     "name": "Oklahoma Mix"
+    },
+    {
+     "name": "Peppermint Stick"
+    },
+    {
+     "name": "Queen Lime Blush"
+    },
+    {
+     "name": "Queen Lime Orange"
+    },
+    {
+     "name": "Queen Red Lime"
+    },
+    {
+     "name": "Queen Lime Mix"
+    },
+    {
+     "name": "Solar Flare Blend"
+    },
+    {
+     "name": "Zinderella Lilac"
+    },
+    {
+     "name": "Zinderella Purple"
+    },
+    {
+     "name": "Zowie Yellow Flame"
+    }
+   ]
+  },
+  {
+   "slug": "corn-cockle",
+   "sci": "Agrostemma githago",
+   "common": "Corn cockle",
+   "kingdom": "Plants",
+   "family": "Pink family (Caryophyllaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A slender, gray-green annual with magenta or white flowers, once a weed of European grain fields. It self-sows, and the seeds are poisonous.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "3–4 ft",
+   "bloom": "spring to early summer",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://ucanr.edu/node/137241"
+  },
+  {
+   "slug": "godetia",
+   "sci": "Clarkia amoena",
+   "common": "Farewell-to-spring (godetia)",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "planted",
+   "originText": "Planted (California north coast native)",
+   "summary": "The showiest clarkia, with satiny, cup-shaped flowers in pink and lavender, often blotched red. It is the parent of the florist's godetia.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "2–3 ft",
+   "bloom": "late spring to summer",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://ucanr.edu/node/137185"
+  },
+  {
+   "slug": "toadflax",
+   "sci": "Linaria maroccana",
+   "common": "Toadflax",
+   "kingdom": "Plants",
+   "family": "Plantain family (Plantaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Morocco)",
+   "summary": "Like tiny snapdragons in jewel colors, sown in fall for a low haze of bloom in spring. It self-sows.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "9–12 in",
+   "bloom": "spring",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://ucanr.edu/node/137241",
+   "varieties": [
+    {
+     "name": "Fairy Bouquet"
+    }
+   ]
+  },
+  {
+   "slug": "sweet-pea",
+   "sci": "Lathyrus odoratus",
+   "common": "Sweet pea",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Sicily and southern Italy)",
+   "summary": "A climbing annual grown for its ruffled, intensely fragrant flowers. Sown in fall, it blooms from late winter until the heat arrives. The seeds are poisonous.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "5–9 ft, on a trellis",
+   "bloom": "winter to spring",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://ucanr.edu/node/137241",
+   "varieties": [
+    {
+     "name": "April in Paris"
+    },
+    {
+     "name": "Jewels of Albion"
+    },
+    {
+     "name": "Perfume Delight"
+    },
+    {
+     "name": "Queen of the Night"
+    },
+    {
+     "name": "Restormel"
+    },
+    {
+     "name": "Royal Wedding"
+    },
+    {
+     "name": "Zinfandel"
+    }
+   ]
+  },
+  {
+   "slug": "bells-of-ireland",
+   "sci": "Moluccella laevis",
+   "common": "Bells of Ireland",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (western Asia)",
+   "summary": "Tall spires lined with apple-green, shell-like calyces, grown for fresh and dried arrangements. It self-sows.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "2–3 ft",
+   "bloom": "spring to fall",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://www.ucanr.edu/node/137181"
+  },
+  {
+   "slug": "dusty-miller",
+   "sci": "Jacobaea maritima",
+   "common": "Dusty miller",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Grown for its felted, silver-white, lacy leaves. It is sold as a bedding annual but lives for years here.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "1–2 ft",
+   "bloom": "summer",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://www.ucanr.edu/node/137181"
+  },
+  {
+   "slug": "pumpkin-on-a-stick",
+   "sci": "Solanum aethiopicum",
+   "common": "Pumpkin on a stick",
+   "kingdom": "Plants",
+   "family": "Nightshade family (Solanaceae)",
+   "origin": "planted",
+   "originText": "Planted (Africa)",
+   "summary": "An eggplant relative grown for its stems of small, ribbed, orange-red fruits, cut for fall arrangements.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "3–4 ft",
+   "bloom": "fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "mg": "https://www.ucanr.edu/node/137181"
+  },
+  {
+   "slug": "basket-flower",
+   "sci": "Centaurea americana",
+   "common": "American basket flower",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (south-central US)",
+   "summary": "A tall annual with large, fringed, lavender-pink flowers above buds wrapped in a basket-weave of bracts.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "3–5 ft",
+   "bloom": "spring",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "mg": "https://www.ucanr.edu/node/137181"
+  },
+  {
+   "slug": "million-bells",
+   "sci": "Calibrachoa hybrids",
+   "common": "Million bells",
+   "kingdom": "Plants",
+   "family": "Nightshade family (Solanaceae)",
+   "origin": "planted",
+   "originText": "Planted (South American hybrids)",
+   "summary": "Like a tiny trailing petunia, covered in small trumpets in every color, for pots and hanging baskets.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "6–12 in, trailing",
+   "bloom": "spring to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Cabaret® Good Night Kiss"
+    },
+    {
+     "name": "Superbells® Miss Lilac"
+    }
+   ]
+  },
+  {
+   "slug": "pansy",
+   "sci": "Viola ×wittrockiana and V. cornuta",
+   "common": "Pansies and violas",
+   "kingdom": "Plants",
+   "family": "Violet family (Violaceae)",
+   "origin": "planted",
+   "originText": "Planted (European hybrids)",
+   "summary": "The standard cool-season bedding flower, planted in fall for color through winter and spring. Violas are smaller-flowered and tougher.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun to part shade",
+   "ht": "6–9 in",
+   "bloom": "fall to spring",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "bacopa",
+   "sci": "Chaenostoma cordatum",
+   "common": "Bacopa",
+   "kingdom": "Plants",
+   "family": "Figwort family (Scrophulariaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A trailing plant for pots and baskets, dotted with small white, pink or lavender flowers.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Part shade",
+   "ht": "4–6 in, trailing",
+   "bloom": "spring to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "MegaCopa Blue"
+    },
+    {
+     "name": "MegaCopa White"
+    },
+    {
+     "name": "Scopia Gulliver Blue"
+    },
+    {
+     "name": "Scopia Gulliver White"
+    },
+    {
+     "name": "Scopia Gulliver Pink"
+    },
+    {
+     "name": "Epic White"
+    }
+   ]
+  },
+  {
+   "slug": "english-primrose",
+   "sci": "Primula ×polyantha and relatives",
+   "common": "Primroses",
+   "kingdom": "Plants",
+   "family": "Primrose family (Primulaceae)",
+   "origin": "planted",
+   "originText": "Planted (European hybrids)",
+   "summary": "Rosettes of crinkled leaves with clusters of bright flowers, sold for winter color in shade and pots.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Part shade",
+   "ht": "6–10 in",
+   "bloom": "winter to spring",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "florists-cyclamen",
+   "sci": "Cyclamen persicum",
+   "common": "Florist's cyclamen",
+   "kingdom": "Plants",
+   "family": "Primrose family (Primulaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern Mediterranean)",
+   "summary": "A tuberous perennial sold as a winter annual, with swept-back flowers over marbled, heart-shaped leaves. It goes dormant in summer.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Part shade",
+   "ht": "6–8 in",
+   "bloom": "fall to spring",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Latinia® series"
+    }
+   ]
+  },
+  {
+   "slug": "bidens",
+   "sci": "Bidens ferulifolia",
+   "common": "Bidens",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Arizona)",
+   "summary": "A trailing, ferny plant with golden-yellow or flame-striped daisies, for baskets and hot spots.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "8–12 in, trailing",
+   "bloom": "spring to fall",
+   "plant": "Plant in spring, once nights have warmed.",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "Blazing Glory"
+    },
+    {
+     "name": "Giant Sun Louis"
+    },
+    {
+     "name": "Goldmarie"
+    },
+    {
+     "name": "Bee Alive"
+    },
+    {
+     "name": "Timeless™ Blazing Ring of Fire™"
+    }
+   ]
+  },
+  {
+   "slug": "paludosum-daisy",
+   "sci": "Mauranthemum paludosum",
+   "common": "Paludosum daisy",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (western Mediterranean)",
+   "summary": "A small, mounding annual covered in miniature white daisies with yellow centers through the cool months.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "8–12 in",
+   "bloom": "winter to spring",
+   "plant": "Plant in September and October for winter and spring bloom.",
+   "nursery": [
+    "wt"
+   ]
+  },
+  {
+   "slug": "petunia",
+   "sci": "Petunia ×atkinsiana",
+   "common": "Petunia",
+   "kingdom": "Plants",
+   "family": "Nightshade family (Solanaceae)",
+   "origin": "planted",
+   "originText": "Planted (South American hybrids)",
+   "summary": "Trumpet flowers in every color, mounding or trailing. Tobacco budworm caterpillars often end the show in late summer.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "6–18 in",
+   "bloom": "spring to fall",
+   "plant": "Plant in spring, once nights have warmed."
+  },
+  {
+   "slug": "sweet-alyssum",
+   "sci": "Lobularia maritima",
+   "common": "Sweet alyssum",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "naturalized",
+   "originText": "Naturalized (Mediterranean); also planted",
+   "summary": "A low mat of tiny, honey-scented white or purple flowers that blooms most of the year and seeds into paving and roadsides.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun to part shade",
+   "ht": "4–8 in",
+   "bloom": "nearly year-round",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "calendula",
+   "sci": "Calendula officinalis",
+   "common": "Calendula",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Europe)",
+   "summary": "Pot marigold: orange and yellow daisies through the cool season, self-sowing from year to year.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "1–2 ft",
+   "bloom": "fall to spring",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "stock",
+   "sci": "Matthiola incana",
+   "common": "Stock",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Dense spikes of clove-scented flowers in pink, purple, white and cream for winter and spring.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "1–2½ ft",
+   "bloom": "winter to spring",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "iceland-poppy",
+   "sci": "Papaver nudicaule",
+   "common": "Iceland poppy",
+   "kingdom": "Plants",
+   "family": "Poppy family (Papaveraceae)",
+   "origin": "planted",
+   "originText": "Planted (subarctic Asia and North America)",
+   "summary": "Crepe-paper flowers in orange, yellow, pink and white on bare stems, planted in fall for late winter and spring.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "1–2 ft",
+   "bloom": "winter to spring",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "shirley-poppy",
+   "sci": "Papaver rhoeas",
+   "common": "Shirley poppy",
+   "kingdom": "Plants",
+   "family": "Poppy family (Papaveraceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and western Asia)",
+   "summary": "The red field poppy of Europe and its pastel garden strains, sown in fall where it is to bloom. It self-sows.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "2–3 ft",
+   "bloom": "spring",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "cornflower",
+   "sci": "Centaurea cyanus",
+   "common": "Cornflower",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Bachelor's button: wiry, gray-green plants with fringed flowers in an intense blue, also pink, white and maroon. It self-sows.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "1–3 ft",
+   "bloom": "spring to early summer",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "annual-larkspur",
+   "sci": "Consolida ajacis",
+   "common": "Annual larkspur",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Feathery plants with tall spikes of blue, pink and white, sown in fall. All parts are poisonous.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "2–4 ft",
+   "bloom": "spring",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "love-in-a-mist",
+   "sci": "Nigella damascena",
+   "common": "Love-in-a-mist",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Blue, pink or white flowers set in a haze of thread-like leaves, followed by striped, balloon-like seed pods. It self-sows.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "1–2 ft",
+   "bloom": "spring",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "nemesia",
+   "sci": "Nemesia hybrids",
+   "common": "Nemesia",
+   "kingdom": "Plants",
+   "family": "Figwort family (Scrophulariaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "Small, snapdragon-like flowers, often two-toned and fragrant, for cool-season pots and edging.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun to part shade",
+   "ht": "8–14 in",
+   "bloom": "fall to spring",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "ornamental-kale",
+   "sci": "Brassica oleracea Acephala Group",
+   "common": "Ornamental kale and cabbage",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Frilly rosettes that color up pink, purple and cream as nights turn cold, grown for winter foliage.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun",
+   "ht": "1 ft",
+   "bloom": "fall to winter",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "marigold",
+   "sci": "Tagetes erecta and T. patula",
+   "common": "Marigold",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "Pungent-leaved summer annuals in yellow, orange and mahogany, from knee-high African kinds to low French ones.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "½–3 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed."
+  },
+  {
+   "slug": "impatiens",
+   "sci": "Impatiens walleriana and I. hawkeri",
+   "common": "Impatiens",
+   "kingdom": "Plants",
+   "family": "Balsam family (Balsaminaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Africa and New Guinea)",
+   "summary": "The standard summer flower for shade, with flat, bright blooms on succulent stems. New Guinea kinds take more sun.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Shade to part shade",
+   "ht": "1–2 ft",
+   "bloom": "spring to fall",
+   "plant": "Plant in spring, once nights have warmed."
+  },
+  {
+   "slug": "wax-begonia",
+   "sci": "Begonia Semperflorens Group",
+   "common": "Bedding begonia",
+   "kingdom": "Plants",
+   "family": "Begonia family (Begoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (Brazil)",
+   "summary": "Compact mounds of glossy green or bronze leaves with small pink, red or white flowers for months.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Part shade",
+   "ht": "6–12 in",
+   "bloom": "spring to fall",
+   "plant": "Plant in spring, once nights have warmed."
+  },
+  {
+   "slug": "edging-lobelia",
+   "sci": "Lobelia erinus",
+   "common": "Edging lobelia",
+   "kingdom": "Plants",
+   "family": "Bellflower family (Campanulaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A low or trailing plant smothered in tiny flowers, most famously in electric blue. It fades in summer heat.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Full sun to part shade",
+   "ht": "4–6 in",
+   "bloom": "spring to early summer",
+   "plant": "Plant in September and October for winter and spring bloom."
+  },
+  {
+   "slug": "madagascar-periwinkle",
+   "sci": "Catharanthus roseus",
+   "common": "Madagascar periwinkle",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "planted",
+   "originText": "Planted (Madagascar)",
+   "summary": "Glossy plants with flat, five-petaled flowers in pink, white and red that bloom through the hottest, driest weather.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "1–1½ ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed."
+  },
+  {
+   "slug": "coleus",
+   "sci": "Coleus scutellarioides",
+   "common": "Coleus",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Southeast Asia)",
+   "summary": "Grown for leaves patterned in red, lime, bronze and pink. Most kinds want shade; newer ones take sun.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Shade to part shade",
+   "ht": "1–3 ft",
+   "bloom": "foliage, spring to fall",
+   "plant": "Plant in spring, once nights have warmed."
+  },
+  {
+   "slug": "bedding-salvia",
+   "sci": "Salvia splendens and S. farinacea",
+   "common": "Bedding salvias",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Brazil, Texas and Mexico)",
+   "summary": "Scarlet sage and mealycup sage: upright spikes in red, or in blue and white, for summer beds.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "1–2 ft",
+   "bloom": "summer to fall",
+   "plant": "Plant in spring, once nights have warmed."
+  },
+  {
+   "slug": "moss-rose",
+   "sci": "Portulaca grandiflora",
+   "common": "Moss rose",
+   "kingdom": "Plants",
+   "family": "Purslane family (Portulacaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A low, succulent-leaved annual with silky, rose-like flowers that open in full sun and need almost no water.",
+   "habit": "annual",
+   "season": "warm",
+   "sun": "Full sun",
+   "ht": "4–6 in",
+   "bloom": "summer",
+   "plant": "Plant in spring, once nights have warmed."
+  },
+  {
+   "slug": "cineraria",
+   "sci": "Pericallis ×hybrida",
+   "common": "Cineraria",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Canary Islands hybrids)",
+   "summary": "Domes of daisies in saturated blue, purple and magenta for late winter and spring shade.",
+   "habit": "annual",
+   "season": "cool",
+   "sun": "Shade to part shade",
+   "ht": "1–2 ft",
+   "bloom": "late winter to spring",
+   "plant": "Plant in September and October for winter and spring bloom."
   }
  ]
 }
