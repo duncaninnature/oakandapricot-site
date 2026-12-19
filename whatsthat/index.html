@@ -75,7 +75,7 @@ const Q=[
  {k:"ht",q:"How tall is it?",help:"The key allows for pruning and young plants.",opts:[["1","Ankle-high","under 9 in"],["2","Knee-high","to 2 ft"],["3","Waist-high","to 4 ft"],["4","Head-high","to 7 ft"],["5","One story","to 20 ft"],["6","Taller","over 20 ft"]]},
  {k:"col",q:"What color are the flowers?",help:"Pick up to two if you're between colors or it has both. Skip this if it isn't in flower.",multi:2,opts:Object.entries(COL).map(([k,[n,c]])=>[k,n,"",c])},
  {k:"mo",q:"What month did you see it in bloom?",opts:[["now","This month",""],...["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"].map((m,i)=>[String(i+1),m,""])]},
- {k:"lf",q:"What are the leaves like?",opts:[["s","One blade","each leaf is a single piece, whatever its outline"],["c","Divided","split into leaflets, or lacy and fern-like"],["n","Needles or scales","like a pine, juniper or rosemary"],["g","Long straps or blades","like an iris, flax or grass"],["p","Fronds","palm or cycad leaves"],["u","Fleshy","thick and juicy, like a succulent"]]},
+ {k:"lf",q:"What are the leaves like?",help:"Look at one whole leaf, from where its stalk joins the stem.",opts:[["s","Ordinary single leaf","one flat piece: oval, heart-shaped, toothed or lobed, like ivy, oak or camellia"],["c","Made of leaflets, or lacy","several small leaflets on one stalk, like a rose, or finely cut like a fern"],["n","Needles or scales","like a pine, juniper or rosemary"],["g","Long and narrow","straps or swords, like an iris, flax, agapanthus or grass"],["p","Fronds","palm or cycad leaves"],["u","Fleshy","thick and juicy, like a succulent"]]},
  {k:"fc",q:"What color are the leaves?",opts:[["g","Green",""],["s","Gray or silver",""],["b","Blue-green",""],["r","Purple, bronze or red",""],["v","Striped, edged or gold",""]]},
  {k:"ev",q:"Does it keep its leaves in winter?",help:"Skip this if you don't know.",opts:[["e","Yes, evergreen",""],["d","No, it goes bare or dies back",""]]},
  {k:"ft",q:"Does anything stand out?",help:"Pick any that apply.",multi:9,opts:[["T","Thorns or spines",""],["A","Leaves smell when crushed",""],["F","Fragrant flowers",""],["B","Berries or showy fruit",""],["K","Peeling, patchy or showy bark",""],["C","Fall color",""]]}
@@ -99,7 +99,7 @@ const TESTS={
  ht:(p,v)=>{const [lo,hi]=HT[v[0]];if(p.h<lo*.7)return"doesn't get that tall";if(p.t==="t"?hi<=4:p.h>hi*3)return"much larger than that";return""},
  col:(p,v)=>v.some(c=>p.col.includes(c))?"":(p.col?"flowers are "+[...p.col].map(c=>COL[c][0].toLowerCase()).join(" or "):"no flowers to speak of"),
  mo:(p,v)=>{if(!p.b)return"";const m=v[0]==="now"?new Date().getMonth()+1:+v[0];return p.b.includes(SEASON(m))?"":"not in bloom then"},
- lf:(p,v)=>p.lf.includes(v[0])?"":"leaves are a different shape",
+ lf:(p,v)=>p.lf.includes(v[0])?"":"leaves are "+({s:"ordinary single leaves",c:"made of leaflets or lacy",n:"needles or scales",g:"long and narrow",p:"fronds",u:"fleshy"}[p.lf[0]]),
  fc:(p,v)=>p.fc.includes(v[0])?"":"leaves are a different color",
  ev:(p,v)=>p.ev==="m"||p.ev===v[0]?"":(p.ev==="e"?"evergreen":"bare in winter"),
  ft:(p,v)=>{const miss=v.filter(f=>!p.ft.includes(f));return miss.length?"no "+miss.map(f=>({T:"thorns",A:"leaf scent",F:"flower scent",B:"showy fruit",K:"showy bark",C:"fall color"}[f])).join(" or "):""}
