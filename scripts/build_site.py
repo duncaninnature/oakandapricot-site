@@ -327,7 +327,6 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
     </nav>
     <h1>Santa Clara County Species List</h1>
     <p class="lede">Every plant on Oak &amp; Apricot in one place: what it is, where it comes from, and links to key it out, eat it or learn more. Wild, naturalized and planted species from the Valley floor to the hills.</p>
-    <div class="branches" aria-label="Branches"><span class="on">Plants · {n}</span><span class="off">Fungi · later</span><span class="off">Animals · later</span></div>
     <input type="search" id="q" placeholder="Search by common, scientific or variety name" aria-label="Search species">
     <div class="filter" role="group" aria-label="Filter by origin">
       <button type="button" data-o="all" aria-pressed="true">All</button>
