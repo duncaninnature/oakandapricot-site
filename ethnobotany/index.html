@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>21st Century Ethnobotany, South Bay | Oak &amp; Apricot</title>
+  <meta name="description" content="Wild, naturalized and planted edible and tea plants of the Santa Clara Valley: seasons, habitats, uses and safe preparation." />
+  <style>
+    :root {
+      --oak: #1f3f2a;
+      --cream: #f4efe6;
+      --card: #fffdf8;
+      --text: #2f4636;
+      --muted: #5b6b5f;
+      --line: #ddd4c4;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--cream);
+      color: var(--text);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 17px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 1.25rem 1rem 3rem; }
+    header { text-align: center; }
+    .logo { max-width: 280px; width: 70%; height: auto; }
+    h1 { color: var(--oak); font-size: 1.7rem; line-height: 1.2; margin: 0.75rem 0 0.5rem; }
+    .lede { margin: 0 0 1.25rem; }
+    nav {
+      display: flex; flex-wrap: wrap; gap: 0.5rem;
+      margin: 0 0 1.5rem;
+    }
+    nav a {
+      flex: 1 1 calc(50% - 0.5rem);
+      display: flex; align-items: center; justify-content: center;
+      min-height: 52px; padding: 0.5rem 0.75rem;
+      background: var(--oak); color: #fff; text-decoration: none;
+      border-radius: 10px; font-weight: 600; font-size: 1rem; text-align: center;
+    }
+    section { margin-top: 2rem; scroll-margin-top: 0.75rem; }
+    h2 {
+      color: var(--oak); font-size: 1.45rem; margin: 0 0 0.25rem;
+      border-bottom: 2px solid var(--oak); padding-bottom: 0.35rem;
+    }
+    .count { font-size: 1rem; font-weight: 400; color: var(--muted); }
+    .intro { color: var(--muted); margin: 0.5rem 0 0.75rem; }
+    details.plant {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 12px; margin: 0 0 0.6rem;
+    }
+    details.plant summary {
+      list-style: none; cursor: pointer;
+      display: flex; align-items: center; gap: 0.75rem;
+      min-height: 68px; padding: 0.75rem 3rem 0.75rem 1rem;
+      position: relative; -webkit-tap-highlight-color: rgba(31,63,42,0.12);
+    }
+    details.plant summary::-webkit-details-marker { display: none; }
+    details.plant summary::after {
+      content: ""; position: absolute; right: 1.2rem; top: 50%;
+      width: 10px; height: 10px; margin-top: -7px;
+      border-right: 2.5px solid var(--oak); border-bottom: 2.5px solid var(--oak);
+      transform: rotate(45deg); transition: transform 0.15s;
+    }
+    details.plant[open] summary::after { transform: rotate(-135deg); margin-top: -2px; }
+    .name { flex: 1; font-size: 1.2rem; font-weight: 700; color: var(--oak); }
+    .season { font-size: 0.95rem; color: var(--muted); text-align: right; max-width: 45%; }
+    .body { padding: 0 1rem 1rem; border-top: 1px solid var(--line); }
+    .body p { margin: 0.6rem 0 0; }
+    .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; }
+    .latin { font-style: normal; color: var(--muted); }
+    .tag { font-size: 0.85rem; font-weight: 700; padding: 0.15rem 0.55rem; border-radius: 999px; }
+    .tag.native { background: #d7e8d4; color: #1f4a26; }
+    .tag.naturalized { background: #efe1c6; color: #5e4515; }
+    .tag.invasive { background: #f3d3cc; color: #7a2316; }
+    .tag.planted { background: #dce4ee; color: #26405e; }
+    .top { display: inline-block; margin-top: 0.5rem; color: var(--oak); font-weight: 600; padding: 0.5rem 0; }
+    ul { padding-left: 1.2rem; }
+    li { margin: 0.45rem 0; }
+    h3 { color: var(--oak); font-size: 1.1rem; margin: 1.25rem 0 0.25rem; }
+    a { color: var(--oak); }
+    footer { margin-top: 2.5rem; color: var(--muted); font-size: 0.9rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap" id="top">
+    <header>
+      <a href="/"><img src="/images/OandA_SL_Horiz.png" alt="Oak &amp; Apricot" class="logo"></a>
+      <h1>21st Century Ethnobotany, South Bay</h1>
+    </header>
+    <p class="lede">The wild, naturalized and planted edible and tea plants of the Santa Clara Valley and its foothills. Tap a plant to see its origin, habitat, uses and safe preparation.</p>
+    <nav aria-label="Sections">
+      <a href="#greens">Greens</a>
+      <a href="#teas">Teas and seasonings</a>
+      <a href="#fruits">Wild fruits</a>
+      <a href="#nuts">Nuts and seeds</a>
+      <a href="#street">Street trees</a>
+      <a href="#garden">Garden plants</a>
+      <a href="#orchard">Orchard fruits</a>
+      <a href="#safety">Safety</a>
+    </nav>
+
+    <section id="greens">
+      <h2>Greens <span class="count">14</span></h2>
+      <p class="intro">Most greens follow the winter rains: they flush two to three weeks after a soaking storm and turn tough or bitter as the soil dries.</p>
+      <details class="plant">
+        <summary><span class="name">Miner&#x27;s lettuce</span><span class="season">Feb–Apr</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Claytonia perfoliata</i></span></p>
+          <p><b>Where:</b> shady, moist oak woodland and creek banks</p>
+          <p><b>Uses:</b> eaten raw by California Indian peoples; named for Gold Rush miners who ate it against scurvy.</p>
+          <p><b>Prep:</b> raw; pick leaves, leave roots.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Chickweed</span><span class="season">Dec–Apr</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Stellaria media</i></span></p>
+          <p><b>Where:</b> moist gardens, lawns, disturbed soil</p>
+          <p><b>Uses:</b> European salad green and potherb.</p>
+          <p><b>Prep:</b> raw; tender tips only.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Cheeseweed mallow</span><span class="season">Nov–May</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Malva parviflora</i></span></p>
+          <p><b>Where:</b> vacant lots, field edges</p>
+          <p><b>Uses:</b> Mediterranean potherb; the green fruits (“cheeses”) eaten as a snack.</p>
+          <p><b>Prep:</b> young leaves and green fruits; avoid fertilized ground (nitrates).</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Stinging nettle</span><span class="season">Jan–Apr</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Urtica dioica</i></span></p>
+          <p><b>Where:</b> shady creek banks, moist flats</p>
+          <p><b>Uses:</b> greens and tea; stem fiber twisted into cordage by California peoples.</p>
+          <p><b>Prep:</b> cook or dry first to kill the sting; wear gloves to pick.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Wild radish</span><span class="season">Jan–May</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Raphanus sativus</i> and hybrids</span></p>
+          <p><b>Where:</b> fields, roadsides, grassland</p>
+          <p><b>Uses:</b> peppery leaves, flowers and young pods.</p>
+          <p><b>Prep:</b> young leaves; pods before they turn woody.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Black mustard</span><span class="season">Jan–Apr</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Brassica nigra</i></span></p>
+          <p><b>Where:</b> grassland, hillsides, field edges</p>
+          <p><b>Uses:</b> greens; seeds ground for mustard. Legend credits mission padres with sowing it along El Camino Real.</p>
+          <p><b>Prep:</b> young leaves. Dense stands crowd out native wildflowers.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Curly dock</span><span class="season">Jan–Apr</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Rumex crispus</i></span></p>
+          <p><b>Where:</b> wet pastures, ditches</p>
+          <p><b>Uses:</b> potherb; seeds once ground into flour.</p>
+          <p><b>Prep:</b> young leaves, cooked; high in oxalate.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Sow thistle</span><span class="season">Jan–May</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Sonchus oleraceus</i></span></p>
+          <p><b>Where:</b> gardens, sidewalk cracks, fields</p>
+          <p><b>Uses:</b> potherb across the Mediterranean world.</p>
+          <p><b>Prep:</b> young leaves raw or cooked; the milky sap is bitter.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Dandelion</span><span class="season">Feb–May</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Taraxacum officinale</i></span></p>
+          <p><b>Where:</b> lawns, fields</p>
+          <p><b>Uses:</b> greens; leaf tea; roasted root as a coffee substitute.</p>
+          <p><b>Prep:</b> leaves before flowering; dig roots in fall or winter.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Nasturtium</span><span class="season">Jan–Jun</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Tropaeolum majus</i></span></p>
+          <p><b>Where:</b> shady creeks, coastal slopes, garden escapes</p>
+          <p><b>Uses:</b> peppery leaves and flowers; green seeds pickled like capers.</p>
+          <p><b>Prep:</b> raw; frost kills it back.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Bermuda buttercup</span><span class="season">Dec–Apr</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Oxalis pes-caprae</i></span></p>
+          <p><b>Where:</b> gardens, orchards, roadsides</p>
+          <p><b>Uses:</b> sour stems chewed raw, like wood sorrel.</p>
+          <p><b>Prep:</b> small amounts only; oxalate.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Prickly pear pads</span><span class="season">Apr–Jun</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Opuntia ficus-indica</i></span></p>
+          <p><b>Where:</b> old mission and ranch sites, dry slopes</p>
+          <p><b>Uses:</b> nopales, brought by the Spanish missions and long cooked in Mexican and Californio kitchens.</p>
+          <p><b>Prep:</b> burn or scrape off spines and fine glochids; young pads.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Lamb&#x27;s quarters</span><span class="season">Apr–Jul</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Chenopodium album</i></span></p>
+          <p><b>Where:</b> gardens, field edges</p>
+          <p><b>Uses:</b> spinach substitute; seeds once ground.</p>
+          <p><b>Prep:</b> cook; holds oxalates and nitrates.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Purslane</span><span class="season">Jun–Sep</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Portulaca oleracea</i></span></p>
+          <p><b>Where:</b> irrigated gardens, sidewalk cracks</p>
+          <p><b>Uses:</b> succulent salad green worldwide.</p>
+          <p><b>Prep:</b> raw or cooked; one of the few summer greens.</p>
+        </div>
+      </details>
+      <a class="top" href="#top">Back to top</a>
+    </section>
+    <section id="teas">
+      <h2>Teas and seasonings <span class="count">7</span></h2>
+      <p class="intro">The native mints and sages are the backbone here; stinging nettle and dandelion (under Greens) also make good teas.</p>
+      <details class="plant">
+        <summary><span class="name">Yerba buena</span><span class="season">Mar–Sep</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Clinopodium douglasii</i></span></p>
+          <p><b>Where:</b> shady coastal and foothill woodland</p>
+          <p><b>Uses:</b> mint tea; gave San Francisco its first Spanish name.</p>
+          <p><b>Prep:</b> steep fresh or dried leaves; pick lightly, it spreads slowly.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Black sage</span><span class="season">Mar–Jul</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Salvia mellifera</i></span></p>
+          <p><b>Where:</b> coastal sage scrub, dry south slopes</p>
+          <p><b>Uses:</b> tea and seasoning; a major bee plant.</p>
+          <p><b>Prep:</b> strong; a few leaves per cup.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Pineapple weed</span><span class="season">Mar–Jun</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Matricaria discoidea</i></span></p>
+          <p><b>Where:</b> compacted paths, trail edges</p>
+          <p><b>Uses:</b> chamomile-like tea from the flower heads.</p>
+          <p><b>Prep:</b> steep flower heads; avoid if allergic to ragweed or chamomile.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Spearmint</span><span class="season">May–Oct</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Mentha spicata</i></span></p>
+          <p><b>Where:</b> creek banks, wet ditches</p>
+          <p><b>Uses:</b> tea.</p>
+          <p><b>Prep:</b> steep leaves; rinse streamside plants well, they can carry runoff.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Elderflower</span><span class="season">Apr–Jun</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Sambucus nigra</i> subsp. <i>caerulea</i></span></p>
+          <p><b>Where:</b> creek terraces, valley edges, hedgerows</p>
+          <p><b>Uses:</b> flower tea and syrups; hollow stems made into clapper sticks and flutes by California peoples.</p>
+          <p><b>Prep:</b> flowers only; strip the green stems.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">California rose hips</span><span class="season">Sep–Dec</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Rosa californica</i></span></p>
+          <p><b>Where:</b> creek banks, moist thickets</p>
+          <p><b>Uses:</b> hip tea, high in vitamin C.</p>
+          <p><b>Prep:</b> split and remove the seeds and irritating hairs.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">California bay leaf</span><span class="season">year-round</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Umbellularia californica</i></span></p>
+          <p><b>Where:</b> canyons, north slopes, creek woodland</p>
+          <p><b>Uses:</b> seasoning; leaves used for headaches and to repel fleas.</p>
+          <p><b>Prep:</b> far stronger than Mediterranean bay; use a fraction of a leaf.</p>
+        </div>
+      </details>
+      <a class="top" href="#top">Back to top</a>
+    </section>
+    <section id="fruits">
+      <h2>Wild fruits <span class="count">7</span></h2>
+      <p class="intro">Wild fruits run through the dry season, from native blackberries in late spring to toyon in winter.</p>
+      <details class="plant">
+        <summary><span class="name">California blackberry</span><span class="season">May–Jul</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Rubus ursinus</i></span></p>
+          <p><b>Where:</b> creek banks and woodland edges, trailing low</p>
+          <p><b>Uses:</b> berries and shoots eaten by California peoples.</p>
+          <p><b>Prep:</b> raw; smaller and sweeter than the invasive.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Cherry plum</span><span class="season">Jun–Jul</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Prunus cerasifera</i></span></p>
+          <p><b>Where:</b> old orchards, creeks, escaped street trees</p>
+          <p><b>Uses:</b> fresh fruit, jam.</p>
+          <p><b>Prep:</b> raw or cooked; never crack the pits (cyanogenic kernels).</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Manzanita</span><span class="season">Jun–Aug</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Arctostaphylos</i> spp.</span></p>
+          <p><b>Where:</b> chaparral, dry ridges</p>
+          <p><b>Uses:</b> berries steeped for a sweet-tart cider; dried berries ground into meal.</p>
+          <p><b>Prep:</b> steep crushed berries in cool water; do not boil.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Himalayan blackberry</span><span class="season">Jul–Sep</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag invasive">Invasive</span><span class="latin"><i>Rubus armeniacus</i></span></p>
+          <p><b>Where:</b> creeks, vacant lots, fencerows</p>
+          <p><b>Uses:</b> fresh fruit, jam.</p>
+          <p><b>Prep:</b> raw; pick freely, it smothers creekside natives.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Elderberry</span><span class="season">Jul–Sep</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Sambucus nigra</i> subsp. <i>caerulea</i></span></p>
+          <p><b>Where:</b> creek terraces, valley edges</p>
+          <p><b>Uses:</b> berries cooked or dried by California peoples.</p>
+          <p><b>Prep:</b> cook ripe blue berries only; raw berries, stems and leaves cause nausea.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Prickly pear fruit</span><span class="season">Aug–Oct</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag naturalized">Naturalized</span><span class="latin"><i>Opuntia ficus-indica</i></span></p>
+          <p><b>Where:</b> old mission and ranch sites</p>
+          <p><b>Uses:</b> tunas, eaten fresh.</p>
+          <p><b>Prep:</b> roll in sand or singe to remove glochids; peel.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Toyon</span><span class="season">Nov–Jan</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Heteromeles arbutifolia</i></span></p>
+          <p><b>Where:</b> chaparral, oak woodland</p>
+          <p><b>Uses:</b> berries parched or cooked by California peoples; namesake of Hollywood.</p>
+          <p><b>Prep:</b> cook or toast; raw berries are cyanogenic and bitter.</p>
+        </div>
+      </details>
+      <a class="top" href="#top">Back to top</a>
+    </section>
+    <section id="nuts">
+      <h2>Nuts and seeds <span class="count">4</span></h2>
+      <p class="intro">Acorns were the staple food of the valley; the other nuts and seeds rounded out the stored winter diet.</p>
+      <details class="plant">
+        <summary><span class="name">Chia</span><span class="season">May–Jun</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Salvia columbariae</i></span></p>
+          <p><b>Where:</b> open, dry, disturbed slopes; uncommon on the valley floor</p>
+          <p><b>Uses:</b> seeds toasted and ground into pinole; seed grounds kept open with fire.</p>
+          <p><b>Prep:</b> collect seed heads when dry; take little, stands are local.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Acorns</span><span class="season">Sep–Nov</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin">coast live, valley and black oak</span></p>
+          <p><b>Where:</b> oak woodland and savanna</p>
+          <p><b>Uses:</b> the staple: stored in granaries, ground and leached into mush and bread. Black oak acorns were prized.</p>
+          <p><b>Prep:</b> shell, grind, then leach in cold water until no longer bitter.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">California black walnut</span><span class="season">Sep–Oct</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Juglans hindsii</i></span></p>
+          <p><b>Where:</b> creeks, old orchards (common as a rootstock)</p>
+          <p><b>Uses:</b> nutmeats; husks used for dye.</p>
+          <p><b>Prep:</b> hull wearing gloves (stains); dry before cracking.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">California bay nuts</span><span class="season">Oct–Dec</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Umbellularia californica</i></span></p>
+          <p><b>Where:</b> canyons, creek woodland</p>
+          <p><b>Uses:</b> roasted kernels, eaten by California peoples.</p>
+          <p><b>Prep:</b> remove the fleshy hull; roast until dark.</p>
+        </div>
+      </details>
+      <a class="top" href="#top">Back to top</a>
+    </section>
+    <section id="street">
+      <h2>Street trees <span class="count">14</span></h2>
+      <p class="intro">Street and park trees fruit through fall and winter, when native food is scarcest. Pick only from public strips or with the owner's permission, and skip trees beside heavy traffic.</p>
+      <details class="plant">
+        <summary><span class="name">Strawberry tree</span><span class="season">Oct–Jan</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Arbutus unedo</i></span></p>
+          <p><b>Where:</b> medians, parking lots, campuses</p>
+          <p><b>Uses:</b> fruit eaten fresh; jams and the Portuguese spirit medronho.</p>
+          <p><b>Prep:</b> fully red, soft fruit; mealy and mild; eat in moderation.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Loquat</span><span class="season">Apr–Jun</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (China)</span><span class="latin"><i>Eriobotrya japonica</i></span></p>
+          <p><b>Where:</b> yards, older streets</p>
+          <p><b>Uses:</b> fresh fruit, jam.</p>
+          <p><b>Prep:</b> seeds are cyanogenic, discard them.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Pineapple guava</span><span class="season">petals May–Jun, fruit Oct–Dec</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (South America)</span><span class="latin"><i>Acca sellowiana</i></span></p>
+          <p><b>Where:</b> hedges, park shrubs, street trees</p>
+          <p><b>Uses:</b> sweet fleshy petals; aromatic fruit.</p>
+          <p><b>Prep:</b> eat petals without harming the flower; collect fruit when it drops.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Olive</span><span class="season">Oct–Jan</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Mediterranean), naturalizing</span><span class="latin"><i>Olea europaea</i></span></p>
+          <p><b>Where:</b> older streets, mission sites, parks</p>
+          <p><b>Uses:</b> cured olives; oil.</p>
+          <p><b>Prep:</b> inedibly bitter raw; cure in brine, water or lye for weeks.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Carob</span><span class="season">Aug–Oct</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Ceratonia siliqua</i></span></p>
+          <p><b>Where:</b> older street plantings</p>
+          <p><b>Uses:</b> dried pods chewed or ground into flour.</p>
+          <p><b>Prep:</b> only dry brown pods; discard the seeds.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Italian stone pine nuts</span><span class="season">Oct–Feb</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Pinus pinea</i></span></p>
+          <p><b>Where:</b> parks, campuses, older streets</p>
+          <p><b>Uses:</b> pine nuts; cones ripen in their third fall and shed nuts through winter.</p>
+          <p><b>Prep:</b> dry cones in the sun to release nuts; crack the hard shells.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Ginkgo seeds</span><span class="season">Oct–Dec</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (China), female trees only</span><span class="latin"><i>Ginkgo biloba</i></span></p>
+          <p><b>Where:</b> street trees (most planted are males)</p>
+          <p><b>Uses:</b> roasted seeds, an East Asian delicacy.</p>
+          <p><b>Prep:</b> gloves, the fruit pulp irritates skin. Cook seeds and eat only a few; raw or many can cause seizures.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Pink peppercorns</span><span class="season">Oct–Feb</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (South America), naturalizing</span><span class="latin">Peruvian pepper tree, <i>Schinus molle</i></span></p>
+          <p><b>Where:</b> older streets, parks, dry slopes</p>
+          <p><b>Uses:</b> spice.</p>
+          <p><b>Prep:</b> small amounts; related to cashew and mango, avoid with those allergies.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Mulberry</span><span class="season">May–Jul</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Asia)</span><span class="latin">fruiting <i>Morus alba</i> and <i>M. nigra</i></span></p>
+          <p><b>Where:</b> yards, older parks (street trees are usually fruitless males)</p>
+          <p><b>Uses:</b> fresh fruit.</p>
+          <p><b>Prep:</b> ripe dark fruit only; unripe fruit upsets the stomach.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Linden flowers</span><span class="season">Jun–Jul</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Tilia</i> spp.</span></p>
+          <p><b>Where:</b> street and park trees</p>
+          <p><b>Uses:</b> flower tea; young leaves in salads.</p>
+          <p><b>Prep:</b> dry flowers with their bracts; use moderately.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Redbud</span><span class="season">flowers Mar–Apr, pods Apr–May</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native (western) and planted (eastern)</span><span class="latin"><i>Cercis</i> spp.</span></p>
+          <p><b>Where:</b> medians, parks</p>
+          <p><b>Uses:</b> flowers raw; young pods cooked.</p>
+          <p><b>Prep:</b> young pods only.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Catalina cherry</span><span class="season">Jul–Sep</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Channel Islands native)</span><span class="latin"><i>Prunus ilicifolia</i> subsp. <i>lyonii</i></span></p>
+          <p><b>Where:</b> parks, campuses, screens</p>
+          <p><b>Uses:</b> thin sweet pulp; kernels eaten by southern California peoples after leaching.</p>
+          <p><b>Prep:</b> pulp only; raw kernels are cyanogenic.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Persimmon, pomegranate, jujube, citrus</span><span class="season">Sep–Apr</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span></p>
+          <p><b>Where:</b> yards and some public plantings</p>
+          <p><b>Seasons:</b> persimmon Sep–Dec; pomegranate Sep–Nov; jujube Sep–Oct; citrus Dec–Apr.</p>
+          <p><b>Prep:</b> astringent persimmons ('Hachiya') only when fully soft.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Callery pear</span><span class="season">Nov–Jan</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted, naturalizing</span><span class="latin"><i>Pyrus calleryana</i></span></p>
+          <p><b>Where:</b> street trees</p>
+          <p><b>Uses:</b> pea-sized fruit, edible once frost-softened.</p>
+          <p><b>Prep:</b> little food value; mostly a curiosity.</p>
+        </div>
+      </details>
+      <a class="top" href="#top">Back to top</a>
+    </section>
+    <section id="garden">
+      <h2>Garden plants <span class="count">10</span></h2>
+      <p class="intro">Shrubs and herbs from medians, office parks and yards. Use unsprayed plants away from curbs.</p>
+      <details class="plant">
+        <summary><span class="name">Rosemary</span><span class="season">year-round</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Salvia rosmarinus</i></span></p>
+          <p><b>Where:</b> median groundcover, hedges</p>
+          <p><b>Uses:</b> culinary herb; flowers (winter–spring) in salads.</p>
+          <p><b>Prep:</b> sprig tips; skip plantings at curbs where dogs pass.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Sweet bay</span><span class="season">year-round</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Laurus nobilis</i></span></p>
+          <p><b>Where:</b> hedges, standards, older yards</p>
+          <p><b>Uses:</b> the culinary bay leaf.</p>
+          <p><b>Prep:</b> milder than California bay; use whole leaves.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Lavender</span><span class="season">Jun–Aug</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Mediterranean)</span><span class="latin"><i>Lavandula</i> spp.</span></p>
+          <p><b>Where:</b> medians, office parks</p>
+          <p><b>Uses:</b> flowers in tea and baking.</p>
+          <p><b>Prep:</b> a light hand; English lavender tastes least soapy.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Pineapple sage</span><span class="season">Sep–Dec</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Mexico)</span><span class="latin"><i>Salvia elegans</i></span></p>
+          <p><b>Where:</b> gardens, hummingbird plantings</p>
+          <p><b>Uses:</b> leaves and red flowers in tea and salads.</p>
+          <p><b>Prep:</b> raw.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Society garlic</span><span class="season">year-round</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (South Africa)</span><span class="latin"><i>Tulbaghia violacea</i></span></p>
+          <p><b>Where:</b> medians, commercial landscaping</p>
+          <p><b>Uses:</b> garlicky leaves and flowers.</p>
+          <p><b>Prep:</b> small amounts.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Natal plum</span><span class="season">most of the year</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (South Africa)</span><span class="latin"><i>Carissa macrocarpa</i></span></p>
+          <p><b>Where:</b> hedges, coastal plantings</p>
+          <p><b>Uses:</b> fresh fruit, jam.</p>
+          <p><b>Prep:</b> fully red ripe fruit only; the rest of the plant is not edible.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Strawberry guava</span><span class="season">Aug–Nov</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted (Brazil)</span><span class="latin"><i>Psidium cattleianum</i></span></p>
+          <p><b>Where:</b> yards, hedges</p>
+          <p><b>Uses:</b> fresh fruit, jam.</p>
+          <p><b>Prep:</b> raw.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Fuchsia berries</span><span class="season">Jul–Oct</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Fuchsia</i> spp.</span></p>
+          <p><b>Where:</b> shady gardens</p>
+          <p><b>Uses:</b> edible berries; flavor varies by variety.</p>
+          <p><b>Prep:</b> raw; taste one before picking more.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Daylily</span><span class="season">May–Aug</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Hemerocallis</i> spp.</span></p>
+          <p><b>Where:</b> medians, office parks</p>
+          <p><b>Uses:</b> buds and flowers, cooked in Chinese cooking.</p>
+          <p><b>Prep:</b> cook; some people react, so try a small amount first.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Garden roses</span><span class="season">petals Apr–Oct, hips Sep–Dec</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin">rugosa and garden roses, <i>Rosa</i> spp.</span></p>
+          <p><b>Where:</b> hedges, parks</p>
+          <p><b>Uses:</b> petals in syrup and tea; hips for tea.</p>
+          <p><b>Prep:</b> unsprayed plants only; remove seed hairs from hips.</p>
+        </div>
+      </details>
+      <a class="top" href="#top">Back to top</a>
+    </section>
+    <section id="orchard">
+      <h2>Orchard fruits <span class="count">7</span></h2>
+      <p class="intro">Until the 1960s this was the Valley of Heart's Delight, one of the world's great orchard regions for prunes, apricots and cherries. Remnant orchard trees, backyard survivors and their seedlings still fruit across the valley.</p>
+      <details class="plant">
+        <summary><span class="name">Sweet cherry</span><span class="season">May–Jun</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus avium</i></span></p>
+          <p><b>Where:</b> yards, remnant orchards (Sunnyvale, Cupertino)</p>
+          <p><b>Uses:</b> fresh fruit.</p>
+          <p><b>Prep:</b> raw; never crack the pits.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Apricot</span><span class="season">Jun–Jul</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus armeniaca</i></span></p>
+          <p><b>Where:</b> yards, heritage orchards (Sunnyvale, Saratoga, Los Altos Hills)</p>
+          <p><b>Uses:</b> fresh and dried; 'Blenheim' was the valley's signature apricot.</p>
+          <p><b>Prep:</b> raw or dried; kernels are cyanogenic, do not eat them.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Japanese plum</span><span class="season">Jun–Aug</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus salicina</i></span></p>
+          <p><b>Where:</b> yards</p>
+          <p><b>Uses:</b> fresh fruit.</p>
+          <p><b>Prep:</b> raw.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Peach and nectarine</span><span class="season">Jun–Sep</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus persica</i></span></p>
+          <p><b>Where:</b> yards, seedlings along creeks</p>
+          <p><b>Uses:</b> fresh fruit.</p>
+          <p><b>Prep:</b> raw.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">European plum and prune</span><span class="season">Jul–Sep</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus domestica</i></span></p>
+          <p><b>Where:</b> remnant prune orchards, yards</p>
+          <p><b>Uses:</b> dried prunes were the valley's biggest crop.</p>
+          <p><b>Prep:</b> raw or sun-dried.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Almond</span><span class="season">Aug–Sep</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted</span><span class="latin"><i>Prunus dulcis</i></span></p>
+          <p><b>Where:</b> old yards, rural foothills</p>
+          <p><b>Uses:</b> nuts.</p>
+          <p><b>Prep:</b> sweet-almond trees only; bitter almonds from seedlings are cyanogenic.</p>
+        </div>
+      </details>
+      <details class="plant">
+        <summary><span class="name">Fig</span><span class="season">Jun, Aug–Oct</span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag planted">Planted, naturalized along creeks</span><span class="latin"><i>Ficus carica</i></span></p>
+          <p><b>Where:</b> yards, old homesteads, creek banks</p>
+          <p><b>Uses:</b> fresh and dried fruit; a small breba crop in June, the main crop Aug–Oct.</p>
+          <p><b>Prep:</b> raw; the white sap can irritate skin.</p>
+        </div>
+      </details>
+      <a class="top" href="#top">Back to top</a>
+    </section>
+
+    <section id="safety">
+      <h2>Safety and lookalikes</h2>
+      <p class="intro">Never eat a plant you have not identified with certainty, in hand, by more than one feature.</p>
+      <h3>Left out on purpose</h3>
+      <ul>
+        <li><b>Poison hemlock</b> (<i>Conium maculatum</i>): deadly; common along valley creeks and fields; mimics the carrot family.</li><li><b>Wild fennel and wild carrot</b>: edible, but young leaves are easy to confuse with poison hemlock.</li><li><b>Wild onions and brodiaeas</b>: death camas and other toxic bulbs look similar out of flower.</li><li><b>California buckeye</b> (<i>Aesculus californica</i>): seeds are toxic without long leaching; a famine food only.</li>
+      </ul>
+      <h3>General rules</h3>
+      <ul>
+        <li>Skip roadsides, rail lines, sprayed lawns and old orchards: herbicide, lead and arsenic residues.</li><li>Greens from fertilized or manured ground can carry high nitrates. Mallow, dock and lamb’s quarters concentrate them.</li><li>Dock, sorrel, Bermuda buttercup and lamb’s quarters hold oxalates: small amounts, cooked where noted.</li><li>Elderberry, toyon and plum kernels contain cyanogenic compounds: cook as noted, never eat seeds or stems.</li><li>Take natives sparingly and never the whole stand. Invasives can be taken freely.</li><li>Collecting is banned in Santa Clara County Parks, Midpen preserves and San José city parks. Forage in yards and on private land with permission.</li>
+      </ul>
+      <h3>Toxic ornamentals to know on sight</h3>
+      <ul>
+        <li><b>Oleander</b> (<i>Nerium oleander</i>): every part is poisonous; common in freeway and median plantings.</li><li><b>English and Japanese yew</b> (<i>Taxus</i> spp.): seeds and leaves are deadly; the red flesh hides a toxic seed.</li><li><b>Cherry laurel and Portugal laurel</b> (<i>Prunus laurocerasus</i>, <i>P. lusitanica</i>): leaves and seeds are cyanogenic; dark fruit tempts children.</li><li><b>Heavenly bamboo</b> (<i>Nandina domestica</i>): red berries are cyanogenic; they kill birds as well.</li><li><b>Privet</b> (<i>Ligustrum</i> spp.): dark berries cause vomiting.</li><li><b>Lantana</b> (<i>Lantana camara</i>): unripe berries are toxic.</li><li><b>Angel's trumpet</b> (<i>Brugmansia</i> spp.): every part is poisonous.</li><li><b>Castor bean</b> (<i>Ricinus communis</i>): seeds contain ricin; naturalized along creeks.</li><li><b>Pittosporum and photinia</b>: not edible; berries often mistaken for food.</li>
+      </ul>
+      <a class="top" href="#top">Back to top</a>
+    </section>
+
+    <section id="about">
+      <h2>About this guide</h2>
+      <ul>
+        <li><b>Origin:</b> Native (California native), Naturalized (introduced and spreading on its own), Invasive (introduced and harmful to native habitat) or Planted (street, garden and orchard plants).</li>
+        <li><b>Season:</b> typical months on the valley floor. Rain timing shifts the greens by weeks.</li>
+        <li><b>Uses:</b> Ohlone and other California Indian uses are described in general terms. The Muwekma Ohlone and Tamien Nation are the living authorities on their own traditions.</li>
+      </ul>
+      <p>Entries are written from general botanical and ethnobotanical references. Check the sources below before relying on a detail.</p>
+      <h3>Further reading</h3>
+      <ul>
+        <li>M. Kat Anderson, <i>Tending the Wild: Native American Knowledge and the Management of California’s Natural Resources</i> (2005). The core work on burning, tending and harvesting.</li><li>Malcolm Margolin, <i>The Ohlone Way</i> (1978). Daily life and food around the bay.</li><li>Barbara Bocek, “Ethnobotany of Costanoan (Ohlone) Indians, California,” <i>Economic Botany</i> 38 (1984). Plant uses from J. P. Harrington’s field notes.</li><li><a href="https://ucjeps.berkeley.edu/eflora/">Jepson eFlora</a>: names, native status and descriptions.</li><li><a href="https://www.calflora.org/">Calflora</a>: distribution maps and observations.</li><li><a href="https://www.cal-ipc.org/plants/inventory/">Cal-IPC Inventory</a>: invasive ratings.</li><li><a href="http://naeb.brit.org/">Native American Ethnobotany Database</a>: uses by plant and people.</li>
+      </ul>
+    </section>
+
+    <footer>Oak &amp; Apricot · Santa Clara Valley</footer>
+  </div>
+</body>
+</html>
