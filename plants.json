@@ -2851,6 +2851,17 @@
    "originText": "Invasive",
    "summary": "A tall, bushy perennial weed with magenta stems and drooping strings of glossy purple-black berries in late summer and fall. Every part is poisonous, roots most of all. In the Southeast, young spring shoots are boiled in several changes of water as 'poke sallet', but poisonings are common enough that this guide does not recommend eating it.",
    "seen": true
+  },
+  {
+   "slug": "poison-oak",
+   "sci": "Toxicodendron diversilobum",
+   "common": "Poison oak",
+   "kingdom": "Plants",
+   "family": "Cashew family (Anacardiaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A shrub or climbing vine of oak woodland, chaparral and creek banks, with leaves of three oak-lobed leaflets. New leaves open glossy bronze-red in spring, and in fall the plant turns red, orange or yellow before dropping its leaves. Clusters of small whitish berries hang from the stems from late summer into winter. Every part carries urushiol, the oil behind its itchy rash, even bare winter stems and the smoke from burning it, so wash skin and clothes with soap and cool water soon after brushing against it. California peoples such as the Pomo still put it to use, weaving the stems into baskets and dyeing them black with its sap.",
+   "seen": true
   }
  ]
 }

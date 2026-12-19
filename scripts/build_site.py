@@ -21,7 +21,8 @@ LOOKALIKES = [("chinese-hackberry", "chinese-elm"), ("european-hackberry", "chin
               ("strawberry-tree", "manzanita"), ("italian-stone-pine", "aleppo-pine"), ("box-elder", "oregon-ash"),
               ("london-plane", "california-sycamore"), ("monterey-cypress", "leyland-cypress"), ("cherry-plum", "blireiana-plum"),
               ("white-alder", "italian-alder"), ("coast-redwood", "giant-sequoia"), ("coast-redwood", "dawn-redwood"),
-              ("japanese-zelkova", "chinese-elm"), ("african-sumac", "peruvian-pepper-tree"), ("water-gum", "pohutukawa")]
+              ("japanese-zelkova", "chinese-elm"), ("african-sumac", "peruvian-pepper-tree"), ("water-gum", "pohutukawa"),
+              ("poison-oak", "coast-live-oak"), ("poison-oak", "california-blackberry"), ("poison-oak", "box-elder")]
 look = collections.defaultdict(list)
 for a, b in LOOKALIKES:
     if a in by_slug and b in by_slug:
