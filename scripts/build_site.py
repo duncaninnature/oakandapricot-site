@@ -71,6 +71,11 @@ def fmt_sci(sci):
     return "".join(out).replace("</i> <i>", " ")
 
 
+# Trees and large shrubs without a Tree ID entry that SelecTree covers.
+TREES = {"callery-pear", "carob", "fig", "loquat", "olive", "peruvian-pepper-tree", "pineapple-guava", "strawberry-tree", "sweet-bay",
+         "linden", "mulberry", "persimmon", "pomegranate", "jujube", "citrus", "california-bay", "black-walnut", "toyon",
+         "western-redbud", "eastern-redbud", "blue-elderberry", "strawberry-guava", "natal-plum", "manzanita"}
+
 # Planted species that are California natives, so Jepson and Calflora cover them.
 CA_PLANTED = {"monterey-pine", "torrey-pine", "catalina-cherry", "giant-sequoia", "incense-cedar", "monterey-cypress", "velvet-ash", "arizona-cypress"}
 
@@ -137,12 +142,14 @@ for p in pages:
     loose = re.sub(r"\s+", " ", re.sub(r"\b(subsp|var)\.\s*", "", tx.replace("×", ""))).strip()
     q = urllib.parse.quote(loose)
     refs = []
-    if p["origin"] != "planted" or p["slug"] in CA_PLANTED:
+    if p["origin"] != "planted" or p["slug"] in CA_PLANTED or "naturaliz" in p["originText"].lower():
         jep = urllib.parse.quote(tx.replace("×", "").strip()).replace("%20", "+")
         refs += [("Jepson eFlora", "https://ucjeps.berkeley.edu/eflora/search_eflora.php?name=" + jep),
                  ("Calflora", "https://www.calflora.org/entry/psearch.html?namesoup=" + jep)]
     refs += [("iNaturalist", "https://www.inaturalist.org/taxa/search?q=" + q),
              ("Plants of the World Online", "https://powo.science.kew.org/results?q=" + q)]
+    if p.get("key") or p["slug"] in TREES:
+        refs.append(("SelecTree", "https://selectree.calpoly.edu/search-results#searchTerm=" + q + "&activePage=1&resultsPerPage=50&sort=1"))
     body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
       <a href="/nature/">← Santa Clara County Species List</a>
