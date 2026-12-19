@@ -2320,7 +2320,10 @@
    },
    "seen": true,
    "nursery": ["ocf", "sw", "wt"],
-   "cultivars": [{"name": "Lavandula angustifolia", "note": "English lavender"}, {"name": "L. dentata", "note": "French lavender, toothed leaves, blooms nearly all year"}, {"name": "L. stoechas 'Silver Anouk'", "note": "Spanish lavender, silver leaves"}, {"name": "L. allardii 'Meerlo'"}, {"name": "L. angustifolia 'Ellagance Purple'"}, {"name": "L. angustifolia 'Hidcote Blue'"}, {"name": "L. angustifolia 'Munstead'"}, {"name": "L. angustifolia 'SuperBlue'"}, {"name": "L. angustifolia 'Thumbelina Leigh'"}, {"name": "L. angustifolia Platinum Blonde™"}, {"name": "L. dentata 'La Diva Imperial'"}, {"name": "L. dentata var. candicans"}, {"name": "L. ginginsii 'Goodwin Creek Grey'"}, {"name": "L. heterophylla"}, {"name": "L. intermedia 'Alba'"}, {"name": "L. intermedia 'Edelweiss'"}, {"name": "L. intermedia 'Grosso'"}, {"name": "L. intermedia 'Hidcote Giant'"}, {"name": "L. intermedia 'Provence'"}, {"name": "L. intermedia Phenomenal"}, {"name": "L. pinnata"}, {"name": "L. stoechas 'Anouk'"}, {"name": "L. stoechas 'Ghostly Princess'"}, {"name": "L. stoechas 'Madrid Purple'"}, {"name": "L. stoechas 'Otto Quast'"}, {"name": "L. stoechas 'Winter Bee'"}, {"name": "L. stoechas Dedication"}, {"name": "L. stoechas Javelin Deep Purple"}, {"name": "L. stoechas Javelin White Blush"}, {"name": "L. stoechas Pretty Polly"}, {"name": "L. stoechas Primavera"}, {"name": "L. stoechas 'Pretty in Pink'"}]
+   "cultivars": [{"name": "Lavandula angustifolia", "note": "English lavender"}, {"name": "L. dentata", "note": "French lavender, toothed leaves, blooms nearly all year"}, {"name": "L. stoechas 'Silver Anouk'", "note": "Spanish lavender, silver leaves"}, {"name": "L. allardii 'Meerlo'"}, {"name": "L. angustifolia 'Ellagance Purple'"}, {"name": "L. angustifolia 'Hidcote Blue'"}, {"name": "L. angustifolia 'Munstead'"}, {"name": "L. angustifolia 'SuperBlue'"}, {"name": "L. angustifolia 'Thumbelina Leigh'"}, {"name": "L. angustifolia Platinum Blonde™"}, {"name": "L. dentata 'La Diva Imperial'"}, {"name": "L. dentata var. candicans"}, {"name": "L. ginginsii 'Goodwin Creek Grey'"}, {"name": "L. heterophylla"}, {"name": "L. intermedia 'Alba'"}, {"name": "L. intermedia 'Edelweiss'"}, {"name": "L. intermedia 'Grosso'"}, {"name": "L. intermedia 'Hidcote Giant'"}, {"name": "L. intermedia 'Provence'"}, {"name": "L. intermedia Phenomenal"}, {"name": "L. pinnata"}, {"name": "L. stoechas 'Anouk'"}, {"name": "L. stoechas 'Ghostly Princess'"}, {"name": "L. stoechas 'Madrid Purple'"}, {"name": "L. stoechas 'Otto Quast'"}, {"name": "L. stoechas 'Winter Bee'"}, {"name": "L. stoechas Dedication"}, {"name": "L. stoechas Javelin Deep Purple"}, {"name": "L. stoechas Javelin White Blush"}, {"name": "L. stoechas Pretty Polly"}, {"name": "L. stoechas Primavera"}, {"name": "L. stoechas 'Pretty in Pink'"}],
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [{"name": "English lavender", "note": "the one for cooking"}]
   },
   {
    "slug": "linden",
@@ -2604,7 +2607,10 @@
    },
    "seen": true,
    "nursery": ["ocf", "sw", "wt"],
-   "cultivars": [{"name": "'Tuscan Blue'", "note": "tall, upright"}, {"name": "'Prostratus'", "note": "trailing groundcover"}, {"name": "'Barbeque'"}, {"name": "'Blue Spires'"}, {"name": "'Boule'"}, {"name": "'Collingwood Ingram'"}, {"name": "'Huntington Carpet'"}, {"name": "'Ken Taylor'"}, {"name": "'Lockwood de Forest'"}, {"name": "'Roman Beauty'"}, {"name": "Chef's Choice®"}, {"name": "Irene"}]
+   "cultivars": [{"name": "'Tuscan Blue'", "note": "tall, upright"}, {"name": "'Prostratus'", "note": "trailing groundcover"}, {"name": "'Barbeque'"}, {"name": "'Blue Spires'"}, {"name": "'Boule'"}, {"name": "'Collingwood Ingram'"}, {"name": "'Huntington Carpet'"}, {"name": "'Ken Taylor'"}, {"name": "'Lockwood de Forest'"}, {"name": "'Roman Beauty'"}, {"name": "Chef's Choice®"}, {"name": "Irene"}],
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [{"name": "Tuscan Blue"}, {"name": "Majorca Pink"}]
   },
   {
    "slug": "society-garlic",
@@ -2652,7 +2658,9 @@
     "page": "spearmint",
     "label": "tea and seasoning"
    },
-   "seen": false
+   "seen": false,
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360"
   },
   {
    "slug": "stinging-nettle",
@@ -2718,7 +2726,10 @@
    "seen": true,
    "sjTrees": 1029,
    "nursery": ["ocf", "wt"],
-   "cultivars": [{"name": "'Saratoga'", "note": "tree-form selection, probably a hybrid with California bay, with rounder leaves and resistance to psyllids"}, {"name": "Little Ragu®"}]
+   "cultivars": [{"name": "'Saratoga'", "note": "tree-form selection, probably a hybrid with California bay, with rounder leaves and resistance to psyllids"}, {"name": "Little Ragu®"}],
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [{"name": "Saratoga"}]
   },
   {
    "slug": "toyon",
@@ -4083,7 +4094,10 @@
    "summary": "A Mediterranean herb run wild along roadsides and fields, tall and feathery with a strong licorice smell. It is rated a high-impact invasive in California.",
    "wf": true,
    "seen": true,
-   "eth": {"page": "fennel", "label": "fronds and seeds"}
+   "eth": {"page": "fennel", "label": "fronds and seeds"},
+   "plant": "Bulbing fennel: plant February to April or September to October.",
+   "mg": "https://ucanr.edu/node/137369",
+   "varieties": [{"name": "Di Parma", "note": "bulbing (Florence) fennel"}]
   },
   {
    "slug": "hairy-cats-ear",
@@ -6744,7 +6758,9 @@
    "nursery": [
     "wt"
    ],
-   "eth": {"page": "lemon-verbena", "label": "leaves for tea"}
+   "eth": {"page": "lemon-verbena", "label": "leaves for tea"},
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360"
   },
   {
    "slug": "blue-hibiscus",
@@ -9994,7 +10010,10 @@
      "name": "'Improved Green Globe'"
     }
    ],
-   "eth": {"page": "artichoke", "label": "flower buds"}
+   "eth": {"page": "artichoke", "label": "flower buds"},
+   "plant": "Plant September to October.",
+   "mg": "https://ucanr.edu/node/137385",
+   "varieties": [{"name": "Violetto Precoce"}, {"name": "Green Globe"}, {"name": "Imperial Star"}]
   },
   {
    "slug": "wild-ginger",
@@ -14834,7 +14853,10 @@
      "name": "T. serpyllum 'Pink Chintz'"
     }
    ],
-   "eth": {"page": "thyme", "label": "leaves"}
+   "eth": {"page": "thyme", "label": "leaves"},
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [{"name": "English"}, {"name": "French"}, {"name": "Silver"}, {"name": "Lemon"}, {"name": "Lime"}, {"name": "Caraway"}]
   },
   {
    "slug": "star-jasmine",
@@ -15235,6 +15257,2307 @@
      "name": "M. transmorrisonensis"
     }
    ]
+  },
+  {
+   "slug": "tomato",
+   "sci": "Solanum lycopersicum",
+   "common": "Tomato",
+   "kingdom": "Plants",
+   "family": "Nightshade family (Solanaceae)",
+   "origin": "planted",
+   "originText": "Planted (western South America and Mexico)",
+   "summary": "The Valley's favorite summer crop. Warm days and cool nights suit it well here, and the county once canned tomatoes by the trainload.",
+   "habit": "vegetable",
+   "plant": "Transplant May to June, possibly April.",
+   "mg": "https://ucanr.edu/node/137351",
+   "varieties": [
+    {
+     "name": "Ananas Noire",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Black from Tula",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Black Zebra",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Box Car Willie",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Carbon",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Carmello",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Cherokee Carbon",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Cherokee Purple",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Copia",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Costoluto Genovese",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Dona",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Early Girl",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Glory of Moldova",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Gold Medal",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Green Zebra",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Japanese Black Trifele",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Kootenai",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Lime Green Salad",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Mary Robinson's German Bi-Color",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Orange Strawberry",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Orange You Glad",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Palo Alto",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Santa Clara Canner",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Southern Night",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Stupice",
+     "group": "Classic (medium, round)"
+    },
+    {
+     "name": "Aker's West Virginia",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Aunt Ginny's Purple",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Aunt Ruby's German Green",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Aussie",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Big Rainbow",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Brandywine from Croatia",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Brandywine OTV",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Caspian Pink",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Cuostralee",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Ed's Millennium",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Ernie's Plump",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Ernie's Round",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Galahad",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Green Giant",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Hillbilly",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Kellogg's Breakfast",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Magnum",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Marvel Striped",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Paul Robeson",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Russian 117",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Stump of the World",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "True Black Brandywine",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Virginia Sweets",
+     "group": "Beefsteak"
+    },
+    {
+     "name": "Beam's Yellow Pear",
+     "group": "Cherry"
+    },
+    {
+     "name": "Black Cherry",
+     "group": "Cherry"
+    },
+    {
+     "name": "Bronze Torch",
+     "group": "Cherry"
+    },
+    {
+     "name": "Chadwick",
+     "group": "Cherry"
+    },
+    {
+     "name": "Chocolate Cherry",
+     "group": "Cherry"
+    },
+    {
+     "name": "Elfin",
+     "group": "Cherry"
+    },
+    {
+     "name": "Fox Cherry",
+     "group": "Cherry"
+    },
+    {
+     "name": "Galina's",
+     "group": "Cherry"
+    },
+    {
+     "name": "Gardener's Delight",
+     "group": "Cherry"
+    },
+    {
+     "name": "Isis Candy",
+     "group": "Cherry"
+    },
+    {
+     "name": "Koralik",
+     "group": "Cherry"
+    },
+    {
+     "name": "Sugary",
+     "group": "Cherry"
+    },
+    {
+     "name": "Sungold",
+     "group": "Cherry"
+    },
+    {
+     "name": "Sun Sugar",
+     "group": "Cherry"
+    },
+    {
+     "name": "Sweet 100",
+     "group": "Cherry"
+    },
+    {
+     "name": "Sweet Chelsea",
+     "group": "Cherry"
+    },
+    {
+     "name": "Amish Gold",
+     "group": "Paste"
+    },
+    {
+     "name": "Amish Paste",
+     "group": "Paste"
+    },
+    {
+     "name": "Jersey Devil",
+     "group": "Paste"
+    },
+    {
+     "name": "Opalka",
+     "group": "Paste"
+    },
+    {
+     "name": "Principe Borghese",
+     "group": "Paste"
+    },
+    {
+     "name": "Speckled Roman",
+     "group": "Paste"
+    }
+   ]
+  },
+  {
+   "slug": "pepper",
+   "sci": "Capsicum annuum and relatives",
+   "common": "Peppers and chiles",
+   "kingdom": "Plants",
+   "family": "Nightshade family (Solanaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical America)",
+   "summary": "Sweet peppers and chiles of every heat level. They want more warmth than tomatoes and go in after the soil has heated up.",
+   "habit": "vegetable",
+   "plant": "Transplant May to June, possibly late April.",
+   "mg": "https://ucanr.edu/node/137337",
+   "varieties": [
+    {
+     "name": "Canary",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Coral",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Etudia",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Gourmet",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "King of the North",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Lilac Bell",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Mini Orange",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Mini Red",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Mini Yellow",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Red Bull",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Wisconsin Lakes",
+     "group": "Sweet bell"
+    },
+    {
+     "name": "Carmen",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Corno di Toro Giallo",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Corno di Toro Rosso",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Cuollarici",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Gypsy",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Jimmy Nardello",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Jon's Long Orange",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Lipstick",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Marconi Golden",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Marconi Rosso",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Romanian Gogosari",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Sweet Sunset",
+     "group": "Sweet, not bell"
+    },
+    {
+     "name": "Aji Dulce",
+     "group": "Mild"
+    },
+    {
+     "name": "Aleppo",
+     "group": "Mild"
+    },
+    {
+     "name": "Anaheim",
+     "group": "Mild"
+    },
+    {
+     "name": "Ancho/Poblano",
+     "group": "Mild"
+    },
+    {
+     "name": "Black Hungarian",
+     "group": "Mild"
+    },
+    {
+     "name": "Holy Mole",
+     "group": "Mild"
+    },
+    {
+     "name": "Jalapeño TAM",
+     "group": "Mild"
+    },
+    {
+     "name": "NuMex Big Jim",
+     "group": "Mild"
+    },
+    {
+     "name": "NuMex Suave Orange",
+     "group": "Mild"
+    },
+    {
+     "name": "NuMex Suave Red",
+     "group": "Mild"
+    },
+    {
+     "name": "Padrón",
+     "group": "Mild"
+    },
+    {
+     "name": "Peri Dot",
+     "group": "Mild"
+    },
+    {
+     "name": "Pizza Pepper",
+     "group": "Mild"
+    },
+    {
+     "name": "Shishito",
+     "group": "Mild"
+    },
+    {
+     "name": "Aji Amarillo",
+     "group": "Hot"
+    },
+    {
+     "name": "Cayenne/Ring of Fire",
+     "group": "Hot"
+    },
+    {
+     "name": "Cherry Hot",
+     "group": "Hot"
+    },
+    {
+     "name": "De Arbol",
+     "group": "Hot"
+    },
+    {
+     "name": "Er Jing Tiao",
+     "group": "Hot"
+    },
+    {
+     "name": "Espelette",
+     "group": "Hot"
+    },
+    {
+     "name": "Fish",
+     "group": "Hot"
+    },
+    {
+     "name": "Gochujang King",
+     "group": "Hot"
+    },
+    {
+     "name": "Jalapeño",
+     "group": "Hot"
+    },
+    {
+     "name": "Indian Jwala",
+     "group": "Hot"
+    },
+    {
+     "name": "Rocoto/Manzano Red",
+     "group": "Hot"
+    },
+    {
+     "name": "Rocoto/Manzano Orange",
+     "group": "Hot"
+    },
+    {
+     "name": "Serrano",
+     "group": "Hot"
+    },
+    {
+     "name": "Bhut Jolokia",
+     "group": "Extremely hot"
+    },
+    {
+     "name": "Carolina Reaper",
+     "group": "Extremely hot"
+    },
+    {
+     "name": "Chiltepin/Tepin",
+     "group": "Extremely hot"
+    },
+    {
+     "name": "Habanero",
+     "group": "Extremely hot"
+    },
+    {
+     "name": "NuMex Twilight",
+     "group": "Extremely hot"
+    },
+    {
+     "name": "Santaka",
+     "group": "Extremely hot"
+    },
+    {
+     "name": "Scotch Bonnet",
+     "group": "Extremely hot"
+    },
+    {
+     "name": "Thai Hot Red",
+     "group": "Extremely hot"
+    },
+    {
+     "name": "Trinidad Scorpion",
+     "group": "Extremely hot"
+    },
+    {
+     "name": "Zimbabwe Bird",
+     "group": "Extremely hot"
+    }
+   ]
+  },
+  {
+   "slug": "beans",
+   "sci": "Phaseolus vulgaris and relatives",
+   "common": "Beans",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (the Americas and Asia)",
+   "summary": "Snap beans for summer: pole kinds climb a trellis and bear for months, bush kinds crop all at once. Runner beans and yard-long beans are close relatives.",
+   "habit": "vegetable",
+   "plant": "Direct seed May to June, possibly July; transplant April to June.",
+   "mg": "https://ucanr.edu/node/137335",
+   "varieties": [
+    {
+     "name": "Blue Lake",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Emerite",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Fortex",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Kentucky Blue",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Kwintus",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Early Riser",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Northeaster",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Spanish Musica",
+     "group": "Pole beans"
+    },
+    {
+     "name": "French Gold",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Monte Gusto",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Marvel of Venice",
+     "group": "Pole beans"
+    },
+    {
+     "name": "Dutch White Runner",
+     "group": "Runner beans"
+    },
+    {
+     "name": "Chinese Green Noodle",
+     "group": "Long beans"
+    },
+    {
+     "name": "Taiwan Black Seeded",
+     "group": "Long beans"
+    },
+    {
+     "name": "Blue Lake 274",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Landreth",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Nickel",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Rolande",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Slankette",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Strike",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Greencrop",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Beurre de Rocquencourt",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Roc d'Or",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Purple Podded",
+     "group": "Bush beans"
+    },
+    {
+     "name": "Royal Burgundy",
+     "group": "Bush beans"
+    }
+   ]
+  },
+  {
+   "slug": "cucumber",
+   "sci": "Cucumis sativus",
+   "common": "Cucumber",
+   "kingdom": "Plants",
+   "family": "Gourd family (Cucurbitaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Asia)",
+   "summary": "A fast summer vine, best on a trellis. Armenian cucumber, which is botanically a melon, takes the Valley's heat without turning bitter.",
+   "habit": "vegetable",
+   "plant": "Transplant or direct seed May to June.",
+   "mg": "https://ucanr.edu/node/137341",
+   "varieties": [
+    {
+     "name": "Japanese Climbing"
+    },
+    {
+     "name": "Stallion White"
+    },
+    {
+     "name": "Marketmore 76"
+    },
+    {
+     "name": "Armenian"
+    },
+    {
+     "name": "Burpee Hybrid"
+    },
+    {
+     "name": "Chinese Cucumber"
+    },
+    {
+     "name": "Early Triumph"
+    },
+    {
+     "name": "Holland"
+    },
+    {
+     "name": "Kidma"
+    },
+    {
+     "name": "Lemon"
+    },
+    {
+     "name": "Sweet Slice"
+    }
+   ]
+  },
+  {
+   "slug": "eggplant",
+   "sci": "Solanum melongena",
+   "common": "Eggplant",
+   "kingdom": "Plants",
+   "family": "Nightshade family (Solanaceae)",
+   "origin": "planted",
+   "originText": "Planted (South and Southeast Asia)",
+   "summary": "A heat-loving relative of the tomato, in long Asian, round Italian, white and striped forms.",
+   "habit": "vegetable",
+   "plant": "Transplant May to June.",
+   "mg": "https://ucanr.edu/node/137336",
+   "varieties": [
+    {
+     "name": "Kauai White"
+    },
+    {
+     "name": "Pandora Striped Rose"
+    },
+    {
+     "name": "Green Giant Early"
+    },
+    {
+     "name": "Patio Mohican"
+    },
+    {
+     "name": "Dusky"
+    },
+    {
+     "name": "Violetta Lunga"
+    },
+    {
+     "name": "Florida High Bush"
+    },
+    {
+     "name": "Black Beauty"
+    },
+    {
+     "name": "Casper"
+    },
+    {
+     "name": "Ichiban"
+    },
+    {
+     "name": "Neon"
+    },
+    {
+     "name": "Violette di Firenze"
+    }
+   ]
+  },
+  {
+   "slug": "melon",
+   "sci": "Cucumis melo",
+   "common": "Melons",
+   "kingdom": "Plants",
+   "family": "Gourd family (Cucurbitaceae)",
+   "origin": "planted",
+   "originText": "Planted (Africa and southwest Asia)",
+   "summary": "Cantaloupe, honeydew and their relatives. They need a long, hot season and are sweetest in the warmer parts of the county.",
+   "habit": "vegetable",
+   "plant": "Transplant or direct seed May to June.",
+   "mg": "https://ucanr.edu/node/137340",
+   "varieties": [
+    {
+     "name": "Earliqueen"
+    },
+    {
+     "name": "Ambrosia"
+    },
+    {
+     "name": "Galia"
+    },
+    {
+     "name": "Diplomat"
+    },
+    {
+     "name": "Ogen"
+    },
+    {
+     "name": "Sunrise"
+    },
+    {
+     "name": "Venus"
+    }
+   ]
+  },
+  {
+   "slug": "winter-squash",
+   "sci": "Cucurbita maxima, C. moschata and C. pepo",
+   "common": "Winter squash and pumpkins",
+   "kingdom": "Plants",
+   "family": "Gourd family (Cucurbitaceae)",
+   "origin": "planted",
+   "originText": "Planted (the Americas)",
+   "summary": "Sprawling summer vines whose hard-shelled fruit is harvested in fall and keeps for months.",
+   "habit": "vegetable",
+   "plant": "Transplant or direct seed May to June.",
+   "mg": "https://ucanr.edu/node/137333",
+   "varieties": [
+    {
+     "name": "Blue Ballet",
+     "group": "Cucurbita maxima"
+    },
+    {
+     "name": "Buttercup",
+     "group": "Cucurbita maxima"
+    },
+    {
+     "name": "Stella Blue",
+     "group": "Cucurbita maxima"
+    },
+    {
+     "name": "Butternut",
+     "group": "Cucurbita moschata"
+    },
+    {
+     "name": "Tahitian",
+     "group": "Cucurbita moschata"
+    },
+    {
+     "name": "Delicata",
+     "group": "Cucurbita pepo"
+    },
+    {
+     "name": "Sweet Dumpling",
+     "group": "Cucurbita pepo"
+    }
+   ]
+  },
+  {
+   "slug": "summer-squash",
+   "sci": "Cucurbita pepo",
+   "common": "Summer squash and zucchini",
+   "kingdom": "Plants",
+   "family": "Gourd family (Cucurbitaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "The most productive plant in a summer garden, picked young and soft-skinned. One or two plants feed a household.",
+   "habit": "vegetable",
+   "plant": "Direct seed or transplant May to July, possibly April.",
+   "mg": "https://ucanr.edu/node/137332",
+   "varieties": [
+    {
+     "name": "Astia"
+    },
+    {
+     "name": "Cocozelle"
+    },
+    {
+     "name": "Peter Pan"
+    },
+    {
+     "name": "Starship"
+    },
+    {
+     "name": "Sunburst"
+    },
+    {
+     "name": "Romanesco"
+    },
+    {
+     "name": "Sunny Supersett"
+    },
+    {
+     "name": "Aristocrat"
+    },
+    {
+     "name": "Goldrush"
+    },
+    {
+     "name": "Horn of Plenty"
+    },
+    {
+     "name": "Raven"
+    }
+   ]
+  },
+  {
+   "slug": "corn",
+   "sci": "Zea mays",
+   "common": "Sweet corn",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "A tall summer grass grown in blocks, not rows, so the wind can pollinate the ears.",
+   "habit": "vegetable",
+   "plant": "Direct seed May to June, possibly April or July.",
+   "mg": "https://ucanr.edu/node/137343",
+   "varieties": [
+    {
+     "name": "Jubilee"
+    },
+    {
+     "name": "Peaches and Cream"
+    },
+    {
+     "name": "Silver Queen"
+    },
+    {
+     "name": "Early Sunglow"
+    },
+    {
+     "name": "Golden Bantam"
+    },
+    {
+     "name": "Honey and Cream"
+    },
+    {
+     "name": "Kandy Korn"
+    },
+    {
+     "name": "Platinum Lady"
+    }
+   ]
+  },
+  {
+   "slug": "potato",
+   "sci": "Solanum tuberosum",
+   "common": "Potato",
+   "kingdom": "Plants",
+   "family": "Nightshade family (Solanaceae)",
+   "origin": "planted",
+   "originText": "Planted (the Andes)",
+   "summary": "Grown from seed potatoes set out in late winter and dug in early summer, before the worst heat.",
+   "habit": "vegetable",
+   "plant": "Plant February to April, possibly May.",
+   "mg": "https://ucanr.edu/node/137342",
+   "varieties": [
+    {
+     "name": "Bintje"
+    },
+    {
+     "name": "Caribe"
+    },
+    {
+     "name": "Rose Finn Apple"
+    },
+    {
+     "name": "Yukon Gold"
+    }
+   ]
+  },
+  {
+   "slug": "sweet-potato",
+   "sci": "Ipomoea batatas",
+   "common": "Sweet potato",
+   "kingdom": "Plants",
+   "family": "Morning glory family (Convolvulaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical America)",
+   "summary": "A trailing morning glory grown for its storage roots. It needs the whole hot season and is started from rooted slips.",
+   "habit": "vegetable",
+   "plant": "Transplant rooted slips May to June.",
+   "mg": "https://ucanr.edu/node/137346"
+  },
+  {
+   "slug": "watermelon",
+   "sci": "Citrullus lanatus",
+   "common": "Watermelon",
+   "kingdom": "Plants",
+   "family": "Gourd family (Cucurbitaceae)",
+   "origin": "planted",
+   "originText": "Planted (Africa)",
+   "summary": "The melon that most needs heat and room. Short-season kinds are the safest choice outside the hottest parts of the county.",
+   "habit": "vegetable",
+   "plant": "Plant May to June.",
+   "mg": "https://ucanr.edu/node/137348",
+   "varieties": [
+    {
+     "name": "Sweet Siberian"
+    },
+    {
+     "name": "Osh Kirgizia"
+    },
+    {
+     "name": "Orangeglo"
+    },
+    {
+     "name": "Charleston Gray"
+    },
+    {
+     "name": "Moon & Stars"
+    }
+   ]
+  },
+  {
+   "slug": "okra",
+   "sci": "Abelmoschus esculentus",
+   "common": "Okra",
+   "kingdom": "Plants",
+   "family": "Mallow family (Malvaceae)",
+   "origin": "planted",
+   "originText": "Planted (Africa)",
+   "summary": "A tall hibiscus relative with pale yellow flowers and ribbed pods, picked small. It thrives in the hottest weather.",
+   "habit": "vegetable",
+   "plant": "Transplant June to July, possibly May.",
+   "mg": "https://ucanr.edu/node/137344",
+   "varieties": [
+    {
+     "name": "Blondy"
+    },
+    {
+     "name": "Clemson Spineless"
+    },
+    {
+     "name": "Jambalaya"
+    }
+   ]
+  },
+  {
+   "slug": "asparagus",
+   "sci": "Asparagus officinalis",
+   "common": "Asparagus",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and western Asia)",
+   "summary": "A perennial that crops for 15 years or more from one planting. The spears are cut in spring; the ferny summer growth feeds next year's crop.",
+   "habit": "vegetable",
+   "plant": "Plant crowns October to November or January to March.",
+   "mg": "https://ucanr.edu/node/137383",
+   "varieties": [
+    {
+     "name": "Mary Washington"
+    },
+    {
+     "name": "UC 157"
+    },
+    {
+     "name": "UC 72"
+    }
+   ]
+  },
+  {
+   "slug": "bitter-melon",
+   "sci": "Momordica charantia",
+   "common": "Bitter melon",
+   "kingdom": "Plants",
+   "family": "Gourd family (Cucurbitaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical Asia and Africa)",
+   "summary": "A delicate climbing vine with warty, bitter fruit, a staple of South Asian, Chinese, Vietnamese and Filipino cooking.",
+   "habit": "vegetable",
+   "plant": "Direct seed or transplant May to June.",
+   "mg": "https://ucanr.edu/node/137187"
+  },
+  {
+   "slug": "chayote",
+   "sci": "Sicyos edulis",
+   "common": "Chayote",
+   "kingdom": "Plants",
+   "family": "Gourd family (Cucurbitaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "A rampant perennial vine that covers a fence or arbor and bears pale green, pear-shaped squash in fall. The whole fruit is planted.",
+   "habit": "vegetable",
+   "plant": "Plant May to September.",
+   "mg": "https://ucanr.edu/node/137350"
+  },
+  {
+   "slug": "luffa",
+   "sci": "Luffa aegyptiaca and L. acutangula",
+   "common": "Luffa",
+   "kingdom": "Plants",
+   "family": "Gourd family (Cucurbitaceae)",
+   "origin": "planted",
+   "originText": "Planted (South and Southeast Asia)",
+   "summary": "A long-season gourd vine. Young fruit is cooked as a vegetable; mature fruit dries into the familiar bath sponge.",
+   "habit": "vegetable",
+   "plant": "Direct seed or transplant April to May.",
+   "mg": "https://ucanr.edu/node/157906"
+  },
+  {
+   "slug": "belgian-endive",
+   "sci": "Cichorium intybus (witloof)",
+   "common": "Belgian endive",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A chicory grown through summer for its root, which is then dug and forced in the dark to produce pale, tight heads.",
+   "habit": "vegetable",
+   "plant": "Transplant May to July.",
+   "mg": "https://ucanr.edu/node/137374"
+  },
+  {
+   "slug": "arugula",
+   "sci": "Eruca vesicaria",
+   "common": "Arugula",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A peppery salad green that is ready in a few weeks in cool weather and bolts quickly in heat.",
+   "habit": "vegetable",
+   "plant": "Direct seed March to May or August to October.",
+   "mg": "https://ucanr.edu/node/137382",
+   "varieties": [
+    {
+     "name": "Italian"
+    }
+   ]
+  },
+  {
+   "slug": "beet",
+   "sci": "Beta vulgaris",
+   "common": "Beet",
+   "kingdom": "Plants",
+   "family": "Amaranth family (Amaranthaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean coasts)",
+   "summary": "A cool-season root with edible greens, in red, gold, white and candy-striped forms.",
+   "habit": "vegetable",
+   "plant": "Direct seed March to April or August to September.",
+   "mg": "https://ucanr.edu/node/137361",
+   "varieties": [
+    {
+     "name": "Bull's Blood"
+    },
+    {
+     "name": "Chioggia"
+    },
+    {
+     "name": "Detroit Dark Red"
+    },
+    {
+     "name": "Formanova"
+    },
+    {
+     "name": "Touchstone Gold"
+    },
+    {
+     "name": "Albina Vereduna"
+    },
+    {
+     "name": "Golden"
+    }
+   ]
+  },
+  {
+   "slug": "bok-choy",
+   "sci": "Brassica rapa Chinensis Group",
+   "common": "Bok choy",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A quick Chinese cabbage with crisp white or green stalks, grown in spring and fall.",
+   "habit": "vegetable",
+   "plant": "Plant February to April or September to October.",
+   "mg": "https://ucanr.edu/node/137366",
+   "varieties": [
+    {
+     "name": "Fen Jen"
+    },
+    {
+     "name": "Golden Yellow"
+    },
+    {
+     "name": "San Fan"
+    }
+   ]
+  },
+  {
+   "slug": "broccoli",
+   "sci": "Brassica oleracea Italica Group",
+   "common": "Broccoli",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A cool-season staple. After the main head is cut, most kinds keep producing side shoots for weeks.",
+   "habit": "vegetable",
+   "plant": "Transplant February to April or August to September.",
+   "mg": "https://ucanr.edu/node/137365",
+   "varieties": [
+    {
+     "name": "Belstar"
+    },
+    {
+     "name": "Aspabroc"
+    },
+    {
+     "name": "Calabrese"
+    },
+    {
+     "name": "Di Cicco"
+    },
+    {
+     "name": "Gypsy"
+    },
+    {
+     "name": "Premium Crop"
+    },
+    {
+     "name": "Waltham 29"
+    }
+   ]
+  },
+  {
+   "slug": "brussels-sprouts",
+   "sci": "Brassica oleracea Gemmifera Group",
+   "common": "Brussels sprouts",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (northern Europe)",
+   "summary": "A slow, tall cabbage relative that sets its sprouts up the stem in the cool of late fall and winter.",
+   "habit": "vegetable",
+   "plant": "Transplant July to August, possibly September.",
+   "mg": "https://ucanr.edu/node/137384",
+   "varieties": [
+    {
+     "name": "Jade Cross"
+    }
+   ]
+  },
+  {
+   "slug": "cabbage",
+   "sci": "Brassica oleracea Capitata Group",
+   "common": "Cabbage",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Dense heads in green, red and pointed forms, grown through the cool months.",
+   "habit": "vegetable",
+   "plant": "Transplant February to April or August to September.",
+   "mg": "https://ucanr.edu/node/137367",
+   "varieties": [
+    {
+     "name": "Caraflex",
+     "group": "Green"
+    },
+    {
+     "name": "Copenhagen Market",
+     "group": "Green"
+    },
+    {
+     "name": "Earliana",
+     "group": "Green"
+    },
+    {
+     "name": "Early Jersey Wakefield",
+     "group": "Green"
+    },
+    {
+     "name": "Golden Acre",
+     "group": "Green"
+    },
+    {
+     "name": "Pixie",
+     "group": "Green"
+    },
+    {
+     "name": "Mammoth Red Rock",
+     "group": "Red"
+    },
+    {
+     "name": "Ruby Ball",
+     "group": "Red"
+    }
+   ]
+  },
+  {
+   "slug": "napa-cabbage",
+   "sci": "Brassica rapa Pekinensis Group",
+   "common": "Napa cabbage",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "The tall, crinkled, mild cabbage of kimchi and hot pot, grown in spring and fall.",
+   "habit": "vegetable",
+   "plant": "Plant February to May or August to October.",
+   "mg": "https://ucanr.edu/node/137380",
+   "varieties": [
+    {
+     "name": "Little Jade"
+    },
+    {
+     "name": "Hybrid Dense"
+    }
+   ]
+  },
+  {
+   "slug": "carrot",
+   "sci": "Daucus carota subsp. sativus",
+   "common": "Carrot",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central Asia)",
+   "summary": "Sown in place in loose soil. Short and round kinds handle the Valley's heavy clay better than long ones.",
+   "habit": "vegetable",
+   "plant": "Direct seed February to April or in September.",
+   "mg": "https://ucanr.edu/node/137345",
+   "varieties": [
+    {
+     "name": "Chantenay"
+    },
+    {
+     "name": "Danvers"
+    },
+    {
+     "name": "Kundulus"
+    },
+    {
+     "name": "Nantes"
+    },
+    {
+     "name": "Paris Market"
+    },
+    {
+     "name": "Minicor"
+    },
+    {
+     "name": "Thumbelina"
+    }
+   ]
+  },
+  {
+   "slug": "cauliflower",
+   "sci": "Brassica oleracea Botrytis Group",
+   "common": "Cauliflower",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "The fussiest of the cabbage family, in white, orange, purple and spiraled green Romanesco forms.",
+   "habit": "vegetable",
+   "plant": "Transplant February to April or in September.",
+   "mg": "https://ucanr.edu/node/137364",
+   "varieties": [
+    {
+     "name": "Cheddar"
+    },
+    {
+     "name": "Graffiti"
+    },
+    {
+     "name": "Snow Crown"
+    },
+    {
+     "name": "Amazing"
+    },
+    {
+     "name": "Green"
+    },
+    {
+     "name": "Romanesco"
+    },
+    {
+     "name": "Early Snowball"
+    },
+    {
+     "name": "Panther"
+    }
+   ]
+  },
+  {
+   "slug": "celery",
+   "sci": "Apium graveolens",
+   "common": "Celery",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A slow, thirsty cool-season crop that needs rich soil and steady water.",
+   "habit": "vegetable",
+   "plant": "Transplant February to March.",
+   "mg": "https://ucanr.edu/node/137232"
+  },
+  {
+   "slug": "chard",
+   "sci": "Beta vulgaris Cicla Group",
+   "common": "Chard",
+   "kingdom": "Plants",
+   "family": "Amaranth family (Amaranthaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A beet grown for its leaves and wide, colored stalks. One planting can be picked for a year or more.",
+   "habit": "vegetable",
+   "plant": "Plant February to May or September to October.",
+   "mg": "https://ucanr.edu/node/137349",
+   "varieties": [
+    {
+     "name": "Argentata"
+    },
+    {
+     "name": "Bright Lights"
+    },
+    {
+     "name": "Fordhook Giant"
+    },
+    {
+     "name": "French White"
+    },
+    {
+     "name": "Italian Silver Rib"
+    },
+    {
+     "name": "Golden Sunrise"
+    },
+    {
+     "name": "Peppermint Stick"
+    },
+    {
+     "name": "Rhubarb Chard"
+    }
+   ]
+  },
+  {
+   "slug": "collards",
+   "sci": "Brassica oleracea Viridis Group",
+   "common": "Collards",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A loose-leaved, heat-tolerant cabbage relative picked leaf by leaf through the cool season.",
+   "habit": "vegetable",
+   "plant": "Plant February to April or September to October.",
+   "mg": "https://ucanr.edu/node/137376",
+   "varieties": [
+    {
+     "name": "Georgia Southern"
+    }
+   ]
+  },
+  {
+   "slug": "radish",
+   "sci": "Raphanus sativus",
+   "common": "Radish and daikon",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "Small salad radishes are ready in a month. Daikon, the long white Asian radish, takes two and is sown mainly in fall.",
+   "habit": "vegetable",
+   "plant": "Direct seed March to May or September to October.",
+   "mg": "https://ucanr.edu/node/137347"
+  },
+  {
+   "slug": "fava-bean",
+   "sci": "Vicia faba",
+   "common": "Fava bean",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean and southwest Asia)",
+   "summary": "A cool-season bean sown in fall, also grown as a winter cover crop that adds nitrogen to the soil.",
+   "habit": "vegetable",
+   "plant": "Direct seed in February or August to September.",
+   "mg": "https://ucanr.edu/node/137368",
+   "varieties": [
+    {
+     "name": "Robin Hood"
+    },
+    {
+     "name": "Vroma"
+    },
+    {
+     "name": "Windsor"
+    }
+   ]
+  },
+  {
+   "slug": "gai-lan",
+   "sci": "Brassica oleracea Alboglabra Group",
+   "common": "Gai lan",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "Chinese broccoli, grown for its thick stems, leaves and small flower heads.",
+   "habit": "vegetable",
+   "plant": "Transplant February to April or August to September.",
+   "mg": "https://ucanr.edu/node/157905"
+  },
+  {
+   "slug": "garlic",
+   "sci": "Allium sativum",
+   "common": "Garlic",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central Asia)",
+   "summary": "Cloves go in during fall and the bulbs are lifted in early summer. Gilroy, at the south end of the county, calls itself the garlic capital of the world.",
+   "habit": "vegetable",
+   "plant": "Plant mid-October through November.",
+   "mg": "https://ucanr.edu/node/137363",
+   "varieties": [
+    {
+     "name": "California Early White"
+    },
+    {
+     "name": "California Late White"
+    },
+    {
+     "name": "Chesnok Red"
+    },
+    {
+     "name": "Inchelium Red"
+    },
+    {
+     "name": "Music"
+    },
+    {
+     "name": "Spanish Benitee"
+    },
+    {
+     "name": "Susanville"
+    },
+    {
+     "name": "Burgundy"
+    },
+    {
+     "name": "Georgia Crystal"
+    },
+    {
+     "name": "Rosewood"
+    }
+   ]
+  },
+  {
+   "slug": "kale",
+   "sci": "Brassica oleracea and B. napus",
+   "common": "Kale",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A hardy leaf cabbage picked from the bottom up all winter. Frost sweetens it.",
+   "habit": "vegetable",
+   "plant": "Transplant February to April or September to October.",
+   "mg": "https://ucanr.edu/node/137370",
+   "varieties": [
+    {
+     "name": "Dazzling Blue"
+    },
+    {
+     "name": "Lacinato"
+    },
+    {
+     "name": "Premier Blend"
+    },
+    {
+     "name": "Red Russian"
+    },
+    {
+     "name": "Tuscan Baby Leaf"
+    },
+    {
+     "name": "Wild Garden Frills"
+    },
+    {
+     "name": "Tronchuda Beira"
+    }
+   ]
+  },
+  {
+   "slug": "kohlrabi",
+   "sci": "Brassica oleracea Gongylodes Group",
+   "common": "Kohlrabi",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (northern Europe)",
+   "summary": "A cabbage relative grown for its swollen, crisp, turnip-like stem.",
+   "habit": "vegetable",
+   "plant": "Plant February to March or September to October.",
+   "mg": "https://ucanr.edu/node/137371",
+   "varieties": [
+    {
+     "name": "Kohlrabi Duo"
+    },
+    {
+     "name": "Early Purple Vienna"
+    },
+    {
+     "name": "Kohlibri"
+    },
+    {
+     "name": "White Vienna"
+    }
+   ]
+  },
+  {
+   "slug": "leek",
+   "sci": "Allium ampeloprasum Porrum Group",
+   "common": "Leek",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A mild onion relative grown for its long white shank, planted in late summer and pulled through winter.",
+   "habit": "vegetable",
+   "plant": "Transplant August to September.",
+   "mg": "https://ucanr.edu/node/137372",
+   "varieties": [
+    {
+     "name": "Carentan"
+    }
+   ]
+  },
+  {
+   "slug": "lettuce",
+   "sci": "Lactuca sativa",
+   "common": "Lettuce",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "The main cool-season salad crop, in butterhead, romaine, crisphead and loose-leaf forms. It bolts and turns bitter in summer heat.",
+   "habit": "vegetable",
+   "plant": "Plant February to April or September to October.",
+   "mg": "https://ucanr.edu/node/137338",
+   "varieties": [
+    {
+     "name": "Blushed Butter Cos"
+    },
+    {
+     "name": "Buttercrunch"
+    },
+    {
+     "name": "Cardinale"
+    },
+    {
+     "name": "Cimarron"
+    },
+    {
+     "name": "Flame"
+    },
+    {
+     "name": "Little Gem"
+    },
+    {
+     "name": "Queen of Crunch"
+    },
+    {
+     "name": "Rhapsody"
+    },
+    {
+     "name": "Tom Thumb"
+    },
+    {
+     "name": "Yugoslavian Red"
+    },
+    {
+     "name": "Black-Seeded Simpson"
+    },
+    {
+     "name": "Brune d'Hiver"
+    },
+    {
+     "name": "Canasta"
+    },
+    {
+     "name": "Capitaine"
+    },
+    {
+     "name": "Esmeralda"
+    },
+    {
+     "name": "Jericho"
+    },
+    {
+     "name": "Loma"
+    },
+    {
+     "name": "Marvel of Four Seasons"
+    },
+    {
+     "name": "Merlot"
+    },
+    {
+     "name": "Nancy"
+    },
+    {
+     "name": "Nevada"
+    },
+    {
+     "name": "Oakleaf"
+    },
+    {
+     "name": "Prizehead"
+    },
+    {
+     "name": "Red Ridinghood"
+    },
+    {
+     "name": "Sangria"
+    },
+    {
+     "name": "Sierra"
+    }
+   ]
+  },
+  {
+   "slug": "mache",
+   "sci": "Valerianella locusta",
+   "common": "Mâche",
+   "kingdom": "Plants",
+   "family": "Honeysuckle family (Caprifoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Corn salad: small, tender rosettes with a nutty taste, grown through the coldest months.",
+   "habit": "vegetable",
+   "plant": "Sow August through October.",
+   "mg": "https://ucanr.edu/node/137391",
+   "varieties": [
+    {
+     "name": "Big-Seeded"
+    },
+    {
+     "name": "D'Etampes"
+    },
+    {
+     "name": "Gala"
+    },
+    {
+     "name": "Vit"
+    }
+   ]
+  },
+  {
+   "slug": "mustard-greens",
+   "sci": "Brassica juncea and B. rapa",
+   "common": "Mustard greens",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "Fast, peppery cool-season greens, including mizuna and komatsuna.",
+   "habit": "vegetable",
+   "plant": "Plant February to April or September to October.",
+   "mg": "https://ucanr.edu/node/137373",
+   "varieties": [
+    {
+     "name": "Komatsuna"
+    },
+    {
+     "name": "Red Giant"
+    },
+    {
+     "name": "Ruby Streaks"
+    },
+    {
+     "name": "Spicy Green"
+    },
+    {
+     "name": "Florida Broadleaf"
+    },
+    {
+     "name": "Mizuna"
+    },
+    {
+     "name": "Southern Giant Curled"
+    }
+   ]
+  },
+  {
+   "slug": "onion",
+   "sci": "Allium cepa",
+   "common": "Onion",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central Asia)",
+   "summary": "Bulb onions are set out in late fall and harvested the next summer. The same plants pulled young are green onions.",
+   "habit": "vegetable",
+   "plant": "Transplant bulb onions November to December; green onions March through October.",
+   "mg": "https://ucanr.edu/node/137339",
+   "varieties": [
+    {
+     "name": "Early Red Burger",
+     "group": "Bulb onions"
+    },
+    {
+     "name": "Torpedo Rossa Lunga di Firenze",
+     "group": "Bulb onions"
+    },
+    {
+     "name": "Sierra Blanca",
+     "group": "Bulb onions"
+    },
+    {
+     "name": "Early Yellow Globe",
+     "group": "Bulb onions"
+    },
+    {
+     "name": "Fiesta",
+     "group": "Bulb onions"
+    },
+    {
+     "name": "Granex",
+     "group": "Bulb onions"
+    },
+    {
+     "name": "Grano",
+     "group": "Bulb onions"
+    },
+    {
+     "name": "Stockton Red",
+     "group": "Bulb onions"
+    },
+    {
+     "name": "Yellow Sweet Spanish",
+     "group": "Bulb onions"
+    },
+    {
+     "name": "Southport White Globe",
+     "group": "Green onions"
+    },
+    {
+     "name": "White Lisbon",
+     "group": "Green onions"
+    },
+    {
+     "name": "White Sweet Spanish",
+     "group": "Green onions"
+    }
+   ]
+  },
+  {
+   "slug": "parsnip",
+   "sci": "Pastinaca sativa",
+   "common": "Parsnip",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and western Asia)",
+   "summary": "A long, sweet, cream-colored root sown in winter and left in the ground for months.",
+   "habit": "vegetable",
+   "plant": "Direct seed January to March, or in September.",
+   "mg": "https://ucanr.edu/node/137357"
+  },
+  {
+   "slug": "pea",
+   "sci": "Pisum sativum",
+   "common": "Peas",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean and southwest Asia)",
+   "summary": "Shelling, snow and sugar snap peas for the cool season. Fall plantings escape the powdery mildew that hits spring ones.",
+   "habit": "vegetable",
+   "plant": "Direct seed February to March or August to September.",
+   "mg": "https://ucanr.edu/node/137358",
+   "varieties": [
+    {
+     "name": "Little Marvel",
+     "group": "Shelling"
+    },
+    {
+     "name": "Tall Telephone",
+     "group": "Shelling"
+    },
+    {
+     "name": "Maestro",
+     "group": "Shelling"
+    },
+    {
+     "name": "Mammoth Melting Sugar",
+     "group": "Snow"
+    },
+    {
+     "name": "Oregon Sugar Pod II",
+     "group": "Snow"
+    },
+    {
+     "name": "Super Sugar Snap",
+     "group": "Snap"
+    }
+   ]
+  },
+  {
+   "slug": "rutabaga",
+   "sci": "Brassica napus Napobrassica Group",
+   "common": "Rutabaga",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (northern Europe)",
+   "summary": "A large, yellow-fleshed root for fall sowing and winter harvest.",
+   "habit": "vegetable",
+   "plant": "Direct seed August to September.",
+   "mg": "https://ucanr.edu/node/137188"
+  },
+  {
+   "slug": "shallot",
+   "sci": "Allium cepa Aggregatum Group",
+   "common": "Shallot",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central Asia)",
+   "summary": "A mild multiplier onion: each planted bulb divides into a cluster.",
+   "habit": "vegetable",
+   "plant": "Plant fall through spring.",
+   "mg": "https://ucanr.edu/node/170942",
+   "varieties": [
+    {
+     "name": "Dutch Red"
+    },
+    {
+     "name": "Dutch Yellow"
+    },
+    {
+     "name": "French Grey"
+    },
+    {
+     "name": "French Red"
+    }
+   ]
+  },
+  {
+   "slug": "sorrel",
+   "sci": "Rumex acetosa and R. scutatus",
+   "common": "Sorrel",
+   "kingdom": "Plants",
+   "family": "Buckwheat family (Polygonaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A lemony perennial green. French sorrel, with small shield-shaped leaves, is the one preferred in the kitchen.",
+   "habit": "vegetable",
+   "plant": "Sow or transplant in spring; divide in spring or fall.",
+   "mg": "https://ucanr.edu/node/137233",
+   "varieties": [
+    {
+     "name": "Garden sorrel"
+    },
+    {
+     "name": "French sorrel",
+     "note": "preferred for cooking"
+    },
+    {
+     "name": "Red-veined sorrel"
+    }
+   ]
+  },
+  {
+   "slug": "spinach",
+   "sci": "Spinacia oleracea",
+   "common": "Spinach",
+   "kingdom": "Plants",
+   "family": "Amaranth family (Amaranthaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central and southwest Asia)",
+   "summary": "A cool-season green that bolts as days lengthen. New Zealand spinach, an unrelated plant, fills in through summer.",
+   "habit": "vegetable",
+   "plant": "Plant February to April or September to October.",
+   "mg": "https://ucanr.edu/node/137362",
+   "varieties": [
+    {
+     "name": "Oriental Giant"
+    },
+    {
+     "name": "Regiment"
+    },
+    {
+     "name": "America"
+    },
+    {
+     "name": "Bloomsdale Longstanding"
+    },
+    {
+     "name": "Giant Nobel"
+    },
+    {
+     "name": "Tyee"
+    },
+    {
+     "name": "Viroflay"
+    },
+    {
+     "name": "New Zealand"
+    }
+   ]
+  },
+  {
+   "slug": "turnip",
+   "sci": "Brassica rapa Rapa Group",
+   "common": "Turnip",
+   "kingdom": "Plants",
+   "family": "Mustard family (Brassicaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and western Asia)",
+   "summary": "A quick cool-season root with edible greens. The small white Japanese kinds are sweet enough to eat raw.",
+   "habit": "vegetable",
+   "plant": "Plant February to April or September to October.",
+   "mg": "https://ucanr.edu/node/137392",
+   "varieties": [
+    {
+     "name": "Golden Globe"
+    },
+    {
+     "name": "De Milan"
+    },
+    {
+     "name": "Scarlet Queen"
+    },
+    {
+     "name": "White Lady"
+    }
+   ]
+  },
+  {
+   "slug": "basil",
+   "sci": "Ocimum basilicum",
+   "common": "Basil",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical Asia and Africa)",
+   "summary": "The summer herb: a tender annual that sulks until nights are warm. Pinch out the flower spikes to keep leaves coming.",
+   "habit": "herb",
+   "plant": "Warm-season annual.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [
+    {
+     "name": "Genoa"
+    },
+    {
+     "name": "Red Rubin"
+    },
+    {
+     "name": "Fino Verde"
+    },
+    {
+     "name": "Lemon"
+    },
+    {
+     "name": "Siam Queen"
+    }
+   ]
+  },
+  {
+   "slug": "chervil",
+   "sci": "Anthriscus cerefolium",
+   "common": "Chervil",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Caucasus)",
+   "summary": "A delicate, ferny annual with a mild anise flavor, for cool weather and part shade.",
+   "habit": "herb",
+   "plant": "Annual.",
+   "mg": "https://ucanr.edu/media/260360"
+  },
+  {
+   "slug": "chives",
+   "sci": "Allium schoenoprasum and A. tuberosum",
+   "common": "Chives and garlic chives",
+   "kingdom": "Plants",
+   "family": "Amaryllis family (Amaryllidaceae)",
+   "origin": "planted",
+   "originText": "Planted (Eurasia)",
+   "summary": "Clumping perennial onions cut like grass. Chives have round leaves and lilac flowers; garlic chives have flat leaves and white flowers.",
+   "habit": "herb",
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360"
+  },
+  {
+   "slug": "cilantro",
+   "sci": "Coriandrum sativum",
+   "common": "Cilantro",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean and southwest Asia)",
+   "summary": "Leaves are cilantro; seeds are coriander. It bolts fast in heat, so sow a little every few weeks in the cool season.",
+   "habit": "herb",
+   "plant": "Cool-season annual.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [
+    {
+     "name": "Slow Bolt"
+    }
+   ]
+  },
+  {
+   "slug": "dill",
+   "sci": "Anethum graveolens",
+   "common": "Dill",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean and southwest Asia)",
+   "summary": "A feathery annual grown for leaves and seeds. It reseeds itself, and its flowers draw beneficial insects.",
+   "habit": "herb",
+   "plant": "Cool-season annual.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [
+    {
+     "name": "Dukat",
+     "note": "for leaves"
+    },
+    {
+     "name": "Mammoth",
+     "note": "for seeds"
+    },
+    {
+     "name": "Bouquet",
+     "note": "for seeds"
+    }
+   ]
+  },
+  {
+   "slug": "lemon-balm",
+   "sci": "Melissa officinalis",
+   "common": "Lemon balm",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Europe)",
+   "summary": "A lemon-scented perennial of the mint family that seeds around freely.",
+   "habit": "herb",
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360"
+  },
+  {
+   "slug": "lovage",
+   "sci": "Levisticum officinale",
+   "common": "Lovage",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Europe and southwest Asia)",
+   "summary": "A tall perennial that tastes like strong celery.",
+   "habit": "herb",
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360"
+  },
+  {
+   "slug": "marjoram",
+   "sci": "Origanum majorana",
+   "common": "Sweet marjoram",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern Mediterranean)",
+   "summary": "A soft, gray-green, sweet-scented relative of oregano, tender to hard frost.",
+   "habit": "herb",
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360"
+  },
+  {
+   "slug": "garden-mints",
+   "sci": "Mentha ×piperita and relatives",
+   "common": "Garden mints",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "Peppermint, apple, chocolate and other mints. All spread aggressively by runners and are best kept in pots.",
+   "habit": "herb",
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [
+    {
+     "name": "Peppermint"
+    },
+    {
+     "name": "Bergamot mint"
+    },
+    {
+     "name": "Apple mint"
+    },
+    {
+     "name": "Chocolate mint"
+    }
+   ]
+  },
+  {
+   "slug": "oregano",
+   "sci": "Origanum vulgare",
+   "common": "Oregano",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A spreading, drought-tolerant perennial. Greek oregano is the strongest-flavored form.",
+   "habit": "herb",
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360"
+  },
+  {
+   "slug": "parsley",
+   "sci": "Petroselinum crispum",
+   "common": "Parsley",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A biennial grown as an annual: leafy the first year, bolting the next spring.",
+   "habit": "herb",
+   "plant": "Biennial; transplant any time of year.",
+   "mg": "https://ucanr.edu/site/uc-master-gardeners-santa-clara-county/parsley",
+   "varieties": [
+    {
+     "name": "Italian Flat Leaf"
+    },
+    {
+     "name": "Italian Gigante"
+    },
+    {
+     "name": "Moss Curled"
+    }
+   ]
+  },
+  {
+   "slug": "culinary-sage",
+   "sci": "Salvia officinalis",
+   "common": "Garden sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "The gray-leaved kitchen sage, a small evergreen shrub for full sun and dry soil.",
+   "habit": "herb",
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [
+    {
+     "name": "Berggarten"
+    },
+    {
+     "name": "Tricolor"
+    },
+    {
+     "name": "Purple"
+    },
+    {
+     "name": "Golden"
+    }
+   ]
+  },
+  {
+   "slug": "summer-savory",
+   "sci": "Satureja hortensis",
+   "common": "Summer savory",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A slender annual with a peppery, thyme-like flavor, the classic herb for beans.",
+   "habit": "herb",
+   "plant": "Warm-season annual.",
+   "mg": "https://ucanr.edu/media/260360"
+  },
+  {
+   "slug": "winter-savory",
+   "sci": "Satureja montana",
+   "common": "Winter savory",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Europe)",
+   "summary": "A low, woody, evergreen perennial, stronger and sharper than summer savory.",
+   "habit": "herb",
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360",
+   "varieties": [
+    {
+     "name": "Creeping winter savory"
+    },
+    {
+     "name": "Pink savory"
+    }
+   ]
+  },
+  {
+   "slug": "tarragon",
+   "sci": "Artemisia dracunculus",
+   "common": "French tarragon",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (Eurasia)",
+   "summary": "A perennial with narrow, anise-flavored leaves. True French tarragon sets no seed and is grown from divisions; it dies back in winter.",
+   "habit": "herb",
+   "plant": "Perennial.",
+   "mg": "https://ucanr.edu/media/260360"
   }
  ]
 }

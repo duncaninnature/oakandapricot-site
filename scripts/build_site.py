@@ -235,6 +235,19 @@ for p in pages:
         body += f"""
     <p class="nurs">{nursery_line(p["nursery"])} Stock changes, so call ahead.</p>
 """
+    if p.get("mg"):
+        vrows, grp = "", None
+        for c in p.get("varieties", []):
+            if c.get("group") and c["group"] != grp:
+                grp = c["group"]; vrows += f'<li class="cg">{fmt_sci(grp) if grp.startswith("Cucurbita ") else E(grp)}</li>'
+            vrows += f'<li><b>{E(c["name"])}</b>{" · " + E(c["note"]) if c.get("note") else ""}</li>'
+        body += f"""
+    <h2>Growing it in Santa Clara County</h2>
+    <p><b>When to plant:</b> {E(p["plant"])}</p>
+""" + (f"""    <p><b>Varieties that do well here:</b></p>
+    <ul class="cv">{vrows}</ul>
+""" if vrows else "") + f"""    <p class="nurs">Planting times and varieties from the <a href="{E(p["mg"])}" target="_blank" rel="noopener">UC Master Gardeners of Santa Clara County</a>, based on their trials and taste tests. Many other varieties also do well here.</p>
+"""
     if cards:
         body += f"""
     <h2>On Oak &amp; Apricot</h2>
@@ -267,8 +280,8 @@ lis = ""
 for L, ps in groups.items():
     lis += f'    <h3 class="letter">{L}</h3>\n    <ul class="az">\n'
     for p in ps:
-        hay = E((p["common"] + " " + p["sci"] + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []))).lower())
-        lis += (f'      <li data-o="{p["origin"]}" data-seen="{1 if p.get("seen") else 0}" data-n="{1 if p.get("nursery") else 0}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
+        hay = E((p["common"] + " " + p["sci"] + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
+        lis += (f'      <li data-o="{p["origin"]}" data-seen="{1 if p.get("seen") else 0}" data-n="{1 if p.get("nursery") else 0}" data-e="{1 if p.get("habit") in ("vegetable", "herb") or p.get("mg") else 0}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
                 f'<span class="az-sci">{fmt_sci(p["sci"])}</span></a><span class="tag {p["origin"]}">{E(p["origin"].capitalize())}</span></li>\n')
     lis += "    </ul>\n"
 counts = collections.Counter(p["origin"] for p in pages)
@@ -295,6 +308,8 @@ n = len(pages)
 nseen = sum(1 for p in pages if p.get("seen"))
 nnurs = sum(1 for p in pages if p.get("nursery"))
 NURS_CHIP = f'    <label class="seenbox"><input type="checkbox" id="nurs"> Only plants listed by local nurseries ({nnurs})</label>\n'
+nveg = sum(1 for p in pages if p.get('habit') in ('vegetable', 'herb') or p.get('mg'))
+NURS_CHIP += f'    <label class="seenbox"><input type="checkbox" id="veg"> Only vegetables and herbs ({nveg})</label>\n'
 SEEN_CHIP = (f'    <label class="seenbox"><input type="checkbox" id="seen"> Only plants I\'ve seen in the county ({nseen})</label>\n' if nseen else "")
 idx_body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
@@ -302,7 +317,7 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
     <h1>Santa Clara County Species List</h1>
     <p class="lede">Every plant on Oak &amp; Apricot in one place: what it is, where it comes from, and links to key it out, eat it or learn more. Wild, naturalized and planted species from the Valley floor to the hills.</p>
     <div class="branches" aria-label="Branches"><span class="on">Plants · {n}</span><span class="off">Fungi · later</span><span class="off">Animals · later</span></div>
-    <input type="search" id="q" placeholder="Search by common, scientific or cultivar name" aria-label="Search species">
+    <input type="search" id="q" placeholder="Search by common, scientific or variety name" aria-label="Search species">
     <div class="filter" role="group" aria-label="Filter by origin">
       <button type="button" data-o="all" aria-pressed="true">All</button>
       <button type="button" data-o="native" aria-pressed="false">Native {counts["native"]}</button>
@@ -316,11 +331,11 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
       const picked = new Set(), q = document.getElementById("q"), sb = document.getElementById("seen");
       const seenOnly = () => !!(sb && sb.checked);
       if (sb) sb.addEventListener("change", () => apply());
-      const nb = document.getElementById("nurs"); nb.addEventListener("change", () => apply());
+      const nb = document.getElementById("nurs"); nb.addEventListener("change", () => apply()); const vb = document.getElementById("veg"); vb.addEventListener("change", () => apply());
       function apply() {{
         const t = q.value.trim().toLowerCase(); let n = 0;
         document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
-        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!seenOnly() || li.dataset.seen === "1") && (!nb.checked || li.dataset.n === "1"); li.classList.toggle("hide", !ok); if (ok) n++; }});
+        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!seenOnly() || li.dataset.seen === "1") && (!nb.checked || li.dataset.n === "1") && (!vb.checked || li.dataset.e === "1"); li.classList.toggle("hide", !ok); if (ok) n++; }});
         document.querySelectorAll("ul.az").forEach(ul => {{ const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); }});
         document.getElementById("shown").textContent = n + " of {n} species";
       }}
