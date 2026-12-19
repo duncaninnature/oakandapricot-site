@@ -98,7 +98,8 @@
     "sp": "wi"
    },
    "seen": false,
-   "nursery": ["wt"]
+   "nursery": ["wt"],
+   "eth": {"page": "acorns", "label": "acorns"}
   },
   {
    "slug": "canyon-live-oak",
@@ -144,7 +145,8 @@
     "sp": "du"
    },
    "seen": false,
-   "nursery": ["wt"]
+   "nursery": ["wt"],
+   "eth": {"page": "acorns", "label": "acorns"}
   },
   {
    "slug": "cork-oak",
@@ -161,7 +163,8 @@
    },
    "seen": true,
    "sjTrees": 1738,
-   "nursery": ["ocf", "wt"]
+   "nursery": ["ocf", "wt"],
+   "eth": {"page": "acorns", "label": "acorns"}
   },
   {
    "slug": "holm-oak",
@@ -178,7 +181,8 @@
    },
    "seen": true,
    "sjTrees": 4988,
-   "nursery": ["wt"]
+   "nursery": ["wt"],
+   "eth": {"page": "acorns", "label": "acorns"}
   },
   {
    "slug": "southern-live-oak",
@@ -704,7 +708,8 @@
     "sp": "sa"
    },
    "seen": false,
-   "nursery": ["wt"]
+   "nursery": ["wt"],
+   "eth": {"page": "gray-pine", "label": "pine nuts"}
   },
   {
    "slug": "knobcone-pine",
@@ -950,7 +955,8 @@
    },
    "seen": true,
    "sjTrees": 40,
-   "nursery": ["ocf", "wt"]
+   "nursery": ["ocf", "wt"],
+   "eth": {"page": "bigleaf-maple", "label": "flowers"}
   },
   {
    "slug": "box-elder",
@@ -4332,7 +4338,8 @@
    "sjTrees": 730,
    "seen": true,
    "nursery": ["wt"],
-   "cultivars": [{"name": "Twisty Baby®"}, {"name": "'Frisia'"}]
+   "cultivars": [{"name": "Twisty Baby®"}, {"name": "'Frisia'"}],
+   "eth": {"page": "black-locust", "label": "flowers"}
   },
   {
    "slug": "mayten",
@@ -4411,7 +4418,8 @@
    "sjTrees": 569,
    "seen": true,
    "nursery": ["wt"],
-   "cultivars": [{"name": "'Chandler'"}]
+   "cultivars": [{"name": "'Chandler'"}],
+   "eth": {"page": "english-walnut", "label": "walnuts"}
   },
   {
    "slug": "brisbane-box",
@@ -4551,7 +4559,8 @@
    "sjTrees": 394,
    "seen": true,
    "nursery": ["sw", "wt"],
-   "cultivars": [{"name": "'Hass'", "note": "the standard black-skinned avocado"}, {"name": "'Lamb Hass'", "note": "larger, later Hass type"}, {"name": "'Reed'", "note": "large, round, green, summer"}, {"name": "'Sir Prize'", "note": "early, cold-tolerant Hass type"}, {"name": "'Carmen'", "note": "Hass type that can crop twice a year"}, {"name": "'Fuerte'"}, {"name": "'Gem'"}, {"name": "'Holiday'"}, {"name": "'Mexicola Grande'"}, {"name": "'Mexicola'"}, {"name": "'Nabal'"}, {"name": "'Pinkerton'"}, {"name": "'Stewart'"}, {"name": "'Zutano'"}]
+   "cultivars": [{"name": "'Hass'", "note": "the standard black-skinned avocado"}, {"name": "'Lamb Hass'", "note": "larger, later Hass type"}, {"name": "'Reed'", "note": "large, round, green, summer"}, {"name": "'Sir Prize'", "note": "early, cold-tolerant Hass type"}, {"name": "'Carmen'", "note": "Hass type that can crop twice a year"}, {"name": "'Fuerte'"}, {"name": "'Gem'"}, {"name": "'Holiday'"}, {"name": "'Mexicola Grande'"}, {"name": "'Mexicola'"}, {"name": "'Nabal'"}, {"name": "'Pinkerton'"}, {"name": "'Stewart'"}, {"name": "'Zutano'"}],
+   "eth": {"page": "avocado", "label": "avocados"}
   },
   {
    "slug": "brazilian-pepper-tree",
@@ -4749,7 +4758,8 @@
    "summary": "A blue-green oak native to Southern California, planted here as a drought-tolerant street tree. Leaves are flat, leathery and mostly smooth-edged.",
    "sjTrees": 165,
    "seen": true,
-   "nursery": ["wt"]
+   "nursery": ["wt"],
+   "eth": {"page": "acorns", "label": "acorns"}
   },
   {
    "slug": "blackwood-acacia",
@@ -4986,7 +4996,8 @@
    "originText": "Planted (Channel Islands native)",
    "summary": "A rare evergreen oak native only to the Channel Islands and Guadalupe Island, planted here as a street tree. Its leathery leaves have prominent parallel veins and woolly undersides.",
    "sjTrees": 84,
-   "nursery": ["ocf", "wt"]
+   "nursery": ["ocf", "wt"],
+   "eth": {"page": "acorns", "label": "acorns"}
   },
   {
    "slug": "northern-catalpa",
@@ -5291,7 +5302,8 @@
    "sjTrees": 36,
    "seen": true,
    "nursery": ["ocf", "wt"],
-   "cultivars": [{"name": "'Bartlett'", "note": "the standard summer pear"}, {"name": "'Bosc'"}, {"name": "'D'Anjou'"}, {"name": "'Warren'"}, {"name": "Asian '20th Century'"}, {"name": "Asian 'Hosui'"}]
+   "cultivars": [{"name": "'Bartlett'", "note": "the standard summer pear"}, {"name": "'Bosc'"}, {"name": "'D'Anjou'"}, {"name": "'Warren'"}, {"name": "Asian '20th Century'"}, {"name": "Asian 'Hosui'"}],
+   "eth": {"page": "pear", "label": "pears"}
   },
   {
    "slug": "western-redcedar",
@@ -5816,7 +5828,8 @@
    "originText": "Native",
    "summary": "A deciduous shrub of shady canyons that hangs with pink flower clusters in late winter, an early nectar source for hummingbirds.",
    "nursery": ["ocf", "wt"],
-   "cultivars": [{"name": "'King Edward VII'"}, {"name": "'White Icicle'"}, {"name": "'Claremont'"}, {"name": "'Spring Showers'"}]
+   "cultivars": [{"name": "'King Edward VII'"}, {"name": "'White Icicle'"}, {"name": "'Claremont'"}, {"name": "'Spring Showers'"}],
+   "eth": {"page": "wild-currants", "label": "berries"}
   },
   {
    "slug": "catalina-currant",
@@ -5840,7 +5853,8 @@
    "summary": "A shrub with broad, white-felted, strongly aromatic leaves and tall wands of white flowers. It is sacred to many Southern California peoples, and wild plants are threatened by poaching for smudge bundles, so buy nursery-grown plants.",
    "nursery": [
     "ocf"
-   ]
+   ],
+   "eth": {"page": "white-sage", "label": "leaves"}
   },
   {
    "slug": "cleveland-sage",
@@ -5868,7 +5882,8 @@
      "name": "'Bee's Bliss'",
      "note": "gray, wide-spreading groundcover hybrid"
     }
-   ]
+   ],
+   "eth": {"page": "cleveland-sage", "label": "leaves"}
   },
   {
    "slug": "purple-sage",
@@ -6233,7 +6248,8 @@
    "summary": "The camellia whose young leaves are made into tea: a dense evergreen shrub with small, nodding white flowers in fall.",
    "nursery": [
     "sw"
-   ]
+   ],
+   "eth": {"page": "tea-plant", "label": "tea leaves"}
   },
   {
    "slug": "bigleaf-hydrangea",
@@ -6737,7 +6753,8 @@
    "summary": "A lanky deciduous shrub whose narrow, rough leaves have the strongest lemon scent of any herb, used for tea and desserts. Sold also as Aloysia triphylla.",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "lemon-verbena", "label": "leaves for tea"}
   },
   {
    "slug": "blue-hibiscus",
@@ -6952,7 +6969,8 @@
     {
      "name": "DownHome Harvest® Takes The Cake®"
     }
-   ]
+   ],
+   "eth": {"page": "blueberry", "label": "blueberries"}
   },
   {
    "slug": "angels-trumpet",
@@ -7423,7 +7441,8 @@
    "nursery": [
     "wt"
    ],
-   "cultivars": []
+   "cultivars": [],
+   "eth": {"page": "hazelnut", "label": "hazelnuts", "primary": true}
   },
   {
    "slug": "hazels",
@@ -7445,7 +7464,8 @@
      "name": "C. colurna",
      "note": "Turkish hazel"
     }
-   ]
+   ],
+   "eth": {"page": "hazelnut", "label": "hazelnuts"}
   },
   {
    "slug": "bearberry-cotoneaster",
@@ -7759,7 +7779,8 @@
    "nursery": [
     "wt"
    ],
-   "cultivars": [{"name": "'Tropic Pink'"}]
+   "cultivars": [{"name": "'Tropic Pink'"}],
+   "eth": {"page": "guava", "label": "guavas"}
   },
   {
    "slug": "kentucky-coffeetree",
@@ -8181,7 +8202,8 @@
      "name": "M. repens",
      "note": "creeping Oregon grape"
     }
-   ]
+   ],
+   "eth": {"page": "oregon-grape", "label": "berries"}
   },
   {
    "slug": "chaparral-mallow",
@@ -8213,7 +8235,8 @@
    "nursery": [
     "wt"
    ],
-   "cultivars": [{"name": "'Prairifire'"}, {"name": "'Robinson'"}, {"name": "'Spring Snow'"}]
+   "cultivars": [{"name": "'Prairifire'"}, {"name": "'Robinson'"}, {"name": "'Spring Snow'"}],
+   "eth": {"page": "apple", "label": "crabapples"}
   },
   {
    "slug": "honey-bush",
@@ -8380,7 +8403,8 @@
    "summary": "An oak relative of the Santa Cruz Mountains with leathery, toothed leaves and acorns in bristly cups. Its acorns were a preferred food of California peoples. Sudden oak death has killed many.",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "acorns", "label": "acorns"}
   },
   {
    "slug": "osmanthus",
@@ -8728,7 +8752,8 @@
    "summary": "A deciduous white oak with round-lobed, glossy leaves and furrowed gray bark. Mostly a tree of the Northwest, it reaches its southern limit in scattered stands in the Santa Cruz Mountains.",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "acorns", "label": "acorns"}
   },
   {
    "slug": "trade-oaks",
@@ -8891,7 +8916,8 @@
    "summary": "A dense coastal shrub with leathery leaves and sticky red fruits with a sour coating, once soaked to make a tart drink.",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "lemonade-berry", "label": "berries for lemonade", "primary": true}
   },
   {
    "slug": "sugar-bush",
@@ -8904,7 +8930,8 @@
    "summary": "A large, rounded chaparral shrub with glossy leaves folded like a taco and pink-and-white flower clusters.",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "lemonade-berry", "label": "berries for lemonade"}
   },
   {
    "slug": "currants",
@@ -8925,7 +8952,8 @@
     {
      "name": "Jostaberry"
     }
-   ]
+   ],
+   "eth": {"page": "currants", "label": "currants"}
   },
   {
    "slug": "golden-currant",
@@ -8939,7 +8967,8 @@
    "nursery": [
     "wt"
    ],
-   "cultivars": []
+   "cultivars": [],
+   "eth": {"page": "wild-currants", "label": "berries"}
   },
   {
    "slug": "canyon-gooseberry",
@@ -8952,7 +8981,8 @@
    "summary": "A prickly shrub of shady canyons with small, hanging, fuchsia-like maroon-and-white flowers in late winter and bristly berries.",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "wild-currants", "label": "berries"}
   },
   {
    "slug": "matilija-poppy",
@@ -9182,7 +9212,8 @@
    "summary": "A shrub of redwood and mixed evergreen forest with small, glossy, toothed leaves, pink bell flowers and small black berries that are among the best wild fruit in the county.",
    "nursery": [
     "wt"
-   ]
+   ],
+   "eth": {"page": "evergreen-huckleberry", "label": "huckleberries"}
   },
   {
    "slug": "viburnums",
