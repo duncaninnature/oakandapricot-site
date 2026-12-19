@@ -1100,7 +1100,7 @@ function render(){
  $('msg').innerHTML=alive.length===1?`<div class="msg one">Down to one: <i>${esc(full(d.sp[alive[0]][0]))}</i>${xl(alive[0])}</div>`:alive.length===0&&active.length?'<div class="msg none">Nothing fits. Recheck an answer, or a character value may be off.</div>':'';
  const sorted=[...alive,...active.filter(s=>kills[s].length)];
  $('spList').innerHTML=sorted.map(s=>{const [ep,cn,nat,note,src]=d.sp[s],dead=kills[s].length;
-  const prof=S.open===s?`<div class="prof"><p>${esc(note)}</p><p style="font-size:13px;color:var(--mute)">Source: ${esc(src||'')}</p>${refLinks(ep)}${xl(s)}<dl>${d.q.map(q=>`<dt>${esc(q[2].split('?')[0])}</dt><dd>${L[val(q,s)]||'Unknown'}</dd>`).join('')}</dl><button type="button" class="pclose" data-sp="${s}" aria-label="Close ${esc(cn)}">Close</button></div>`:'';
+  const prof=S.open===s?`<div class="prof"><p>${esc(note)}</p><p style="font-size:13px;color:var(--mute)">Source: ${esc(src||'')}</p>${refLinks(ep,nat)}${xl(s)}<dl>${d.q.map(q=>`<dt>${esc(q[2].split('?')[0])}</dt><dd>${L[val(q,s)]||'Unknown'}</dd>`).join('')}</dl><button type="button" class="pclose" data-sp="${s}" aria-label="Close ${esc(cn)}">Close</button></div>`:'';
   return `<li class="${dead?'dead':alive.length===1?'win':''}"><button type="button" data-sp="${s}" aria-expanded="${S.open===s}"><span><i>${esc(ab(ep))}</i><br><span style="font-size:14px">${esc(cn)}</span></span><span class="tag">${esc(d.tags[nat])}</span><small>${dead?'Ruled out by: '+esc(kills[s].map(q=>q[0]).join(', ')):''}</small></button>${prof}</li>`}).join('');
  // question usefulness among survivors
  const score=q=>{const yk=alive.filter(s=>val(q,s)!=='n').length,nk=alive.filter(s=>val(q,s)!=='y').length;return [alive.length-yk,alive.length-nk]};
@@ -1143,8 +1143,9 @@ $('oBest').onclick=()=>{S.order='best';render()};
 $('oPart').onclick=()=>{S.order='part';render()};
 // ---- Reference links
 const taxon=ep=>full(ep).replace(/\s*\(.*?\)/g,'').replace(/'[^']*'/g,'').split(' / ')[0].replace(/\s+/g,' ').trim();
-function refLinks(ep){const t=taxon(ep),q=encodeURIComponent(t),p=q.replace(/%20/g,'+');
- const R=[['Jepson eFlora','https://ucjeps.berkeley.edu/eflora/search_eflora.php?name='+p],['CalPhotos','https://calphotos.berkeley.edu/cgi/img_query?where-taxon='+p],['iNaturalist','https://www.inaturalist.org/taxa/search?q='+q],['Trees and Shrubs Online','https://www.treesandshrubsonline.org/?s='+p]];
+function refLinks(ep,nat){const t=taxon(ep),loose=t.replace(/×\s*/g,'').replace(/\b(subsp|var)\.\s*/g,'').replace(/\s+/g,' ').trim(),q=encodeURIComponent(loose),p=q.replace(/%20/g,'+');
+ const ca=/native|naturalized/i.test(String(g().tags[nat]||''));
+ const R=[...(ca?[['Jepson eFlora','https://ucjeps.berkeley.edu/eflora/search_eflora.php?name='+encodeURIComponent(t.replace(/×\s*/g,'')).replace(/%20/g,'+')]]:[]),['CalPhotos','https://calphotos.berkeley.edu/cgi/img_query?rel-taxon=begins+with&where-taxon='+p],['iNaturalist','https://www.inaturalist.org/taxa/search?q='+q],['Trees and Shrubs Online','https://www.treesandshrubsonline.org/?s='+p]];
  return `<p class="refs">Check it: ${R.map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join(' · ')}</p>`}
 {const P=new URLSearchParams(location.search),pg=P.get('g'),ps=P.get('sp');
  if(pg&&G[pg]){S.genus=pg;$('genus').value=pg;S.open=ps&&G[pg].sp[ps]?ps:null;if(S.open){(S.off[pg]||={});delete S.off[pg][S.open]}

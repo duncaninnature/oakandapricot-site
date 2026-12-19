@@ -70,11 +70,16 @@ def fmt_sci(sci):
     return "".join(out).replace("</i> <i>", " ")
 
 
+# Planted species that are California natives, so Jepson and Calflora cover them.
+CA_PLANTED = {"monterey-pine", "torrey-pine", "catalina-cherry", "giant-sequoia", "incense-cedar", "monterey-cypress", "velvet-ash", "arizona-cypress"}
+
+
 def taxon(sci):
     t = sci.split(",")[0]
     t = re.sub(r"'[^']*'", "", t).replace("spp.", "")
     if " × " in t:
         t = t.split()[0]
+    t = re.sub(r"\s+and\b.*$", "", t)
     return re.sub(r"\s+", " ", t).strip()
 
 
@@ -126,12 +131,15 @@ for p in pages:
     looks = [by_slug[s] for s in look.get(p["slug"], []) if by_slug[s] not in same]
     rel = "".join(rel_item(q) for q in same) + "".join(rel_item(q, "look-alike") for q in looks)
     tx = taxon(p["sci"])
-    q = urllib.parse.quote(tx)
-    qp = q.replace("%20", "+")
-    refs = [("Jepson eFlora", "https://ucjeps.berkeley.edu/eflora/search_eflora.php?name=" + qp),
-            ("Calflora", "https://www.calflora.org/entry/wgh.html#srch=t&taxon=" + q),
-            ("iNaturalist", "https://www.inaturalist.org/taxa/search?q=" + q),
-            ("CalPhotos", "https://calphotos.berkeley.edu/cgi/img_query?where-taxon=" + qp)]
+    loose = re.sub(r"\s+", " ", re.sub(r"\b(subsp|var)\.\s*", "", tx.replace("×", ""))).strip()
+    q = urllib.parse.quote(loose)
+    refs = []
+    if p["origin"] != "planted" or p["slug"] in CA_PLANTED:
+        jep = urllib.parse.quote(tx.replace("×", "").strip()).replace("%20", "+")
+        refs += [("Jepson eFlora", "https://ucjeps.berkeley.edu/eflora/search_eflora.php?name=" + jep),
+                 ("Calflora", "https://www.calflora.org/entry/psearch.html?namesoup=" + jep)]
+    refs += [("iNaturalist", "https://www.inaturalist.org/taxa/search?q=" + q),
+             ("Plants of the World Online", "https://powo.science.kew.org/results?q=" + q)]
     body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
       <a href="/nature/">← Nature of Santa Clara County</a>
