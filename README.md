@@ -30,3 +30,7 @@ Species in `plants.json` with `"sj": true` appear in the San José Street Tree P
 ## San José street tree counts
 
 `data/sj_street_tree_counts.csv` holds tree counts by name from the City of San José's street tree inventory (Open Data "Street Trees" layer, queried December 2026; names with 20 or more trees, as the city spells them). Species with 20 or more trees have pages, except two likely misidentifications (Castanea dentata, Juglans californica). `"sjTrees"` in `plants.json` is the count for that species with its cultivars and synonyms pooled, shown as a tag on the species page.
+
+## Nursery plants and cultivars
+
+Species with `"nursery"` in `plants.json` were listed by a local nursery (`ocf` = Our City Forest's community nursery, `sw` = SummerWinds Nursery; lists read December 2026). `"cultivars"` holds the named selections those nurseries listed, each with `name`, an optional `trade` name, an optional `group` heading and an optional `note`. Cultivars appear as a section on the species page, not as pages of their own, and the Species List search matches them.

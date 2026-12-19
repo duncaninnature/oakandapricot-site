@@ -19,7 +19,8 @@
     "label": "acorns"
    },
    "seen": true,
-   "sjTrees": 6099
+   "sjTrees": 6099,
+   "nursery": ["ocf"]
   },
   {
    "slug": "valley-oak",
@@ -39,7 +40,8 @@
     "label": "acorns"
    },
    "seen": true,
-   "sjTrees": 2088
+   "sjTrees": 2088,
+   "nursery": ["ocf"]
   },
   {
    "slug": "blue-oak",
@@ -155,7 +157,8 @@
     "sp": "su"
    },
    "seen": true,
-   "sjTrees": 1738
+   "sjTrees": 1738,
+   "nursery": ["ocf"]
   },
   {
    "slug": "holm-oak",
@@ -203,7 +206,8 @@
     "sp": "ru"
    },
    "seen": true,
-   "sjTrees": 781
+   "sjTrees": 781,
+   "nursery": ["ocf"]
   },
   {
    "slug": "scarlet-oak",
@@ -251,7 +255,8 @@
     "sp": "sh"
    },
    "seen": true,
-   "sjTrees": 1291
+   "sjTrees": 1291,
+   "nursery": ["ocf"]
   },
   {
    "slug": "willow-oak",
@@ -298,7 +303,9 @@
     "sp": "fr"
    },
    "seen": false,
-   "sjTrees": 199
+   "sjTrees": 199,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Schmidt'", "trade": "Forest Green", "note": "upright, glossy dark green"}]
   },
   {
    "slug": "tasmanian-blue-gum",
@@ -622,7 +629,8 @@
     "g": "Willows",
     "sp": "ex"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"]
   },
   {
    "slug": "weeping-willow",
@@ -923,7 +931,8 @@
     "sp": "ma"
    },
    "seen": true,
-   "sjTrees": 40
+   "sjTrees": 40,
+   "nursery": ["ocf"]
   },
   {
    "slug": "box-elder",
@@ -939,7 +948,9 @@
     "sp": "ne"
    },
    "seen": true,
-   "sjTrees": 137
+   "sjTrees": 137,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Sensation'", "note": "seedless, red fall color"}]
   },
   {
    "slug": "red-maple",
@@ -988,7 +999,9 @@
    },
    "seen": true,
    "sj": true,
-   "sjTrees": 1321
+   "sjTrees": 1321,
+   "nursery": ["sw"],
+   "cultivars": [{"name": "'Bloodgood'", "note": "upright, deep red-purple, the standard red"}, {"name": "'Emperor I'", "note": "upright red, leafs out late"}, {"name": "'Fireglow'", "note": "upright red that glows when backlit"}, {"name": "'Moonfire'", "note": "upright, purple-red"}, {"name": "'Rhode Island Red'", "note": "compact upright red"}, {"name": "'Shojo Nomura'", "note": "upright, orange-red"}, {"name": "'Osakazuki'", "note": "green, famous for scarlet fall color"}, {"name": "'Summer Gold'", "note": "upright, yellow-gold leaves"}, {"name": "'Beni Otake'", "note": "narrow, bamboo-like red leaves"}, {"name": "'Seiryu'", "note": "the upright green laceleaf"}, {"name": "'Crimson Queen'", "note": "weeping red laceleaf"}, {"name": "'Red Dragon'", "note": "weeping laceleaf, dark red"}, {"name": "'Garnet'", "note": "weeping laceleaf, garnet red"}, {"name": "'Inaba Shidare'", "note": "vigorous weeping laceleaf, purple-red"}, {"name": "'Orangeola'", "note": "weeping laceleaf, orange-red new growth"}, {"name": "'Otto's Dissectum'", "note": "green laceleaf"}, {"name": "'Lemon Lime Lace'", "note": "laceleaf, chartreuse new growth"}, {"name": "'Lil Annes Jewel'"}, {"name": "'Higasayama'", "note": "cream, pink and green variegated"}, {"name": "'Manyo-no-sato'", "note": "purple and green variegated"}, {"name": "'Peaches and Cream'", "note": "cream and green net-veined leaves"}, {"name": "'Peve Multicolor'", "note": "speckled white and pink"}, {"name": "'Olsen's Frosted Strawberry'", "note": "net-veined, pink-flushed new growth"}, {"name": "'Grandma Ghost'", "note": "pale net-veined leaves"}, {"name": "'Marlo'"}, {"name": "'Mikazuki'"}]
   },
   {
    "slug": "trident-maple",
@@ -1004,7 +1017,8 @@
     "sp": "bu"
    },
    "seen": true,
-   "sjTrees": 569
+   "sjTrees": 569,
+   "nursery": ["ocf"]
   },
   {
    "slug": "freeman-maple",
@@ -1021,7 +1035,9 @@
    },
    "seen": true,
    "sj": true,
-   "sjTrees": 1355
+   "sjTrees": 1355,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Jeffersred'", "trade": "Autumn Blaze", "note": "fast, orange-red fall color"}, {"name": "the usual Freeman maple"}]
   },
   {
    "slug": "hollyleaf-cherry",
@@ -1077,7 +1093,8 @@
     "primary": true
    },
    "seen": true,
-   "sjTrees": 137
+   "sjTrees": 137,
+   "nursery": ["ocf"]
   },
   {
    "slug": "cherry-plum",
@@ -1098,7 +1115,9 @@
    },
    "seen": true,
    "sj": true,
-   "sjTrees": 6230
+   "sjTrees": 6230,
+   "nursery": ["sw"],
+   "cultivars": [{"name": "'Newport'", "note": "purple leaves, pale pink flowers"}, {"name": "'Thundercloud'", "note": "dark purple leaves, pink flowers"}, {"name": "'Krauter Vesuvius'", "note": "the darkest purple leaves, little fruit"}]
   },
   {
    "slug": "european-plum",
@@ -1177,7 +1196,9 @@
     "label": "fruit"
    },
    "seen": true,
-   "sjTrees": 298
+   "sjTrees": 298,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Flavor Giant'", "note": "very large early fruit"}]
   },
   {
    "slug": "peach",
@@ -1197,7 +1218,9 @@
     "label": "fruit"
    },
    "seen": true,
-   "sjTrees": 1327
+   "sjTrees": 1327,
+   "nursery": ["ocf", "sw"],
+   "cultivars": [{"name": "'Elegant Lady'", "note": "yellow freestone peach"}, {"name": "'Flavortop'", "note": "yellow freestone nectarine"}, {"name": "'Peppermint'", "note": "flowering peach, red-and-white striped double flowers"}]
   },
   {
    "slug": "almond",
@@ -1234,7 +1257,9 @@
    },
    "seen": true,
    "sj": true,
-   "sjTrees": 1141
+   "sjTrees": 1141,
+   "nursery": ["sw"],
+   "cultivars": [{"name": "'Kwanzan'", "note": "double pink, the most planted"}, {"name": "'Mount Fuji'", "note": "white, spreading (also sold as 'Shirotae')"}]
   },
   {
    "slug": "yoshino-cherry",
@@ -1332,7 +1357,9 @@
     "label": "fruit",
     "primary": true
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Rome Beauty'", "note": "late red baking apple"}]
   },
   {
    "slug": "japanese-flowering-crabapple",
@@ -1530,7 +1557,9 @@
    },
    "seen": true,
    "sj": true,
-   "sjTrees": 5577
+   "sjTrees": 5577,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Autumn Gold'", "note": "male, broad, reliable gold fall color"}, {"name": "'Halka'", "note": "male, pyramidal"}]
   },
   {
    "slug": "fremont-cottonwood",
@@ -1546,7 +1575,8 @@
     "sp": "fr"
    },
    "seen": true,
-   "sjTrees": 69
+   "sjTrees": 69,
+   "nursery": ["ocf"]
   },
   {
    "slug": "black-cottonwood",
@@ -1641,7 +1671,8 @@
     "sp": "rc"
    },
    "seen": true,
-   "sjTrees": 572
+   "sjTrees": 572,
+   "nursery": ["ocf"]
   },
   {
    "slug": "london-plane",
@@ -1737,7 +1768,8 @@
     "sp": "pv"
    },
    "seen": true,
-   "sjTrees": 2790
+   "sjTrees": 2790,
+   "nursery": ["sw"]
   },
   {
    "slug": "siberian-elm",
@@ -1900,7 +1932,9 @@
     "page": "black-sage",
     "label": "tea and seasoning"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Shirley's Creeper'", "note": "low, spreading groundcover form"}]
   },
   {
    "slug": "black-walnut",
@@ -2208,7 +2242,9 @@
     "page": "lavender",
     "label": "tea and seasoning"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf", "sw"],
+   "cultivars": [{"name": "Lavandula angustifolia", "note": "English lavender"}, {"name": "L. dentata", "note": "French lavender, toothed leaves, blooms nearly all year"}, {"name": "L. stoechas 'Silver Anouk'", "note": "Spanish lavender, silver leaves"}]
   },
   {
    "slug": "linden",
@@ -2224,7 +2260,9 @@
     "label": "tea and seasoning"
    },
    "seen": true,
-   "sjTrees": 1040
+   "sjTrees": 1040,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "Tilia cordata 'Greenspire'", "note": "littleleaf linden, tidy pyramid"}, {"name": "Tilia tomentosa 'PNI 6051'", "trade": "Green Mountain", "note": "silver linden, fast and heat tolerant"}, {"name": "Tilia tomentosa 'Sterling'", "note": "silver linden, silvery new leaves"}]
   },
   {
    "slug": "loquat",
@@ -2255,7 +2293,9 @@
     "page": "manzanita",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf", "sw"],
+   "cultivars": [{"name": "Arctostaphylos 'Dr. Hurd'", "note": "tree-like, to 15 feet, with large pale leaves and mahogany bark"}, {"name": "A. densiflora 'Howard McMinn'", "note": "the most garden-tolerant manzanita, a dense mound"}, {"name": "A. 'Sunset'", "note": "coppery new growth, low mound"}, {"name": "A. 'Pacific Mist'", "note": "gray-leaved groundcover"}, {"name": "A. pajaroensis 'Paradise'", "note": "bronze-red new growth, pink flowers"}, {"name": "A. bakeri 'Louis Edmunds'", "note": "upright, pink flowers"}, {"name": "A. rudis 'Vandenberg'", "note": "dense, low, from the Central Coast"}]
   },
   {
    "slug": "miners-lettuce",
@@ -2440,7 +2480,8 @@
     "label": "flowers"
    },
    "seen": true,
-   "sjTrees": 445
+   "sjTrees": 445,
+   "nursery": ["ocf"]
   },
   {
    "slug": "eastern-redbud",
@@ -2457,7 +2498,9 @@
    },
    "seen": true,
    "sj": true,
-   "sjTrees": 930
+   "sjTrees": 930,
+   "nursery": ["ocf", "sw"],
+   "cultivars": [{"name": "'Forest Pansy'", "note": "purple leaves"}, {"name": "'Covey'", "trade": "Lavender Twist", "note": "weeping"}, {"name": "'Ruby Falls'", "note": "weeping, purple leaves"}, {"name": "'Seirb'", "trade": "Zig Zag", "note": "zigzag branches"}, {"name": "var. texensis 'Oklahoma'", "note": "glossy leaves, deep magenta flowers"}]
   },
   {
    "slug": "rosemary",
@@ -2472,7 +2515,9 @@
     "page": "rosemary",
     "label": "tea and seasoning"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf", "sw"],
+   "cultivars": [{"name": "'Tuscan Blue'", "note": "tall, upright"}, {"name": "'Prostratus'", "note": "trailing groundcover"}]
   },
   {
    "slug": "society-garlic",
@@ -2564,7 +2609,8 @@
     "label": "fruit"
    },
    "seen": true,
-   "sjTrees": 386
+   "sjTrees": 386,
+   "nursery": ["ocf"]
   },
   {
    "slug": "sweet-bay",
@@ -2580,7 +2626,9 @@
     "label": "tea and seasoning"
    },
    "seen": true,
-   "sjTrees": 1029
+   "sjTrees": 1029,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Saratoga'", "note": "tree-form selection, probably a hybrid with California bay, with rounder leaves and resistance to psyllids"}]
   },
   {
    "slug": "toyon",
@@ -2596,7 +2644,8 @@
     "label": "fruit"
    },
    "seen": true,
-   "sjTrees": 102
+   "sjTrees": 102,
+   "nursery": ["ocf"]
   },
   {
    "slug": "wild-radish",
@@ -2628,7 +2677,9 @@
     "label": "fruit"
    },
    "seen": true,
-   "sjTrees": 191
+   "sjTrees": 191,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Fuyu'", "note": "non-astringent, eaten firm"}]
   },
   {
    "slug": "pomegranate",
@@ -2675,7 +2726,9 @@
     "page": "yard-fruits",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "nursery": ["sw"],
+   "cultivars": [{"group": "Lemons", "name": "'Eureka'"}, {"name": "'Lisbon'"}, {"name": "'Improved Meyer'"}, {"name": "'Variegated Pink'"}, {"name": "'Santa Teresa'"}, {"group": "Limes", "name": "'Bearss' seedless"}, {"name": "Mexican (Key)"}, {"name": "'Rangpur'"}, {"name": "'Palestine Sweet'"}, {"name": "Makrut (Thai)"}, {"group": "Mandarins", "name": "'Owari' satsuma"}, {"name": "'Clementine'"}, {"name": "'Dancy'"}, {"name": "'Kinnow'"}, {"name": "'Pixie'"}, {"name": "'Gold Nugget'"}, {"name": "'Shasta Gold'"}, {"name": "'W. Murcott'"}, {"group": "Oranges", "name": "'Washington' navel"}, {"name": "'Cara Cara' navel"}, {"name": "'Lane Late' navel"}, {"name": "'Robertson' navel"}, {"name": "'Trovita'"}, {"name": "'Valencia'"}, {"name": "'Midknight' Valencia"}, {"name": "'Moro' blood"}, {"name": "'Sanguinelli' blood"}, {"name": "'Seville' sour"}, {"group": "Grapefruit", "name": "'Oroblanco'"}, {"name": "'Rio Red'"}, {"group": "Kumquats", "name": "'Nagami'"}, {"name": "'Nordmann Seedless'"}, {"name": "'Meiwa'"}, {"name": "'Fukushu'"}, {"group": "Others", "name": "'Minneola' tangelo"}, {"name": "Calamondin"}, {"name": "Yuzu"}, {"name": "Buddha's hand citron"}, {"name": "Australian finger lime"}, {"name": "New Zealand lemonade"}]
   },
   {
    "slug": "yerba-buena",
@@ -2703,7 +2756,8 @@
    "summary": "A tidy evergreen street and park tree with glossy, narrow leaves and small yellow flowers in early summer. Its smooth bark peels to show cream and orange patches.",
    "seen": true,
    "sj": true,
-   "sjTrees": 1642
+   "sjTrees": 1642,
+   "nursery": ["sw"]
   },
   {
    "slug": "river-she-oak",
@@ -2770,7 +2824,8 @@
    "origin": "planted",
    "originText": "Planted (New Zealand)",
    "summary": "New Zealand Christmas tree: an evergreen with thick leaves, felted white below, and crimson pompom flowers in early summer. Older trees can drop aerial roots.",
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"]
   },
   {
    "slug": "jacaranda",
@@ -2783,7 +2838,8 @@
    "summary": "The lavender-blue flowering tree of late spring, with ferny leaves and flat, round seed pods like castanets.",
    "seen": true,
    "sj": true,
-   "sjTrees": 1553
+   "sjTrees": 1553,
+   "nursery": ["ocf"]
   },
   {
    "slug": "bur-oak",
@@ -2812,7 +2868,9 @@
    "summary": "A summer-flowering small tree with crinkled flowers in white, pink or red and smooth, mottled bark. Hybrids with L. fauriei, like 'Natchez', have cinnamon-and-cream trunks.",
    "seen": true,
    "sj": true,
-   "sjTrees": 21158
+   "sjTrees": 21158,
+   "nursery": ["sw"],
+   "cultivars": [{"name": "'Natchez'", "note": "white flowers, cinnamon bark, tree-sized hybrid"}, {"name": "'Monkie'", "trade": "Petite Pinkie", "note": "dwarf, pink"}, {"name": "'Whit II'", "trade": "Dynamite", "note": "true red"}, {"name": "'Whit III'", "trade": "Pink Velour", "note": "hot pink, wine-colored new leaves"}]
   },
   {
    "slug": "american-sweetgum",
@@ -2836,7 +2894,8 @@
    "originText": "Native",
    "summary": "A low, spreading foothill tree with hand-shaped leaves, fragrant white flower spikes in May, and early leaf drop in summer. Its large shiny seeds are poisonous raw; Ohlone and other California peoples leached them as a famine food and used them to stun fish.",
    "seen": true,
-   "sjTrees": 266
+   "sjTrees": 266,
+   "nursery": ["ocf"]
   },
   {
    "slug": "catalina-ironwood",
@@ -2905,7 +2964,8 @@
    },
    "seen": true,
    "sj": true,
-   "sjTrees": 23503
+   "sjTrees": 23503,
+   "nursery": ["sw"]
   },
   {
    "slug": "silk-tree",
@@ -2958,7 +3018,9 @@
    "summary": "A vase-shaped elm relative planted as a street tree. Leaves are sharply toothed with straight side veins; the bark is smooth gray, flaking in patches with age.",
    "seen": true,
    "sj": true,
-   "sjTrees": 8201
+   "sjTrees": 8201,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Village Green'", "note": "fast, vase-shaped, rusty red fall color"}, {"name": "'Green Vase'", "note": "tall, upright vase"}, {"name": "'Musashino'", "note": "very narrow column"}, {"name": "'Schmidtlow'", "trade": "Wireless", "note": "low and wide, for under power lines"}, {"name": "'JFS-KW1'", "trade": "City Sprite", "note": "compact, for small spaces"}]
   },
   {
    "slug": "australian-willow",
@@ -3978,7 +4040,8 @@
    },
    "sj": true,
    "sjTrees": 580,
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"]
   },
   {
    "slug": "mexican-fan-palm",
@@ -4101,7 +4164,8 @@
    "origin": "planted",
    "originText": "Planted (Africa)",
    "summary": "A soft-textured evergreen conifer with narrow gray-green leaves, widely sold as Podocarpus gracilior. It is used as a street tree, a screen and a clipped hedge.",
-   "sjTrees": 832
+   "sjTrees": 832,
+   "nursery": ["ocf", "sw"]
   },
   {
    "slug": "marina-strawberry-tree",
@@ -4175,7 +4239,9 @@
    "originText": "Planted (Europe)",
    "summary": "A neat, dense tree with pleated, toothed leaves and smooth, fluted gray bark, usually planted in its narrow, upright form 'Fastigiata'.",
    "sjTrees": 635,
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Fastigiata'", "note": "narrow when young, later a broad oval"}, {"name": "'JFS-KW1CB'", "trade": "Emerald Avenue", "note": "heat tolerant, strong central leader"}]
   },
   {
    "slug": "spanish-dagger",
@@ -4258,7 +4324,9 @@
    "originText": "Planted (hybrid)",
    "summary": "A hybrid of desert willow and catalpa with long, narrow leaves and clusters of pale pink or white trumpet flowers all summer.",
    "sjTrees": 555,
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Strawberry Moon'"}]
   },
   {
    "slug": "blue-potato-bush",
@@ -4340,7 +4408,8 @@
    "originText": "Planted (hybrid)",
    "summary": "The hedge shrub with bright red new leaves, sometimes grown as a small tree. It bears flat clusters of white flowers in spring.",
    "sjTrees": 419,
-   "seen": true
+   "seen": true,
+   "nursery": ["sw"]
   },
   {
    "slug": "avocado",
@@ -4352,7 +4421,9 @@
    "originText": "Planted (Mexico and Central America)",
    "summary": "A dense evergreen tree with large, leathery leaves, grown in valley yards for its fruit. Old seedling trees can reach great size.",
    "sjTrees": 394,
-   "seen": true
+   "seen": true,
+   "nursery": ["sw"],
+   "cultivars": [{"name": "'Hass'", "note": "the standard black-skinned avocado"}, {"name": "'Lamb Hass'", "note": "larger, later Hass type"}, {"name": "'Reed'", "note": "large, round, green, summer"}, {"name": "'Sir Prize'", "note": "early, cold-tolerant Hass type"}, {"name": "'Carmen'", "note": "Hass type that can crop twice a year"}]
   },
   {
    "slug": "brazilian-pepper-tree",
@@ -4378,7 +4449,8 @@
     "g": "Ulmus",
     "sp": "fr"
    },
-   "sjTrees": 356
+   "sjTrees": 356,
+   "nursery": ["ocf"]
   },
   {
    "slug": "oriental-plane",
@@ -4400,7 +4472,9 @@
    "origin": "planted",
    "originText": "Planted (hybrid)",
    "summary": "A round-headed tree with hand-shaped leaves of five to seven leaflets and upright spikes of rosy-red flowers in spring. Its seeds are poisonous, like those of California buckeye.",
-   "sjTrees": 305
+   "sjTrees": 305,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Fort McNair'", "note": "pink flowers, resists leaf blotch"}]
   },
   {
    "slug": "chinese-fringe-tree",
@@ -4411,7 +4485,8 @@
    "origin": "planted",
    "originText": "Planted (East Asia)",
    "summary": "A small tree that covers itself in fringe-like, pure white flowers in late spring, with glossy leaves and small dark blue fruit.",
-   "sjTrees": 266
+   "sjTrees": 266,
+   "nursery": ["ocf", "sw"]
   },
   {
    "slug": "accolade-elm",
@@ -4427,7 +4502,8 @@
     "sp": "ac"
    },
    "sjTrees": 264,
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"]
   },
   {
    "slug": "cabbage-tree",
@@ -4484,7 +4560,9 @@
    "originText": "Planted (hybrid)",
    "summary": "A small deciduous magnolia that covers its bare branches in large pink-and-white, goblet-shaped flowers in late winter.",
    "sjTrees": 180,
-   "seen": true
+   "seen": true,
+   "nursery": ["sw"],
+   "cultivars": [{"name": "'Jurmag1'", "trade": "Black Tulip", "note": "deep wine-purple goblets"}]
   },
   {
    "slug": "weeping-bottlebrush",
@@ -4647,7 +4725,9 @@
     "g": "Maples",
     "sp": "ca"
    },
-   "sjTrees": 114
+   "sjTrees": 114,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Evelyn'", "trade": "Queen Elizabeth", "note": "more upright and vigorous"}]
   },
   {
    "slug": "texas-red-oak",
@@ -4673,7 +4753,8 @@
     "g": "Ulmus",
     "sp": "pro"
    },
-   "sjTrees": 109
+   "sjTrees": 109,
+   "nursery": ["ocf"]
   },
   {
    "slug": "chinaberry",
@@ -4730,7 +4811,8 @@
    "origin": "planted",
    "originText": "Planted (Australia)",
    "summary": "An evergreen with a stout, tapering green-gray trunk, glossy poplar-like leaves that shimmer in the wind, and woody, boat-shaped seed pods lined with irritating hairs.",
-   "sjTrees": 91
+   "sjTrees": 91,
+   "nursery": ["ocf"]
   },
   {
    "slug": "english-elm",
@@ -4756,7 +4838,8 @@
    "origin": "planted",
    "originText": "Planted (Channel Islands native)",
    "summary": "A rare evergreen oak native only to the Channel Islands and Guadalupe Island, planted here as a street tree. Its leathery leaves have prominent parallel veins and woolly undersides.",
-   "sjTrees": 84
+   "sjTrees": 84,
+   "nursery": ["ocf"]
   },
   {
    "slug": "northern-catalpa",
@@ -4900,7 +4983,9 @@
    "originText": "Planted (California desert native)",
    "summary": "A small, airy tree of desert washes with long, narrow, willow-like leaves and pink to lavender trumpet flowers through summer. It is not a willow.",
    "sjTrees": 47,
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Burgundy'", "note": "deep wine-red flowers"}]
   },
   {
    "slug": "american-arborvitae",
@@ -5034,7 +5119,9 @@
    "originText": "Planted (Europe)",
    "summary": "The fruiting pear, once a major valley orchard crop. Old trees are tall and upright with glossy leaves, white spring blossom and dark, blocky bark.",
    "sjTrees": 36,
-   "seen": true
+   "seen": true,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'Bartlett'", "note": "the standard summer pear"}]
   },
   {
    "slug": "western-redcedar",
@@ -5095,7 +5182,9 @@
    "originText": "Planted (New Zealand)",
    "summary": "A fine-textured hedge and screen tree with small, wavy-edged leaves on thin black twigs and tiny dark purple flowers.",
    "sjTrees": 30,
-   "seen": true
+   "seen": true,
+   "nursery": ["sw"],
+   "cultivars": [{"name": "'Marjorie Channon'", "note": "gray-green leaves edged in cream"}]
   },
   {
    "slug": "shore-pine",
@@ -5185,7 +5274,9 @@
    "origin": "planted",
    "originText": "Planted (Rocky Mountains)",
    "summary": "A small western relative of sugar maple with blunt-lobed leaves and orange-red fall color, newly planted as a drought-tolerant street tree.",
-   "sjTrees": 24
+   "sjTrees": 24,
+   "nursery": ["ocf"],
+   "cultivars": [{"name": "'JFS-NuMex 3'", "trade": "Mesa Glow", "note": "upright, red fall color"}]
   },
   {
    "slug": "giant-yucca",
@@ -5220,6 +5311,1262 @@
    "originText": "Planted (South America)",
    "summary": "A small thorny tree with two-lobed leaves and narrow-petaled, creamy white, orchid-like flowers in summer.",
    "sjTrees": 22
+  },
+  {
+   "slug": "bald-cypress",
+   "sci": "Taxodium distichum",
+   "common": "Bald cypress",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern US)",
+   "summary": "A deciduous conifer of southern swamps that also grows well in ordinary garden soil. Soft, feathery needles turn rusty orange before dropping in fall.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "champaca",
+   "sci": "Magnolia champaca",
+   "common": "Champaca",
+   "kingdom": "Plants",
+   "family": "Magnolia family (Magnoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (South and Southeast Asia)",
+   "summary": "A tender evergreen magnolia relative grown for its intensely fragrant yellow-orange flowers. Sold also as Michelia champaca.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "star-magnolia",
+   "sci": "Magnolia stellata",
+   "common": "Star magnolia",
+   "kingdom": "Plants",
+   "family": "Magnolia family (Magnoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "A slow, shrubby deciduous magnolia that opens white, strap-petaled, starry flowers on bare branches in late winter.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Royal Star'",
+     "note": "larger, many-petaled white flowers"
+    }
+   ]
+  },
+  {
+   "slug": "hybrid-magnolias",
+   "sci": "Magnolia hybrids",
+   "common": "Hybrid deciduous magnolias",
+   "kingdom": "Plants",
+   "family": "Magnolia family (Magnoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrids)",
+   "summary": "Named hybrid magnolias bred for small gardens and new flower colors, including yellows and near-blacks, blooming on bare branches in late winter and spring.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Genie'",
+     "note": "compact, dark maroon-purple"
+    },
+    {
+     "name": "'Elizabeth'",
+     "note": "pale primrose yellow"
+    },
+    {
+     "name": "'Sunsation'",
+     "note": "yellow flushed with rose"
+    },
+    {
+     "name": "Felix",
+     "note": "large hot-pink flowers"
+    }
+   ]
+  },
+  {
+   "slug": "weeping-cherry",
+   "sci": "Prunus pendula and hybrids",
+   "common": "Weeping cherry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "Flowering cherries with hanging branches, grafted high on a straight trunk so the branches cascade. They bloom pink or white in early spring.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Pleno-rosea'",
+     "note": "double pink 'weeping Higan' cherry"
+    },
+    {
+     "name": "'Snofozam'",
+     "trade": "Snow Fountains",
+     "note": "white, branches to the ground"
+    }
+   ]
+  },
+  {
+   "slug": "japanese-flowering-apricot",
+   "sci": "Prunus mume",
+   "common": "Japanese flowering apricot",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A small tree that flowers in midwinter on bare green twigs, with fragrant pink, white or red blossoms. It is the 'plum blossom' of East Asian art.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Mokel'"
+    }
+   ]
+  },
+  {
+   "slug": "chinese-redbud",
+   "sci": "Cercis chinensis",
+   "common": "Chinese redbud",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A shrubby, multi-stemmed redbud that covers its upright stems in rosy-purple flowers before the glossy, heart-shaped leaves appear.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Avondale'",
+     "note": "very heavy bloom, deep rose-purple"
+    }
+   ]
+  },
+  {
+   "slug": "ceanothus",
+   "sci": "Ceanothus spp. and hybrids",
+   "common": "Ceanothus (California lilac)",
+   "kingdom": "Plants",
+   "family": "Buckthorn family (Rhamnaceae)",
+   "origin": "native",
+   "originText": "Native; garden selections planted",
+   "summary": "Evergreen California shrubs covered in blue flower clusters in spring, humming with bees. Several species are wild in the county's hills; nurseries sell named selections that range from groundcovers to small trees. They live longest with no summer water.",
+   "nursery": [
+    "ocf",
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Ray Hartman'",
+     "note": "tree-like, to 15 feet or more, medium blue"
+    },
+    {
+     "name": "'Concha'",
+     "note": "arching shrub, deep cobalt blue"
+    },
+    {
+     "name": "'Joyce Coulter'",
+     "note": "low, wide mound, medium blue"
+    },
+    {
+     "name": "C. griseus var. horizontalis 'Yankee Point'",
+     "note": "glossy groundcover"
+    },
+    {
+     "name": "C. griseus var. horizontalis 'Diamond Heights'",
+     "note": "gold-and-green variegated groundcover"
+    },
+    {
+     "name": "C. maritimus",
+     "note": "low, small-leaved, from the San Luis Obispo coast"
+    }
+   ]
+  },
+  {
+   "slug": "california-sagebrush",
+   "sci": "Artemisia californica",
+   "common": "California sagebrush",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The soft, gray-green, thread-leaved shrub that gives coastal scrub its smell. It drops many leaves in summer drought and greens up with the rains.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "quailbush",
+   "sci": "Atriplex lentiformis",
+   "common": "Quailbush",
+   "kingdom": "Plants",
+   "family": "Amaranth family (Amaranthaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A big, fast, silvery-gray saltbush of alkaline flats and bay margins, valued as wildlife cover and for tolerating poor, salty soil.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "coyote-brush",
+   "sci": "Baccharis pilularis",
+   "common": "Coyote brush",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The most common shrub of the county's scrub and old fields, evergreen with small, toothed, sticky leaves. Female plants shed white fluff in fall. A low coastal form is sold as groundcover.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "sticky-monkeyflower",
+   "sci": "Diplacus aurantiacus",
+   "common": "Sticky monkeyflower",
+   "kingdom": "Plants",
+   "family": "Lopseed family (Phrymaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small shrub of dry banks and chaparral edges with sticky, dark green leaves and soft orange, two-lipped flowers from spring into summer.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "california-buckwheat",
+   "sci": "Eriogonum fasciculatum",
+   "common": "California buckwheat",
+   "kingdom": "Plants",
+   "family": "Buckwheat family (Polygonaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tough, low shrub with bundles of tiny needle-like leaves and flat clusters of white-pink flowers that age to rust-brown. One of the best native bee and butterfly plants.",
+   "nursery": [
+    "ocf",
+    "sw"
+   ]
+  },
+  {
+   "slug": "st-catherines-lace",
+   "sci": "Eriogonum giganteum",
+   "common": "St. Catherine's lace",
+   "kingdom": "Plants",
+   "family": "Buckwheat family (Polygonaceae)",
+   "origin": "planted",
+   "originText": "Planted (Channel Islands native)",
+   "summary": "The largest buckwheat, a rounded shrub with felted gray leaves and lacy, plate-sized white flower heads that dry to rust.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "coffeeberry",
+   "sci": "Frangula californica",
+   "common": "Coffeeberry",
+   "kingdom": "Plants",
+   "family": "Buckthorn family (Rhamnaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "An evergreen shrub of woodland and chaparral with dark, veined leaves and berries that ripen from green through red to black. Formerly Rhamnus californica.",
+   "nursery": [
+    "ocf",
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Eve Case'",
+     "note": "compact, broad leaves, large berries"
+    }
+   ]
+  },
+  {
+   "slug": "flannelbush",
+   "sci": "Fremontodendron californicum and hybrids",
+   "common": "Flannelbush",
+   "kingdom": "Plants",
+   "family": "Mallow family (Malvaceae)",
+   "origin": "planted",
+   "originText": "Planted (California native)",
+   "summary": "A big, fast shrub that covers itself in large, waxy yellow flowers in spring. Its felted leaves shed irritating hairs, and summer water kills it.",
+   "nursery": [
+    "ocf"
+   ],
+   "cultivars": [
+    {
+     "name": "'Ken Taylor'",
+     "note": "low and spreading, orange-yellow"
+    },
+    {
+     "name": "'California Glory'",
+     "note": "tall, heavy-blooming, lemon yellow"
+    }
+   ]
+  },
+  {
+   "slug": "coast-silktassel",
+   "sci": "Garrya elliptica",
+   "common": "Coast silktassel",
+   "kingdom": "Plants",
+   "family": "Silktassel family (Garryaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "An evergreen shrub with wavy-edged, leathery leaves. In midwinter male plants hang with long, silvery-green catkins.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "pacific-wax-myrtle",
+   "sci": "Morella californica",
+   "common": "Pacific wax myrtle",
+   "kingdom": "Plants",
+   "family": "Wax myrtle family (Myricaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A dense, glossy evergreen shrub or small tree of the coast, used as a native screen and hedge. Sold also as Myrica californica.",
+   "nursery": [
+    "ocf",
+    "sw"
+   ]
+  },
+  {
+   "slug": "island-mallow",
+   "sci": "Malva assurgentiflora",
+   "common": "Island mallow",
+   "kingdom": "Plants",
+   "family": "Mallow family (Malvaceae)",
+   "origin": "planted",
+   "originText": "Planted (Channel Islands native)",
+   "summary": "A fast, short-lived shrub with maple-like leaves and rose-pink, striped hollyhock flowers most of the year.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "bladderpod",
+   "sci": "Peritoma arborea",
+   "common": "Bladderpod",
+   "kingdom": "Plants",
+   "family": "Spiderflower family (Cleomaceae)",
+   "origin": "planted",
+   "originText": "Planted (Southern California native)",
+   "summary": "A rounded, gray-green shrub with yellow flowers nearly all year and inflated, hanging seed pods. The foliage has a strong smell.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "pink-flowering-currant",
+   "sci": "Ribes sanguineum var. glutinosum",
+   "common": "Pink-flowering currant",
+   "kingdom": "Plants",
+   "family": "Gooseberry family (Grossulariaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A deciduous shrub of shady canyons that hangs with pink flower clusters in late winter, an early nectar source for hummingbirds.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "catalina-currant",
+   "sci": "Ribes viburnifolium",
+   "common": "Catalina currant",
+   "kingdom": "Plants",
+   "family": "Gooseberry family (Grossulariaceae)",
+   "origin": "planted",
+   "originText": "Planted (Santa Catalina Island and Baja native)",
+   "summary": "A low, arching evergreen with glossy, fragrant leaves on red stems, one of the best groundcovers for dry shade under oaks.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "white-sage",
+   "sci": "Salvia apiana",
+   "common": "White sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Southern California native)",
+   "summary": "A shrub with broad, white-felted, strongly aromatic leaves and tall wands of white flowers. It is sacred to many Southern California peoples, and wild plants are threatened by poaching for smudge bundles, so buy nursery-grown plants.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "cleveland-sage",
+   "sci": "Salvia clevelandii and hybrids",
+   "common": "Cleveland sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Southern California native)",
+   "summary": "A gray-green shrub with one of the best fragrances of any California plant, and whorls of blue-violet flowers in early summer.",
+   "nursery": [
+    "ocf",
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Allen Chickering'",
+     "note": "vigorous hybrid, whorls of lavender-blue"
+    },
+    {
+     "name": "'Celestial Blue'",
+     "note": "hybrid, deep blue-purple"
+    },
+    {
+     "name": "'Bee's Bliss'",
+     "note": "gray, wide-spreading groundcover hybrid"
+    }
+   ]
+  },
+  {
+   "slug": "purple-sage",
+   "sci": "Salvia leucophylla",
+   "common": "Purple sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central and Southern California native)",
+   "summary": "A silvery-leaved shrub sage with whorls of pinkish-lavender flowers in spring.",
+   "nursery": [
+    "ocf"
+   ],
+   "cultivars": [
+    {
+     "name": "'Point Sal'",
+     "note": "low and spreading"
+    },
+    {
+     "name": "'Amethyst Bluff'",
+     "note": "large, mounding"
+    }
+   ]
+  },
+  {
+   "slug": "brandegee-sage",
+   "sci": "Salvia brandegeei",
+   "common": "Brandegee sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Santa Rosa Island and Baja native)",
+   "summary": "A neat, dark green shrub sage with narrow, wrinkled leaves and lavender-blue flowers, more tolerant of garden conditions than most native sages.",
+   "nursery": [
+    "ocf"
+   ],
+   "cultivars": [
+    {
+     "name": "'Pacific Blue'",
+     "note": "deeper blue flowers"
+    }
+   ]
+  },
+  {
+   "slug": "woolly-blue-curls",
+   "sci": "Trichostema lanatum",
+   "common": "Woolly blue curls",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (California native)",
+   "summary": "A chaparral shrub with narrow, pungent leaves and spikes of blue flowers wrapped in pink-purple wool. It needs perfect drainage and no summer water.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "island-snapdragon",
+   "sci": "Gambelia speciosa",
+   "common": "Island snapdragon",
+   "kingdom": "Plants",
+   "family": "Plantain family (Plantaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (Channel Islands native)",
+   "summary": "A sprawling evergreen shrub with glossy leaves and red, tubular flowers that hummingbirds work for much of the year.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "western-mock-orange",
+   "sci": "Philadelphus lewisii",
+   "common": "Western mock orange",
+   "kingdom": "Plants",
+   "family": "Hydrangea family (Hydrangeaceae)",
+   "origin": "planted",
+   "originText": "Planted (California native)",
+   "summary": "A deciduous shrub of northern California streambanks with sweetly fragrant white flowers in late spring.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Goose Creek'",
+     "note": "double flowers"
+    }
+   ]
+  },
+  {
+   "slug": "rockrose",
+   "sci": "Cistus spp. and hybrids",
+   "common": "Rockrose",
+   "kingdom": "Plants",
+   "family": "Rockrose family (Cistaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "Tough, drought-proof Mediterranean shrubs with crinkled, tissue-paper flowers in white, pink or magenta that each last a day.",
+   "nursery": [
+    "ocf"
+   ],
+   "cultivars": [
+    {
+     "name": "Cistus ×skanbergii",
+     "note": "low, gray-leaved, small pale pink flowers"
+    }
+   ]
+  },
+  {
+   "slug": "autumn-sage",
+   "sci": "Salvia greggii and S. microphylla",
+   "common": "Autumn sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Texas and Mexico)",
+   "summary": "Small, twiggy shrub sages with tiny leaves and red, pink, white or two-toned flowers from spring to frost, constantly visited by hummingbirds.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "mexican-bush-sage",
+   "sci": "Salvia leucantha",
+   "common": "Mexican bush sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico)",
+   "summary": "A big, arching sage with gray-green leaves and long, velvety purple-and-white flower spikes in late summer and fall.",
+   "nursery": [
+    "ocf"
+   ]
+  },
+  {
+   "slug": "glossy-abelia",
+   "sci": "Abelia ×grandiflora",
+   "common": "Glossy abelia",
+   "kingdom": "Plants",
+   "family": "Honeysuckle family (Caprifoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "An arching, semi-evergreen shrub with small glossy leaves and small white-pink bells from summer to fall.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Kaleidoscope'",
+     "note": "low, with yellow-edged leaves that turn orange-red in cold"
+    }
+   ]
+  },
+  {
+   "slug": "breath-of-heaven",
+   "sci": "Coleonema pulchellum",
+   "common": "Breath of heaven",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A fine-textured, billowy shrub with tiny heath-like leaves, fragrant when brushed, and tiny pink flowers in winter and spring.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Sunset Gold'",
+     "note": "low, with golden-yellow foliage"
+    }
+   ]
+  },
+  {
+   "slug": "australian-fuchsia",
+   "sci": "Correa spp. and hybrids",
+   "common": "Australian fuchsia",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "Low evergreen shrubs with small felted leaves and hanging, tubular bell flowers in fall and winter, good in dry shade.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Wyn's Wonder'",
+     "note": "cream-edged leaves, pink bells"
+    }
+   ]
+  },
+  {
+   "slug": "lily-of-the-valley-shrub",
+   "sci": "Pieris japonica",
+   "common": "Lily-of-the-valley shrub",
+   "kingdom": "Plants",
+   "family": "Heath family (Ericaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A shade shrub with glossy leaves, bronze-red new growth and hanging chains of small white bells in late winter.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "princess-flower",
+   "sci": "Pleroma urvilleanum",
+   "common": "Princess flower",
+   "kingdom": "Plants",
+   "family": "Melastome family (Melastomataceae)",
+   "origin": "planted",
+   "originText": "Planted (Brazil)",
+   "summary": "A fast, tender shrub with velvety, ribbed leaves and large royal-purple flowers through the warm months. Sold as Tibouchina urvilleana.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "sweet-pea-shrub",
+   "sci": "Polygala hybrids",
+   "common": "Sweet pea shrub",
+   "kingdom": "Plants",
+   "family": "Milkwort family (Polygalaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A rounded evergreen shrub with gray-green leaves and purple, pea-like flowers almost all year.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Petite Butterflies'",
+     "note": "compact, to about 3 feet"
+    }
+   ]
+  },
+  {
+   "slug": "boronia",
+   "sci": "Boronia crenulata",
+   "common": "Boronia",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (Western Australia)",
+   "summary": "A small, fine-leaved Australian shrub with aromatic foliage and little pink, four-petaled flowers.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Shark Bay'",
+     "note": "compact, pink starry flowers most of the year"
+    }
+   ]
+  },
+  {
+   "slug": "cape-plumbago",
+   "sci": "Plumbago auriculata",
+   "common": "Cape plumbago",
+   "kingdom": "Plants",
+   "family": "Leadwort family (Plumbaginaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "A sprawling, mounding shrub with phlox-like clusters of sky-blue flowers through the warm months.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Imperial Blue'",
+     "note": "deeper blue"
+    }
+   ]
+  },
+  {
+   "slug": "azalea",
+   "sci": "Rhododendron hybrids (azaleas)",
+   "common": "Azalea",
+   "kingdom": "Plants",
+   "family": "Heath family (Ericaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asian hybrids)",
+   "summary": "Shade shrubs of acid soil, smothered in spring flowers. Most sold here are evergreen hybrids in several groups; sun-tolerant Southern Indicas do best in the valley.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "group": "Southern Indica",
+     "name": "'Phoenicia'",
+     "note": "lavender"
+    },
+    {
+     "name": "'Little John'",
+     "note": "burgundy leaves, red flowers"
+    },
+    {
+     "name": "'Southern Charm'",
+     "note": "pink"
+    },
+    {
+     "name": "'Duc de Rohan'",
+     "note": "salmon pink"
+    },
+    {
+     "group": "Rutherford",
+     "name": "'Alaska'",
+     "note": "white"
+    },
+    {
+     "name": "'Red Ruffles'",
+     "note": "ruffled deep red"
+    },
+    {
+     "group": "Kurume",
+     "name": "'Hino-Crimson'",
+     "note": "crimson"
+    },
+    {
+     "name": "'Coral Bells'",
+     "note": "coral pink"
+    },
+    {
+     "name": "'Sherwood Orchid'"
+    },
+    {
+     "name": "'Ward's Ruby'",
+     "note": "dark red"
+    },
+    {
+     "group": "Other evergreen",
+     "name": "'Happy Days'",
+     "note": "double violet"
+    },
+    {
+     "name": "'Ruby Nugget'"
+    },
+    {
+     "name": "'White Lace'"
+    },
+    {
+     "name": "'Orange Delight'"
+    },
+    {
+     "name": "'Sherwood Violet'"
+    },
+    {
+     "group": "Reblooming",
+     "name": "Encore Autumn Lilac"
+    },
+    {
+     "name": "Bloom-A-Thon series"
+    },
+    {
+     "group": "Deciduous",
+     "name": "'Fragrant Star'",
+     "note": "white, fragrant"
+    },
+    {
+     "name": "'Golden Flare'",
+     "note": "yellow"
+    },
+    {
+     "name": "'Red Sunset'",
+     "note": "red"
+    },
+    {
+     "name": "'Sunset Pink'",
+     "note": "pink"
+    },
+    {
+     "name": "'Dawn's Chorus'",
+     "note": "light pink"
+    }
+   ]
+  },
+  {
+   "slug": "rhododendron",
+   "sci": "Rhododendron hybrids",
+   "common": "Rhododendron",
+   "kingdom": "Plants",
+   "family": "Heath family (Ericaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrids)",
+   "summary": "Large-leaved evergreen shrubs with big trusses of flowers in spring. They want shade, acid soil and steady moisture, and are easier near the coast than on the valley floor.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Percy Wiseman'",
+     "note": "compact, peach-pink fading to cream"
+    }
+   ]
+  },
+  {
+   "slug": "japanese-camellia",
+   "sci": "Camellia japonica and hybrids",
+   "common": "Japanese camellia",
+   "kingdom": "Plants",
+   "family": "Tea family (Theaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "The classic winter-flowering shade shrub of old valley gardens, with glossy dark leaves and large flowers from single to formal double in white, pink and red.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Nuccio's Bella Rossa'",
+     "note": "red formal double"
+    },
+    {
+     "name": "'Nuccio's Gem'",
+     "note": "white formal double"
+    },
+    {
+     "name": "'Nuccio's Pearl'",
+     "note": "white edged in orchid pink"
+    },
+    {
+     "name": "'Bob Hope'",
+     "note": "dark red"
+    },
+    {
+     "name": "'Debutante'",
+     "note": "light pink, peony form"
+    },
+    {
+     "name": "'Kramer's Supreme'",
+     "note": "red, peony form, fragrant"
+    },
+    {
+     "name": "'Kumasaka'",
+     "note": "rose pink"
+    },
+    {
+     "name": "'Magnoliaeflora'",
+     "note": "blush pink"
+    },
+    {
+     "name": "'Mathotiana Supreme'",
+     "note": "large crimson"
+    },
+    {
+     "name": "'Tom Knudsen'",
+     "note": "dark red"
+    },
+    {
+     "name": "'Colonel Firey'",
+     "note": "crimson formal double"
+    },
+    {
+     "name": "'Pearl Maxwell'",
+     "note": "shell pink formal double"
+    },
+    {
+     "name": "'Silver Waves'",
+     "note": "large white"
+    },
+    {
+     "name": "'Monke'",
+     "trade": "Swan Lake",
+     "note": "white"
+    },
+    {
+     "name": "'Chandleri Elegans Variegated'",
+     "note": "rose pink blotched white"
+    },
+    {
+     "name": "'Carter's Sunburst'",
+     "note": "pale pink striped deeper pink"
+    },
+    {
+     "name": "'April Remembered'",
+     "note": "pink"
+    },
+    {
+     "name": "'Anacostia'",
+     "note": "pink"
+    },
+    {
+     "name": "'Spring's Promise'",
+     "note": "rose"
+    },
+    {
+     "group": "Hybrids",
+     "name": "'Buttermint'",
+     "note": "pale yellow"
+    },
+    {
+     "name": "'Coral Delight'",
+     "note": "coral pink"
+    },
+    {
+     "name": "'Jury's Pearl'",
+     "note": "white flushed pink"
+    }
+   ]
+  },
+  {
+   "slug": "sasanqua-camellia",
+   "sci": "Camellia sasanqua",
+   "common": "Sasanqua camellia",
+   "kingdom": "Plants",
+   "family": "Tea family (Theaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "The fall-blooming camellia, with smaller leaves and flowers than Japanese camellia and far more tolerance for sun. Often used as a hedge or espalier.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Yuletide'",
+     "note": "single red with yellow stamens, December"
+    },
+    {
+     "name": "'Setsugekka'",
+     "note": "large ruffled white"
+    },
+    {
+     "name": "'Kanjiro'",
+     "note": "cerise pink"
+    },
+    {
+     "name": "'Apple Blossom'",
+     "note": "white edged pink"
+    },
+    {
+     "name": "'Bonanza'",
+     "note": "scarlet"
+    },
+    {
+     "name": "'Chansonette'",
+     "note": "bright pink double"
+    },
+    {
+     "name": "'Shishi Gashira'",
+     "note": "low, hot pink"
+    },
+    {
+     "name": "'Mine-no-yuki'",
+     "trade": "White Doves",
+     "note": "white"
+    },
+    {
+     "name": "'Mondel'",
+     "trade": "Pink-A-Boo",
+     "note": "pink, fragrant"
+    }
+   ]
+  },
+  {
+   "slug": "tea-plant",
+   "sci": "Camellia sinensis",
+   "common": "Tea plant",
+   "kingdom": "Plants",
+   "family": "Tea family (Theaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "The camellia whose young leaves are made into tea: a dense evergreen shrub with small, nodding white flowers in fall.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "bigleaf-hydrangea",
+   "sci": "Hydrangea macrophylla",
+   "common": "Bigleaf hydrangea",
+   "kingdom": "Plants",
+   "family": "Hydrangea family (Hydrangeaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "The mophead and lacecap hydrangea of shady gardens. Flowers turn blue in acid soil and pink in alkaline soil; white ones stay white.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Bailmer'",
+     "trade": "Endless Summer",
+     "note": "reblooms on new wood"
+    },
+    {
+     "name": "Blue Enchantress",
+     "note": "dark stems"
+    },
+    {
+     "name": "Seaside Serenade Cape Cod",
+     "note": "compact rebloomer"
+    },
+    {
+     "name": "Double Delights Wedding Gown",
+     "note": "double white lacecap"
+    }
+   ]
+  },
+  {
+   "slug": "oakleaf-hydrangea",
+   "sci": "Hydrangea quercifolia",
+   "common": "Oakleaf hydrangea",
+   "kingdom": "Plants",
+   "family": "Hydrangea family (Hydrangeaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern US)",
+   "summary": "A hydrangea with big, oak-shaped leaves that turn wine-red in fall, cone-shaped white flower clusters and peeling cinnamon bark.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Snow Queen'",
+     "note": "large, upright flower cones"
+    }
+   ]
+  },
+  {
+   "slug": "panicle-hydrangea",
+   "sci": "Hydrangea paniculata",
+   "common": "Panicle hydrangea",
+   "kingdom": "Plants",
+   "family": "Hydrangea family (Hydrangeaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "The most sun-tolerant hydrangea, with cone-shaped white flower clusters in summer that age to pink. It blooms on new wood.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "lilac",
+   "sci": "Syringa vulgaris and hybrids",
+   "common": "Lilac",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern Europe)",
+   "summary": "The old-fashioned fragrant spring shrub. Most lilacs need more winter cold than the valley gives; low-chill selections bloom reliably here.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Lavender Lady'",
+     "note": "low-chill, lavender, bred for mild winters"
+    },
+    {
+     "name": "'Angel White'",
+     "note": "low-chill, white"
+    },
+    {
+     "name": "'Monore'",
+     "trade": "Blue Skies",
+     "note": "low-chill, lavender-blue"
+    },
+    {
+     "name": "S. ×hyacinthiflora 'Betsy Ross'",
+     "note": "early white"
+    },
+    {
+     "name": "S. pubescens subsp. patula 'Miss Kim'",
+     "note": "compact, late"
+    },
+    {
+     "name": "Bloomerang Dark Purple",
+     "note": "reblooming dwarf"
+    }
+   ]
+  },
+  {
+   "slug": "forsythia",
+   "sci": "Forsythia ×intermedia and relatives",
+   "common": "Forsythia",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A deciduous shrub that covers its bare branches in bright yellow flowers in late winter.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Kolgold'",
+     "trade": "Magical Gold",
+     "note": "large flowers"
+    },
+    {
+     "name": "F. viridissima 'Bronxensis'",
+     "note": "dwarf groundcover form"
+    }
+   ]
+  },
+  {
+   "slug": "flowering-quince",
+   "sci": "Chaenomeles speciosa and hybrids",
+   "common": "Flowering quince",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A thorny, tangled deciduous shrub that flowers red, pink or white on bare branches in January and February, among the first shrubs of the year to bloom.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "Double Take 'Scarlet Storm'",
+     "note": "thornless, double red"
+    }
+   ]
+  },
+  {
+   "slug": "winter-daphne",
+   "sci": "Daphne odora",
+   "common": "Winter daphne",
+   "kingdom": "Plants",
+   "family": "Daphne family (Thymelaeaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A small evergreen shade shrub famous for the powerful fragrance of its pink-and-white winter flowers. It resents wet soil, and all parts are poisonous.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Aureomarginata'",
+     "note": "leaves thinly edged in yellow"
+    },
+    {
+     "name": "the usual form sold"
+    }
+   ]
+  },
+  {
+   "slug": "coast-rosemary",
+   "sci": "Westringia fruticosa",
+   "common": "Coast rosemary",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A soft, gray-green, rosemary-like shrub with small white flowers most of the year, used for low hedges and tough, dry landscapes. It is not a rosemary and is not culinary.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "grevillea",
+   "sci": "Grevillea spp. and hybrids",
+   "common": "Grevillea",
+   "kingdom": "Plants",
+   "family": "Protea family (Proteaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "Australian shrubs with needle-like or ferny leaves and spidery or toothbrush-shaped flowers in red, pink, orange or yellow, loved by hummingbirds. Like other protea relatives they are harmed by phosphorus fertilizer.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "pincushion",
+   "sci": "Leucospermum spp. and hybrids",
+   "common": "Pincushion",
+   "kingdom": "Plants",
+   "family": "Protea family (Proteaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "South African shrubs with large, rounded flower heads of orange, red or yellow 'pins', sold as cut flowers. They need excellent drainage and no phosphorus.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "conebush",
+   "sci": "Leucadendron spp. and hybrids",
+   "common": "Conebush",
+   "kingdom": "Plants",
+   "family": "Protea family (Proteaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "South African shrubs grown for the colored bracts that surround their cones in winter, in red, yellow and cream, on plants with upright, leathery leaves.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "protea",
+   "sci": "Protea spp. and hybrids",
+   "common": "Protea (sugarbush)",
+   "kingdom": "Plants",
+   "family": "Protea family (Proteaceae)",
+   "origin": "planted",
+   "originText": "Planted (South Africa)",
+   "summary": "South African shrubs with large, goblet-shaped flower heads ringed by stiff, colored bracts.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "butterfly-bush",
+   "sci": "Buddleja davidii",
+   "common": "Butterfly bush",
+   "kingdom": "Plants",
+   "family": "Figwort family (Scrophulariaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A fast, arching shrub with long, fragrant flower spikes in purple, pink or white that draw butterflies all summer. It can seed itself along creeks; sterile selections are available.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "yellow-bells",
+   "sci": "Tecoma stans",
+   "common": "Yellow bells",
+   "kingdom": "Plants",
+   "family": "Trumpet vine family (Bignoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (southwestern US to South America)",
+   "summary": "A fast, heat-loving shrub with ferny leaves and clusters of bright yellow trumpet flowers from summer to frost.",
+   "nursery": [
+    "sw"
+   ]
+  },
+  {
+   "slug": "lantana",
+   "sci": "Lantana camara and hybrids",
+   "common": "Lantana",
+   "kingdom": "Plants",
+   "family": "Verbena family (Verbenaceae)",
+   "origin": "planted",
+   "originText": "Planted (tropical America)",
+   "summary": "A tough, heat-loving shrub with rough, pungent leaves and small flower heads in mixed yellow, orange, pink and red nearly all year. The berries are poisonous.",
+   "nursery": [
+    "sw"
+   ]
   }
  ]
 }
