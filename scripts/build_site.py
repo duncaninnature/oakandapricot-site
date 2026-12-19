@@ -44,6 +44,7 @@ CSS = """
     .tag.native { background:#d7e8d4; color:#1f4a26; } .tag.planted { background:#dce4ee; color:#26405e; }
     .tag.naturalized { background:#efe1c6; color:#5e4515; } .tag.invasive { background:#f3d3cc; color:#7a2316; }
     .tag.seen { background:#1f3f2a; color:#fff; }
+    .tag.sj { background:#dce4ee; color:#26405e; }
     .facts { margin:0.75rem 0 1rem; }
     .photo { margin:0 0 1rem; border-radius:12px; overflow:hidden; }
     .photo img { display:block; width:100%; height:auto; }
@@ -83,7 +84,7 @@ TREES = {"callery-pear", "carob", "fig", "loquat", "olive", "peruvian-pepper-tre
          "water-gum", "river-she-oak", "chinese-flame-tree", "honey-locust", "pohutukawa", "jacaranda", "crape-myrtle", "american-sweetgum", "california-buckeye", "catalina-ironwood", "chinese-tallow", "african-sumac", "chinese-pistache", "silk-tree", "camphor-tree", "southern-magnolia", "japanese-zelkova", "australian-willow"}
 
 # Planted species that are California natives, so Jepson and Calflora cover them.
-CA_PLANTED = {"monterey-pine", "torrey-pine", "catalina-cherry", "giant-sequoia", "incense-cedar", "monterey-cypress", "velvet-ash", "arizona-cypress", "catalina-ironwood"}
+CA_PLANTED = {"california-fan-palm", "engelmann-oak", "island-oak", "desert-willow", "shore-pine", "western-redcedar", "monterey-pine", "torrey-pine", "catalina-cherry", "giant-sequoia", "incense-cedar", "monterey-cypress", "velvet-ash", "arizona-cypress", "catalina-ironwood"}
 
 
 # Cal-IPC Inventory profiles (checked against cal-ipc.org/plants/inventory, Dec 2026).
@@ -149,6 +150,7 @@ def rel_item(q, why=""):
 
 SEEN_TAG = ' <span class="tag seen">Seen by Duncan in the county</span>'
 
+SJ_TAG = ' <span class="tag sj">{n:,} San José street trees</span>'
 nat = root / "nature"
 nat.mkdir(exist_ok=True)
 for p in pages:
@@ -189,7 +191,7 @@ for p in pages:
                  + ("" if bino else "&rel-taxon=begins+with")))
     refs += [("iNaturalist", "https://www.inaturalist.org/taxa/search?q=" + q),
              ("Plants of the World Online", "https://powo.science.kew.org/results?q=" + q)]
-    if p.get("key") or p["slug"] in TREES:
+    if p.get("key") or p["slug"] in TREES or p.get("sjTrees"):
         refs.append(("SelecTree", "https://selectree.calpoly.edu/search-results#searchTerm=" + q + "&activePage=1&resultsPerPage=50&sort=1"))
     if p["origin"] == "planted" and p["slug"] not in CA_PLANTED:
         refs.append(("Missouri Botanical Garden Plant Finder", "https://www.missouribotanicalgarden.org/PlantFinder/PlantFinderProfileResults.aspx?basic=" + q))
@@ -203,7 +205,7 @@ for p in pages:
     </nav>
     <h1>{E(p["common"])}</h1>
     <p class="sci">{fmt_sci(p["sci"])} · {E(p["family"])}</p>
-    <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SEEN_TAG if p.get("seen") else ""}</p>
+    <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SEEN_TAG if p.get("seen") else ""}{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}</p>
     {photo}
     <p class="summary">{E(p["summary"])}</p>
 """

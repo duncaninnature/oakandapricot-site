@@ -18,7 +18,8 @@
     "page": "acorns",
     "label": "acorns"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 6099
   },
   {
    "slug": "valley-oak",
@@ -37,7 +38,8 @@
     "page": "acorns",
     "label": "acorns"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 2088
   },
   {
    "slug": "blue-oak",
@@ -56,7 +58,8 @@
     "page": "acorns",
     "label": "acorns"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 265
   },
   {
    "slug": "california-black-oak",
@@ -75,7 +78,8 @@
     "page": "acorns",
     "label": "acorns"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 45
   },
   {
    "slug": "interior-live-oak",
@@ -150,7 +154,8 @@
     "g": "Quercus",
     "sp": "su"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1738
   },
   {
    "slug": "holm-oak",
@@ -165,7 +170,8 @@
     "g": "Quercus",
     "sp": "il"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 4988
   },
   {
    "slug": "southern-live-oak",
@@ -180,7 +186,8 @@
     "g": "Quercus",
     "sp": "vi"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 2834
   },
   {
    "slug": "northern-red-oak",
@@ -195,7 +202,8 @@
     "g": "Quercus",
     "sp": "ru"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 781
   },
   {
    "slug": "scarlet-oak",
@@ -210,7 +218,8 @@
     "g": "Quercus",
     "sp": "co"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 66
   },
   {
    "slug": "pin-oak",
@@ -225,7 +234,8 @@
     "g": "Quercus",
     "sp": "pa"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 151
   },
   {
    "slug": "shumard-oak",
@@ -240,7 +250,8 @@
     "g": "Quercus",
     "sp": "sh"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1291
   },
   {
    "slug": "willow-oak",
@@ -270,7 +281,8 @@
     "g": "Quercus",
     "sp": "ro"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 180
   },
   {
    "slug": "hungarian-oak",
@@ -285,7 +297,8 @@
     "g": "Quercus",
     "sp": "fr"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 199
   },
   {
    "slug": "tasmanian-blue-gum",
@@ -300,7 +313,8 @@
     "g": "Gum trees",
     "sp": "gl"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 167
   },
   {
    "slug": "river-red-gum",
@@ -315,7 +329,8 @@
     "g": "Gum trees",
     "sp": "ca"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 131
   },
   {
    "slug": "manna-gum",
@@ -330,7 +345,8 @@
     "g": "Gum trees",
     "sp": "vi"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 26
   },
   {
    "slug": "red-ironbark",
@@ -345,7 +361,8 @@
     "g": "Gum trees",
     "sp": "si"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 743
   },
   {
    "slug": "silver-dollar-gum",
@@ -360,7 +377,8 @@
     "g": "Gum trees",
     "sp": "po"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1374
   },
   {
    "slug": "sugar-gum",
@@ -420,7 +438,8 @@
     "g": "Gum trees",
     "sp": "ni"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 80
   },
   {
    "slug": "coolibah",
@@ -480,7 +499,8 @@
     "g": "Gum trees",
     "sp": "ci"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 42
   },
   {
    "slug": "coral-gum",
@@ -510,7 +530,8 @@
     "g": "Gum trees",
     "sp": "cc"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 41
   },
   {
    "slug": "spotted-gum",
@@ -540,7 +561,8 @@
     "g": "Gum trees",
     "sp": "cx"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 39
   },
   {
    "slug": "arroyo-willow",
@@ -615,7 +637,8 @@
     "g": "Willows",
     "sp": "ba"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 139
   },
   {
    "slug": "corkscrew-willow",
@@ -630,7 +653,8 @@
     "g": "Willows",
     "sp": "mt"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 21
   },
   {
    "slug": "coulter-pine",
@@ -690,7 +714,8 @@
     "g": "Pines",
     "sp": "ra"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 257
   },
   {
    "slug": "torrey-pine",
@@ -724,7 +749,8 @@
     "page": "stone-pine",
     "label": "pine nuts"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 471
   },
   {
    "slug": "canary-island-pine",
@@ -739,7 +765,8 @@
     "g": "Pines",
     "sp": "ca"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1467
   },
   {
    "slug": "aleppo-pine",
@@ -754,7 +781,8 @@
     "g": "Pines",
     "sp": "ha"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 549
   },
   {
    "slug": "afghan-pine",
@@ -784,7 +812,8 @@
     "g": "Pines",
     "sp": "th"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 97
   },
   {
    "slug": "oregon-ash",
@@ -829,7 +858,8 @@
     "g": "Ashes",
     "sp": "ve"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1921
   },
   {
    "slug": "shamel-ash",
@@ -844,7 +874,8 @@
     "g": "Ashes",
     "sp": "uh"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 2047
   },
   {
    "slug": "raywood-ash",
@@ -859,7 +890,8 @@
     "g": "Ashes",
     "sp": "ag"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 5273
   },
   {
    "slug": "green-ash",
@@ -874,7 +906,8 @@
     "g": "Ashes",
     "sp": "pe"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 25
   },
   {
    "slug": "bigleaf-maple",
@@ -889,7 +922,8 @@
     "g": "Maples",
     "sp": "ma"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 40
   },
   {
    "slug": "box-elder",
@@ -904,7 +938,8 @@
     "g": "Maples",
     "sp": "ne"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 137
   },
   {
    "slug": "red-maple",
@@ -919,7 +954,8 @@
     "g": "Maples",
     "sp": "ru"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1340
   },
   {
    "slug": "silver-maple",
@@ -934,7 +970,8 @@
     "g": "Maples",
     "sp": "sc"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 684
   },
   {
    "slug": "japanese-maple",
@@ -950,7 +987,8 @@
     "sp": "pa"
    },
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 1321
   },
   {
    "slug": "trident-maple",
@@ -965,7 +1003,8 @@
     "g": "Maples",
     "sp": "bu"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 569
   },
   {
    "slug": "freeman-maple",
@@ -981,7 +1020,8 @@
     "sp": "fr"
    },
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 1355
   },
   {
    "slug": "hollyleaf-cherry",
@@ -1000,7 +1040,8 @@
     "page": "catalina-cherry",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 23
   },
   {
    "slug": "western-chokecherry",
@@ -1035,7 +1076,8 @@
     "label": "fruit",
     "primary": true
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 137
   },
   {
    "slug": "cherry-plum",
@@ -1055,7 +1097,8 @@
     "label": "fruit"
    },
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 6230
   },
   {
    "slug": "european-plum",
@@ -1074,7 +1117,8 @@
     "page": "european-plum",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 231
   },
   {
    "slug": "japanese-plum",
@@ -1112,7 +1156,8 @@
     "page": "sweet-cherry",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 89
   },
   {
    "slug": "apricot",
@@ -1131,7 +1176,8 @@
     "page": "apricot",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 298
   },
   {
    "slug": "peach",
@@ -1150,7 +1196,8 @@
     "page": "peach",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1327
   },
   {
    "slug": "almond",
@@ -1169,7 +1216,8 @@
     "page": "almond",
     "label": "nuts"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 511
   },
   {
    "slug": "japanese-flowering-cherry",
@@ -1185,7 +1233,8 @@
     "sp": "sr"
    },
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 1141
   },
   {
    "slug": "yoshino-cherry",
@@ -1200,7 +1249,8 @@
     "g": "Prunus",
     "sp": "ye"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 20
   },
   {
    "slug": "blireiana-plum",
@@ -1215,7 +1265,8 @@
     "g": "Prunus",
     "sp": "bl"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 542
   },
   {
    "slug": "cherry-laurel",
@@ -1260,7 +1311,8 @@
     "g": "Prunus",
     "sp": "cr"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 444
   },
   {
    "slug": "apple",
@@ -1299,7 +1351,8 @@
     "page": "apple",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 433
   },
   {
    "slug": "purple-crabapple",
@@ -1337,7 +1390,8 @@
     "page": "hackberry",
     "label": "berries"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 2230
   },
   {
    "slug": "european-hackberry",
@@ -1356,7 +1410,8 @@
     "page": "hackberry",
     "label": "berries"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 313
   },
   {
    "slug": "common-hackberry",
@@ -1375,7 +1430,8 @@
     "page": "hackberry",
     "label": "berries"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 406
   },
   {
    "slug": "coast-redwood",
@@ -1390,7 +1446,8 @@
     "g": "Conifers",
     "sp": "sq"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 2517
   },
   {
    "slug": "giant-sequoia",
@@ -1435,7 +1492,8 @@
     "g": "Conifers",
     "sp": "ps"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 23
   },
   {
    "slug": "incense-cedar",
@@ -1450,7 +1508,8 @@
     "g": "Conifers",
     "sp": "ca"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 193
   },
   {
    "slug": "ginkgo",
@@ -1470,7 +1529,8 @@
     "label": "seeds, with care"
    },
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 5577
   },
   {
    "slug": "fremont-cottonwood",
@@ -1485,7 +1545,8 @@
     "g": "Populus",
     "sp": "fr"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 69
   },
   {
    "slug": "black-cottonwood",
@@ -1500,7 +1561,8 @@
     "g": "Populus",
     "sp": "tc"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 39
   },
   {
    "slug": "white-poplar",
@@ -1530,7 +1592,8 @@
     "g": "Populus",
     "sp": "it"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 151
   },
   {
    "slug": "white-alder",
@@ -1545,7 +1608,8 @@
     "g": "Alnus",
     "sp": "rh"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 138
   },
   {
    "slug": "italian-alder",
@@ -1560,7 +1624,8 @@
     "g": "Alnus",
     "sp": "co"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 114
   },
   {
    "slug": "california-sycamore",
@@ -1575,7 +1640,8 @@
     "g": "Platanus",
     "sp": "rc"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 572
   },
   {
    "slug": "london-plane",
@@ -1590,7 +1656,8 @@
     "g": "Platanus",
     "sp": "hi"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 25059
   },
   {
    "slug": "monterey-cypress",
@@ -1605,7 +1672,8 @@
     "g": "Cypresses",
     "sp": "mc"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 27
   },
   {
    "slug": "italian-cypress",
@@ -1620,7 +1688,8 @@
     "g": "Cypresses",
     "sp": "se"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 6875
   },
   {
    "slug": "leyland-cypress",
@@ -1635,7 +1704,8 @@
     "g": "Cypresses",
     "sp": "ly"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 102
   },
   {
    "slug": "arizona-cypress",
@@ -1650,7 +1720,8 @@
     "g": "Cypresses",
     "sp": "az"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 88
   },
   {
    "slug": "chinese-elm",
@@ -1665,7 +1736,8 @@
     "g": "Ulmus",
     "sp": "pv"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 2790
   },
   {
    "slug": "siberian-elm",
@@ -1680,7 +1752,8 @@
     "g": "Ulmus",
     "sp": "pu"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 423
   },
   {
    "slug": "american-elm",
@@ -1695,7 +1768,8 @@
     "g": "Ulmus",
     "sp": "am"
    },
-   "seen": false
+   "seen": false,
+   "sjTrees": 274
   },
   {
    "sci": "Celtis laevigata",
@@ -1841,7 +1915,8 @@
     "page": "black-walnut",
     "label": "nuts and seeds"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 606
   },
   {
    "slug": "california-bay",
@@ -1856,7 +1931,8 @@
     "page": "california-bay",
     "label": "tea and seasoning"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 72
   },
   {
    "slug": "california-blackberry",
@@ -1901,7 +1977,8 @@
     "page": "callery-pear",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 8833
   },
   {
    "slug": "carob",
@@ -1916,7 +1993,8 @@
     "page": "carob",
     "label": "nuts and seeds"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1613
   },
   {
    "slug": "cattail",
@@ -2038,7 +2116,8 @@
     "page": "elderberry",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 85
   },
   {
    "slug": "fig",
@@ -2053,7 +2132,8 @@
     "page": "fig",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 257
   },
   {
    "slug": "fuchsia",
@@ -2143,7 +2223,8 @@
     "page": "linden",
     "label": "tea and seasoning"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1040
   },
   {
    "slug": "loquat",
@@ -2158,7 +2239,8 @@
     "page": "loquat",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1144
   },
   {
    "slug": "manzanita",
@@ -2204,7 +2286,8 @@
     "page": "mulberry",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1406
   },
   {
    "slug": "nasturtium",
@@ -2249,7 +2332,8 @@
     "page": "olive",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1346
   },
   {
    "slug": "pineapple-guava",
@@ -2309,7 +2393,8 @@
     "page": "pink-peppercorn",
     "label": "tea and seasoning"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1086
   },
   {
    "slug": "prickly-pear",
@@ -2354,7 +2439,8 @@
     "page": "redbud",
     "label": "flowers"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 445
   },
   {
    "slug": "eastern-redbud",
@@ -2370,7 +2456,8 @@
     "label": "flowers"
    },
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 930
   },
   {
    "slug": "rosemary",
@@ -2476,7 +2563,8 @@
     "page": "strawberry-tree",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 386
   },
   {
    "slug": "sweet-bay",
@@ -2491,7 +2579,8 @@
     "page": "sweet-bay",
     "label": "tea and seasoning"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 1029
   },
   {
    "slug": "toyon",
@@ -2506,7 +2595,8 @@
     "page": "toyon",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 102
   },
   {
    "slug": "wild-radish",
@@ -2537,7 +2627,8 @@
     "page": "yard-fruits",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 191
   },
   {
    "slug": "pomegranate",
@@ -2552,7 +2643,8 @@
     "page": "yard-fruits",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 90
   },
   {
    "slug": "jujube",
@@ -2567,7 +2659,8 @@
     "page": "yard-fruits",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 28
   },
   {
    "slug": "citrus",
@@ -2609,7 +2702,8 @@
    "originText": "Planted (eastern Australia)",
    "summary": "A tidy evergreen street and park tree with glossy, narrow leaves and small yellow flowers in early summer. Its smooth bark peels to show cream and orange patches.",
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 1642
   },
   {
    "slug": "river-she-oak",
@@ -2620,7 +2714,8 @@
    "origin": "planted",
    "originText": "Planted (eastern Australia)",
    "summary": "A wispy, pine-like tree whose 'needles' are really jointed green twigs with tiny leaves in whorls. It bears small woody cones and sighs in the wind.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 23
   },
   {
    "slug": "chinese-flame-tree",
@@ -2631,7 +2726,8 @@
    "origin": "planted",
    "originText": "Planted (southern China)",
    "summary": "A late-summer street tree with large, twice-divided leaves and sprays of yellow flowers followed by papery, salmon-pink seed capsules like little lanterns.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 473
   },
   {
    "slug": "deodar-cedar",
@@ -2646,7 +2742,8 @@
     "g": "Conifers",
     "sp": "ce"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 582
   },
   {
    "slug": "honey-locust",
@@ -2661,7 +2758,8 @@
     "page": "honey-locust",
     "label": "pod pulp"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 3815
   },
   {
    "slug": "pohutukawa",
@@ -2684,7 +2782,8 @@
    "originText": "Planted (South America)",
    "summary": "The lavender-blue flowering tree of late spring, with ferny leaves and flat, round seed pods like castanets.",
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 1553
   },
   {
    "slug": "bur-oak",
@@ -2699,7 +2798,8 @@
     "g": "Quercus",
     "sp": "ma"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 57
   },
   {
    "slug": "crape-myrtle",
@@ -2711,7 +2811,8 @@
    "originText": "Planted (East Asia)",
    "summary": "A summer-flowering small tree with crinkled flowers in white, pink or red and smooth, mottled bark. Hybrids with L. fauriei, like 'Natchez', have cinnamon-and-cream trunks.",
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 21158
   },
   {
    "slug": "american-sweetgum",
@@ -2722,7 +2823,8 @@
    "origin": "planted",
    "originText": "Planted (eastern US)",
    "summary": "A common street tree with star-shaped, maple-like leaves that turn red and purple in fall, and spiky seed balls that litter sidewalks. Leaves are alternate, unlike maples.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 14113
   },
   {
    "slug": "california-buckeye",
@@ -2733,7 +2835,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A low, spreading foothill tree with hand-shaped leaves, fragrant white flower spikes in May, and early leaf drop in summer. Its large shiny seeds are poisonous raw; Ohlone and other California peoples leached them as a famine food and used them to stun fish.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 266
   },
   {
    "slug": "catalina-ironwood",
@@ -2744,7 +2847,8 @@
    "origin": "planted",
    "originText": "Planted (California Channel Islands)",
    "summary": "A slender Channel Islands endemic with fern-like divided leaves, flat clusters of white flowers and shaggy, red-brown bark that peels in long strips.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 33
   },
   {
    "slug": "chinese-tallow",
@@ -2755,7 +2859,8 @@
    "origin": "planted",
    "originText": "Planted (China)",
    "summary": "A fast-growing shade tree with poplar-like, long-pointed leaves that color brilliantly in fall and white, waxy seeds. It is a serious invader of wetlands in the southeastern US.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 2128
   },
   {
    "slug": "african-sumac",
@@ -2770,7 +2875,8 @@
     "page": "african-sumac",
     "label": "fruit"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 395
   },
   {
    "slug": "indian-hawthorn",
@@ -2781,7 +2887,8 @@
    "origin": "planted",
    "originText": "Planted (southern China)",
    "summary": "A tough, evergreen landscape shrub with leathery toothed leaves, pink or white spring flowers and blue-black berries.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 48
   },
   {
    "slug": "chinese-pistache",
@@ -2797,7 +2904,8 @@
     "label": "young shoots"
    },
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 23503
   },
   {
    "slug": "silk-tree",
@@ -2808,7 +2916,8 @@
    "origin": "planted",
    "originText": "Planted (Asia)",
    "summary": "A flat-topped small tree with ferny leaves that fold at night and pink, powder-puff flowers in summer, followed by flat pods.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 789
   },
   {
    "slug": "camphor-tree",
@@ -2819,7 +2928,8 @@
    "origin": "planted",
    "originText": "Planted (East Asia)",
    "summary": "A big, round-headed evergreen with glossy leaves that smell of camphor when crushed, and small black berries. Its roots are hard on sidewalks.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 4568
   },
   {
    "slug": "southern-magnolia",
@@ -2834,7 +2944,8 @@
     "page": "southern-magnolia",
     "label": "flowers"
    },
-   "seen": true
+   "seen": true,
+   "sjTrees": 6849
   },
   {
    "slug": "japanese-zelkova",
@@ -2846,7 +2957,8 @@
    "originText": "Planted (Japan, Korea and China)",
    "summary": "A vase-shaped elm relative planted as a street tree. Leaves are sharply toothed with straight side veins; the bark is smooth gray, flaking in patches with age.",
    "seen": true,
-   "sj": true
+   "sj": true,
+   "sjTrees": 8201
   },
   {
    "slug": "australian-willow",
@@ -2857,7 +2969,8 @@
    "origin": "planted",
    "originText": "Planted (eastern Australia)",
    "summary": "A drought-tolerant street tree with long, narrow, drooping leaves on a weeping crown, and tiny white flowers. It is a citrus relative, not a willow.",
-   "seen": true
+   "seen": true,
+   "sjTrees": 1040
   },
   {
    "slug": "pokeweed",
@@ -3840,7 +3953,1201 @@
     "g": "Ulmus",
     "sp": "ps"
    },
-   "sj": true
+   "sj": true,
+   "sjTrees": 580
+  },
+  {
+   "slug": "mexican-fan-palm",
+   "sci": "Washingtonia robusta",
+   "common": "Mexican fan palm",
+   "kingdom": "Plants",
+   "family": "Palm family (Arecaceae)",
+   "origin": "planted",
+   "originText": "Planted (Baja California), naturalizing",
+   "summary": "The tall, skinny palm of the valley skyline, with a slender trunk and a small crown of fan-shaped fronds. Birds spread its seeds, so seedlings pop up in yards, fence lines and creek banks.",
+   "sjTrees": 5186
+  },
+  {
+   "slug": "queen-palm",
+   "sci": "Syagrus romanzoffiana",
+   "common": "Queen palm",
+   "kingdom": "Plants",
+   "family": "Palm family (Arecaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A feather palm with a smooth gray, ringed trunk and long, arching, plume-like fronds, common in front yards and park strips. It bears hanging clusters of orange, date-like fruit.",
+   "sjTrees": 3713
+  },
+  {
+   "slug": "glossy-privet",
+   "sci": "Ligustrum lucidum",
+   "common": "Glossy privet",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (China), naturalizing",
+   "summary": "A small evergreen tree with glossy, pointed leaves, sprays of strong-smelling white flowers in early summer and heavy clusters of blue-black berries. Birds spread it, and it seeds itself freely.",
+   "sjTrees": 2995
+  },
+  {
+   "slug": "norway-maple",
+   "sci": "Acer platanoides",
+   "common": "Norway maple",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A dense, round-headed European maple with broad five-lobed leaves. A broken leafstalk oozes milky sap, the quick way to tell it from other maples. Purple-leaved forms such as 'Crimson King' and 'Schwedler' are also planted.",
+   "key": {
+    "g": "Maples",
+    "sp": "pl"
+   },
+   "sjTrees": 2666
+  },
+  {
+   "slug": "european-white-birch",
+   "sci": "Betula pendula",
+   "common": "European white birch",
+   "kingdom": "Plants",
+   "family": "Birch family (Betulaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "The white-barked birch of mid-century lawns, with weeping twigs and small diamond-shaped leaves. It needs steady water and has declined in many yards through drought and borer attack.",
+   "sjTrees": 2186
+  },
+  {
+   "slug": "california-fan-palm",
+   "sci": "Washingtonia filifera",
+   "common": "California fan palm",
+   "kingdom": "Plants",
+   "family": "Palm family (Arecaceae)",
+   "origin": "planted",
+   "originText": "Planted (California desert native)",
+   "summary": "California's only native palm, from desert oases in the south of the state. It is stouter and shorter than Mexican fan palm, with a thick trunk and a broad, open crown of gray-green fans.",
+   "sjTrees": 1667
+  },
+  {
+   "slug": "evergreen-pear",
+   "sci": "Pyrus kawakamii",
+   "common": "Evergreen pear",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Taiwan)",
+   "summary": "A small, spreading pear with glossy leaves that mostly stay through winter and a cloud of white blossom in late winter. It is prone to fire blight, which blackens branch tips.",
+   "sjTrees": 1459
+  },
+  {
+   "slug": "white-ash",
+   "sci": "Fraxinus americana",
+   "common": "White ash",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "A large eastern ash planted mostly as the cultivar 'Autumn Purple', which turns deep purple-red in fall. Leaves have five to nine leaflets, pale underneath.",
+   "key": {
+    "g": "Ashes",
+    "sp": "am"
+   },
+   "sjTrees": 1393
+  },
+  {
+   "slug": "oleander",
+   "sci": "Nerium oleander",
+   "common": "Oleander",
+   "kingdom": "Plants",
+   "family": "Dogbane family (Apocynaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A tough evergreen shrub, sometimes trained as a small tree, with narrow leathery leaves and pink, red or white flowers all summer. Every part of the plant is highly poisonous.",
+   "sjTrees": 1200
+  },
+  {
+   "slug": "fern-pine",
+   "sci": "Afrocarpus falcatus",
+   "common": "Fern pine",
+   "kingdom": "Plants",
+   "family": "Podocarp family (Podocarpaceae)",
+   "origin": "planted",
+   "originText": "Planted (Africa)",
+   "summary": "A soft-textured evergreen conifer with narrow gray-green leaves, widely sold as Podocarpus gracilior. It is used as a street tree, a screen and a clipped hedge.",
+   "sjTrees": 832
+  },
+  {
+   "slug": "marina-strawberry-tree",
+   "sci": "Arbutus 'Marina'",
+   "common": "Marina strawberry tree",
+   "kingdom": "Plants",
+   "family": "Heath family (Ericaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A hybrid madrone relative with peeling cinnamon-red bark, pink urn-shaped flowers in fall and winter, and warty red-and-yellow fruit. It is one of the most planted newer street trees.",
+   "sjTrees": 814
+  },
+  {
+   "slug": "chinese-juniper",
+   "sci": "Juniperus chinensis",
+   "common": "Chinese juniper",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A variable juniper best known here as Hollywood juniper ('Torulosa'), with twisted, flame-like branches. Foliage is mostly scale-like, with some prickly juvenile needles.",
+   "key": {
+    "g": "Conifers",
+    "sp": "ju"
+   },
+   "sjTrees": 814
+  },
+  {
+   "slug": "goldenrain-tree",
+   "sci": "Koelreuteria paniculata",
+   "common": "Goldenrain tree",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A small tree with ferny, toothed leaflets, showy sprays of yellow flowers in early summer and papery, lantern-like seed pods. Chinese flame tree is its later-blooming cousin.",
+   "sjTrees": 801
+  },
+  {
+   "slug": "black-locust",
+   "sci": "Robinia pseudoacacia",
+   "common": "Black locust",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US), naturalized",
+   "summary": "A thorny, deeply furrowed tree with hanging clusters of fragrant white pea flowers in spring. It suckers from the roots and has naturalized along creeks and old homesteads. The flowers are edible; the bark, leaves and seeds are toxic.",
+   "sjTrees": 730
+  },
+  {
+   "slug": "mayten",
+   "sci": "Maytenus boaria",
+   "common": "Mayten",
+   "kingdom": "Plants",
+   "family": "Staff-tree family (Celastraceae)",
+   "origin": "planted",
+   "originText": "Planted (Chile and Argentina)",
+   "summary": "A graceful evergreen with weeping branchlets and small, narrow, finely toothed leaves, like a small evergreen willow. It often sends up suckers from its roots.",
+   "sjTrees": 674
+  },
+  {
+   "slug": "european-hornbeam",
+   "sci": "Carpinus betulus",
+   "common": "European hornbeam",
+   "kingdom": "Plants",
+   "family": "Birch family (Betulaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A neat, dense tree with pleated, toothed leaves and smooth, fluted gray bark, usually planted in its narrow, upright form 'Fastigiata'.",
+   "sjTrees": 635
+  },
+  {
+   "slug": "spanish-dagger",
+   "sci": "Yucca gloriosa",
+   "common": "Spanish dagger",
+   "kingdom": "Plants",
+   "family": "Agave family (Agavaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern US)",
+   "summary": "A trunk-forming yucca with rosettes of stiff, sword-shaped leaves and tall spikes of creamy white, bell-shaped flowers.",
+   "sjTrees": 633
+  },
+  {
+   "slug": "canary-island-date-palm",
+   "sci": "Phoenix canariensis",
+   "common": "Canary Island date palm",
+   "kingdom": "Plants",
+   "family": "Palm family (Arecaceae)",
+   "origin": "planted",
+   "originText": "Planted (Canary Islands)",
+   "summary": "A massive palm with a thick, diamond-patterned trunk and a huge crown of arching feather fronds, a landmark of older neighborhoods and avenues. Its lower leaflets are sharp spines.",
+   "sjTrees": 605
+  },
+  {
+   "slug": "tulip-tree",
+   "sci": "Liriodendron tulipifera",
+   "common": "Tulip tree",
+   "kingdom": "Plants",
+   "family": "Magnolia family (Magnoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "A tall, straight-trunked magnolia relative with distinctive four-lobed leaves that look cut off at the tip, and green-and-orange tulip-shaped flowers high in the crown. It drips honeydew from aphids in summer.",
+   "sjTrees": 593
+  },
+  {
+   "slug": "english-walnut",
+   "sci": "Juglans regia",
+   "common": "English walnut",
+   "kingdom": "Plants",
+   "family": "Walnut family (Juglandaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central Asia)",
+   "summary": "The walnut of commerce, with smooth silver-gray bark and leaves of five to nine broad leaflets. The valley once had many walnut orchards, usually grafted onto native black walnut rootstock, which shows as a dark, rough trunk base.",
+   "sjTrees": 569
+  },
+  {
+   "slug": "brisbane-box",
+   "sci": "Lophostemon confertus",
+   "common": "Brisbane box",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A tidy evergreen eucalyptus relative with reddish, peeling bark, leathery leaves clustered at the branch tips and small, frilly white flowers.",
+   "sjTrees": 565
+  },
+  {
+   "slug": "purple-robe-locust",
+   "sci": "Robinia ×ambigua",
+   "common": "Purple Robe and Idaho locust",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "Hybrid locusts with hanging clusters of rosy-purple pea flowers in spring. They are fast-growing but brittle, and often break in wind or sucker from the roots.",
+   "sjTrees": 562
+  },
+  {
+   "slug": "chitalpa",
+   "sci": "×Chitalpa tashkentensis",
+   "common": "Chitalpa",
+   "kingdom": "Plants",
+   "family": "Trumpet vine family (Bignoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A hybrid of desert willow and catalpa with long, narrow leaves and clusters of pale pink or white trumpet flowers all summer.",
+   "sjTrees": 555
+  },
+  {
+   "slug": "blue-potato-bush",
+   "sci": "Lycianthes rantonnetii",
+   "common": "Blue potato bush",
+   "kingdom": "Plants",
+   "family": "Nightshade family (Solanaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A sprawling shrub, often trained as a small standard tree, covered for most of the year in violet-blue flowers with yellow centers. Like many nightshades it is poisonous.",
+   "sjTrees": 554
+  },
+  {
+   "slug": "windmill-palm",
+   "sci": "Trachycarpus fortunei",
+   "common": "Windmill palm",
+   "kingdom": "Plants",
+   "family": "Palm family (Arecaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A small, cold-hardy fan palm whose slender trunk is wrapped in dark, hairy fiber.",
+   "sjTrees": 521
+  },
+  {
+   "slug": "myoporum",
+   "sci": "Myoporum laetum",
+   "common": "Myoporum (ngaio)",
+   "kingdom": "Plants",
+   "family": "Figwort family (Scrophulariaceae)",
+   "origin": "planted",
+   "originText": "Planted (New Zealand)",
+   "summary": "A fast-growing evergreen with fleshy, bright green leaves dotted with clear glands, visible against the light. Since the 2000s many have been disfigured or killed by myoporum thrips.",
+   "sjTrees": 485
+  },
+  {
+   "slug": "japanese-pagoda-tree",
+   "sci": "Styphnolobium japonicum",
+   "common": "Japanese pagoda tree",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (China and Korea)",
+   "summary": "A round-headed tree with ferny leaves, creamy white pea flowers in late summer and seed pods pinched between the seeds like a string of beads. Formerly called Sophora japonica.",
+   "sjTrees": 475
+  },
+  {
+   "slug": "tree-of-heaven",
+   "sci": "Ailanthus altissima",
+   "common": "Tree of heaven",
+   "kingdom": "Plants",
+   "family": "Quassia family (Simaroubaceae)",
+   "origin": "invasive",
+   "originText": "Invasive (China)",
+   "summary": "A fast, weedy tree of vacant lots, alleys and creek banks, with very long leaves of many leaflets that smell rank when crushed. Each leaflet has one or two glandular teeth at its base. It spreads by root suckers and winged seeds.",
+   "sjTrees": 465
+  },
+  {
+   "slug": "tupelo",
+   "sci": "Nyssa sylvatica",
+   "common": "Tupelo (black gum)",
+   "kingdom": "Plants",
+   "family": "Tupelo family (Nyssaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "A neat, pyramidal tree with glossy, smooth-edged leaves that turn brilliant scarlet and orange in fall, increasingly planted as a street tree.",
+   "sjTrees": 448
+  },
+  {
+   "slug": "fraser-photinia",
+   "sci": "Photinia ×fraseri",
+   "common": "Fraser photinia",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "The hedge shrub with bright red new leaves, sometimes grown as a small tree. It bears flat clusters of white flowers in spring.",
+   "sjTrees": 419
+  },
+  {
+   "slug": "avocado",
+   "sci": "Persea americana",
+   "common": "Avocado",
+   "kingdom": "Plants",
+   "family": "Laurel family (Lauraceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "A dense evergreen tree with large, leathery leaves, grown in valley yards for its fruit. Old seedling trees can reach great size.",
+   "sjTrees": 394
+  },
+  {
+   "slug": "brazilian-pepper-tree",
+   "sci": "Schinus terebinthifolia",
+   "common": "Brazilian pepper tree",
+   "kingdom": "Plants",
+   "family": "Cashew family (Anacardiaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A broad, umbrella-shaped evergreen with glossy, peppery-smelling leaves of rounded leaflets and bright red berries in winter. It is stiffer and darker than the weeping Peruvian pepper tree.",
+   "sjTrees": 380
+  },
+  {
+   "slug": "frontier-elm",
+   "sci": "Ulmus 'Frontier'",
+   "common": "Frontier elm",
+   "kingdom": "Plants",
+   "family": "Elm family (Ulmaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A disease-resistant hybrid elm with small glossy leaves and unusual burgundy fall color, widely planted as a street tree since the 1990s.",
+   "key": {
+    "g": "Ulmus",
+    "sp": "fr"
+   },
+   "sjTrees": 356
+  },
+  {
+   "slug": "oriental-plane",
+   "sci": "Platanus orientalis",
+   "common": "Oriental plane",
+   "kingdom": "Plants",
+   "family": "Plane-tree family (Platanaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern Europe and western Asia)",
+   "summary": "One parent of the London plane, with more deeply cut, finger-like leaf lobes and seed balls hanging in strings of three or more.",
+   "sjTrees": 326
+  },
+  {
+   "slug": "red-horsechestnut",
+   "sci": "Aesculus ×carnea",
+   "common": "Red horsechestnut",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A round-headed tree with hand-shaped leaves of five to seven leaflets and upright spikes of rosy-red flowers in spring. Its seeds are poisonous, like those of California buckeye.",
+   "sjTrees": 305
+  },
+  {
+   "slug": "chinese-fringe-tree",
+   "sci": "Chionanthus retusus",
+   "common": "Chinese fringe tree",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A small tree that covers itself in fringe-like, pure white flowers in late spring, with glossy leaves and small dark blue fruit.",
+   "sjTrees": 266
+  },
+  {
+   "slug": "accolade-elm",
+   "sci": "Ulmus 'Morton' (Accolade)",
+   "common": "Accolade elm",
+   "kingdom": "Plants",
+   "family": "Elm family (Ulmaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A disease-resistant hybrid elm with the arching, vase-shaped form of American elm and glossy dark green leaves.",
+   "key": {
+    "g": "Ulmus",
+    "sp": "ac"
+   },
+   "sjTrees": 264
+  },
+  {
+   "slug": "cabbage-tree",
+   "sci": "Cordyline australis",
+   "common": "Cabbage tree",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (New Zealand)",
+   "summary": "A palm-like tree with a slender trunk topped by tufts of long, sword-shaped leaves, and big sprays of sweet-smelling white flowers.",
+   "sjTrees": 243
+  },
+  {
+   "slug": "moraine-ash",
+   "sci": "Fraxinus 'Moraine'",
+   "common": "Moraine ash",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern Europe)",
+   "summary": "A round-headed ash with fine-textured leaves of narrow leaflets, planted as a street tree in the later twentieth century. Usually listed as a selection of Fraxinus holotricha.",
+   "sjTrees": 233
+  },
+  {
+   "slug": "lemon-bottlebrush",
+   "sci": "Callistemon citrinus",
+   "common": "Lemon bottlebrush",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A shrub or small tree with bright red, bottlebrush-shaped flower spikes loved by hummingbirds, and stiff leaves that smell of lemon when crushed.",
+   "sjTrees": 187
+  },
+  {
+   "slug": "carrotwood",
+   "sci": "Cupaniopsis anacardioides",
+   "common": "Carrotwood",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A neat evergreen with leathery leaves of blunt, rounded leaflets, named for the orange inner bark.",
+   "sjTrees": 184
+  },
+  {
+   "slug": "saucer-magnolia",
+   "sci": "Magnolia ×soulangeana",
+   "common": "Saucer magnolia",
+   "kingdom": "Plants",
+   "family": "Magnolia family (Magnoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A small deciduous magnolia that covers its bare branches in large pink-and-white, goblet-shaped flowers in late winter.",
+   "sjTrees": 180
+  },
+  {
+   "slug": "weeping-bottlebrush",
+   "sci": "Callistemon viminalis",
+   "common": "Weeping bottlebrush",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A small tree with drooping branches and hanging red bottlebrush flowers.",
+   "sjTrees": 178
+  },
+  {
+   "slug": "bronze-loquat",
+   "sci": "Eriobotrya deflexa",
+   "common": "Bronze loquat",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Taiwan)",
+   "summary": "An ornamental loquat with coppery-red new leaves and creamy white flowers. Its small fruit is not the eating loquat.",
+   "sjTrees": 178
+  },
+  {
+   "slug": "oriental-arborvitae",
+   "sci": "Platycladus orientalis",
+   "common": "Oriental arborvitae",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A dense, oval conifer with flat sprays of scale-like foliage held in vertical planes, common in older yards and cemeteries.",
+   "key": {
+    "g": "Conifers",
+    "sp": "pl"
+   },
+   "sjTrees": 170
+  },
+  {
+   "slug": "engelmann-oak",
+   "sci": "Quercus engelmannii",
+   "common": "Engelmann oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Southern California native)",
+   "summary": "A blue-green oak native to Southern California, planted here as a drought-tolerant street tree. Leaves are flat, leathery and mostly smooth-edged.",
+   "sjTrees": 165
+  },
+  {
+   "slug": "blackwood-acacia",
+   "sci": "Acacia melanoxylon",
+   "common": "Blackwood acacia",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia), naturalizing",
+   "summary": "A dense evergreen with leathery, slightly curved 'leaves' (really flattened leafstalks) and pale yellow puffball flowers. It suckers from the roots and seeds itself around.",
+   "sjTrees": 157
+  },
+  {
+   "slug": "silk-oak",
+   "sci": "Grevillea robusta",
+   "common": "Silk oak",
+   "kingdom": "Plants",
+   "family": "Protea family (Proteaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A tall, narrow tree with ferny leaves, silvery underneath, and big orange-gold, comb-like flower clusters in spring. Its wood is brittle.",
+   "sjTrees": 152
+  },
+  {
+   "slug": "norfolk-island-pine",
+   "sci": "Araucaria heterophylla",
+   "common": "Norfolk Island pine",
+   "kingdom": "Plants",
+   "family": "Araucaria family (Araucariaceae)",
+   "origin": "planted",
+   "originText": "Planted (Norfolk Island)",
+   "summary": "A formal, perfectly symmetrical conifer with branches in evenly spaced tiers, often towering alone over a neighborhood.",
+   "key": {
+    "g": "Conifers",
+    "sp": "ar"
+   },
+   "sjTrees": 140
+  },
+  {
+   "slug": "washington-hawthorn",
+   "sci": "Crataegus phaenopyrum",
+   "common": "Washington hawthorn",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "A small thorny tree with lobed, maple-like leaves, white flowers in late spring and clusters of small, bright red fruit that hang on through winter.",
+   "sjTrees": 136
+  },
+  {
+   "slug": "shiny-xylosma",
+   "sci": "Xylosma congestum",
+   "common": "Shiny xylosma",
+   "kingdom": "Plants",
+   "family": "Willow family (Salicaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A glossy evergreen shrub with bronzy new growth, usually seen as a hedge and sometimes trained into a small tree.",
+   "sjTrees": 134
+  },
+  {
+   "slug": "flaxleaf-paperbark",
+   "sci": "Melaleuca linariifolia",
+   "common": "Flaxleaf paperbark",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A small tree with thick, spongy white bark that peels in papery layers, fine needle-like leaves and a snow-like cover of fluffy white flowers in early summer.",
+   "sjTrees": 130
+  },
+  {
+   "slug": "himalayan-birch",
+   "sci": "Betula utilis subsp. jacquemontii",
+   "common": "Himalayan birch",
+   "kingdom": "Plants",
+   "family": "Birch family (Betulaceae)",
+   "origin": "planted",
+   "originText": "Planted (Himalaya)",
+   "summary": "A birch grown for its brilliant, pure white bark, more upright than European white birch and without its weeping twigs.",
+   "sjTrees": 117
+  },
+  {
+   "slug": "japanese-privet",
+   "sci": "Ligustrum japonicum",
+   "common": "Japanese privet",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan and Korea)",
+   "summary": "A dense evergreen shrub or small tree with thick, glossy, rounded leaves, smaller than glossy privet, and white flower clusters with a heavy scent.",
+   "sjTrees": 115
+  },
+  {
+   "slug": "hedge-maple",
+   "sci": "Acer campestre",
+   "common": "Hedge maple",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A small, rounded European maple with small, blunt-lobed leaves. Like Norway maple, its leafstalks ooze milky sap.",
+   "key": {
+    "g": "Maples",
+    "sp": "ca"
+   },
+   "sjTrees": 114
+  },
+  {
+   "slug": "texas-red-oak",
+   "sci": "Quercus buckleyi",
+   "common": "Texas red oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Texas and Oklahoma)",
+   "summary": "A medium-sized red oak with deeply cut, bristle-tipped leaves and red fall color, planted as a heat-tolerant street tree.",
+   "sjTrees": 111
+  },
+  {
+   "slug": "prospector-elm",
+   "sci": "Ulmus davidiana var. japonica 'Prospector'",
+   "common": "Prospector elm",
+   "kingdom": "Plants",
+   "family": "Elm family (Ulmaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A disease-resistant elm selection with a vase shape like a small American elm and leaves that emerge orange-red.",
+   "key": {
+    "g": "Ulmus",
+    "sp": "pro"
+   },
+   "sjTrees": 109
+  },
+  {
+   "slug": "chinaberry",
+   "sci": "Melia azedarach",
+   "common": "Chinaberry",
+   "kingdom": "Plants",
+   "family": "Mahogany family (Meliaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "A fast, umbrella-shaped tree with twice-divided leaves, fragrant lilac flowers in spring and hard yellow berries that hang on all winter. The berries are poisonous.",
+   "sjTrees": 99
+  },
+  {
+   "slug": "hopseed-bush",
+   "sci": "Dodonaea viscosa",
+   "common": "Hopseed bush",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (warm regions worldwide)",
+   "summary": "A tough evergreen shrub or small tree with narrow, willow-like leaves, often the purple-bronze form, and papery, winged, hop-like seed capsules.",
+   "sjTrees": 92
+  },
+  {
+   "slug": "brush-cherry",
+   "sci": "Syzygium paniculatum",
+   "common": "Brush cherry",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A glossy evergreen with coppery new growth, fluffy white flowers and magenta berries, usually sheared as a tall hedge but a real tree when left alone.",
+   "sjTrees": 92
+  },
+  {
+   "slug": "english-hawthorn",
+   "sci": "Crataegus laevigata",
+   "common": "English hawthorn",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A small thorny tree with small, shallowly lobed leaves, planted for its clusters of white, pink or double red flowers in spring.",
+   "sjTrees": 92
+  },
+  {
+   "slug": "bottle-tree",
+   "sci": "Brachychiton populneus",
+   "common": "Bottle tree",
+   "kingdom": "Plants",
+   "family": "Mallow family (Malvaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "An evergreen with a stout, tapering green-gray trunk, glossy poplar-like leaves that shimmer in the wind, and woody, boat-shaped seed pods lined with irritating hairs.",
+   "sjTrees": 91
+  },
+  {
+   "slug": "english-elm",
+   "sci": "Ulmus procera",
+   "common": "English elm",
+   "kingdom": "Plants",
+   "family": "Elm family (Ulmaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "A tall elm of older neighborhoods with small, rough, rounded leaves. It rarely sets seed and spreads instead by root suckers, which come up as thickets around old trees.",
+   "key": {
+    "g": "Ulmus",
+    "sp": "pr"
+   },
+   "sjTrees": 85
+  },
+  {
+   "slug": "island-oak",
+   "sci": "Quercus tomentella",
+   "common": "Island oak",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Channel Islands native)",
+   "summary": "A rare evergreen oak native only to the Channel Islands and Guadalupe Island, planted here as a street tree. Its leathery leaves have prominent parallel veins and woolly undersides.",
+   "sjTrees": 84
+  },
+  {
+   "slug": "northern-catalpa",
+   "sci": "Catalpa speciosa",
+   "common": "Northern catalpa",
+   "kingdom": "Plants",
+   "family": "Trumpet vine family (Bignoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (central US)",
+   "summary": "A coarse tree with huge heart-shaped leaves, frilly white flowers marked with purple and yellow, and long, hanging, bean-like pods.",
+   "sjTrees": 84
+  },
+  {
+   "slug": "eastern-black-walnut",
+   "sci": "Juglans nigra",
+   "common": "Eastern black walnut",
+   "kingdom": "Plants",
+   "family": "Walnut family (Juglandaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "The black walnut of the eastern states, with longer leaves and larger nuts than the native California black walnut. The two are easily confused and also hybridize.",
+   "sjTrees": 74
+  },
+  {
+   "slug": "river-birch",
+   "sci": "Betula nigra",
+   "common": "River birch",
+   "kingdom": "Plants",
+   "family": "Birch family (Betulaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "A heat-tolerant birch with shaggy, peeling bark in salmon, cream and cinnamon, planted as a tougher alternative to white birch.",
+   "sjTrees": 73
+  },
+  {
+   "slug": "atlas-cedar",
+   "sci": "Cedrus atlantica",
+   "common": "Atlas cedar",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (North Africa)",
+   "summary": "A true cedar with stiff, upward-angled branches and short needles in tufts, usually seen as the silvery-blue form 'Glauca'. Deodar cedar has longer needles and a drooping tip.",
+   "key": {
+    "g": "Conifers",
+    "sp": "ce"
+   },
+   "sjTrees": 70
+  },
+  {
+   "slug": "lavalle-hawthorn",
+   "sci": "Crataegus ×lavallei",
+   "common": "Lavalle hawthorn",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (hybrid)",
+   "summary": "A small hawthorn with glossy, unlobed, toothed leaves, white spring flowers and large orange-red fruit that stays on the tree into winter.",
+   "sjTrees": 67
+  },
+  {
+   "slug": "yew-pine",
+   "sci": "Podocarpus macrophyllus",
+   "common": "Yew pine",
+   "kingdom": "Plants",
+   "family": "Podocarp family (Podocarpaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan and China)",
+   "summary": "A narrow, upright evergreen conifer with long, flat, dark green leaves, stiffer and broader than those of fern pine. Common beside buildings and as a clipped column.",
+   "sjTrees": 67
+  },
+  {
+   "slug": "pecan",
+   "sci": "Carya illinoinensis",
+   "common": "Pecan",
+   "kingdom": "Plants",
+   "family": "Walnut family (Juglandaceae)",
+   "origin": "planted",
+   "originText": "Planted (south-central US)",
+   "summary": "A large hickory with long leaves of many curved, pointed leaflets. A few old trees bear nuts in valley yards and along streets.",
+   "sjTrees": 63
+  },
+  {
+   "slug": "victorian-box",
+   "sci": "Pittosporum undulatum",
+   "common": "Victorian box",
+   "kingdom": "Plants",
+   "family": "Pittosporum family (Pittosporaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A dense, dome-shaped evergreen with glossy, wavy-edged leaves, sweetly fragrant creamy flowers in spring and sticky orange seed capsules.",
+   "sjTrees": 56
+  },
+  {
+   "slug": "yellow-box",
+   "sci": "Eucalyptus melliodora",
+   "common": "Yellow box",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A graceful eucalyptus with weeping branchlets, small gray-green leaves and honey-scented flowers, valued by beekeepers.",
+   "key": {
+    "g": "Gum trees",
+    "sp": "me"
+   },
+   "sjTrees": 56
+  },
+  {
+   "slug": "mexican-ash",
+   "sci": "Fraxinus berlandieriana",
+   "common": "Mexican ash",
+   "kingdom": "Plants",
+   "family": "Olive family (Oleaceae)",
+   "origin": "planted",
+   "originText": "Planted (Texas and Mexico)",
+   "summary": "A small to medium ash from Texas and northeastern Mexico with leaves of three to five leaflets, planted as a heat-tolerant street tree.",
+   "sjTrees": 51
+  },
+  {
+   "slug": "sweet-viburnum",
+   "sci": "Viburnum odoratissimum",
+   "common": "Sweet viburnum",
+   "kingdom": "Plants",
+   "family": "Moschatel family (Viburnaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "A large evergreen shrub or small tree with big, glossy, leathery leaves and clusters of small, fragrant white flowers.",
+   "sjTrees": 49
+  },
+  {
+   "slug": "desert-willow",
+   "sci": "Chilopsis linearis",
+   "common": "Desert willow",
+   "kingdom": "Plants",
+   "family": "Trumpet vine family (Bignoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (California desert native)",
+   "summary": "A small, airy tree of desert washes with long, narrow, willow-like leaves and pink to lavender trumpet flowers through summer. It is not a willow.",
+   "sjTrees": 47
+  },
+  {
+   "slug": "american-arborvitae",
+   "sci": "Thuja occidentalis",
+   "common": "American arborvitae",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern North America)",
+   "summary": "A narrow conifer with flat, fan-like sprays of scale leaves, usually planted in rows as the columnar hedge form 'Emerald'.",
+   "key": {
+    "g": "Conifers",
+    "sp": "th"
+   },
+   "sjTrees": 46
+  },
+  {
+   "slug": "nepal-camphor-tree",
+   "sci": "Cinnamomum glanduliferum",
+   "common": "Nepal camphor tree",
+   "kingdom": "Plants",
+   "family": "Laurel family (Lauraceae)",
+   "origin": "planted",
+   "originText": "Planted (Himalaya)",
+   "summary": "A close relative of camphor tree with larger, thicker, darker leaves, whitish underneath, that also smell of camphor when crushed.",
+   "sjTrees": 44
+  },
+  {
+   "slug": "sago-palm",
+   "sci": "Cycas revoluta",
+   "common": "Sago palm",
+   "kingdom": "Plants",
+   "family": "Cycad family (Cycadaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "Not a palm but a cycad, an ancient group of cone-bearing plants. It grows a short trunk topped by a rosette of stiff, glossy, feather-like leaves. All parts are highly poisonous, especially the seeds.",
+   "sjTrees": 44
+  },
+  {
+   "slug": "rose-of-sharon",
+   "sci": "Hibiscus syriacus",
+   "common": "Rose of Sharon",
+   "kingdom": "Plants",
+   "family": "Mallow family (Malvaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "An upright deciduous shrub, often trained as a small tree, with three-lobed leaves and hollyhock-like flowers in white, pink or lavender in late summer.",
+   "sjTrees": 42
+  },
+  {
+   "slug": "king-palm",
+   "sci": "Archontophoenix cunninghamiana",
+   "common": "King palm",
+   "kingdom": "Plants",
+   "family": "Palm family (Arecaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A slender feather palm with a smooth, ringed trunk and a glossy green crownshaft below the fronds, with hanging sprays of lilac flowers and red fruit.",
+   "sjTrees": 39
+  },
+  {
+   "slug": "colorado-blue-spruce",
+   "sci": "Picea pungens",
+   "common": "Colorado blue spruce",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (Rocky Mountains)",
+   "summary": "A stiff, pyramidal spruce with sharp, four-sided needles, usually in silvery-blue forms. It struggles in the valley's heat.",
+   "key": {
+    "g": "Picea",
+    "sp": "pu"
+   },
+   "sjTrees": 39
+  },
+  {
+   "slug": "bailey-acacia",
+   "sci": "Acacia baileyana",
+   "common": "Bailey acacia",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia), naturalizing",
+   "summary": "A small tree with feathery blue-gray leaves that covers itself in fragrant yellow puffball flowers in January and February. It is short-lived and seeds itself around.",
+   "sjTrees": 39
+  },
+  {
+   "slug": "smoke-tree",
+   "sci": "Cotinus coggygria",
+   "common": "Smoke tree",
+   "kingdom": "Plants",
+   "family": "Cashew family (Anacardiaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Europe to China)",
+   "summary": "A large shrub or small tree with rounded leaves, often purple, whose fading flower clusters turn into hazy, smoke-like plumes in summer.",
+   "sjTrees": 37
+  },
+  {
+   "slug": "tarata",
+   "sci": "Pittosporum eugenioides",
+   "common": "Tarata (lemonwood)",
+   "kingdom": "Plants",
+   "family": "Pittosporum family (Pittosporaceae)",
+   "origin": "planted",
+   "originText": "Planted (New Zealand)",
+   "summary": "A tall hedge and screen tree with glossy, yellow-green, wavy-edged leaves that smell of lemon when crushed.",
+   "sjTrees": 37
+  },
+  {
+   "slug": "tobira",
+   "sci": "Pittosporum tobira",
+   "common": "Tobira",
+   "kingdom": "Plants",
+   "family": "Pittosporum family (Pittosporaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A dense evergreen shrub, sometimes a small tree, with whorls of thick, blunt, dark green leaves and creamy flowers that smell of orange blossom.",
+   "sjTrees": 37
+  },
+  {
+   "slug": "pear",
+   "sci": "Pyrus communis",
+   "common": "Pear",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe)",
+   "summary": "The fruiting pear, once a major valley orchard crop. Old trees are tall and upright with glossy leaves, white spring blossom and dark, blocky bark.",
+   "sjTrees": 36
+  },
+  {
+   "slug": "western-redcedar",
+   "sci": "Thuja plicata",
+   "common": "Western redcedar",
+   "kingdom": "Plants",
+   "family": "Cypress family (Cupressaceae)",
+   "origin": "planted",
+   "originText": "Planted (Pacific Northwest and far northern California)",
+   "summary": "A large conifer with drooping, flat sprays of glossy scale leaves that smell fruity when crushed, and fibrous red-brown bark.",
+   "key": {
+    "g": "Conifers",
+    "sp": "th"
+   },
+   "sjTrees": 36
+  },
+  {
+   "slug": "horsechestnut",
+   "sci": "Aesculus hippocastanum",
+   "common": "Horsechestnut",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (Balkans)",
+   "summary": "A big, coarse tree with hand-shaped leaves of seven leaflets, upright spikes of white flowers and spiny husks holding glossy brown seeds, which are poisonous.",
+   "sjTrees": 36
+  },
+  {
+   "slug": "mediterranean-fan-palm",
+   "sci": "Chamaerops humilis",
+   "common": "Mediterranean fan palm",
+   "kingdom": "Plants",
+   "family": "Palm family (Arecaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean)",
+   "summary": "A low, clumping fan palm with several trunks and stiff, gray-green fans on spiny stalks.",
+   "sjTrees": 35
+  },
+  {
+   "slug": "indian-laurel-fig",
+   "sci": "Ficus microcarpa",
+   "common": "Indian laurel fig",
+   "kingdom": "Plants",
+   "family": "Mulberry family (Moraceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "A dense, glossy evergreen fig with smooth gray bark, often listed as Ficus nitida. Its roots lift sidewalks, and it can be damaged by frost.",
+   "sjTrees": 35
+  },
+  {
+   "slug": "kohuhu",
+   "sci": "Pittosporum tenuifolium",
+   "common": "Kohuhu",
+   "kingdom": "Plants",
+   "family": "Pittosporum family (Pittosporaceae)",
+   "origin": "planted",
+   "originText": "Planted (New Zealand)",
+   "summary": "A fine-textured hedge and screen tree with small, wavy-edged leaves on thin black twigs and tiny dark purple flowers.",
+   "sjTrees": 30
+  },
+  {
+   "slug": "shore-pine",
+   "sci": "Pinus contorta",
+   "common": "Shore pine",
+   "kingdom": "Plants",
+   "family": "Pine family (Pinaceae)",
+   "origin": "planted",
+   "originText": "Planted (Pacific coast native)",
+   "summary": "A small pine with short, twisted needles in pairs and small prickly cones. The coastal form, shore pine, is the one planted in valley landscapes.",
+   "sjTrees": 29
+  },
+  {
+   "slug": "italian-buckthorn",
+   "sci": "Rhamnus alaternus",
+   "common": "Italian buckthorn",
+   "kingdom": "Plants",
+   "family": "Buckthorn family (Rhamnaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mediterranean), naturalizing",
+   "summary": "A fast, upright evergreen screen plant with small glossy leaves and red-to-black berries. Birds spread its seeds.",
+   "sjTrees": 28
+  },
+  {
+   "slug": "purple-orchid-tree",
+   "sci": "Bauhinia variegata",
+   "common": "Purple orchid tree",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (India and China)",
+   "summary": "A small tree with two-lobed leaves shaped like a butterfly or cow's hoofprint, and showy pink to purple, orchid-like flowers in spring.",
+   "sjTrees": 26
+  },
+  {
+   "slug": "flowering-dogwood",
+   "sci": "Cornus florida",
+   "common": "Flowering dogwood",
+   "kingdom": "Plants",
+   "family": "Dogwood family (Cornaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern US)",
+   "summary": "A small tree whose spring 'flowers' are really four white or pink bracts around a button of tiny true flowers. It needs some shade and water here.",
+   "sjTrees": 25
+  },
+  {
+   "slug": "cajeput-tree",
+   "sci": "Melaleuca quinquenervia",
+   "common": "Cajeput tree",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "An upright paperbark with thick, spongy, peeling tan bark, stiff leaves with five parallel veins and creamy bottlebrush flowers.",
+   "sjTrees": 25
+  },
+  {
+   "slug": "peppermint-tree",
+   "sci": "Agonis flexuosa",
+   "common": "Peppermint tree",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A small weeping tree with narrow, willow-like leaves that smell of peppermint when crushed and small white flowers along the branches.",
+   "sjTrees": 24
+  },
+  {
+   "slug": "australian-brush-cherry",
+   "sci": "Syzygium australe",
+   "common": "Australian brush cherry",
+   "kingdom": "Plants",
+   "family": "Myrtle family (Myrtaceae)",
+   "origin": "planted",
+   "originText": "Planted (Australia)",
+   "summary": "A glossy hedge and screen tree very like brush cherry, with bronzy new growth, white fluffy flowers and pink-red berries.",
+   "sjTrees": 24
+  },
+  {
+   "slug": "bigtooth-maple",
+   "sci": "Acer grandidentatum",
+   "common": "Bigtooth maple",
+   "kingdom": "Plants",
+   "family": "Soapberry family (Sapindaceae)",
+   "origin": "planted",
+   "originText": "Planted (Rocky Mountains)",
+   "summary": "A small western relative of sugar maple with blunt-lobed leaves and orange-red fall color, newly planted as a drought-tolerant street tree.",
+   "sjTrees": 24
+  },
+  {
+   "slug": "giant-yucca",
+   "sci": "Yucca gigantea",
+   "common": "Giant yucca",
+   "kingdom": "Plants",
+   "family": "Agave family (Agavaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "A tree-sized, many-trunked yucca with a swollen base and soft-tipped, spineless leaves. Often listed as Yucca elephantipes.",
+   "sjTrees": 23
+  },
+  {
+   "slug": "date-palm",
+   "sci": "Phoenix dactylifera",
+   "common": "Date palm",
+   "kingdom": "Plants",
+   "family": "Palm family (Arecaceae)",
+   "origin": "planted",
+   "originText": "Planted (Middle East)",
+   "summary": "The true date palm, slimmer than Canary Island date palm, with a gray-green, more upright crown. It seldom ripens good fruit in the valley.",
+   "sjTrees": 22
+  },
+  {
+   "slug": "brazilian-orchid-tree",
+   "sci": "Bauhinia forficata",
+   "common": "Brazilian orchid tree",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A small thorny tree with two-lobed leaves and narrow-petaled, creamy white, orchid-like flowers in summer.",
+   "sjTrees": 22
   }
  ]
 }
