@@ -108,7 +108,7 @@
     </nav>
 
     <section id="greens">
-      <h2>Greens <span class="count">14</span></h2>
+      <h2>Greens <span class="count">15</span></h2>
       <p class="intro">Most greens follow the winter rains: they flush two to three weeks after a soaking storm and turn tough or bitter as the soil dries.</p>
       <details class="plant" id="miners-lettuce" data-months="2,3,4">
         <summary><span class="name">Miner&#x27;s lettuce</span><span class="season">Feb–Apr<span class="now">In season</span></span></summary>
@@ -228,6 +228,16 @@
           <p><b>Uses:</b> nopales, brought by the Spanish missions and long cooked in Mexican and Californio kitchens.</p>
           <p><b>Prep:</b> burn or scrape off spines and fine glochids; young pads.</p>
           <a class="more" href="/ethnobotany/prickly-pear/">Full profile, history and recipes →</a>
+        </div>
+      </details>
+      <details class="plant" id="cattail" data-months="3,4,5,6">
+        <summary><span class="name">Cattail</span><span class="season">Mar–Jun<span class="now">In season</span></span></summary>
+        <div class="body">
+          <p class="meta"><span class="tag native">Native</span><span class="latin"><i>Typha</i> spp.</span></p>
+          <p><b>Where:</b> pond and creek edges, marshes, ditches</p>
+          <p><b>Uses:</b> shoots, green spikes, pollen and roots eaten; leaves woven into mats and thatch.</p>
+          <p><b>Prep:</b> peeled shoot cores raw or cooked; clean water only.</p>
+          <a class="more" href="/ethnobotany/cattail/">Full profile, history and recipes →</a>
         </div>
       </details>
       <details class="plant" id="lambs-quarters" data-months="4,5,6,7">
@@ -809,7 +819,7 @@
   </div>
   <script>
     // A link to #plant opens that plant, or its full profile page when there is one.
-    const PROFILES = {"toyon": "toyon", "strawberry-tree": "strawberry-tree", "california-rose-hips": "california-rose", "italian-stone-pine-nuts": "stone-pine", "stinging-nettle": "stinging-nettle", "miners-lettuce": "miners-lettuce", "wild-radish": "wild-radish", "black-mustard": "black-mustard", "acorns": "acorns", "apricot": "apricot", "yerba-buena": "yerba-buena", "elderberry": "elderberry", "elderflower": "elderberry", "loquat": "loquat", "pineapple-guava": "pineapple-guava", "olive": "olive", "carob": "carob", "black-sage": "black-sage", "pineapple-weed": "pineapple-weed", "spearmint": "spearmint", "california-bay-leaf": "california-bay", "california-bay-nuts": "california-bay", "california-blackberry": "california-blackberry", "himalayan-blackberry": "himalayan-blackberry", "manzanita": "manzanita", "cherry-plum": "cherry-plum", "chickweed": "chickweed", "cheeseweed-mallow": "cheeseweed-mallow", "bermuda-buttercup": "bermuda-buttercup", "curly-dock": "curly-dock", "sow-thistle": "sow-thistle", "dandelion": "dandelion", "nasturtium": "nasturtium", "prickly-pear-pads": "prickly-pear", "prickly-pear-fruit": "prickly-pear", "lambs-quarters": "lambs-quarters", "purslane": "purslane", "fig": "fig", "sweet-cherry": "sweet-cherry", "european-plum-and-prune": "european-plum", "almond": "almond", "peach-and-nectarine": "peach", "japanese-plum": "japanese-plum", "ginkgo-seeds": "ginkgo", "pink-peppercorns": "pink-peppercorn", "mulberry": "mulberry", "linden-flowers": "linden", "redbud": "redbud", "catalina-cherry": "catalina-cherry", "persimmon-pomegranate-jujube-citrus": "yard-fruits", "callery-pear": "callery-pear", "rosemary": "rosemary", "sweet-bay": "sweet-bay", "lavender": "lavender", "pineapple-sage": "pineapple-sage", "society-garlic": "society-garlic", "natal-plum": "natal-plum", "strawberry-guava": "strawberry-guava", "fuchsia-berries": "fuchsia", "daylily": "daylily", "garden-roses": "garden-roses", "chia": "chia", "california-black-walnut": "black-walnut"};
+    const PROFILES = {"toyon": "toyon", "cattail": "cattail", "strawberry-tree": "strawberry-tree", "california-rose-hips": "california-rose", "italian-stone-pine-nuts": "stone-pine", "stinging-nettle": "stinging-nettle", "miners-lettuce": "miners-lettuce", "wild-radish": "wild-radish", "black-mustard": "black-mustard", "acorns": "acorns", "apricot": "apricot", "yerba-buena": "yerba-buena", "elderberry": "elderberry", "elderflower": "elderberry", "loquat": "loquat", "pineapple-guava": "pineapple-guava", "olive": "olive", "carob": "carob", "black-sage": "black-sage", "pineapple-weed": "pineapple-weed", "spearmint": "spearmint", "california-bay-leaf": "california-bay", "california-bay-nuts": "california-bay", "california-blackberry": "california-blackberry", "himalayan-blackberry": "himalayan-blackberry", "manzanita": "manzanita", "cherry-plum": "cherry-plum", "chickweed": "chickweed", "cheeseweed-mallow": "cheeseweed-mallow", "bermuda-buttercup": "bermuda-buttercup", "curly-dock": "curly-dock", "sow-thistle": "sow-thistle", "dandelion": "dandelion", "nasturtium": "nasturtium", "prickly-pear-pads": "prickly-pear", "prickly-pear-fruit": "prickly-pear", "lambs-quarters": "lambs-quarters", "purslane": "purslane", "fig": "fig", "sweet-cherry": "sweet-cherry", "european-plum-and-prune": "european-plum", "almond": "almond", "peach-and-nectarine": "peach", "japanese-plum": "japanese-plum", "ginkgo-seeds": "ginkgo", "pink-peppercorns": "pink-peppercorn", "mulberry": "mulberry", "linden-flowers": "linden", "redbud": "redbud", "catalina-cherry": "catalina-cherry", "persimmon-pomegranate-jujube-citrus": "yard-fruits", "callery-pear": "callery-pear", "rosemary": "rosemary", "sweet-bay": "sweet-bay", "lavender": "lavender", "pineapple-sage": "pineapple-sage", "society-garlic": "society-garlic", "natal-plum": "natal-plum", "strawberry-guava": "strawberry-guava", "fuchsia-berries": "fuchsia", "daylily": "daylily", "garden-roses": "garden-roses", "chia": "chia", "california-black-walnut": "black-walnut"};
     function openPlant() {
       const id = decodeURIComponent(location.hash.slice(1));
       if (!id) return;
