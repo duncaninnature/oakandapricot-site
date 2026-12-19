@@ -72,7 +72,7 @@
       <button type="button" data-o="all" aria-pressed="true">All</button>
       <button type="button" data-o="native" aria-pressed="false">Native 168</button>
       <button type="button" data-o="naturalized" aria-pressed="false">Naturalized 31</button>
-      <button type="button" data-o="invasive" aria-pressed="false">Invasive 13</button>
+      <button type="button" data-o="invasive" aria-pressed="false">Invasive 14</button>
       <button type="button" data-o="planted" aria-pressed="false">Planted 676</button>
     </div>
     <label class="seenbox"><input type="checkbox" id="seen"> Only plants I've seen in the county (209)</label>
@@ -773,6 +773,7 @@
       <li data-o="native" data-seen="0" data-n="1" data-e="0" data-a="0" data-s="pink-flowering currant ribes sanguineum var. glutinosum gooseberry family (grossulariaceae) &#x27;king edward vii&#x27;  &#x27;white icicle&#x27;  &#x27;claremont&#x27;  &#x27;spring showers&#x27; "><a href="/nature/pink-flowering-currant/"><b>Pink-flowering currant</b><span class="az-sci"><i>Ribes sanguineum</i> var. <i>glutinosum</i></span></a><span class="tag native">Native</span></li>
       <li data-o="planted" data-seen="0" data-n="1" data-e="0" data-a="0" data-s="pinks dianthus hybrids pink family (caryophyllaceae) &#x27;chomley farran&#x27;  early bird radiance  &#x27;tiny rubies&#x27; "><a href="/nature/dianthus/"><b>Pinks</b><span class="az-sci"><i>Dianthus hybrids</i></span></a><span class="tag planted">Planted</span></li>
       <li data-o="planted" data-seen="0" data-n="1" data-e="0" data-a="0" data-s="pitcher sage lepechinia spp. mint family (lamiaceae) l. fragrans  l. hastata "><a href="/nature/pitcher-sage/"><b>Pitcher sage</b><span class="az-sci"><i>Lepechinia</i> spp.</span></a><span class="tag planted">Planted</span></li>
+      <li data-o="invasive" data-seen="0" data-n="0" data-e="0" data-a="0" data-s="poison hemlock conium maculatum carrot family (apiaceae) "><a href="/nature/poison-hemlock/"><b>Poison hemlock</b><span class="az-sci"><i>Conium maculatum</i></span></a><span class="tag invasive">Invasive</span></li>
       <li data-o="native" data-seen="1" data-n="0" data-e="0" data-a="0" data-s="poison oak toxicodendron diversilobum cashew family (anacardiaceae) "><a href="/nature/poison-oak/"><b>Poison oak</b><span class="az-sci"><i>Toxicodendron diversilobum</i></span></a><span class="tag native">Native</span></li>
       <li data-o="invasive" data-seen="1" data-n="0" data-e="0" data-a="0" data-s="pokeweed phytolacca americana pokeweed family (phytolaccaceae) "><a href="/nature/pokeweed/"><b>Pokeweed</b><span class="az-sci"><i>Phytolacca americana</i></span></a><span class="tag invasive">Invasive</span></li>
       <li data-o="planted" data-seen="1" data-n="1" data-e="0" data-a="0" data-s="pomegranate punica granatum loosestrife family (lythraceae) &#x27;foothill early&#x27;  &#x27;wonderful&#x27;  &#x27;nana&#x27; "><a href="/nature/pomegranate/"><b>Pomegranate</b><span class="az-sci"><i>Punica granatum</i></span></a><span class="tag planted">Planted</span></li>
@@ -1051,7 +1052,7 @@
         document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
         document.querySelectorAll("ul.az li").forEach(li => { const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!seenOnly() || li.dataset.seen === "1") && (!nb.checked || li.dataset.n === "1") && (!vb.checked || li.dataset.e === "1") && (!ab.checked || li.dataset.a === "1"); li.classList.toggle("hide", !ok); if (ok) n++; });
         document.querySelectorAll("ul.az").forEach(ul => { const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); });
-        document.getElementById("shown").textContent = n + " of 888 species";
+        document.getElementById("shown").textContent = n + " of 889 species";
       }
       document.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => { const o = b.dataset.o; if (o === "all") picked.clear(); else picked.has(o) ? picked.delete(o) : picked.add(o); apply(); }));
       q.addEventListener("input", apply); apply();

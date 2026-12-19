@@ -3637,6 +3637,50 @@
    "clue": "Tall, blue-green stems with feathery, thread-like leaves, flat umbrellas of tiny yellow flowers, and a strong licorice smell."
   },
   {
+   "slug": "poison-hemlock",
+   "obs": 963,
+   "col": [
+    "white"
+   ],
+   "tt": "0",
+   "form": [
+    "cluster"
+   ],
+   "pet": null,
+   "fs": [
+    "t",
+    "m",
+    "l"
+   ],
+   "lt": [
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    4,
+    7
+   ],
+   "hab": [
+    "d",
+    "m",
+    "g"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 1,
+   "life": [
+    "a",
+    "p"
+   ],
+   "clue": "Tall, smooth stems blotched with purple, ferny carrot-like leaves and flat umbrellas of tiny white flowers. Crushed leaves smell musty, like mice. Deadly poisonous: look, don't touch or taste."
+  },
+  {
    "slug": "bermuda-buttercup",
    "obs": 1692,
    "col": [

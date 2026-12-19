@@ -3910,6 +3910,17 @@
    "varieties": [{"name": "Di Parma", "note": "bulbing (Florence) fennel"}]
   },
   {
+   "slug": "poison-hemlock",
+   "sci": "Conium maculatum",
+   "common": "Poison hemlock",
+   "kingdom": "Plants",
+   "family": "Carrot family (Apiaceae)",
+   "origin": "invasive",
+   "originText": "Invasive",
+   "summary": "A tall European biennial of creek banks, ditches, roadsides and vacant lots, with smooth, purple-blotched stems, ferny carrot-like leaves and flat umbrellas of small white flowers in spring and early summer. Crushed leaves smell musty, like mice. Every part is deadly poisonous, and its young leaves are easily mistaken for wild fennel, wild carrot or parsley.",
+   "wf": true
+  },
+  {
    "slug": "hairy-cats-ear",
    "sci": "Hypochaeris radicata",
    "common": "Hairy cat's ear",

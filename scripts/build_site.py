@@ -22,7 +22,9 @@ LOOKALIKES = [("chinese-hackberry", "chinese-elm"), ("european-hackberry", "chin
               ("london-plane", "california-sycamore"), ("monterey-cypress", "leyland-cypress"), ("cherry-plum", "blireiana-plum"),
               ("white-alder", "italian-alder"), ("coast-redwood", "giant-sequoia"), ("coast-redwood", "dawn-redwood"),
               ("japanese-zelkova", "chinese-elm"), ("african-sumac", "peruvian-pepper-tree"), ("water-gum", "pohutukawa"),
-              ("poison-oak", "coast-live-oak"), ("poison-oak", "california-blackberry"), ("poison-oak", "box-elder")]
+              ("poison-oak", "coast-live-oak"), ("poison-oak", "california-blackberry"), ("poison-oak", "box-elder"),
+              ("poison-hemlock", "fennel"), ("poison-hemlock", "carrot"), ("poison-hemlock", "parsley"), ("poison-hemlock", "chervil"),
+              ("poison-hemlock", "dill"), ("poison-hemlock", "blue-elderberry")]
 look = collections.defaultdict(list)
 for a, b in LOOKALIKES:
     if a in by_slug and b in by_slug:
@@ -96,14 +98,16 @@ CALIPC = {"tasmanian-blue-gum": "eucalyptus-globulus-profile", "river-red-gum": 
           "bermuda-buttercup": "oxalis-pes-caprae-profile", "black-mustard": "brassica-nigra-profile", "callery-pear": "pyrus-calleryana-profile",
           "himalayan-blackberry": "rubus-armeniacus-profile", "curly-dock": "rumex-crispus-profile", "olive": "olea-europaea-profile",
           "peruvian-pepper-tree": "schinus-molle-profile", "wild-radish": "raphanus-sativus-profile", "cherry-plum": "prunus-cerasifera-profile",
-          "chinese-tallow": "triadica-sebifera-plant-profile", "pokeweed": "phytolacca-americana-profile"}
+          "chinese-tallow": "triadica-sebifera-plant-profile", "pokeweed": "phytolacca-americana-profile",
+          "poison-hemlock": "conium-maculatum-profile"}
 
 # UC IPM Weed Identification Gallery pages.
 UCIPM = {"bermuda-buttercup": "bermuda_buttercup", "black-mustard": "mustards", "cheeseweed-mallow": "little_mallow",
          "chickweed": "common_chickweed", "curly-dock": "curly_dock", "dandelion": "dandelion", "himalayan-blackberry": "wild_blackberry",
          "california-blackberry": "wild_blackberry", "lambs-quarters": "lambsquarters", "purslane": "purslane", "sow-thistle": "annual_sowthistle",
          "wild-radish": "wild_radish", "poison-oak": "pacific_poisonoak", "pineapple-weed": "pineapple_weed", "miners-lettuce": "miners_lettuce",
-         "cattail": "cattails", "pokeweed": "common_pokeweed"}
+         "cattail": "cattails", "pokeweed": "common_pokeweed",
+         "poison-hemlock": "poison_hemlock"}
 
 REFNOTE = {"Jepson eFlora": "the botanical description for California", "Calflora": "California range map and records",
            "Calscape": "growing it and its wildlife value (California Native Plant Society)", "CalPhotos": "UC Berkeley's photo archive",
