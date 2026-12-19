@@ -1,20 +1,331 @@
 {
   "about": "Shared plant list for oakandapricot.com. One entry per species; each says which O&A pages cover it. Run scripts/build_links.py after editing.",
   "plants": [
-    {"sci": "Quercus agrifolia", "common": "Coast live oak", "key": {"g": "Quercus", "sp": "ag"}, "eth": {"page": "acorns", "label": "acorns"}},
-    {"sci": "Quercus lobata", "common": "Valley oak", "key": {"g": "Quercus", "sp": "lo"}, "eth": {"page": "acorns", "label": "acorns"}},
-    {"sci": "Quercus douglasii", "common": "Blue oak", "key": {"g": "Quercus", "sp": "do"}, "eth": {"page": "acorns", "label": "acorns"}},
-    {"sci": "Quercus kelloggii", "common": "California black oak", "key": {"g": "Quercus", "sp": "ke"}, "eth": {"page": "acorns", "label": "acorns"}},
-    {"sci": "Prunus ilicifolia", "common": "Hollyleaf cherry", "key": {"g": "Prunus", "sp": "il"}, "eth": {"page": "catalina-cherry", "label": "fruit"}},
-    {"sci": "Prunus ilicifolia subsp. lyonii", "common": "Catalina cherry", "key": {"g": "Prunus", "sp": "ly"}, "eth": {"page": "catalina-cherry", "label": "fruit", "primary": true}},
-    {"sci": "Prunus cerasifera", "common": "Cherry plum", "key": {"g": "Prunus", "sp": "cf"}, "eth": {"page": "cherry-plum", "label": "fruit"}},
-    {"sci": "Prunus domestica", "common": "European plum, prune", "key": {"g": "Prunus", "sp": "do"}, "eth": {"page": "european-plum", "label": "fruit"}},
-    {"sci": "Prunus salicina", "common": "Japanese plum", "key": {"g": "Prunus", "sp": "sl"}, "eth": {"page": "japanese-plum", "label": "fruit"}},
-    {"sci": "Prunus avium", "common": "Sweet cherry", "key": {"g": "Prunus", "sp": "av"}, "eth": {"page": "sweet-cherry", "label": "fruit"}},
-    {"sci": "Prunus armeniaca", "common": "Apricot", "key": {"g": "Prunus", "sp": "ar"}, "eth": {"page": "apricot", "label": "fruit"}},
-    {"sci": "Prunus persica", "common": "Peach, nectarine", "key": {"g": "Prunus", "sp": "pe"}, "eth": {"page": "peach", "label": "fruit"}},
-    {"sci": "Prunus dulcis", "common": "Almond", "key": {"g": "Prunus", "sp": "du"}, "eth": {"page": "almond", "label": "nuts"}},
-    {"sci": "Pinus pinea", "common": "Italian stone pine", "key": {"g": "Pines", "sp": "pn"}, "eth": {"page": "stone-pine", "label": "pine nuts"}},
-    {"sci": "Ginkgo biloba", "common": "Ginkgo", "key": {"g": "Conifers", "sp": "gi"}, "eth": {"page": "ginkgo", "label": "seeds, with care"}}
+    {
+      "sci": "Quercus agrifolia",
+      "common": "Coast live oak",
+      "key": {
+        "g": "Quercus",
+        "sp": "ag"
+      },
+      "eth": {
+        "page": "acorns",
+        "label": "acorns"
+      }
+    },
+    {
+      "sci": "Quercus lobata",
+      "common": "Valley oak",
+      "key": {
+        "g": "Quercus",
+        "sp": "lo"
+      },
+      "eth": {
+        "page": "acorns",
+        "label": "acorns"
+      }
+    },
+    {
+      "sci": "Quercus douglasii",
+      "common": "Blue oak",
+      "key": {
+        "g": "Quercus",
+        "sp": "do"
+      },
+      "eth": {
+        "page": "acorns",
+        "label": "acorns"
+      }
+    },
+    {
+      "sci": "Quercus kelloggii",
+      "common": "California black oak",
+      "key": {
+        "g": "Quercus",
+        "sp": "ke"
+      },
+      "eth": {
+        "page": "acorns",
+        "label": "acorns"
+      }
+    },
+    {
+      "sci": "Prunus ilicifolia",
+      "common": "Hollyleaf cherry",
+      "key": {
+        "g": "Prunus",
+        "sp": "il"
+      },
+      "eth": {
+        "page": "catalina-cherry",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Prunus ilicifolia subsp. lyonii",
+      "common": "Catalina cherry",
+      "key": {
+        "g": "Prunus",
+        "sp": "ly"
+      },
+      "eth": {
+        "page": "catalina-cherry",
+        "label": "fruit",
+        "primary": true
+      }
+    },
+    {
+      "sci": "Prunus cerasifera",
+      "common": "Cherry plum",
+      "key": {
+        "g": "Prunus",
+        "sp": "cf"
+      },
+      "eth": {
+        "page": "cherry-plum",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Prunus domestica",
+      "common": "European plum, prune",
+      "key": {
+        "g": "Prunus",
+        "sp": "do"
+      },
+      "eth": {
+        "page": "european-plum",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Prunus salicina",
+      "common": "Japanese plum",
+      "key": {
+        "g": "Prunus",
+        "sp": "sl"
+      },
+      "eth": {
+        "page": "japanese-plum",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Prunus avium",
+      "common": "Sweet cherry",
+      "key": {
+        "g": "Prunus",
+        "sp": "av"
+      },
+      "eth": {
+        "page": "sweet-cherry",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Prunus armeniaca",
+      "common": "Apricot",
+      "key": {
+        "g": "Prunus",
+        "sp": "ar"
+      },
+      "eth": {
+        "page": "apricot",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Prunus persica",
+      "common": "Peach, nectarine",
+      "key": {
+        "g": "Prunus",
+        "sp": "pe"
+      },
+      "eth": {
+        "page": "peach",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Prunus dulcis",
+      "common": "Almond",
+      "key": {
+        "g": "Prunus",
+        "sp": "du"
+      },
+      "eth": {
+        "page": "almond",
+        "label": "nuts"
+      }
+    },
+    {
+      "sci": "Pinus pinea",
+      "common": "Italian stone pine",
+      "key": {
+        "g": "Pines",
+        "sp": "pn"
+      },
+      "eth": {
+        "page": "stone-pine",
+        "label": "pine nuts"
+      }
+    },
+    {
+      "sci": "Ginkgo biloba",
+      "common": "Ginkgo",
+      "key": {
+        "g": "Conifers",
+        "sp": "gi"
+      },
+      "eth": {
+        "page": "ginkgo",
+        "label": "seeds, with care"
+      }
+    },
+    {
+      "sci": "Celtis sinensis",
+      "common": "Chinese hackberry",
+      "key": {
+        "g": "Celtis",
+        "sp": "si"
+      },
+      "eth": {
+        "page": "hackberry",
+        "label": "berries"
+      }
+    },
+    {
+      "sci": "Celtis australis",
+      "common": "European hackberry",
+      "key": {
+        "g": "Celtis",
+        "sp": "au"
+      },
+      "eth": {
+        "page": "hackberry",
+        "label": "berries"
+      }
+    },
+    {
+      "sci": "Celtis occidentalis",
+      "common": "Common hackberry",
+      "key": {
+        "g": "Celtis",
+        "sp": "oc"
+      },
+      "eth": {
+        "page": "hackberry",
+        "label": "berries"
+      }
+    },
+    {
+      "sci": "Celtis laevigata",
+      "common": "Sugarberry",
+      "key": {
+        "g": "Celtis",
+        "sp": "la"
+      },
+      "eth": {
+        "page": "hackberry",
+        "label": "berries"
+      }
+    },
+    {
+      "sci": "Celtis reticulata",
+      "common": "Netleaf hackberry",
+      "key": {
+        "g": "Celtis",
+        "sp": "re"
+      },
+      "eth": {
+        "page": "hackberry",
+        "label": "berries"
+      }
+    },
+    {
+      "sci": "Malus domestica",
+      "common": "Apple",
+      "key": {
+        "g": "Malus",
+        "sp": "do"
+      },
+      "eth": {
+        "page": "apple",
+        "label": "fruit",
+        "primary": true
+      }
+    },
+    {
+      "sci": "Malus sylvestris",
+      "common": "European crabapple",
+      "key": {
+        "g": "Malus",
+        "sp": "sy"
+      },
+      "eth": {
+        "page": "apple",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Malus ×floribunda",
+      "common": "Japanese flowering crabapple",
+      "key": {
+        "g": "Malus",
+        "sp": "fl"
+      },
+      "eth": {
+        "page": "apple",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Malus baccata",
+      "common": "Siberian crabapple",
+      "key": {
+        "g": "Malus",
+        "sp": "ba"
+      },
+      "eth": {
+        "page": "apple",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Malus ×zumi",
+      "common": "Zumi crabapple",
+      "key": {
+        "g": "Malus",
+        "sp": "zu"
+      },
+      "eth": {
+        "page": "apple",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Malus ×purpurea",
+      "common": "Purple crabapple",
+      "key": {
+        "g": "Malus",
+        "sp": "pu"
+      },
+      "eth": {
+        "page": "apple",
+        "label": "fruit"
+      }
+    },
+    {
+      "sci": "Malus fusca",
+      "common": "Oregon crabapple",
+      "key": {
+        "g": "Malus",
+        "sp": "fu"
+      },
+      "eth": {
+        "page": "apple",
+        "label": "fruit"
+      }
+    }
   ]
 }
