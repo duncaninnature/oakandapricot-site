@@ -435,11 +435,13 @@ sjp = root / "sjtrees" / "index.html"
 st = re.sub(r'<a class="sp" href="/nature/[^"]*/">(.*?)</a>', r"\1", sjp.read_text())
 sjsci = {taxon(p["sci"]).replace("×", "").replace("  ", " ").split(" '")[0].strip(): p["slug"] for p in pages if p.get("sj")}
 sjsci = {re.sub(r"\s+", " ", k): v for k, v in sjsci.items()}
+# Study taxa named at genus level ("Lagerstroemia spp.") that link to one species page.
+SJ_GENUS = {"Lagerstroemia": "crape-myrtle"}
 def sjlink(m):
     name = re.sub(r"\s+", " ", m.group(2).replace("×", "")).strip()
-    slug = sjsci.get(name)
+    slug = sjsci.get(name) or SJ_GENUS.get(name)
     return f'<a class="sp" href="/nature/{slug}/">{m.group(1)}</a>' if slug else m.group(1)
-st = re.sub(r"(<em>([^<]+)</em> \([^)]+\))", sjlink, st)
+st = re.sub(r"(<em>([^<]+)</em>(?: spp\.)? \([^)]+\))", sjlink, st)
 if "a.sp{" not in st:
     st = st.replace("</style>", "a.sp{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}\n</style>", 1)
 sjp.write_text(st)
