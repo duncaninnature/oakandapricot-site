@@ -186,8 +186,6 @@ for p in pages:
         cards.append('<a class="card" href="/sjtrees/"><b>San José Street Tree Project →</b><span>Street tree survival and replacement in San José District 10</span></a>')
     if p.get("wf"):
         cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Seasonal Wildflowers key</span></a>')
-    if p["slug"] in WTP:
-        cards.append(f'<a class="card" href="/whatsthat/?like={p["slug"]}"><b>See its look-alikes →</b><span>Plants with the same form, flower color and leaf type in What&#x27;s That Plant?</span></a>')
     if p["slug"] in PAL:
         cards.append(f'<a class="card" href="/palette/?add={p["slug"]}"><b>Build a palette with it →</b><span>See plants that share its sun and water in the Plant Palette Builder</span></a>')
     if p.get("eth"):
