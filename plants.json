@@ -9600,13 +9600,13 @@
   },
   {
    "slug": "columbines",
-   "sci": "Aquilegia formosa and A. caerulea",
-   "common": "Columbines",
+   "sci": "Aquilegia caerulea and hybrids",
+   "common": "Garden columbines",
    "kingdom": "Plants",
    "family": "Buttercup family (Ranunculaceae)",
-   "origin": "native",
-   "originText": "Native (western columbine); others planted",
-   "summary": "Western columbine is the red-and-yellow spurred wildflower of shaded creek banks in the county. Rocky Mountain columbine, blue and white, is sold alongside it.",
+   "origin": "planted",
+   "originText": "Planted (Rocky Mountains and garden hybrids)",
+   "summary": "Long-spurred garden columbines in blue, white, pink, purple and yellow, led by the Rocky Mountain columbine and its hybrids. For the red-and-yellow native of the county's shaded creek banks, see western columbine.",
    "habit": "perennial",
    "nursery": [
     "wt"
@@ -9615,11 +9615,22 @@
     {
      "name": "A. caerulea",
      "note": "Rocky Mountain columbine"
-    },
-    {
-     "name": "A. formosa",
-     "note": "western columbine, the county native"
     }
+   ]
+  },
+  {
+   "slug": "western-columbine",
+   "sci": "Aquilegia formosa",
+   "common": "Western columbine",
+   "kingdom": "Plants",
+   "family": "Buttercup family (Ranunculaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "The red-and-yellow native columbine of shaded creek banks, seeps and moist woodland in the county's hills, with nodding flowers whose five red spurs point upward over a yellow skirt and a brush of yellow stamens. Hummingbirds work it from spring into summer.",
+   "wf": true,
+   "habit": "perennial",
+   "nursery": [
+    "wt"
    ]
   },
   {

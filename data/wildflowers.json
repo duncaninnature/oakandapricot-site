@@ -4107,6 +4107,50 @@
     "a"
    ],
    "clue": "Small yellow dandelion-like heads in loose clusters on a hollow, branching stem. Soft, clasping leaves with soft prickles. Milky sap."
+  },
+  {
+   "slug": "western-columbine",
+   "obs": 665,
+   "col": [
+    "red",
+    "yellow"
+   ],
+   "tt": "1",
+   "form": [
+    "spurred"
+   ],
+   "pet": "5",
+   "fs": [
+    "m"
+   ],
+   "lt": [
+    "three",
+    "divided"
+   ],
+   "ls": [
+    "m",
+    "l"
+   ],
+   "ht": [
+    "mid",
+    "tall"
+   ],
+   "mo": [
+    3,
+    7
+   ],
+   "hab": [
+    "w",
+    "m"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Nodding red flowers with five upswept spurs over a short yellow skirt and a dangling brush of yellow stamens. Leaves split in threes, on shaded creek banks."
   }
  ]
 }
