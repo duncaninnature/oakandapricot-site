@@ -42,7 +42,7 @@ Garden annuals carry `"habit": "annual"` plus `"season"` (cool or warm), `"sun"`
 
 ## Plant Palette Builder
 
-`/palette/` suggests plants for a spot by sun and summer water, grouped into layers, with a bloom-season tally. Traits live in `data/palette.json` (per slug: `t` type, `sun`, `w` water 1–4, `h` height in feet, `b` bloom seasons from w/s/u/f, `c` native communities, `e` edible) and are injected by `scripts/build_site.py`. A species appears in the builder only if it is in that file; invasive plants are left out. Traits are unchecked first drafts.
+`/palette/` suggests plants for a spot by sun and summer water, grouped into layers, with a bloom-season tally. Traits live in `data/palette.json` (per slug: `t` type, `sun` the spots it suits from f full sun, a afternoon sun, p morning sun or dappled light, s shade, `w` water 1–4, `h` height in feet, `b` bloom seasons from w/s/u/f, `c` native communities, `e` edible) and are injected by `scripts/build_site.py`. A species appears in the builder only if it is in that file; invasive plants are left out. Traits are unchecked first drafts.
 
 ## What's That Plant?
 

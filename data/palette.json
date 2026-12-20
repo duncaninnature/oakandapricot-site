@@ -9,7 +9,7 @@
 },
 "coast-live-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":60.0,
 "b":"",
@@ -17,7 +17,7 @@
 },
 "valley-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":80.0,
 "b":"",
@@ -25,7 +25,7 @@
 },
 "blue-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":50.0,
 "b":"",
@@ -33,7 +33,7 @@
 },
 "california-black-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":70.0,
 "b":"",
@@ -41,7 +41,7 @@
 },
 "interior-live-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":50.0,
 "b":"",
@@ -49,7 +49,7 @@
 },
 "canyon-live-oak":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":60.0,
 "b":"",
@@ -57,7 +57,7 @@
 },
 "scrub-oak":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":12.0,
 "b":"",
@@ -65,7 +65,7 @@
 },
 "leather-oak":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":8.0,
 "b":"",
@@ -73,7 +73,7 @@
 },
 "cork-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":60.0,
 "b":"",
@@ -81,7 +81,7 @@
 },
 "holm-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"",
@@ -89,7 +89,7 @@
 },
 "southern-live-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":60.0,
 "b":"",
@@ -97,7 +97,7 @@
 },
 "northern-red-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -105,7 +105,7 @@
 },
 "scarlet-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -113,7 +113,7 @@
 },
 "pin-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -121,7 +121,7 @@
 },
 "shumard-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -129,7 +129,7 @@
 },
 "willow-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":60.0,
 "b":"",
@@ -137,7 +137,7 @@
 },
 "english-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":60.0,
 "b":"",
@@ -145,7 +145,7 @@
 },
 "hungarian-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":60.0,
 "b":"",
@@ -153,7 +153,7 @@
 },
 "manna-gum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":120.0,
 "b":"",
@@ -161,7 +161,7 @@
 },
 "red-ironbark":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":60.0,
 "b":"wsf",
@@ -169,7 +169,7 @@
 },
 "silver-dollar-gum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":50.0,
 "b":"",
@@ -177,7 +177,7 @@
 },
 "sugar-gum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":80.0,
 "b":"",
@@ -185,7 +185,7 @@
 },
 "bushy-yate":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":25.0,
 "b":"u",
@@ -193,7 +193,7 @@
 },
 "white-ironbark":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":50.0,
 "b":"ws",
@@ -201,7 +201,7 @@
 },
 "narrow-leaved-black-peppermint":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":40.0,
 "b":"",
@@ -209,7 +209,7 @@
 },
 "swamp-mahogany":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":80.0,
 "b":"w",
@@ -217,7 +217,7 @@
 },
 "argyle-apple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":40.0,
 "b":"",
@@ -225,7 +225,7 @@
 },
 "coral-gum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":20.0,
 "b":"su",
@@ -233,7 +233,7 @@
 },
 "lemon-scented-gum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":90.0,
 "b":"",
@@ -241,7 +241,7 @@
 },
 "spotted-gum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":80.0,
 "b":"",
@@ -249,7 +249,7 @@
 },
 "red-flowering-gum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":35.0,
 "b":"u",
@@ -257,7 +257,7 @@
 },
 "arroyo-willow":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":30.0,
 "b":"w",
@@ -265,7 +265,7 @@
 },
 "red-willow":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":45.0,
 "b":"s",
@@ -273,7 +273,7 @@
 },
 "pacific-willow":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":40.0,
 "b":"s",
@@ -281,7 +281,7 @@
 },
 "narrowleaf-willow":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":15.0,
 "b":"s",
@@ -289,7 +289,7 @@
 },
 "weeping-willow":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":40.0,
 "b":"",
@@ -297,7 +297,7 @@
 },
 "corkscrew-willow":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":30.0,
 "b":"",
@@ -305,7 +305,7 @@
 },
 "coulter-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":60.0,
 "b":"",
@@ -313,7 +313,7 @@
 },
 "gray-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":60.0,
 "b":"",
@@ -321,7 +321,7 @@
 },
 "knobcone-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":40.0,
 "b":"",
@@ -329,7 +329,7 @@
 },
 "monterey-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":80.0,
 "b":"",
@@ -337,7 +337,7 @@
 },
 "torrey-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":50.0,
 "b":"",
@@ -345,7 +345,7 @@
 },
 "italian-stone-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":60.0,
 "b":"",
@@ -353,7 +353,7 @@
 },
 "canary-island-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":70.0,
 "b":"",
@@ -361,7 +361,7 @@
 },
 "aleppo-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":50.0,
 "b":"",
@@ -369,7 +369,7 @@
 },
 "afghan-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":50.0,
 "b":"",
@@ -377,7 +377,7 @@
 },
 "japanese-black-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":30.0,
 "b":"",
@@ -385,7 +385,7 @@
 },
 "oregon-ash":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":60.0,
 "b":"",
@@ -393,7 +393,7 @@
 },
 "california-ash":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":18.0,
 "b":"s",
@@ -401,7 +401,7 @@
 },
 "velvet-ash":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -409,7 +409,7 @@
 },
 "shamel-ash":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -417,7 +417,7 @@
 },
 "raywood-ash":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -425,7 +425,7 @@
 },
 "green-ash":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -433,7 +433,7 @@
 },
 "bigleaf-maple":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":70.0,
 "b":"s",
@@ -441,7 +441,7 @@
 },
 "box-elder":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":50.0,
 "b":"s",
@@ -449,7 +449,7 @@
 },
 "red-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":50.0,
 "b":"w",
@@ -457,7 +457,7 @@
 },
 "silver-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":60.0,
 "b":"",
@@ -473,7 +473,7 @@
 },
 "trident-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"",
@@ -481,7 +481,7 @@
 },
 "freeman-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -489,7 +489,7 @@
 },
 "hollyleaf-cherry":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":20.0,
 "b":"s",
@@ -498,7 +498,7 @@
 },
 "western-chokecherry":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":15.0,
 "b":"s",
@@ -506,7 +506,7 @@
 },
 "catalina-cherry":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":35.0,
 "b":"s",
@@ -515,7 +515,7 @@
 },
 "cherry-plum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"w",
@@ -524,7 +524,7 @@
 },
 "european-plum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":18.0,
 "b":"s",
@@ -533,7 +533,7 @@
 },
 "japanese-plum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":18.0,
 "b":"w",
@@ -542,7 +542,7 @@
 },
 "sweet-cherry":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":30.0,
 "b":"s",
@@ -551,7 +551,7 @@
 },
 "apricot":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"w",
@@ -560,7 +560,7 @@
 },
 "peach":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":15.0,
 "b":"w",
@@ -569,7 +569,7 @@
 },
 "almond":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":25.0,
 "b":"w",
@@ -578,7 +578,7 @@
 },
 "japanese-flowering-cherry":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"s",
@@ -586,7 +586,7 @@
 },
 "yoshino-cherry":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":35.0,
 "b":"s",
@@ -594,7 +594,7 @@
 },
 "blireiana-plum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"w",
@@ -602,7 +602,7 @@
 },
 "cherry-laurel":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"s",
@@ -610,7 +610,7 @@
 },
 "portugal-laurel":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":25.0,
 "b":"s",
@@ -618,7 +618,7 @@
 },
 "carolina-laurel-cherry":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":30.0,
 "b":"s",
@@ -626,7 +626,7 @@
 },
 "apple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"s",
@@ -635,7 +635,7 @@
 },
 "japanese-flowering-crabapple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":18.0,
 "b":"s",
@@ -643,7 +643,7 @@
 },
 "chinese-hackberry":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -651,7 +651,7 @@
 },
 "european-hackberry":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"",
@@ -659,7 +659,7 @@
 },
 "common-hackberry":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -667,7 +667,7 @@
 },
 "coast-redwood":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":150.0,
 "b":"",
@@ -675,7 +675,7 @@
 },
 "giant-sequoia":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":100.0,
 "b":"",
@@ -683,7 +683,7 @@
 },
 "dawn-redwood":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":90.0,
 "b":"",
@@ -691,7 +691,7 @@
 },
 "douglas-fir":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":120.0,
 "b":"",
@@ -699,7 +699,7 @@
 },
 "incense-cedar":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":80.0,
 "b":"",
@@ -707,7 +707,7 @@
 },
 "ginkgo":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -715,7 +715,7 @@
 },
 "fremont-cottonwood":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":80.0,
 "b":"",
@@ -723,7 +723,7 @@
 },
 "black-cottonwood":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":90.0,
 "b":"",
@@ -731,7 +731,7 @@
 },
 "lombardy-poplar":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":70.0,
 "b":"",
@@ -739,7 +739,7 @@
 },
 "white-alder":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":70.0,
 "b":"w",
@@ -747,7 +747,7 @@
 },
 "italian-alder":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":45.0,
 "b":"",
@@ -755,7 +755,7 @@
 },
 "california-sycamore":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":80.0,
 "b":"",
@@ -763,7 +763,7 @@
 },
 "london-plane":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -771,7 +771,7 @@
 },
 "monterey-cypress":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"",
@@ -779,7 +779,7 @@
 },
 "italian-cypress":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"",
@@ -787,7 +787,7 @@
 },
 "leyland-cypress":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -795,7 +795,7 @@
 },
 "arizona-cypress":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":40.0,
 "b":"",
@@ -803,7 +803,7 @@
 },
 "chinese-elm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -811,7 +811,7 @@
 },
 "american-elm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -819,7 +819,7 @@
 },
 "black-sage":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"su",
@@ -828,7 +828,7 @@
 },
 "black-walnut":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":60.0,
 "b":"",
@@ -837,7 +837,7 @@
 },
 "california-bay":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":60.0,
 "b":"w",
@@ -846,7 +846,7 @@
 },
 "california-blackberry":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":4.0,
 "b":"s",
@@ -855,7 +855,7 @@
 },
 "california-wild-rose":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":6.0,
 "b":"su",
@@ -864,7 +864,7 @@
 },
 "callery-pear":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"w",
@@ -872,7 +872,7 @@
 },
 "carob":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":35.0,
 "b":"",
@@ -881,7 +881,7 @@
 },
 "chia":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1.5,
 "b":"s",
@@ -890,7 +890,7 @@
 },
 "daylily":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":3.0,
 "b":"u",
@@ -898,7 +898,7 @@
 },
 "blue-elderberry":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":20.0,
 "b":"su",
@@ -907,7 +907,7 @@
 },
 "fig":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":25.0,
 "b":"",
@@ -924,7 +924,7 @@
 },
 "garden-roses":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":6.0,
 "b":"suf",
@@ -932,7 +932,7 @@
 },
 "lavender":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"su",
@@ -940,7 +940,7 @@
 },
 "linden":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"u",
@@ -948,7 +948,7 @@
 },
 "loquat":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":25.0,
 "b":"f",
@@ -957,7 +957,7 @@
 },
 "manzanita":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":10.0,
 "b":"w",
@@ -975,7 +975,7 @@
 },
 "mulberry":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -984,7 +984,7 @@
 },
 "natal-plum":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":8.0,
 "b":"su",
@@ -993,7 +993,7 @@
 },
 "olive":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":30.0,
 "b":"",
@@ -1002,7 +1002,7 @@
 },
 "pineapple-guava":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"s",
@@ -1011,7 +1011,7 @@
 },
 "pineapple-sage":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":4.0,
 "b":"f",
@@ -1020,7 +1020,7 @@
 },
 "western-redbud":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":15.0,
 "b":"s",
@@ -1028,7 +1028,7 @@
 },
 "eastern-redbud":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":25.0,
 "b":"s",
@@ -1036,7 +1036,7 @@
 },
 "rosemary":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"ws",
@@ -1045,7 +1045,7 @@
 },
 "society-garlic":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":2.0,
 "b":"suf",
@@ -1053,7 +1053,7 @@
 },
 "spearmint":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":2.0,
 "b":"u",
@@ -1062,7 +1062,7 @@
 },
 "strawberry-guava":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":12.0,
 "b":"s",
@@ -1071,7 +1071,7 @@
 },
 "strawberry-tree":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":25.0,
 "b":"fw",
@@ -1080,7 +1080,7 @@
 },
 "sweet-bay":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":30.0,
 "b":"s",
@@ -1089,7 +1089,7 @@
 },
 "toyon":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":15.0,
 "b":"u",
@@ -1097,7 +1097,7 @@
 },
 "persimmon":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"",
@@ -1106,7 +1106,7 @@
 },
 "pomegranate":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"u",
@@ -1115,7 +1115,7 @@
 },
 "jujube":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":25.0,
 "b":"",
@@ -1124,7 +1124,7 @@
 },
 "citrus":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":20.0,
 "b":"s",
@@ -1142,7 +1142,7 @@
 },
 "water-gum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":35.0,
 "b":"u",
@@ -1150,7 +1150,7 @@
 },
 "river-she-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":60.0,
 "b":"",
@@ -1158,7 +1158,7 @@
 },
 "chinese-flame-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":35.0,
 "b":"f",
@@ -1166,7 +1166,7 @@
 },
 "deodar-cedar":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":70.0,
 "b":"",
@@ -1174,7 +1174,7 @@
 },
 "honey-locust":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"",
@@ -1182,7 +1182,7 @@
 },
 "pohutukawa":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":30.0,
 "b":"u",
@@ -1190,7 +1190,7 @@
 },
 "jacaranda":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"su",
@@ -1198,7 +1198,7 @@
 },
 "bur-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -1206,7 +1206,7 @@
 },
 "crape-myrtle":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":25.0,
 "b":"u",
@@ -1214,7 +1214,7 @@
 },
 "american-sweetgum":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -1222,7 +1222,7 @@
 },
 "california-buckeye":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":25.0,
 "b":"s",
@@ -1230,7 +1230,7 @@
 },
 "catalina-ironwood":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":40.0,
 "b":"su",
@@ -1238,7 +1238,7 @@
 },
 "african-sumac":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":25.0,
 "b":"",
@@ -1246,7 +1246,7 @@
 },
 "indian-hawthorn":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":5.0,
 "b":"s",
@@ -1254,7 +1254,7 @@
 },
 "chinese-pistache":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":40.0,
 "b":"",
@@ -1262,7 +1262,7 @@
 },
 "silk-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":30.0,
 "b":"u",
@@ -1270,7 +1270,7 @@
 },
 "camphor-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -1278,7 +1278,7 @@
 },
 "southern-magnolia":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"u",
@@ -1286,7 +1286,7 @@
 },
 "japanese-zelkova":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":60.0,
 "b":"",
@@ -1294,7 +1294,7 @@
 },
 "australian-willow":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":30.0,
 "b":"",
@@ -1302,7 +1302,7 @@
 },
 "california-poppy":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"su",
@@ -1310,7 +1310,7 @@
 },
 "cream-cups":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1318,7 +1318,7 @@
 },
 "wind-poppy":{
 "t":"a",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1326,7 +1326,7 @@
 },
 "miniature-lupine":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1334,7 +1334,7 @@
 },
 "sky-lupine":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1342,7 +1342,7 @@
 },
 "arroyo-lupine":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4,
 "b":"s",
@@ -1350,7 +1350,7 @@
 },
 "chick-lupine":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1358,7 +1358,7 @@
 },
 "tomcat-clover":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1366,7 +1366,7 @@
 },
 "spanish-lotus":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"uf",
@@ -1374,7 +1374,7 @@
 },
 "birds-eye-gilia":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1382,7 +1382,7 @@
 },
 "evening-snow":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1,
 "b":"s",
@@ -1390,7 +1390,7 @@
 },
 "false-babystars":{
 "t":"a",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1398,7 +1398,7 @@
 },
 "baby-blue-eyes":{
 "t":"a",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":1,
 "b":"s",
@@ -1414,7 +1414,7 @@
 },
 "common-phacelia":{
 "t":"a",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1422,7 +1422,7 @@
 },
 "common-fiddleneck":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1430,7 +1430,7 @@
 },
 "rusty-popcorn-flower":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1438,7 +1438,7 @@
 },
 "whispering-bells":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"su",
@@ -1462,7 +1462,7 @@
 },
 "winecup-clarkia":{
 "t":"a",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"su",
@@ -1470,7 +1470,7 @@
 },
 "farewell-to-spring":{
 "t":"a",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"u",
@@ -1486,7 +1486,7 @@
 },
 "purple-owls-clover":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1494,7 +1494,7 @@
 },
 "dense-flower-owls-clover":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1502,7 +1502,7 @@
 },
 "valley-tassels":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1510,7 +1510,7 @@
 },
 "butter-and-eggs":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1,
 "b":"s",
@@ -1526,7 +1526,7 @@
 },
 "california-goldfields":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1,
 "b":"s",
@@ -1534,7 +1534,7 @@
 },
 "tidy-tips":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1542,7 +1542,7 @@
 },
 "common-madia":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4,
 "b":"uf",
@@ -1550,7 +1550,7 @@
 },
 "hayfield-tarweed":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"uf",
@@ -1558,7 +1558,7 @@
 },
 "blow-wives":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1566,7 +1566,7 @@
 },
 "silver-puffs":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1574,7 +1574,7 @@
 },
 "annual-agoseris":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1582,7 +1582,7 @@
 },
 "california-chicory":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4,
 "b":"su",
@@ -1590,7 +1590,7 @@
 },
 "red-maids":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1,
 "b":"s",
@@ -1598,7 +1598,7 @@
 },
 "tall-annual-willowherb":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4,
 "b":"u",
@@ -1606,7 +1606,7 @@
 },
 "vinegarweed":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"uf",
@@ -1614,7 +1614,7 @@
 },
 "long-spurred-plectritis":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1622,7 +1622,7 @@
 },
 "western-larkspur":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":4,
 "b":"su",
@@ -1630,7 +1630,7 @@
 },
 "royal-larkspur":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1638,7 +1638,7 @@
 },
 "zigzag-larkspur":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1646,7 +1646,7 @@
 },
 "blue-dicks":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1654,7 +1654,7 @@
 },
 "harvest-brodiaea":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"su",
@@ -1662,7 +1662,7 @@
 },
 "ithuriels-spear":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1670,7 +1670,7 @@
 },
 "yellow-mariposa-lily":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1678,7 +1678,7 @@
 },
 "white-globe-lily":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1686,7 +1686,7 @@
 },
 "soap-plant":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":4,
 "b":"u",
@@ -1694,7 +1694,7 @@
 },
 "padres-shooting-star":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"ws",
@@ -1702,7 +1702,7 @@
 },
 "california-buttercup":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1710,7 +1710,7 @@
 },
 "johnny-jump-up":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1,
 "b":"s",
@@ -1718,7 +1718,7 @@
 },
 "blue-eyed-grass":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1726,7 +1726,7 @@
 },
 "yarrow":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"su",
@@ -1734,7 +1734,7 @@
 },
 "naked-buckwheat":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4,
 "b":"uf",
@@ -1742,7 +1742,7 @@
 },
 "california-fuchsia":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"uf",
@@ -1750,7 +1750,7 @@
 },
 "narrowleaf-milkweed":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4,
 "b":"u",
@@ -1758,7 +1758,7 @@
 },
 "great-valley-gumplant":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4,
 "b":"uf",
@@ -1766,7 +1766,7 @@
 },
 "narrowleaf-mules-ears":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1774,7 +1774,7 @@
 },
 "seep-monkeyflower":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4,
 "b":"su",
@@ -1782,7 +1782,7 @@
 },
 "coast-paintbrush":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1790,7 +1790,7 @@
 },
 "woolly-paintbrush":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1798,7 +1798,7 @@
 },
 "checkerbloom":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1806,7 +1806,7 @@
 },
 "fremonts-star-lily":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"s",
@@ -1822,7 +1822,7 @@
 },
 "checker-lily":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1830,7 +1830,7 @@
 },
 "woodland-star":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"s",
@@ -1846,7 +1846,7 @@
 },
 "california-bee-plant":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":4,
 "b":"su",
@@ -1854,7 +1854,7 @@
 },
 "coyote-mint":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2,
 "b":"u",
@@ -1862,7 +1862,7 @@
 },
 "foothill-penstemon":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2,
 "b":"su",
@@ -1870,7 +1870,7 @@
 },
 "sunshine-elm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":35.0,
 "b":"",
@@ -1878,7 +1878,7 @@
 },
 "queen-palm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":50.0,
 "b":"",
@@ -1886,7 +1886,7 @@
 },
 "norway-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -1894,7 +1894,7 @@
 },
 "european-white-birch":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":40.0,
 "b":"",
@@ -1902,7 +1902,7 @@
 },
 "california-fan-palm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":60.0,
 "b":"",
@@ -1910,7 +1910,7 @@
 },
 "evergreen-pear":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"w",
@@ -1918,7 +1918,7 @@
 },
 "white-ash":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":60.0,
 "b":"",
@@ -1926,7 +1926,7 @@
 },
 "oleander":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":15.0,
 "b":"suf",
@@ -1934,7 +1934,7 @@
 },
 "fern-pine":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":50.0,
 "b":"",
@@ -1942,7 +1942,7 @@
 },
 "marina-strawberry-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":35.0,
 "b":"fw",
@@ -1950,7 +1950,7 @@
 },
 "chinese-juniper":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"",
@@ -1958,7 +1958,7 @@
 },
 "goldenrain-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":30.0,
 "b":"u",
@@ -1966,7 +1966,7 @@
 },
 "mayten":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":35.0,
 "b":"",
@@ -1974,7 +1974,7 @@
 },
 "european-hornbeam":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":40.0,
 "b":"",
@@ -1982,7 +1982,7 @@
 },
 "spanish-dagger":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":10.0,
 "b":"u",
@@ -1990,7 +1990,7 @@
 },
 "tulip-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":70.0,
 "b":"s",
@@ -1998,7 +1998,7 @@
 },
 "english-walnut":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -2007,7 +2007,7 @@
 },
 "brisbane-box":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":45.0,
 "b":"",
@@ -2015,7 +2015,7 @@
 },
 "purple-robe-locust":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":40.0,
 "b":"s",
@@ -2023,7 +2023,7 @@
 },
 "chitalpa":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":30.0,
 "b":"su",
@@ -2031,7 +2031,7 @@
 },
 "blue-potato-bush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":8.0,
 "b":"suf",
@@ -2039,7 +2039,7 @@
 },
 "windmill-palm":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":30.0,
 "b":"",
@@ -2047,7 +2047,7 @@
 },
 "japanese-pagoda-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"u",
@@ -2055,7 +2055,7 @@
 },
 "tupelo":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -2063,7 +2063,7 @@
 },
 "fraser-photinia":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"s",
@@ -2071,7 +2071,7 @@
 },
 "avocado":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":35.0,
 "b":"",
@@ -2080,7 +2080,7 @@
 },
 "frontier-elm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -2088,7 +2088,7 @@
 },
 "oriental-plane":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -2096,7 +2096,7 @@
 },
 "red-horsechestnut":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"s",
@@ -2104,7 +2104,7 @@
 },
 "chinese-fringe-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"s",
@@ -2112,7 +2112,7 @@
 },
 "accolade-elm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":60.0,
 "b":"",
@@ -2120,7 +2120,7 @@
 },
 "cabbage-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":25.0,
 "b":"s",
@@ -2128,7 +2128,7 @@
 },
 "moraine-ash":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -2136,7 +2136,7 @@
 },
 "lemon-bottlebrush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"suf",
@@ -2144,7 +2144,7 @@
 },
 "carrotwood":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":35.0,
 "b":"",
@@ -2152,7 +2152,7 @@
 },
 "saucer-magnolia":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":25.0,
 "b":"w",
@@ -2160,7 +2160,7 @@
 },
 "weeping-bottlebrush":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":25.0,
 "b":"su",
@@ -2168,7 +2168,7 @@
 },
 "bronze-loquat":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"s",
@@ -2176,7 +2176,7 @@
 },
 "oriental-arborvitae":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":20.0,
 "b":"",
@@ -2184,7 +2184,7 @@
 },
 "engelmann-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":50.0,
 "b":"",
@@ -2192,7 +2192,7 @@
 },
 "silk-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":70.0,
 "b":"s",
@@ -2200,7 +2200,7 @@
 },
 "norfolk-island-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":80.0,
 "b":"",
@@ -2208,7 +2208,7 @@
 },
 "washington-hawthorn":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"s",
@@ -2216,7 +2216,7 @@
 },
 "shiny-xylosma":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":12.0,
 "b":"",
@@ -2224,7 +2224,7 @@
 },
 "flaxleaf-paperbark":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":25.0,
 "b":"u",
@@ -2232,7 +2232,7 @@
 },
 "himalayan-birch":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":40.0,
 "b":"",
@@ -2240,7 +2240,7 @@
 },
 "japanese-privet":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":10.0,
 "b":"s",
@@ -2248,7 +2248,7 @@
 },
 "hedge-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":30.0,
 "b":"",
@@ -2256,7 +2256,7 @@
 },
 "texas-red-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":40.0,
 "b":"",
@@ -2264,7 +2264,7 @@
 },
 "prospector-elm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":45.0,
 "b":"",
@@ -2272,7 +2272,7 @@
 },
 "hopseed-bush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":12.0,
 "b":"",
@@ -2280,7 +2280,7 @@
 },
 "brush-cherry":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":30.0,
 "b":"u",
@@ -2288,7 +2288,7 @@
 },
 "bottle-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":40.0,
 "b":"",
@@ -2296,7 +2296,7 @@
 },
 "english-elm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -2304,7 +2304,7 @@
 },
 "island-oak":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":40.0,
 "b":"",
@@ -2312,7 +2312,7 @@
 },
 "northern-catalpa":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"u",
@@ -2320,7 +2320,7 @@
 },
 "eastern-black-walnut":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":70.0,
 "b":"",
@@ -2329,7 +2329,7 @@
 },
 "river-birch":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":50.0,
 "b":"",
@@ -2337,7 +2337,7 @@
 },
 "atlas-cedar":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":60.0,
 "b":"",
@@ -2345,7 +2345,7 @@
 },
 "lavalle-hawthorn":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"s",
@@ -2353,7 +2353,7 @@
 },
 "yew-pine":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":30.0,
 "b":"",
@@ -2361,7 +2361,7 @@
 },
 "pecan":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":70.0,
 "b":"",
@@ -2370,7 +2370,7 @@
 },
 "victorian-box":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":35.0,
 "b":"s",
@@ -2378,7 +2378,7 @@
 },
 "yellow-box":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":60.0,
 "b":"ws",
@@ -2386,7 +2386,7 @@
 },
 "mexican-ash":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -2394,7 +2394,7 @@
 },
 "sweet-viburnum":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"s",
@@ -2402,7 +2402,7 @@
 },
 "desert-willow":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":25.0,
 "b":"su",
@@ -2410,7 +2410,7 @@
 },
 "american-arborvitae":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"",
@@ -2418,7 +2418,7 @@
 },
 "nepal-camphor-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -2426,7 +2426,7 @@
 },
 "sago-palm":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":8.0,
 "b":"",
@@ -2434,7 +2434,7 @@
 },
 "rose-of-sharon":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":10.0,
 "b":"u",
@@ -2442,7 +2442,7 @@
 },
 "king-palm":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":50.0,
 "b":"",
@@ -2450,7 +2450,7 @@
 },
 "colorado-blue-spruce":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -2458,7 +2458,7 @@
 },
 "smoke-tree":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"u",
@@ -2466,7 +2466,7 @@
 },
 "tarata":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":30.0,
 "b":"s",
@@ -2474,7 +2474,7 @@
 },
 "tobira":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":12.0,
 "b":"s",
@@ -2482,7 +2482,7 @@
 },
 "pear":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"s",
@@ -2499,7 +2499,7 @@
 },
 "horsechestnut":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"s",
@@ -2507,7 +2507,7 @@
 },
 "mediterranean-fan-palm":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"",
@@ -2515,7 +2515,7 @@
 },
 "indian-laurel-fig":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -2523,7 +2523,7 @@
 },
 "kohuhu":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"s",
@@ -2531,7 +2531,7 @@
 },
 "shore-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":30.0,
 "b":"",
@@ -2539,7 +2539,7 @@
 },
 "purple-orchid-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":30.0,
 "b":"ws",
@@ -2555,7 +2555,7 @@
 },
 "cajeput-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":35.0,
 "b":"uf",
@@ -2563,7 +2563,7 @@
 },
 "peppermint-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":30.0,
 "b":"s",
@@ -2571,7 +2571,7 @@
 },
 "australian-brush-cherry":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":30.0,
 "b":"u",
@@ -2579,7 +2579,7 @@
 },
 "bigtooth-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":30.0,
 "b":"",
@@ -2587,7 +2587,7 @@
 },
 "giant-yucca":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":25.0,
 "b":"u",
@@ -2595,7 +2595,7 @@
 },
 "date-palm":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":70.0,
 "b":"",
@@ -2604,7 +2604,7 @@
 },
 "brazilian-orchid-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":25.0,
 "b":"su",
@@ -2612,7 +2612,7 @@
 },
 "bald-cypress":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":70.0,
 "b":"",
@@ -2620,7 +2620,7 @@
 },
 "champaca":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":30.0,
 "b":"suf",
@@ -2628,7 +2628,7 @@
 },
 "star-magnolia":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":12.0,
 "b":"w",
@@ -2636,7 +2636,7 @@
 },
 "hybrid-magnolias":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":25.0,
 "b":"ws",
@@ -2644,7 +2644,7 @@
 },
 "weeping-cherry":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"s",
@@ -2652,7 +2652,7 @@
 },
 "japanese-flowering-apricot":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"w",
@@ -2660,7 +2660,7 @@
 },
 "chinese-redbud":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":12.0,
 "b":"s",
@@ -2668,7 +2668,7 @@
 },
 "ceanothus":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":12.0,
 "b":"ws",
@@ -2676,7 +2676,7 @@
 },
 "california-sagebrush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4.0,
 "b":"",
@@ -2684,7 +2684,7 @@
 },
 "quailbush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":8.0,
 "b":"",
@@ -2692,7 +2692,7 @@
 },
 "coyote-brush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":8.0,
 "b":"f",
@@ -2700,7 +2700,7 @@
 },
 "sticky-monkeyflower":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":4.0,
 "b":"su",
@@ -2708,7 +2708,7 @@
 },
 "california-buckwheat":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4.0,
 "b":"suf",
@@ -2716,7 +2716,7 @@
 },
 "st-catherines-lace":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":6.0,
 "b":"u",
@@ -2724,7 +2724,7 @@
 },
 "coffeeberry":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":10.0,
 "b":"",
@@ -2732,7 +2732,7 @@
 },
 "flannelbush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":15.0,
 "b":"s",
@@ -2740,7 +2740,7 @@
 },
 "coast-silktassel":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":12.0,
 "b":"w",
@@ -2748,7 +2748,7 @@
 },
 "pacific-wax-myrtle":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"",
@@ -2756,7 +2756,7 @@
 },
 "island-mallow":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":10.0,
 "b":"su",
@@ -2764,7 +2764,7 @@
 },
 "bladderpod":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"wsuf",
@@ -2788,7 +2788,7 @@
 },
 "white-sage":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"s",
@@ -2796,7 +2796,7 @@
 },
 "cleveland-sage":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"su",
@@ -2804,7 +2804,7 @@
 },
 "purple-sage":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"s",
@@ -2812,7 +2812,7 @@
 },
 "brandegee-sage":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"s",
@@ -2820,7 +2820,7 @@
 },
 "woolly-blue-curls":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4.0,
 "b":"su",
@@ -2828,7 +2828,7 @@
 },
 "island-snapdragon":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":4.0,
 "b":"wsu",
@@ -2836,7 +2836,7 @@
 },
 "western-mock-orange":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":8.0,
 "b":"su",
@@ -2844,7 +2844,7 @@
 },
 "rockrose":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"s",
@@ -2852,7 +2852,7 @@
 },
 "autumn-sage":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"suf",
@@ -2860,7 +2860,7 @@
 },
 "mexican-bush-sage":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"fw",
@@ -2868,7 +2868,7 @@
 },
 "glossy-abelia":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":6.0,
 "b":"uf",
@@ -2876,7 +2876,7 @@
 },
 "breath-of-heaven":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":5.0,
 "b":"ws",
@@ -2908,7 +2908,7 @@
 },
 "sweet-pea-shrub":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":5.0,
 "b":"wsuf",
@@ -2924,7 +2924,7 @@
 },
 "cape-plumbago":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":8.0,
 "b":"suf",
@@ -2989,7 +2989,7 @@
 },
 "panicle-hydrangea":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":8.0,
 "b":"u",
@@ -2997,7 +2997,7 @@
 },
 "lilac":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":12.0,
 "b":"s",
@@ -3005,7 +3005,7 @@
 },
 "forsythia":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":8.0,
 "b":"w",
@@ -3013,7 +3013,7 @@
 },
 "flowering-quince":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":8.0,
 "b":"w",
@@ -3029,7 +3029,7 @@
 },
 "coast-rosemary":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":5.0,
 "b":"wsuf",
@@ -3037,7 +3037,7 @@
 },
 "grevillea":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":8.0,
 "b":"ws",
@@ -3045,7 +3045,7 @@
 },
 "pincushion":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"s",
@@ -3053,7 +3053,7 @@
 },
 "conebush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":6.0,
 "b":"ws",
@@ -3061,7 +3061,7 @@
 },
 "protea":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":8.0,
 "b":"ws",
@@ -3069,7 +3069,7 @@
 },
 "butterfly-bush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":10.0,
 "b":"uf",
@@ -3077,7 +3077,7 @@
 },
 "yellow-bells":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":12.0,
 "b":"suf",
@@ -3085,7 +3085,7 @@
 },
 "lantana":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":5.0,
 "b":"suf",
@@ -3101,7 +3101,7 @@
 },
 "garden-acacias":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":15.0,
 "b":"w",
@@ -3117,7 +3117,7 @@
 },
 "amur-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"",
@@ -3141,7 +3141,7 @@
 },
 "miyabe-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -3149,7 +3149,7 @@
 },
 "sugar-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":60.0,
 "b":"",
@@ -3157,7 +3157,7 @@
 },
 "shantung-maple":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":30.0,
 "b":"",
@@ -3165,7 +3165,7 @@
 },
 "woollybush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":8.0,
 "b":"",
@@ -3181,7 +3181,7 @@
 },
 "lemon-verbena":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":8.0,
 "b":"u",
@@ -3190,7 +3190,7 @@
 },
 "blue-hibiscus":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":6.0,
 "b":"suf",
@@ -3198,7 +3198,7 @@
 },
 "cape-mallow":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":5.0,
 "b":"suf",
@@ -3206,7 +3206,7 @@
 },
 "monkey-puzzle":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":60.0,
 "b":"",
@@ -3230,7 +3230,7 @@
 },
 "banksia":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":15.0,
 "b":"fw",
@@ -3238,7 +3238,7 @@
 },
 "hong-kong-orchid-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"fw",
@@ -3246,7 +3246,7 @@
 },
 "japanese-barberry":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":5.0,
 "b":"s",
@@ -3254,7 +3254,7 @@
 },
 "paper-birch":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":50.0,
 "b":"",
@@ -3262,7 +3262,7 @@
 },
 "blueberry":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":6.0,
 "b":"s",
@@ -3287,7 +3287,7 @@
 },
 "boxwood":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":6.0,
 "b":"",
@@ -3295,7 +3295,7 @@
 },
 "mexican-bird-of-paradise":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":12.0,
 "b":"suf",
@@ -3303,7 +3303,7 @@
 },
 "calliandra":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":6.0,
 "b":"ws",
@@ -3311,7 +3311,7 @@
 },
 "beautyberry":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":6.0,
 "b":"u",
@@ -3327,7 +3327,7 @@
 },
 "sacred-flower-of-the-incas":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":8.0,
 "b":"s",
@@ -3343,7 +3343,7 @@
 },
 "bluebeard":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"uf",
@@ -3351,7 +3351,7 @@
 },
 "buttonbush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":12.0,
 "b":"u",
@@ -3367,7 +3367,7 @@
 },
 "palo-verde":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":25.0,
 "b":"s",
@@ -3375,7 +3375,7 @@
 },
 "mountain-mahogany":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":12.0,
 "b":"",
@@ -3383,7 +3383,7 @@
 },
 "false-cypress":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"",
@@ -3391,7 +3391,7 @@
 },
 "mexican-orange":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":6.0,
 "b":"s",
@@ -3399,7 +3399,7 @@
 },
 "floss-silk-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"f",
@@ -3407,7 +3407,7 @@
 },
 "mirror-plant":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":5.0,
 "b":"",
@@ -3423,7 +3423,7 @@
 },
 "red-twig-dogwood":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":8.0,
 "b":"s",
@@ -3456,7 +3456,7 @@
 },
 "hazels":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":15.0,
 "b":"w",
@@ -3465,7 +3465,7 @@
 },
 "bearberry-cotoneaster":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"s",
@@ -3473,7 +3473,7 @@
 },
 "mountain-cabbage-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"",
@@ -3481,7 +3481,7 @@
 },
 "island-bush-poppy":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":8.0,
 "b":"wsu",
@@ -3489,7 +3489,7 @@
 },
 "golden-dewdrop":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":12.0,
 "b":"suf",
@@ -3497,7 +3497,7 @@
 },
 "silverberry":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":10.0,
 "b":"f",
@@ -3505,7 +3505,7 @@
 },
 "japanese-blueberry-tree":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":30.0,
 "b":"",
@@ -3513,7 +3513,7 @@
 },
 "heath":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"ws",
@@ -3521,7 +3521,7 @@
 },
 "escallonia":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":8.0,
 "b":"suf",
@@ -3529,7 +3529,7 @@
 },
 "moort":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":15.0,
 "b":"",
@@ -3537,7 +3537,7 @@
 },
 "euonymus":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":8.0,
 "b":"",
@@ -3545,7 +3545,7 @@
 },
 "euryops":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"wsuf",
@@ -3569,7 +3569,7 @@
 },
 "carolina-buckthorn":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":15.0,
 "b":"",
@@ -3593,7 +3593,7 @@
 },
 "lavender-starflower":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":8.0,
 "b":"suf",
@@ -3601,7 +3601,7 @@
 },
 "guava":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":15.0,
 "b":"s",
@@ -3610,7 +3610,7 @@
 },
 "kentucky-coffeetree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -3626,7 +3626,7 @@
 },
 "tropical-hibiscus":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":10.0,
 "b":"suf",
@@ -3642,7 +3642,7 @@
 },
 "st-johns-wort":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":3.0,
 "b":"u",
@@ -3650,7 +3650,7 @@
 },
 "holly":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":15.0,
 "b":"",
@@ -3658,7 +3658,7 @@
 },
 "iochroma":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":8.0,
 "b":"suf",
@@ -3666,7 +3666,7 @@
 },
 "groundcover-junipers":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":2.0,
 "b":"",
@@ -3674,7 +3674,7 @@
 },
 "mexican-honeysuckle":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"wsuf",
@@ -3682,7 +3682,7 @@
 },
 "primrose-tree":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":40.0,
 "b":"u",
@@ -3690,7 +3690,7 @@
 },
 "tree-mallow":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":8.0,
 "b":"suf",
@@ -3698,7 +3698,7 @@
 },
 "lions-tail":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":6.0,
 "b":"uf",
@@ -3706,7 +3706,7 @@
 },
 "pitcher-sage":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":5.0,
 "b":"su",
@@ -3714,7 +3714,7 @@
 },
 "tea-tree":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":10.0,
 "b":"ws",
@@ -3722,7 +3722,7 @@
 },
 "texas-ranger":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":6.0,
 "b":"uf",
@@ -3730,7 +3730,7 @@
 },
 "chinese-fringe-flower":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":8.0,
 "b":"ws",
@@ -3738,7 +3738,7 @@
 },
 "chilean-myrtle":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"u",
@@ -3746,7 +3746,7 @@
 },
 "osage-orange":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":40.0,
 "b":"",
@@ -3763,7 +3763,7 @@
 },
 "chaparral-mallow":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":8.0,
 "b":"su",
@@ -3771,7 +3771,7 @@
 },
 "flowering-crabapples":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"s",
@@ -3779,7 +3779,7 @@
 },
 "honey-bush":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":8.0,
 "b":"s",
@@ -3787,7 +3787,7 @@
 },
 "michelias":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":20.0,
 "b":"ws",
@@ -3795,7 +3795,7 @@
 },
 "tree-daisy":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":10.0,
 "b":"fw",
@@ -3803,7 +3803,7 @@
 },
 "creeping-myoporum":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"u",
@@ -3811,7 +3811,7 @@
 },
 "african-boxwood":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":5.0,
 "b":"",
@@ -3819,7 +3819,7 @@
 },
 "myrtle":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":8.0,
 "b":"u",
@@ -3827,7 +3827,7 @@
 },
 "heavenly-bamboo":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":6.0,
 "b":"",
@@ -3835,7 +3835,7 @@
 },
 "tanoak":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":80.0,
 "b":"",
@@ -3843,7 +3843,7 @@
 },
 "osmanthus":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":12.0,
 "b":"f",
@@ -3851,7 +3851,7 @@
 },
 "hop-hornbeam":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":35.0,
 "b":"",
@@ -3859,7 +3859,7 @@
 },
 "persian-ironwood":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":30.0,
 "b":"",
@@ -3867,7 +3867,7 @@
 },
 "long-leaf-waxflower":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":5.0,
 "b":"ws",
@@ -3875,7 +3875,7 @@
 },
 "jerusalem-sage":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4.0,
 "b":"su",
@@ -3883,7 +3883,7 @@
 },
 "ninebark":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":8.0,
 "b":"s",
@@ -3891,7 +3891,7 @@
 },
 "white-spruce":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":8.0,
 "b":"",
@@ -3899,7 +3899,7 @@
 },
 "mugo-pine":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":6.0,
 "b":"",
@@ -3907,7 +3907,7 @@
 },
 "bishop-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"",
@@ -3915,7 +3915,7 @@
 },
 "austrian-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"",
@@ -3923,7 +3923,7 @@
 },
 "jelecote-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":50.0,
 "b":"",
@@ -3931,7 +3931,7 @@
 },
 "scots-pine":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":40.0,
 "b":"",
@@ -3939,7 +3939,7 @@
 },
 "karo":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"s",
@@ -3947,7 +3947,7 @@
 },
 "yellowwoods":{
 "t":"t",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":30.0,
 "b":"",
@@ -3955,7 +3955,7 @@
 },
 "swedish-columnar-aspen":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":40.0,
 "b":"",
@@ -3963,7 +3963,7 @@
 },
 "mint-bush":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":6.0,
 "b":"s",
@@ -3971,7 +3971,7 @@
 },
 "hop-tree":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":15.0,
 "b":"s",
@@ -3979,7 +3979,7 @@
 },
 "oregon-white-oak":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":60.0,
 "b":"",
@@ -3987,7 +3987,7 @@
 },
 "trade-oaks":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":50.0,
 "b":"",
@@ -3995,7 +3995,7 @@
 },
 "creeping-saltbush":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"",
@@ -4011,7 +4011,7 @@
 },
 "lemonade-berry":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":10.0,
 "b":"ws",
@@ -4020,7 +4020,7 @@
 },
 "sugar-bush":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":10.0,
 "b":"s",
@@ -4038,7 +4038,7 @@
 },
 "golden-currant":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":6.0,
 "b":"ws",
@@ -4056,7 +4056,7 @@
 },
 "matilija-poppy":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":8.0,
 "b":"su",
@@ -4064,7 +4064,7 @@
 },
 "western-soapberry":{
 "t":"t",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":30.0,
 "b":"",
@@ -4088,7 +4088,7 @@
 },
 "purple-nightshade":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":3.0,
 "b":"wsu",
@@ -4096,7 +4096,7 @@
 },
 "spirea":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":5.0,
 "b":"su",
@@ -4104,7 +4104,7 @@
 },
 "bird-of-paradise":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":5.0,
 "b":"wsuf",
@@ -4128,7 +4128,7 @@
 },
 "cape-honeysuckle":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":8.0,
 "b":"fw",
@@ -4136,7 +4136,7 @@
 },
 "mexican-buckeye":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":15.0,
 "b":"s",
@@ -4153,7 +4153,7 @@
 },
 "viburnums":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":10.0,
 "b":"ws",
@@ -4161,7 +4161,7 @@
 },
 "chaste-tree":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":15.0,
 "b":"u",
@@ -4169,7 +4169,7 @@
 },
 "weigela":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":6.0,
 "b":"s",
@@ -4185,7 +4185,7 @@
 },
 "garden-yarrows":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"su",
@@ -4201,7 +4201,7 @@
 },
 "agapanthus":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":3.0,
 "b":"u",
@@ -4209,7 +4209,7 @@
 },
 "hummingbird-mint":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"uf",
@@ -4225,7 +4225,7 @@
 },
 "chocolate-vine":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":25.0,
 "b":"s",
@@ -4241,7 +4241,7 @@
 },
 "ornamental-onion":{
 "t":"b",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.5,
 "b":"u",
@@ -4257,7 +4257,7 @@
 },
 "peruvian-lily":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":3.0,
 "b":"suf",
@@ -4273,7 +4273,7 @@
 },
 "kangaroo-paw":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"su",
@@ -4289,7 +4289,7 @@
 },
 "arctotis":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"ws",
@@ -4297,7 +4297,7 @@
 },
 "marguerite":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"wsuf",
@@ -4305,7 +4305,7 @@
 },
 "aristea":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":2.0,
 "b":"s",
@@ -4313,7 +4313,7 @@
 },
 "purple-three-awn":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"su",
@@ -4321,7 +4321,7 @@
 },
 "sea-thrift":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"su",
@@ -4329,7 +4329,7 @@
 },
 "mugwort":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":5.0,
 "b":"",
@@ -4338,7 +4338,7 @@
 },
 "garden-artemisias":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":3.0,
 "b":"",
@@ -4346,7 +4346,7 @@
 },
 "artichoke":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":5.0,
 "b":"u",
@@ -4363,7 +4363,7 @@
 },
 "showy-milkweed":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"u",
@@ -4371,7 +4371,7 @@
 },
 "butterfly-weed":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":2.5,
 "b":"u",
@@ -4403,7 +4403,7 @@
 },
 "pacific-aster":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"uf",
@@ -4411,7 +4411,7 @@
 },
 "garden-asters":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.5,
 "b":"uf",
@@ -4419,7 +4419,7 @@
 },
 "gold-coin":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"suf",
@@ -4435,7 +4435,7 @@
 },
 "bamboo":{
 "t":"g",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":25.0,
 "b":"",
@@ -4443,7 +4443,7 @@
 },
 "false-indigo":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"s",
@@ -4459,7 +4459,7 @@
 },
 "bougainvillea":{
 "t":"v",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":25.0,
 "b":"suf",
@@ -4467,7 +4467,7 @@
 },
 "grama-grass":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"u",
@@ -4475,7 +4475,7 @@
 },
 "boysenberry":{
 "t":"v",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":6.0,
 "b":"s",
@@ -4484,7 +4484,7 @@
 },
 "swan-river-daisy":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"suf",
@@ -4500,7 +4500,7 @@
 },
 "bulbine":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1.5,
 "b":"wsuf",
@@ -4508,7 +4508,7 @@
 },
 "reed-grasses":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":5.0,
 "b":"u",
@@ -4516,7 +4516,7 @@
 },
 "sundrops":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1.5,
 "b":"su",
@@ -4524,7 +4524,7 @@
 },
 "western-morning-glory":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":10.0,
 "b":"su",
@@ -4540,7 +4540,7 @@
 },
 "trumpet-vine":{
 "t":"v",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":30.0,
 "b":"u",
@@ -4548,7 +4548,7 @@
 },
 "canna":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":6.0,
 "b":"uf",
@@ -4556,7 +4556,7 @@
 },
 "native-sedges":{
 "t":"g",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":2.0,
 "b":"",
@@ -4580,7 +4580,7 @@
 },
 "snow-in-summer":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":0.75,
 "b":"s",
@@ -4588,7 +4588,7 @@
 },
 "dwarf-plumbago":{
 "t":"c",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":1.0,
 "b":"uf",
@@ -4596,7 +4596,7 @@
 },
 "restios":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":5.0,
 "b":"",
@@ -4604,7 +4604,7 @@
 },
 "western-virgins-bower":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"u",
@@ -4612,7 +4612,7 @@
 },
 "clematis":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"ws",
@@ -4628,7 +4628,7 @@
 },
 "violet-trumpet-vine":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":25.0,
 "b":"s",
@@ -4636,7 +4636,7 @@
 },
 "garden-morning-glories":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"su",
@@ -4644,7 +4644,7 @@
 },
 "coreopsis":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":2.5,
 "b":"suf",
@@ -4652,7 +4652,7 @@
 },
 "crocosmia":{
 "t":"b",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"u",
@@ -4660,7 +4660,7 @@
 },
 "cuphea":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":2.0,
 "b":"suf",
@@ -4668,7 +4668,7 @@
 },
 "lemongrass":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":4.0,
 "b":"",
@@ -4677,7 +4677,7 @@
 },
 "papyrus":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":8.0,
 "b":"",
@@ -4685,7 +4685,7 @@
 },
 "dahlia":{
 "t":"b",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":4.0,
 "b":"uf",
@@ -4701,7 +4701,7 @@
 },
 "flax-lily":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":3.0,
 "b":"s",
@@ -4709,7 +4709,7 @@
 },
 "dianthus":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"su",
@@ -4725,7 +4725,7 @@
 },
 "dichondra":{
 "t":"c",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":0.25,
 "b":"",
@@ -4733,7 +4733,7 @@
 },
 "fortnight-lily":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":3.0,
 "b":"suf",
@@ -4749,7 +4749,7 @@
 },
 "royal-trumpet-vine":{
 "t":"v",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":30.0,
 "b":"suf",
@@ -4757,7 +4757,7 @@
 },
 "dymondia":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":0.25,
 "b":"u",
@@ -4765,7 +4765,7 @@
 },
 "coneflower":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"uf",
@@ -4781,7 +4781,7 @@
 },
 "horsetail":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":4.0,
 "b":"",
@@ -4789,7 +4789,7 @@
 },
 "seaside-daisy":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"su",
@@ -4797,7 +4797,7 @@
 },
 "santa-barbara-daisy":{
 "t":"c",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":1.5,
 "b":"wsuf",
@@ -4805,7 +4805,7 @@
 },
 "native-buckwheats":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"uf",
@@ -4813,7 +4813,7 @@
 },
 "lizard-tail":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":3.0,
 "b":"su",
@@ -4821,7 +4821,7 @@
 },
 "storksbill-erodium":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":0.25,
 "b":"su",
@@ -4829,7 +4829,7 @@
 },
 "sea-holly":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"u",
@@ -4837,7 +4837,7 @@
 },
 "wallflower":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":2.5,
 "b":"ws",
@@ -4845,7 +4845,7 @@
 },
 "garden-euphorbias":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":3.0,
 "b":"ws",
@@ -4853,7 +4853,7 @@
 },
 "blue-daze":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"suf",
@@ -4869,7 +4869,7 @@
 },
 "blue-marguerite":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.5,
 "b":"wsuf",
@@ -4885,7 +4885,7 @@
 },
 "idaho-fescue":{
 "t":"g",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":1.5,
 "b":"s",
@@ -4893,7 +4893,7 @@
 },
 "red-fescue":{
 "t":"g",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":1.0,
 "b":"",
@@ -4901,7 +4901,7 @@
 },
 "garden-fescues":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"",
@@ -4918,7 +4918,7 @@
 },
 "beach-strawberry":{
 "t":"c",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":0.5,
 "b":"s",
@@ -4927,7 +4927,7 @@
 },
 "blanket-flower":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"suf",
@@ -4943,7 +4943,7 @@
 },
 "gaura":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":3.0,
 "b":"suf",
@@ -4951,7 +4951,7 @@
 },
 "gazania":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":0.75,
 "b":"suf",
@@ -4959,7 +4959,7 @@
 },
 "carolina-jessamine":{
 "t":"v",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":20.0,
 "b":"w",
@@ -4967,7 +4967,7 @@
 },
 "hardy-geranium":{
 "t":"c",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":1.5,
 "b":"su",
@@ -4975,7 +4975,7 @@
 },
 "geum":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":2.0,
 "b":"s",
@@ -4983,7 +4983,7 @@
 },
 "grape":{
 "t":"v",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":20.0,
 "b":"",
@@ -4992,7 +4992,7 @@
 },
 "california-wild-grape":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":30.0,
 "b":"",
@@ -5001,7 +5001,7 @@
 },
 "marsh-gumplant":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"uf",
@@ -5017,7 +5017,7 @@
 },
 "lilac-vine":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":15.0,
 "b":"w",
@@ -5025,7 +5025,7 @@
 },
 "sunrose":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"s",
@@ -5033,7 +5033,7 @@
 },
 "blue-oat-grass":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":2.5,
 "b":"",
@@ -5041,7 +5041,7 @@
 },
 "heliotrope":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":3.0,
 "b":"suf",
@@ -5057,7 +5057,7 @@
 },
 "golden-aster":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1.0,
 "b":"su",
@@ -5089,7 +5089,7 @@
 },
 "candytuft":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"ws",
@@ -5097,7 +5097,7 @@
 },
 "japanese-blood-grass":{
 "t":"g",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":1.5,
 "b":"",
@@ -5121,7 +5121,7 @@
 },
 "garden-irises":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"s",
@@ -5137,7 +5137,7 @@
 },
 "jasmine":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"w",
@@ -5145,7 +5145,7 @@
 },
 "rushes":{
 "t":"g",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":3.0,
 "b":"",
@@ -5153,7 +5153,7 @@
 },
 "red-hot-poker":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"su",
@@ -5169,7 +5169,7 @@
 },
 "california-aster":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"uf",
@@ -5177,7 +5177,7 @@
 },
 "shasta-daisy":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"u",
@@ -5185,7 +5185,7 @@
 },
 "wild-ryes":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"",
@@ -5193,7 +5193,7 @@
 },
 "sea-lavender":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"su",
@@ -5201,7 +5201,7 @@
 },
 "kurapia":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":0.25,
 "b":"u",
@@ -5217,7 +5217,7 @@
 },
 "lithodora":{
 "t":"c",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":0.5,
 "b":"s",
@@ -5225,7 +5225,7 @@
 },
 "mat-rush":{
 "t":"g",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":3.0,
 "b":"",
@@ -5233,7 +5233,7 @@
 },
 "twinberry":{
 "t":"s",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":8.0,
 "b":"su",
@@ -5241,7 +5241,7 @@
 },
 "honeysuckles":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"su",
@@ -5249,7 +5249,7 @@
 },
 "deerweed":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":3.0,
 "b":"su",
@@ -5257,7 +5257,7 @@
 },
 "parrots-beak":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":0.75,
 "b":"s",
@@ -5265,7 +5265,7 @@
 },
 "garden-lupines":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"s",
@@ -5273,7 +5273,7 @@
 },
 "campions":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":2.5,
 "b":"su",
@@ -5289,7 +5289,7 @@
 },
 "mandevilla":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":15.0,
 "b":"suf",
@@ -5297,7 +5297,7 @@
 },
 "california-melic":{
 "t":"g",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":2.0,
 "b":"s",
@@ -5305,7 +5305,7 @@
 },
 "ruby-grass":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":2.0,
 "b":"uf",
@@ -5313,7 +5313,7 @@
 },
 "wire-vine":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":10.0,
 "b":"",
@@ -5321,7 +5321,7 @@
 },
 "deer-grass":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4.0,
 "b":"uf",
@@ -5329,7 +5329,7 @@
 },
 "muhly-grasses":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"f",
@@ -5337,7 +5337,7 @@
 },
 "needlegrasses":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"s",
@@ -5345,7 +5345,7 @@
 },
 "feather-grasses":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":5.0,
 "b":"su",
@@ -5353,7 +5353,7 @@
 },
 "catmint":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":2.0,
 "b":"suf",
@@ -5361,7 +5361,7 @@
 },
 "evening-primroses":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1.5,
 "b":"su",
@@ -5369,7 +5369,7 @@
 },
 "ornamental-oregano":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"u",
@@ -5377,7 +5377,7 @@
 },
 "african-daisy":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.5,
 "b":"wsf",
@@ -5402,7 +5402,7 @@
 },
 "peony":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"s",
@@ -5410,7 +5410,7 @@
 },
 "bower-vine":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"suf",
@@ -5418,7 +5418,7 @@
 },
 "boston-ivy":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":40.0,
 "b":"",
@@ -5426,7 +5426,7 @@
 },
 "passion-vine":{
 "t":"v",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":25.0,
 "b":"suf",
@@ -5435,7 +5435,7 @@
 },
 "pelargoniums":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"suf",
@@ -5443,7 +5443,7 @@
 },
 "fountain-grasses":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"uf",
@@ -5451,7 +5451,7 @@
 },
 "scarlet-bugler":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":3.0,
 "b":"s",
@@ -5459,7 +5459,7 @@
 },
 "garden-penstemons":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":3.0,
 "b":"su",
@@ -5467,7 +5467,7 @@
 },
 "russian-sage":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4.0,
 "b":"uf",
@@ -5475,7 +5475,7 @@
 },
 "creeping-phlox":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":0.5,
 "b":"s",
@@ -5483,7 +5483,7 @@
 },
 "new-zealand-flax":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":6.0,
 "b":"",
@@ -5507,7 +5507,7 @@
 },
 "shrubby-cinquefoil":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"u",
@@ -5515,7 +5515,7 @@
 },
 "creeping-raspberry":{
 "t":"c",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":1.0,
 "b":"",
@@ -5523,7 +5523,7 @@
 },
 "black-eyed-susan":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"uf",
@@ -5531,7 +5531,7 @@
 },
 "creeping-sage":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1.5,
 "b":"s",
@@ -5548,7 +5548,7 @@
 },
 "germander-sage":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":1.5,
 "b":"suf",
@@ -5556,7 +5556,7 @@
 },
 "meadow-sage":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"su",
@@ -5564,7 +5564,7 @@
 },
 "anise-scented-sage":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":5.0,
 "b":"uf",
@@ -5572,7 +5572,7 @@
 },
 "garden-sages":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":4.0,
 "b":"suf",
@@ -5580,7 +5580,7 @@
 },
 "lavender-cotton":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"u",
@@ -5588,7 +5588,7 @@
 },
 "pincushion-flower":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.5,
 "b":"suf",
@@ -5596,7 +5596,7 @@
 },
 "fan-flower":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"suf",
@@ -5604,7 +5604,7 @@
 },
 "moor-grasses":{
 "t":"g",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":1.5,
 "b":"",
@@ -5612,7 +5612,7 @@
 },
 "yellow-eyed-grass":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.0,
 "b":"su",
@@ -5620,7 +5620,7 @@
 },
 "california-goldenrod":{
 "t":"p",
-"sun":"fp",
+"sun":"fap",
 "w":1,
 "h":3.0,
 "b":"uf",
@@ -5628,7 +5628,7 @@
 },
 "bluebell-creeper":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":6.0,
 "b":"u",
@@ -5636,7 +5636,7 @@
 },
 "globe-mallow":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":3.0,
 "b":"su",
@@ -5644,7 +5644,7 @@
 },
 "dropseeds":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":3.0,
 "b":"u",
@@ -5652,7 +5652,7 @@
 },
 "lambs-ears":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.5,
 "b":"u",
@@ -5660,7 +5660,7 @@
 },
 "germander":{
 "t":"s",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":4.0,
 "b":"su",
@@ -5668,7 +5668,7 @@
 },
 "orange-clock-vine":{
 "t":"v",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":10.0,
 "b":"wsuf",
@@ -5676,7 +5676,7 @@
 },
 "thyme":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":0.75,
 "b":"su",
@@ -5685,7 +5685,7 @@
 },
 "star-jasmine":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":20.0,
 "b":"su",
@@ -5693,7 +5693,7 @@
 },
 "purple-heart":{
 "t":"c",
-"sun":"fp",
+"sun":"fap",
 "w":2,
 "h":1.0,
 "b":"u",
@@ -5701,7 +5701,7 @@
 },
 "cedros-island-verbena":{
 "t":"p",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":3.0,
 "b":"wsuf",
@@ -5709,7 +5709,7 @@
 },
 "garden-verbenas":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"suf",
@@ -5717,7 +5717,7 @@
 },
 "speedwell":{
 "t":"c",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"su",
@@ -5733,7 +5733,7 @@
 },
 "watsonia":{
 "t":"b",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":5.0,
 "b":"s",
@@ -5741,7 +5741,7 @@
 },
 "wisteria":{
 "t":"v",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":30.0,
 "b":"s",
@@ -5749,7 +5749,7 @@
 },
 "rain-lily":{
 "t":"b",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"f",
@@ -5757,7 +5757,7 @@
 },
 "creeping-fig":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":30.0,
 "b":"",
@@ -5773,7 +5773,7 @@
 },
 "potato-vine":{
 "t":"v",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":25.0,
 "b":"wsuf",
@@ -5781,7 +5781,7 @@
 },
 "maiden-grass":{
 "t":"g",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":6.0,
 "b":"f",
@@ -5789,7 +5789,7 @@
 },
 "tomato":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":6.0,
 "b":"",
@@ -5798,7 +5798,7 @@
 },
 "pepper":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":3.0,
 "b":"",
@@ -5807,7 +5807,7 @@
 },
 "beans":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":7.0,
 "b":"",
@@ -5816,7 +5816,7 @@
 },
 "cucumber":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":6.0,
 "b":"",
@@ -5825,7 +5825,7 @@
 },
 "eggplant":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":3.0,
 "b":"",
@@ -5834,7 +5834,7 @@
 },
 "melon":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -5843,7 +5843,7 @@
 },
 "winter-squash":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":2.0,
 "b":"",
@@ -5852,7 +5852,7 @@
 },
 "summer-squash":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":3.0,
 "b":"",
@@ -5861,7 +5861,7 @@
 },
 "corn":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":7.0,
 "b":"",
@@ -5870,7 +5870,7 @@
 },
 "potato":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -5879,7 +5879,7 @@
 },
 "sweet-potato":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"",
@@ -5888,7 +5888,7 @@
 },
 "watermelon":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -5897,7 +5897,7 @@
 },
 "okra":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":5.0,
 "b":"",
@@ -5906,7 +5906,7 @@
 },
 "asparagus":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":5.0,
 "b":"",
@@ -5915,7 +5915,7 @@
 },
 "bitter-melon":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":10.0,
 "b":"",
@@ -5924,7 +5924,7 @@
 },
 "chayote":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":20.0,
 "b":"",
@@ -5933,7 +5933,7 @@
 },
 "luffa":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":15.0,
 "b":"",
@@ -5942,7 +5942,7 @@
 },
 "belgian-endive":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -5951,7 +5951,7 @@
 },
 "arugula":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -5960,7 +5960,7 @@
 },
 "beet":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -5969,7 +5969,7 @@
 },
 "bok-choy":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -5978,7 +5978,7 @@
 },
 "broccoli":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -5987,7 +5987,7 @@
 },
 "brussels-sprouts":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":3.0,
 "b":"",
@@ -5996,7 +5996,7 @@
 },
 "cabbage":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6005,7 +6005,7 @@
 },
 "napa-cabbage":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6014,7 +6014,7 @@
 },
 "carrot":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6023,7 +6023,7 @@
 },
 "cauliflower":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6032,7 +6032,7 @@
 },
 "celery":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6041,7 +6041,7 @@
 },
 "chard":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6050,7 +6050,7 @@
 },
 "collards":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6059,7 +6059,7 @@
 },
 "radish":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6068,7 +6068,7 @@
 },
 "fava-bean":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":4.0,
 "b":"",
@@ -6077,7 +6077,7 @@
 },
 "gai-lan":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6086,7 +6086,7 @@
 },
 "garlic":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6095,7 +6095,7 @@
 },
 "kale":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6104,7 +6104,7 @@
 },
 "kohlrabi":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6113,7 +6113,7 @@
 },
 "leek":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6122,7 +6122,7 @@
 },
 "lettuce":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6131,7 +6131,7 @@
 },
 "mache":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6140,7 +6140,7 @@
 },
 "mustard-greens":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6149,7 +6149,7 @@
 },
 "onion":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6158,7 +6158,7 @@
 },
 "parsnip":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6167,7 +6167,7 @@
 },
 "pea":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":6.0,
 "b":"",
@@ -6176,7 +6176,7 @@
 },
 "rutabaga":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6185,7 +6185,7 @@
 },
 "shallot":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6194,7 +6194,7 @@
 },
 "sorrel":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6203,7 +6203,7 @@
 },
 "spinach":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6212,7 +6212,7 @@
 },
 "turnip":{
 "t":"e",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6221,7 +6221,7 @@
 },
 "basil":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":4,
 "h":2.0,
 "b":"u",
@@ -6239,7 +6239,7 @@
 },
 "chives":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.5,
 "b":"s",
@@ -6248,7 +6248,7 @@
 },
 "cilantro":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"s",
@@ -6257,7 +6257,7 @@
 },
 "dill":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"s",
@@ -6284,7 +6284,7 @@
 },
 "marjoram":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.5,
 "b":"u",
@@ -6293,7 +6293,7 @@
 },
 "garden-mints":{
 "t":"h",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":2.0,
 "b":"u",
@@ -6302,7 +6302,7 @@
 },
 "oregano":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.5,
 "b":"u",
@@ -6311,7 +6311,7 @@
 },
 "parsley":{
 "t":"h",
-"sun":"fp",
+"sun":"fap",
 "w":4,
 "h":1.5,
 "b":"",
@@ -6320,7 +6320,7 @@
 },
 "culinary-sage":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":1,
 "h":2.0,
 "b":"s",
@@ -6329,7 +6329,7 @@
 },
 "summer-savory":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.5,
 "b":"u",
@@ -6338,7 +6338,7 @@
 },
 "winter-savory":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":2,
 "h":1.0,
 "b":"u",
@@ -6347,7 +6347,7 @@
 },
 "tarragon":{
 "t":"h",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"",
@@ -6356,7 +6356,7 @@
 },
 "floss-flower":{
 "t":"a",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":3.0,
 "b":"suf",
@@ -6364,7 +6364,7 @@
 },
 "amaranth":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":8.0,
 "b":"uf",
@@ -6372,7 +6372,7 @@
 },
 "bishops-flower":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"suf",
@@ -6380,7 +6380,7 @@
 },
 "broom-corn":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":6.0,
 "b":"uf",
@@ -6388,7 +6388,7 @@
 },
 "celosia":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"uf",
@@ -6396,7 +6396,7 @@
 },
 "cosmos":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":4.0,
 "b":"u",
@@ -6404,7 +6404,7 @@
 },
 "billy-buttons":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.5,
 "b":"uf",
@@ -6412,7 +6412,7 @@
 },
 "indian-blanket":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"uf",
@@ -6420,7 +6420,7 @@
 },
 "globe-amaranth":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"uf",
@@ -6428,7 +6428,7 @@
 },
 "kiss-me-over-the-garden-gate":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":6.0,
 "b":"uf",
@@ -6436,7 +6436,7 @@
 },
 "snapdragon":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":5.0,
 "b":"sf",
@@ -6444,7 +6444,7 @@
 },
 "statice":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.5,
 "b":"uf",
@@ -6452,7 +6452,7 @@
 },
 "strawflower":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"suf",
@@ -6460,7 +6460,7 @@
 },
 "sunflower":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":14.0,
 "b":"uf",
@@ -6468,7 +6468,7 @@
 },
 "sweet-sultan":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"u",
@@ -6476,7 +6476,7 @@
 },
 "mexican-sunflower":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":6.0,
 "b":"uf",
@@ -6484,7 +6484,7 @@
 },
 "monarch-of-the-veld":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"uf",
@@ -6492,7 +6492,7 @@
 },
 "zinnia":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":4.0,
 "b":"uf",
@@ -6500,7 +6500,7 @@
 },
 "corn-cockle":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":4.0,
 "b":"su",
@@ -6508,7 +6508,7 @@
 },
 "godetia":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"su",
@@ -6516,7 +6516,7 @@
 },
 "toadflax":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"s",
@@ -6524,7 +6524,7 @@
 },
 "sweet-pea":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":9.0,
 "b":"ws",
@@ -6532,7 +6532,7 @@
 },
 "bells-of-ireland":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"suf",
@@ -6540,7 +6540,7 @@
 },
 "dusty-miller":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"u",
@@ -6548,7 +6548,7 @@
 },
 "pumpkin-on-a-stick":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":4.0,
 "b":"f",
@@ -6556,7 +6556,7 @@
 },
 "basket-flower":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":5.0,
 "b":"s",
@@ -6564,7 +6564,7 @@
 },
 "million-bells":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"suf",
@@ -6572,7 +6572,7 @@
 },
 "pansy":{
 "t":"a",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":0.75,
 "b":"wsf",
@@ -6604,7 +6604,7 @@
 },
 "bidens":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"suf",
@@ -6612,7 +6612,7 @@
 },
 "paludosum-daisy":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"ws",
@@ -6620,7 +6620,7 @@
 },
 "petunia":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.5,
 "b":"suf",
@@ -6628,7 +6628,7 @@
 },
 "calendula":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"wsf",
@@ -6636,7 +6636,7 @@
 },
 "stock":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.5,
 "b":"ws",
@@ -6644,7 +6644,7 @@
 },
 "iceland-poppy":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"ws",
@@ -6652,7 +6652,7 @@
 },
 "shirley-poppy":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"s",
@@ -6660,7 +6660,7 @@
 },
 "cornflower":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"su",
@@ -6668,7 +6668,7 @@
 },
 "annual-larkspur":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":4.0,
 "b":"s",
@@ -6676,7 +6676,7 @@
 },
 "love-in-a-mist":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"s",
@@ -6684,7 +6684,7 @@
 },
 "nemesia":{
 "t":"a",
-"sun":"fp",
+"sun":"fap",
 "w":3,
 "h":1.17,
 "b":"wsf",
@@ -6692,7 +6692,7 @@
 },
 "ornamental-kale":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.0,
 "b":"wf",
@@ -6700,7 +6700,7 @@
 },
 "marigold":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":3.0,
 "b":"uf",
@@ -6732,7 +6732,7 @@
 },
 "madagascar-periwinkle":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":1.5,
 "b":"uf",
@@ -6748,7 +6748,7 @@
 },
 "bedding-salvia":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":2.0,
 "b":"uf",
@@ -6756,7 +6756,7 @@
 },
 "moss-rose":{
 "t":"a",
-"sun":"f",
+"sun":"fa",
 "w":3,
 "h":0.5,
 "b":"u",
