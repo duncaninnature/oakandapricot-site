@@ -182,6 +182,11 @@ def rel_item(q, why=""):
 SEEN_TAG = ' <span class="tag seen">Seen by Duncan in the county</span>'
 
 NURSERIES = {"ocf": "Our City Forest's community nursery", "sw": "SummerWinds Nursery"}
+def cv_base(p):
+    """Species part of a cultivar's name: the genus alone when the parent page is a group ("spp.", "hybrids")."""
+    sci = by_slug[p["cultivarOf"]]["sci"]
+    return f"<i>{E(sci.split()[0])}</i>" if re.search(r"\bspp\.|\bhybrids\b", sci) else fmt_sci(sci)
+
 def nursery_line(src):
     named = [NURSERIES[x] for x in src if x != "wt"]
     if named and "wt" in src: return "Listed by " + " and ".join(named) + ", and sold in the regional wholesale nursery trade (December 2026)."
@@ -275,7 +280,7 @@ for p in pages:
       {f'<a href="/nature/{p["cultivarOf"]}/">← {E(by_slug[p["cultivarOf"]]["common"])}</a>' if p.get("cultivarOf") else '<a href="/nature/">← Santa Clara County Species List</a>'}
     </nav>
     <h1>{E(p["common"])}</h1>
-    <p class="sci">{fmt_sci(by_slug[p["cultivarOf"]]["sci"]) + " " + E(p["cultivar"]) if p.get("cultivarOf") else fmt_sci(p["sci"])} · {E(p["family"])}{"<br>Formerly " + ", ".join(fmt_sci(x) for x in p["syn"]) if p.get("syn") else ""}</p>
+    <p class="sci">{cv_base(p) + " " + E(p["cultivar"]) if p.get("cultivarOf") else fmt_sci(p["sci"])} · {E(p["family"])}{"<br>Formerly " + ", ".join(fmt_sci(x) for x in p["syn"]) if p.get("syn") else ""}</p>
     <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}{INAT_TAG.format(n=p["inat"]) if p.get("inat") else ""}{INATC_TAG.format(n=p["inatCult"]) if p.get("inatCult") else ""}</p>
     {photo}
     <p class="summary">{E(p["summary"])}</p>{f'<p style="background:#f3d3cc;color:#7a2316;border-radius:10px;padding:0.6rem 0.8rem"><b>⚠ Warning.</b> {E(p["warn"])}</p>' if p.get("warn") else ""}
