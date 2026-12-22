@@ -70,3 +70,9 @@ Wild Edibles profiles no longer carry recipes (removed December 2026; they remai
 
 Outside photo sources are a core feature, not a fallback. Every species page has a "More photos" row under the photo (iNaturalist and CalPhotos always; Calscape for natives; SelecTree for trees), and it stays when Duncan's own photo is added. On the Species List, a card with no photo links to iNaturalist from the photo area, and in key results a card with a photo gets a "More photos" link. Plan a Garden rows without a photo link the same way. `photo_name()` in `scripts/build_site.py` picks the search name: the binomial, or the genus alone for group entries, hybrids and cultivars. These are plain links, so nothing loads from those sites until a visitor taps.
 
+## Species gleaned from county records (December 2026)
+
+195 wild species were added from iNaturalist's Santa Clara County records (place 1250, research-grade observations, queried 21 December 2026): the most-observed native and introduced plants that were not yet on the list. `"inat"` in `plants.json` is that species' research-grade observation count on that date, shown as a tag on its page. Whether a species is native or introduced follows iNaturalist's listing for the county, except cleavers and watercress, which follow the Jepson eFlora (native). Invasive is used only for the best-known wildland invaders and has not been checked against the Cal-IPC Inventory.
+
+Summaries, key traits and Plan a Garden entries for these species were written from general knowledge and are unchecked first drafts. Not done for this batch: Wild Edibles profiles, Seasonal Wildflowers key entries, Identify a Tree entries (ponderosa pine and California nutmeg belong in existing groups), and Cal-IPC or UC IPM links. iNaturalist lists 981 native and 739 introduced plant taxa for the county; only the top 300 natives and top 150 introduced were reviewed.
+

@@ -186,6 +186,7 @@ PAL = json.loads((root / "data" / "palette.json").read_text())
 WTP = json.loads((root / "data" / "whatsthat.json").read_text())
 MG_VEG_EXIST = {"artichoke", "fennel", "rosemary", "thyme", "sweet-bay", "lavender", "lemon-verbena", "spearmint"}
 SJ_TAG = ' <span class="tag sj">{n:,} San José street trees</span>'
+INAT_TAG = ' <span class="tag">{n:,} iNaturalist sightings in the county</span>'
 nat = root / "nature"
 nat.mkdir(exist_ok=True)
 for p in pages:
@@ -248,7 +249,7 @@ for p in pages:
     </nav>
     <h1>{E(p["common"])}</h1>
     <p class="sci">{fmt_sci(p["sci"])} · {E(p["family"])}</p>
-    <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}</p>
+    <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}{INAT_TAG.format(n=p["inat"]) if p.get("inat") else ""}</p>
     {photo}
     <p class="summary">{E(p["summary"])}</p>
 """
