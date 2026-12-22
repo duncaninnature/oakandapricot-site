@@ -93,3 +93,4 @@ Summaries, key traits and Plan a Garden entries for these species were written f
 
 Shreve oak is on the Species List but not yet in the oak group of Identify a Tree. Follow-up the same evening: four more Wild Edibles profiles (blackcap raspberry, sheep sorrel, crown daisy, borage, with sources) and four species linked to existing profiles; 96 of this pass added to the Seasonal Wildflowers key (316 total), with rare species marked "Rare: look, don't pick"; and 31 more natives and planted trees given Plan a Garden entries. Crown daisy was relabeled Invasive (Cal-IPC rates it Limited). Deep searches are closed: new species are added one at a time by name or photo. As before, summaries, traits and Plan a Garden entries are unchecked first drafts from general knowledge.
 
+`"syn"` in `plants.json` is an optional list of older scientific names. They show as "Formerly …" on the species page and are searchable on the Species List.

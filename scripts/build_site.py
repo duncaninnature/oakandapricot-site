@@ -249,7 +249,7 @@ for p in pages:
       <a href="/nature/">← Santa Clara County Species List</a>
     </nav>
     <h1>{E(p["common"])}</h1>
-    <p class="sci">{fmt_sci(p["sci"])} · {E(p["family"])}</p>
+    <p class="sci">{fmt_sci(p["sci"])} · {E(p["family"])}{"<br>Formerly " + ", ".join(fmt_sci(x) for x in p["syn"]) if p.get("syn") else ""}</p>
     <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}{INAT_TAG.format(n=p["inat"]) if p.get("inat") else ""}{INATC_TAG.format(n=p["inatCult"]) if p.get("inatCult") else ""}</p>
     {photo}
     <p class="summary">{E(p["summary"])}</p>
@@ -369,7 +369,7 @@ for p in rows:
     ipx = E(inat_photos(p))
     ph = (f'<a class="ph" href="/nature/{slug}/" tabindex="-1" aria-hidden="true"><img src="/nature/{slug}/{th}" alt="" loading="lazy"></a>' if th
           else f'<a class="ph none" href="{ipx}" target="_blank" rel="noopener"><span>No photo here yet</span><u>See photos on iNaturalist ↗</u></a>')
-    hay = E((p["common"] + " " + p["sci"] + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
+    hay = E((p["common"] + " " + p["sci"] + " " + " ".join(p.get("syn", [])) + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
     tell = re.split(r"(?<=[.!?]) ", p["summary"])[0]
     links = ((f'<a href="{ipx}" target="_blank" rel="noopener">More photos ↗</a>' if th else "")
              + (f'<a href="{keyurl(p["key"])}">Identify a Tree →</a>' if p.get("key") else "")
