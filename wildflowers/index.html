@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Seasonal Wildflowers | Oak &amp; Apricot</title>
-<meta name="description" content="Identify the wildflowers of Santa Clara County by elimination: flower color, shape, leaves, height, bloom month and habitat.">
+<meta name="description" content="See which wildflowers bloom each month in Santa Clara County, or identify one by color, shape, leaves and habitat.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1711);--ink:light-dark(#18211a,#e8efe8);--mute:light-dark(#5d6b60,#9fb0a2);--line:light-dark(#dfe6df,#26332a);--card:light-dark(#f7faf6,#16211a);--field:light-dark(#1f4a2c,#163a22);--fieldink:#f2f7ee;--accent:#f2c94c;--acorn:#b5762a;--pick:light-dark(#1f4a2c,#cfe8c9);--pickink:light-dark(#ffffff,#0f1711)}
 *{box-sizing:border-box;min-width:0}
@@ -39,12 +39,12 @@ legend button{margin-inline-start:auto;border:0;background:none;color:var(--mute
 .chips .sw{width:16px;height:16px;border-radius:50%;border:1px solid rgba(0,0,0,.25);flex:none}
 .chips.months button{min-width:52px;justify-content:center;padding:0 10px}
 .hint{color:var(--mute);font-size:14px;margin:6px 0 0}
-.sp ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.sp li>button{width:100%;text-align:start;display:flex;gap:10px;align-items:center;min-height:52px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer}
-.sp li>button .nm{display:flex;flex-direction:column;line-height:1.25}
-.sp li>button .nm i{color:var(--mute);font-size:14px}
-.sp li>button .dots{margin-inline-start:auto;display:flex;gap:3px;flex:none}
-.sp li>button .dots span{width:11px;height:11px;border-radius:50%;border:1px solid rgba(0,0,0,.25)}
+.sp ul,.stg>ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+:is(.sp,.stg) li>button{width:100%;text-align:start;display:flex;gap:10px;align-items:center;min-height:52px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer}
+:is(.sp,.stg) li>button .nm{display:flex;flex-direction:column;line-height:1.25}
+:is(.sp,.stg) li>button .nm i{color:var(--mute);font-size:14px}
+:is(.sp,.stg) li>button .dots{margin-inline-start:auto;display:flex;gap:3px;flex:none}
+:is(.sp,.stg) li>button .dots span{width:11px;height:11px;border-radius:50%;border:1px solid rgba(0,0,0,.25)}
 .sp li.out>button{opacity:.5}
 .sp li.out>button .why{display:block;font-size:13px;color:var(--mute);font-style:normal}
 .det{padding:10px 12px 14px;border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;margin-top:-8px;background:var(--bg)}
@@ -56,10 +56,23 @@ legend button{margin-inline-start:auto;border:0;background:none;color:var(--mute
 .bloom span{height:22px;border-radius:3px;background:var(--line);font-size:11px;display:flex;align-items:center;justify-content:center;color:var(--mute)}
 .bloom span.on{background:light-dark(#efd9bd,#5a4122);color:var(--ink)}
 .bloom span.pk{background:light-dark(#8f5a1c,#d9964a);color:light-dark(#ffffff,#0f1711);font-weight:700}
-.sp li>button[aria-expanded=true]{padding-bottom:18px}
+:is(.sp,.stg) li>button[aria-expanded=true]{padding-bottom:18px}
 .st{align-self:flex-start;font-size:13px;font-weight:700;padding:1px 9px;border-radius:999px;margin-top:4px;border:1.5px solid light-dark(#8f5a1c,#d9964a);color:light-dark(#7a4a12,#ecb678)}
 .st.st-peak{background:light-dark(#8f5a1c,#d9964a);color:light-dark(#ffffff,#0f1711)}
-#season{margin:0 0 10px}
+.views{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px;max-width:560px}
+.views button{min-height:60px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--fieldink);background:transparent;color:var(--fieldink);cursor:pointer;text-align:start;line-height:1.25}
+.views button b{display:block;font-size:17px}.views button span{font-size:13px;opacity:.85}
+.views button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#18211a}.views button[aria-pressed=true] span{opacity:1}
+[hidden]{display:none!important}
+#bloomView{padding-top:18px;padding-bottom:40px}
+.plan{display:grid;gap:0 32px}@media(min-width:900px){.plan{grid-template-columns:1fr 1fr}.plan fieldset:first-child{grid-column:1/-1}}
+#bloomView h2{margin-top:10px}
+.stg{border-top:1px solid var(--line)}
+.stg>summary{cursor:pointer;min-height:56px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px 0}
+.stg>summary small{color:var(--mute);font-size:14px}.stg>summary::-webkit-details-marker{display:none}.stg>summary::after{content:"";width:9px;height:9px;margin-inline:auto 8px;border-right:2.5px solid var(--mute);border-bottom:2.5px solid var(--mute);transform:rotate(45deg)}.stg[open]>summary::after{transform:rotate(-135deg)}
+.stg>summary .st{align-self:center;margin:0;font-size:15px;padding:3px 12px}
+.stg>ul{padding-bottom:14px}
+@media(min-width:900px){.stg>ul{grid-template-columns:1fr 1fr!important;align-items:start}}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:var(--field);color:var(--fieldink);font-weight:700;text-decoration:none}
 .links a.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
@@ -77,15 +90,24 @@ footer a{color:inherit}
  <div class="wrap">
   <nav style="margin:0 0 12px"><a class="homebtn" href="/"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a></nav>
   <h1>Seasonal Wildflowers</h1>
-  <p>Wildflowers of Santa Clara County through the seasons, native and not: grassland, woodland, scrub and roadside. Answer any question, in any order, and species that don't fit drop away.</p>
-  <div class="tally" aria-live="polite"><b id="left"></b><span id="leftTxt"></span><a class="jump" href="#spH">See list ↓</a><button id="reset" type="button">Clear answers</button></div>
+  <p>Wildflowers of Santa Clara County, native and not.</p>
+  <div class="views" role="group" aria-label="What would you like to do?">
+   <button type="button" data-view="bloom"><b>See what's blooming</b><span>Plan a trip by month</span></button>
+   <button type="button" data-view="id"><b>Identify a flower</b><span>Answer what you can see</span></button>
+  </div>
+  <div class="tally" id="tally" aria-live="polite"><b id="left"></b><span id="leftTxt"></span><a class="jump" href="#spH">See list ↓</a><button id="reset" type="button">Clear answers</button></div>
  </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="bloomView" style="display:block" hidden>
+ <div class="plan" id="plan"></div>
+ <h2 id="bloomH"></h2>
+ <p class="hint" id="bloomSum" aria-live="polite" style="margin-bottom:12px"></p>
+ <div id="stages"></div>
+</main>
+<main class="wrap" id="idView">
  <section aria-label="Questions" id="qs"></section>
  <section class="sp" aria-label="Species">
   <h2 id="spH">Species</h2>
-  <p class="hint" id="season"></p>
   <ul id="fit"></ul>
   <details class="ruled" id="ruledBox"><summary id="ruledSum"></summary><ul id="ruled"></ul></details>
  </section>
@@ -121,9 +143,9 @@ function val(s,k){if(k==="tt")return s.tt==="b"?["1","0"]:[s.tt];if(k==="sc")ret
  if(k==="orig")return[s.origin==="native"?"native":"non"];if(k==="mo")return months(s).map(String);return s[k]}
 const months=s=>{const a=[];let m=s.mo[0];for(let i=0;i<12;i++){a.push(m);if(m===s.mo[1])break;m=m%12+1}return a};
 // Bloom stage in month m: peak months (s.pk) come from county flowering records; without them, just "In bloom".
-const nowM=()=>+(ans.mo||new Date().getMonth()+1);
 function stage(s,m){const a=months(s),i=a.indexOf(m);if(i<0)return"";if(!s.pk)return"bloom";if(s.pk.includes(m))return"peak";if(a.length===12)return"bloom";return i<a.indexOf(s.pk[0])?"early":"late"}
-const STAGE={peak:"Peak season",early:"Early season",late:"Late season",bloom:"In bloom"},RANK={peak:0,early:1,late:2,bloom:3,"":4};
+const STAGE={peak:"Peak season",early:"Early season",late:"Late season",bloom:"In bloom"},NOTE={peak:"at their best",early:"just getting going",late:"winding down",bloom:"flowering, but records don't show a clear peak"};
+let view="bloom",bm=new Date().getMonth()+1;const plan={hab:"",orig:""};let shut=new Set(["early","late","bloom"]);
 const FULL=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const fits=(s,k,v)=>v.split(",").some(x=>val(s,k).includes(x));
 const sel=(k,v)=>!!ans[k]&&ans[k].split(",").includes(v);
@@ -137,8 +159,8 @@ function buildQs(){let h="";for(const q of Q){h+=`<fieldset data-k="${q.k}"><leg
  if(WF.some(s=>s.ph))h+=`<fieldset><label class="seenbox"><input type="checkbox" id="photo"> Only plants with photos</label></fieldset>`;
  $("qs").innerHTML=h}
 function card(s,out){const col=s.col.map(c=>`<span style="background:${COLORS[c]}" title="${c}"></span>`).join("");
- const isOpen=open===s.slug,w=out?why(s):"",st=out?"":stage(s,nowM());
- let h=`<li class="${out?"out":""}" id="sp-${s.slug}"><button type="button" aria-expanded="${isOpen}" data-sp="${s.slug}"><span class="nm"><b>${esc(s.common)}</b><i>${esc(s.sci)}</i>${w?`<em class="why">${esc(w)}</em>`:""}${st?`<span class="st st-${st}">${STAGE[st]}</span>`:""}</span><span class="dots">${col}</span></button>`;
+ const isOpen=open===s.slug,w=out?why(s):"";
+ let h=`<li class="${out?"out":""}" id="sp-${s.slug}"><button type="button" aria-expanded="${isOpen}" data-sp="${s.slug}"><span class="nm"><b>${esc(s.common)}</b><i>${esc(s.sci)}</i>${w?`<em class="why">${esc(w)}</em>`:""}</span><span class="dots">${col}</span></button>`;
  if(isOpen){let b="";const mm=months(s);for(let m=1;m<=12;m++)b+=`<span class="${mm.includes(m)?"on":""}${s.pk&&s.pk.includes(m)?" pk":""}">${MON[m-1][0]}</span>`;
   h+=`<div class="det"><div class="tags"><span class="tag ${s.origin}">${esc(s.originText)}</span></div>
   <p>${esc(s.clue)}</p><div class="bloom" aria-label="Blooms ${MON[s.mo[0]-1]} to ${MON[s.mo[1]-1]}${s.pk?", peak "+s.pk.map(m=>MON[m-1]).join(", "):""}" role="img">${b}</div>
@@ -146,24 +168,42 @@ function card(s,out){const col=s.col.map(c=>`<span style="background:${COLORS[c]
   <p class="hint">${esc(s.family)} · ${s.obs.toLocaleString()} iNaturalist records in the county</p>
   <div class="links"><a href="/nature/${s.slug}/">Species page →</a><a class="alt" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(s.sci.split(" ×")[0])}" target="_blank" rel="noopener">iNaturalist</a></div></div>`}
  return h+"</li>"}
-function render(){const M=nowM(),fit=WF.filter(s=>ok(s)).sort((a,b)=>RANK[stage(a,M)]-RANK[stage(b,M)]||b.obs-a.obs),out=WF.filter(s=>!ok(s));
+function buildPlan(){const chip=(k,v,l)=>`<button type="button" data-plan="${k}" data-pv="${v}">${esc(l)}</button>`;
+ $("plan").innerHTML=`<fieldset><legend>When are you going?</legend><div class="chips months">${MON.map((m,i)=>chip("mo",i+1,m)).join("")}</div></fieldset>
+ <fieldset><legend>What kind of place?</legend><div class="chips">${chip("hab","","Anywhere")}${Q.find(q=>q.k==="hab").o.map(([v,l])=>chip("hab",v,l)).join("")}</div></fieldset>
+ <fieldset><legend>Which plants?</legend><div class="chips">${chip("orig","","All")}${chip("orig","native","Natives only")}</div></fieldset>`}
+function renderBloom(){const L=WF.filter(s=>stage(s,bm)&&(!plan.hab||s.hab.includes(plan.hab))&&(!plan.orig||s.origin==="native"));
+ document.querySelectorAll("[data-plan]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.plan==="mo"?+b.dataset.pv===bm:plan[b.dataset.plan]===b.dataset.pv)));
+ $("bloomH").textContent="Blooming in "+FULL[bm-1];
+ $("bloomSum").textContent=L.length?`${L.length} ${L.length===1?"wildflower":"wildflowers"}, by typical timing. Rain and heat shift it from year to year.`:"Nothing on the list typically blooms then. Try another month or kind of place.";
+ const G=["peak","early","late","bloom"].map(k=>[k,L.filter(s=>stage(s,bm)===k)]).filter(g=>g[1].length);
+ $("stages").innerHTML=G.map(([k,a],i)=>`<details class="stg" data-stg="${k}"${!shut.has(k)||i===0||L.length<=25||a.some(s=>s.slug===open)?" open":""}><summary><span class="st st-${k}">${STAGE[k]}</span><b>${a.length}</b><small>${NOTE[k]}</small></summary><ul>${a.map(s=>card(s,false)).join("")}</ul></details>`).join("")}
+function render(){const B=view==="bloom";$("bloomView").hidden=!B;$("idView").hidden=B;$("tally").hidden=B;
+ document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===view)));
+ if(B){$("fit").innerHTML=$("ruled").innerHTML="";renderBloom();const p=new URLSearchParams({view:"bloom",month:bm});if(plan.hab)p.set("place",plan.hab);if(plan.orig)p.set("natives","1");if(open)p.set("sp",open);history.replaceState(null,"","?"+p);return}
+ $("stages").innerHTML="";const fit=WF.filter(s=>ok(s)),out=WF.filter(s=>!ok(s));
  $("left").textContent=fit.length;$("leftTxt").textContent=(fit.length===1?" species fits":" species fit")+" of "+WF.length;
- const nb=fit.filter(s=>stage(s,M)).length;$("season").textContent=`${nb} typically in bloom in ${FULL[M-1]}${ans.mo?"":", listed first"}.`;
  $("fit").innerHTML=fit.map(s=>card(s,false)).join("")||'<li class="hint">Nothing fits every answer. Try clearing the one you are least sure of.</li>';
  $("ruled").innerHTML=out.map(s=>card(s,true)).join("");$("ruledBox").hidden=!out.length;$("ruledSum").textContent=`Ruled out (${out.length})`;
  document.querySelectorAll(".chips button[data-v]").forEach(b=>{const k=b.dataset.k,v=b.dataset.v,n=WF.filter(s=>ok(s,k)&&fits(s,k,v)).length;
   b.setAttribute("aria-pressed",sel(k,v));b.querySelector("small").textContent=n;b.classList.toggle("zero",!n&&!sel(k,v))});
  document.querySelectorAll("[data-clear]").forEach(b=>b.hidden=!ans[b.dataset.clear]);
- const p=new URLSearchParams();for(const k in ans)p.set(k,ans[k]);if(open)p.set("sp",open);history.replaceState(null,"",p.toString()?"?"+p:location.pathname)}
+ const p=new URLSearchParams({view:"id"});for(const k in ans)p.set(k,ans[k]);if(open)p.set("sp",open);history.replaceState(null,"",p.toString()?"?"+p:location.pathname)}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
- if(b.dataset.v){const k=b.dataset.k,v=b.dataset.v;if(k==="col"){let a=ans.col?ans.col.split(","):[];a=a.includes(v)?a.filter(x=>x!==v):[...a,v].slice(-2);ans.col=a.join(",")}else ans[k]=ans[k]===v?"":v;if(!ans[k])delete ans[k];render()}
+ if(b.dataset.view){view=b.dataset.view;open=null;render()}
+ else if(b.dataset.plan){const k=b.dataset.plan,v=b.dataset.pv;if(k==="mo")bm=+v;else plan[k]=v;open=null;shut=new Set(["early","late","bloom"]);render()}
+ else if(b.dataset.v){const k=b.dataset.k,v=b.dataset.v;if(k==="col"){let a=ans.col?ans.col.split(","):[];a=a.includes(v)?a.filter(x=>x!==v):[...a,v].slice(-2);ans.col=a.join(",")}else ans[k]=ans[k]===v?"":v;if(!ans[k])delete ans[k];render()}
  else if(b.dataset.now){ans.mo=String(new Date().getMonth()+1);render()}
  else if(b.dataset.clear){delete ans[b.dataset.clear];render()}
  else if(b.dataset.sp){open=open===b.dataset.sp?null:b.dataset.sp;render()}
  else if(b.id==="reset"){for(const k in ans)delete ans[k];open=null;render()}});
 document.addEventListener("change",e=>{if(e.target.id==="photo"){photoOnly=e.target.checked;render()}});
-WF.sort((a,b)=>b.obs-a.obs);buildQs();
+document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.stg;if(k)e.target.open?shut.delete(k):shut.add(k)},true);
+WF.sort((a,b)=>b.obs-a.obs);buildQs();buildPlan();
 const P=new URLSearchParams(location.search);for(const q of Q){const v=P.get(q.k);if(v&&v.split(",").every(x=>q.o.some(o=>o[0]===x))&&(q.k==="col"||!v.includes(",")))ans[q.k]=v.split(",").slice(0,2).join(",")}
+// Links that carry key answers or a plant open the key; a plain visit opens the bloom guide.
+view=P.get("view")==="bloom"?"bloom":P.get("view")==="id"||P.get("sp")||Object.keys(ans).length?"id":"bloom";
+{const m=+P.get("month");if(m>=1&&m<=12)bm=Math.floor(m);if(Q.find(q=>q.k==="hab").o.some(o=>o[0]===P.get("place")))plan.hab=P.get("place");if(P.get("natives"))plan.orig="native"}
 if(P.get("sp")&&WF.some(s=>s.slug===P.get("sp")))open=P.get("sp");
 render();if(open){const el=$("sp-"+open);if(el){if(el.classList.contains("out"))$("ruledBox").open=true;el.scrollIntoView({block:"center"})}}
 </script>
