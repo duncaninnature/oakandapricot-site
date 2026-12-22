@@ -144,7 +144,7 @@ def page(title, desc, body, extra_css=""):
 <body>
   <div class="wrap">
 {body}
-    <footer><a href="/">Oak &amp; Apricot</a> · A local nature resource for Santa Clara County</footer>
+    <footer><a href="/">Oak &amp; Apricot</a> · A local botanical resource for Santa Clara County</footer>
   </div>
 </body>
 </html>
