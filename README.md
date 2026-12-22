@@ -83,3 +83,13 @@ Summaries, key traits and Plan a Garden entries for these species were written f
 - **Seasonal Wildflowers:** 123 species added to `data/wildflowers.json` (76 native, 47 introduced), bringing the key to 220. Traits are unchecked first drafts; where a species varies, several values are listed so the key does not rule it out. Left out: woody shrubs and vines, grasses, ferns, salt-marsh plants, and species with inconspicuous flowers. Four rare serpentine plants (Abrams' liveforever, fountain thistle, Loma Prieta hoita, smooth lessingia) are included at Duncan's direction, each with "Rare: look, don't pick" in its clue and no locations.
 - **Identify a Tree:** ponderosa pine and California nutmeg were already in the key (Pines `po`, Conifer genera `to`); their species pages now link to it through `"key"` in `plants.json`.
 
+### Second pass: more wild species and recorded ornamentals (21 December 2026)
+
+186 more species, from three iNaturalist queries for Santa Clara County (place 1250) made on 21 December 2026:
+
+- **Natives:** 83 species, from the natives ranked 301 onward, down to 50 research-grade observations.
+- **Introduced:** 61 species, from the introduced plants ranked 151 onward, down to about 40 observations, plus a few well-known weeds below that (Bermuda grass, panic veldtgrass, Russian thistle, lawn burweed and others).
+- **Ornamentals:** 37 planted species, 3 natives that are mostly sown or planted, and 2 invasive escapes (kikuyu grass, Algerian ivy), from the 400 most-recorded cultivated ("captive") plants in the county. About four in five of those 400 were already on the list, many under group entries such as Ceanothus, Lavandula or Cistus. `"inatCult"` in `plants.json` is the number of cultivated records and shows as a "garden records" tag.
+
+Not added: Shreve oak is on the Species List but not yet in the oak group of Identify a Tree, and none of this pass is in Wild Edibles or the Seasonal Wildflowers key. As before, summaries, traits and Plan a Garden entries are unchecked first drafts from general knowledge.
+
