@@ -135,6 +135,8 @@ def taxon(sci):
 def photo_name(p):
     """Name to search photo sites with: the binomial, or just the genus for group entries and hybrids."""
     if p.get("cultivarOf"):
+        if re.match(r"[A-Z]\. [a-z]", p["cultivar"]):
+            return " ".join(p["sci"].split()[:2])
         p = by_slug[p["cultivarOf"]]
     tx = taxon(p["sci"])
     loose = re.sub(r"\s+", " ", re.sub(r"\b(subsp|var)\.\s*", "", tx.replace("×", ""))).strip()
@@ -190,6 +192,11 @@ def cv_base(p):
 def nursery_line(src):
     if src == ["wt"]: return "Sold in the regional wholesale nursery trade (December 2026)."
     return "Sold at local nurseries (December 2026)."
+def cv_sci(p):
+    """Full name of a cultivar; "G. lanigera 'Coastal Gem'" on a group page is spelled out as Grevillea lanigera."""
+    m = re.match(r"[A-Z]\. ([a-z-]+) (.+)", p["cultivar"])
+    return f"<i>{E(p['sci'].split()[0])} {E(m[1])}</i> {E(m[2])}" if m else cv_base(p) + " " + E(p["cultivar"])
+
 PAL = json.loads((root / "data" / "palette.json").read_text())
 WTP = json.loads((root / "data" / "whatsthat.json").read_text())
 MG_VEG_EXIST = {"artichoke", "fennel", "rosemary", "thyme", "sweet-bay", "lavender", "lemon-verbena", "spearmint"}
@@ -278,7 +285,7 @@ for p in pages:
       {f'<a href="/nature/{p["cultivarOf"]}/">← {E(by_slug[p["cultivarOf"]]["common"])}</a>' if p.get("cultivarOf") else '<a href="/nature/">← Santa Clara County Species List</a>'}
     </nav>
     <h1>{E(p["common"])}</h1>
-    <p class="sci">{cv_base(p) + " " + E(p["cultivar"]) if p.get("cultivarOf") else fmt_sci(p["sci"])} · {E(p["family"])}{"<br>Formerly " + ", ".join(fmt_sci(x) for x in p["syn"]) if p.get("syn") else ""}</p>
+    <p class="sci">{cv_sci(p) if p.get("cultivarOf") else fmt_sci(p["sci"])} · {E(p["family"])}{"<br>Formerly " + ", ".join(fmt_sci(x) for x in p["syn"]) if p.get("syn") else ""}</p>
     <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}{INAT_TAG.format(n=p["inat"]) if p.get("inat") else ""}{INATC_TAG.format(n=p["inatCult"]) if p.get("inatCult") else ""}</p>
     {photo}
     <p class="summary">{E(p["summary"])}</p>{f'<p style="background:#f3d3cc;color:#7a2316;border-radius:10px;padding:0.6rem 0.8rem"><b>⚠ Warning.</b> {E(p["warn"])}</p>' if p.get("warn") else ""}
