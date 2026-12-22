@@ -77,6 +77,10 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
 .gapnote{background:var(--warn);border-radius:10px;padding:.5rem .7rem;margin:.5rem 0 0;font-size:.95rem}
 .row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem;align-items:center}
 .note{color:var(--muted);font-size:.9rem;margin-top:2rem}
+#starters h3{margin:.7rem 0 .35rem;font-size:1rem;color:var(--oak)}
+#starters .opts{margin-bottom:.4rem}
+#starters{padding-bottom:.8rem}
+#ideaon button{margin-left:.5rem;min-height:36px;padding:0 .7rem;border-radius:999px;border:1.5px solid var(--oak);background:var(--card);color:var(--oak);font:inherit;font-weight:700;cursor:pointer}
 #find{width:100%;min-height:48px;padding:.5rem .8rem;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--text);font:inherit}
 #hits{display:flex;flex-direction:column;gap:.3rem;margin:.4rem 0}
 #hits button{min-height:44px;text-align:left;padding:.35rem .8rem;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--text);font:inherit;cursor:pointer}
@@ -107,8 +111,10 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
   <p class="lede">Name a plant or two you already want, say what you'd like, and get a starter palette of plants that grow well together. Swap any pick you don't like. Every question is optional. It suggests plants, not a layout.</p>
 
   <div class="setup">
-    <fieldset><legend>Start from an idea <small>(one tap builds a palette you can change)</small></legend>
-      <div class="opts" id="starters"></div></fieldset>
+    <details class="sec" id="ideas" open><summary><span class="lab">Start from an idea<small>One tap fills in the answers below and builds a palette you can change</small></span><span class="n" id="idean"></span></summary>
+      <div id="starters"></div>
+    </details>
+    <p class="gapnote" id="ideaon" hidden></p>
     <fieldset><legend>Plants you already want <small>(the palette is built around them)</small></legend>
       <input type="search" id="find" placeholder="Type a name: olive, lomandra, sage" autocomplete="off" aria-label="Find a plant to build around">
       <div id="hits" aria-live="polite"></div>
@@ -250,7 +256,8 @@ const WG=["sty","fl","fo","ft"], WLAB={sty:" style",fl:" flowers",fo:" leaves",f
 const BY=Object.fromEntries(PLANTS.map(p=>[p.s,p]));
 const CNT0={t:1,s:3,p:3,g:1,c:1,v:0,b:0,a:0,e:0,h:0};
 const st={sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,site:new Set(),comm:new Set(),picks:[],sty:new Set(),fl:new Set(),fo:new Set(),ft:new Set(),
-  lock:new Set(),cnt:{...CNT0},auto:{sun:false,water:false}};
+  lock:new Set(),cnt:{...CNT0},auto:{sun:false,water:false},idea:-1};
+const theme=()=>st.idea>=0&&STARTS[st.idea][3].m||null;
 const passed=new Set(), FLOWERY="spcabv", SUNW={f:"full sun",a:"afternoon sun",p:"morning sun or dappled light",s:"shade"}, WATW={1:"little or no summer water",2:"little to occasional water",3:"occasional to regular water",4:"regular water"};
 const COLN={w:"white",y:"yellow",o:"orange",r:"red",p:"pink",v:"purple",b:"blue"};
 const list2=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
@@ -289,6 +296,7 @@ function why(p){
   if(col.length)a.push(list2(col)+" flowers");
   if(p.b)a.push(bloom(p.b));
   a.push(...WISH.filter(w=>w[0]!=="fl"&&st[w[0]].has(w[1])&&w[3](p)).slice(0,3).map(w=>(w[2]+WLAB[w[0]]).toLowerCase()));
+  const T=theme();if(T&&T(p)&&STARTS[st.idea][3].tag)a.unshift(STARTS[st.idea][3].tag);
   if(!fits(p))return "Outside the sun, water or spot you chose. It stays because you picked it.";
   return (st.lock.has(p.s)?"Your pick":"Fits the spot")+(a.length?": "+a.join(" · "):"");
 }
@@ -336,7 +344,8 @@ function build(){
   for(const [k,name] of LAYERS){
     let need=(st.cnt[k]||0)-A.filter(p=>p.t===k).length;
     for(;need>0;need--){
-      const L=pool.filter(p=>p.t===k&&!C.includes(p));
+      let L=pool.filter(p=>p.t===k&&!C.includes(p));
+      const T=theme(), L2=T?L.filter(T):L;if(L2.length)L=L2;
       if(!L.length){short.push(need+" more "+ONE1[k]+(need>1?(k==="g"?"es":"s"):""));break}
       let best=null,bs=-1e9;for(const p of L){const v=score(p,C,A);if(v>bs){bs=v;best=p}}
       C.push(best);
@@ -355,7 +364,9 @@ function swap(s){
   const i=st.picks.indexOf(s), old=BY[s];if(i<0)return;
   const A=st.picks.filter(x=>st.lock.has(x)).map(x=>BY[x]), C=st.picks.filter(x=>x!==s).map(x=>BY[x]);
   let L=PLANTS.filter(p=>p.t===old.t&&fits(p)&&!st.picks.includes(p.s));
-  if(L.some(p=>!passed.has(p.s)))L=L.filter(p=>!passed.has(p.s));else L.forEach(p=>passed.delete(p.s));
+  const T=theme(), L2=T?L.filter(p=>T(p)&&!passed.has(p.s)):[];
+  if(L2.length)L=L2;
+  else if(L.some(p=>!passed.has(p.s)))L=L.filter(p=>!passed.has(p.s));else L.forEach(p=>passed.delete(p.s));
   if(!L.length){say("Nothing else fits that slot. Loosen the spot to see more.");return}
   let best=null,bs=-1e9;for(const p of L){const v=score(p,C,A);if(v>bs){bs=v;best=p}}
   passed.add(s);st.picks[i]=best.s;say(old.n+" swapped for "+best.n+".");render();
@@ -369,6 +380,8 @@ function anchors(){
 }
 function render(){
   derive();press();anchors();steppers();
+  $("ideaon").hidden=st.idea<0;
+  if(st.idea>=0)$("ideaon").innerHTML="Building on the idea <b>"+esc(STARTS[st.idea][1])+"</b>. Change any answer and build again."+'<button type="button" id="dropidea">Drop the idea</button>';
   const W=wants(), list=PLANTS.filter(fits);
   for(const p of PLANTS)p._w=W.length?wishes(p,W):[];
   const hit=list.filter(p=>p._w.length).length, any=list.length<PLANTS.length;
@@ -414,6 +427,7 @@ function url(){
   for(const k of SETS)if(st[k].size)q.set(QK[k],[...st[k]].join(""));
   if(st.picks.length)q.set("p",st.picks.join("."));
   const lk=st.picks.filter(x=>st.lock.has(x));if(lk.length)q.set("k",lk.join("."));
+  if(st.idea>=0)q.set("i",STARTS[st.idea][1].toLowerCase().replace(/[^a-z]+/g,"-"));
   const cn=LAYERS.map(([k])=>st.cnt[k]!==CNT0[k]?k+st.cnt[k]:"").join("");if(cn)q.set("n",cn);
   history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:""));
 }
@@ -436,6 +450,7 @@ document.addEventListener("click",e=>{
   const c=e.target.closest("[data-c]");if(c){st.cnt[c.dataset.c]=Math.max(0,Math.min(8,st.cnt[c.dataset.c]+ +c.dataset.d));render();return}
   const h=e.target.closest("[data-hit]");if(h){const s=h.dataset.hit;if(!st.picks.includes(s))st.picks.push(s);st.lock.add(s);$("find").value="";$("hits").innerHTML="";open.add(BY[s].t);render();press();return}
   const sb=e.target.closest("[data-start]");if(sb){start(+sb.dataset.start);return}
+  if(e.target.id==="dropidea"){st.idea=-1;render();return}
   const m=e.target.closest("[data-more]");if(m){full.add(m.dataset.more);render()}
 });
 document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("layer"))d.open?open.add(d.dataset.k):open.delete(d.dataset.k)},true);
@@ -446,27 +461,81 @@ $("find").addEventListener("input",()=>{
   const L=PLANTS.filter(p=>(p.n+" "+p.i).toLowerCase().includes(q)).sort((a,b)=>(a.n.toLowerCase().startsWith(q)?0:1)-(b.n.toLowerCase().startsWith(q)?0:1)||a.n.localeCompare(b.n)).slice(0,8);
   $("hits").innerHTML=L.length?L.map(p=>`<button type="button" data-hit="${p.s}">${st.picks.includes(p.s)?"✓ ":""}<b>${esc(p.n)}</b> <i>${esc(p.i)}</i> <small>· ${LNAME[p.t].toLowerCase()}</small></button>`).join(""):'<span class="hint">No garden plant by that name. Plants that are invasive here are left out.</span>';
 });
-// One-tap starting points: each fills in the answers, then builds.
+// One-tap starting points: [group, name, note, answers]. Each fills in the answers, then builds.
+// m is the idea's own test: plants that pass are chosen first, and others fill a slot only when none pass. tag is the reason shown.
+const gen=(...a)=>{const S=new Set(a);return p=>S.has(genus(p))};
+const SUCC=gen("Sedum","Yucca","Bulbine","Euphorbia","Dudleya","Crassula","Aeonium","Aloe","Agave","Kalanchoe","Opuntia","Cotyledon","Portulacaria","Hesperaloe","Curio","Calandrinia","Cistanthe");
+const DESERT=gen("Chilopsis","Tecoma","Erythrostemon","Calliandra","Parkinsonia","Justicia","Leucophyllum","Sphaeralcea","Encelia","Hesperaloe","Agave","Yucca","Opuntia","Aloe","Euphorbia","Bulbine","Dudleya");
+const has=f=>p=>p.g.includes(f), com=c=>p=>p.c.includes(c), fol=c=>p=>p.fc.includes(c), flw=c=>p=>!FLOWERY.includes(p.t)||[...c].some(x=>p.col.includes(x));
 const STARTS=[
- ["Dry and sunny","little water once established",{sun:"f",water:"d"}],
- ["Around an olive","Mediterranean, low water",{sun:"f",water:"d",sty:"M",pick:["olive"]}],
- ["Under oaks","dry, part shade",{sun:"p",water:"d",site:"o",cnt:{t:0,p:4}}],
- ["Cottage flowers","color and cut flowers",{sun:"f",water:"m",sty:"C",ft:"Q",cnt:{t:0,s:2,p:5,g:0,b:1,a:2}}],
- ["Hummingbirds and butterflies","low water",{sun:"f",water:"d",ft:"BU"}],
- ["California natives","oak woodland plants",{sun:"a",water:"d",nat:true,comm:"o",cnt:{p:4,c:0}}],
- ["Patio pots","containers, regular water",{sun:"a",water:"r",place:"c",cnt:{t:0,s:2,a:2,h:2}}],
- ["Kitchen garden","vegetables, herbs and fruit",{sun:"f",water:"r",food:"f",cnt:{s:1,p:0,g:0,c:0,e:5,h:3}}]
+ ["Styles","Mediterranean","olive, lavender and gray leaves",{sun:"f",water:"d",sty:"M",m:has("M"),pick:["olive"]}],
+ ["Styles","Japanese","maples, pines and quiet greens",{sun:"p",water:"m",sty:"J",m:has("J"),cnt:{t:2,p:2,c:2}}],
+ ["Styles","Tropical","big leaves and bold flowers",{sun:"a",water:"r",sty:"T",m:has("T"),cnt:{t:2,v:1,g:0}}],
+ ["Styles","Modern","clean shapes, grasses and strappy leaves",{sun:"f",water:"d",sty:"D",m:has("D"),cnt:{s:2,p:2,g:3}}],
+ ["Styles","Cottage","a full, flowery border",{sun:"f",water:"m",sty:"C",m:has("C"),cnt:{t:0,s:2,p:5,g:0,b:1,a:2}}],
+ ["Styles","Desert","palo verde, agaves and red yucca",{sun:"f",water:"d",site:"h",m:p=>DESERT(p)&&p.w===1,tag:"desert plant",cnt:{c:0,p:4}}],
+ ["Styles","Succulent garden","rosettes, spikes and fleshy leaves",{sun:"f",water:"d",m:SUCC,tag:"succulent",cnt:{t:0,s:2,p:4,g:0,c:2}}],
+ ["Styles","Meadow","grasses with flowers through them",{sun:"f",water:"d",m:p=>"gpab".includes(p.t),cnt:{t:0,s:0,p:4,g:3,c:0,a:2,b:1}}],
+ ["Styles","Grass garden","movement and seed heads",{sun:"f",water:"d",cnt:{t:0,s:1,p:2,g:5,c:0}}],
+ ["Styles","Woodland shade","ferns and soft greens under trees",{sun:"s",water:"m",cnt:{t:0,s:2,p:4,g:1,c:2}}],
+ ["Styles","Formal and clipped","hedges, cones and evergreen structure",{sun:"f",water:"m",ev:"e",ft:"S",m:has("S"),pick:["boxwood","italian-cypress"],cnt:{t:1,s:4,p:1,g:0,c:1}}],
+ ["Styles","Rock garden","low plants that want sharp drainage",{sun:"f",water:"d",maxh:4,m:has("Z"),tag:"wants fast drainage",cnt:{t:0,s:3,p:4,g:0,c:2}}],
+ ["California wild","Oak woodland","what grows under and beside oaks",{sun:"a",water:"d",nat:true,comm:"o",cnt:{p:4,c:0}}],
+ ["California wild","Chaparral","manzanita, ceanothus and sages",{sun:"f",water:"d",nat:true,comm:"c",cnt:{t:0,s:5,p:3,g:0,c:0}}],
+ ["California wild","Wildflower grassland","bunchgrasses and spring annuals",{sun:"f",water:"d",nat:true,comm:"g",cnt:{t:0,s:0,p:4,g:3,c:0,a:4}}],
+ ["California wild","Creekside","willows, dogwood and moisture lovers",{sun:"a",water:"r",nat:true,comm:"r",cnt:{t:1,s:3,p:3,g:1,c:0,v:1}}],
+ ["California wild","Redwood understory","ferns, sorrel and shade shrubs",{sun:"s",water:"m",nat:true,comm:"w",cnt:{t:0,s:3,p:4,g:0,c:2}}],
+ ["California wild","Native and edible","berries, greens and teas",{sun:"a",water:"d",nat:true,food:"f",cnt:{t:1,s:4,p:0,g:0,c:0}}],
+ ["Wildlife","Hummingbirds","tubular flowers through the year",{sun:"f",water:"d",ft:"U",m:has("U"),cnt:{g:0,p:4}}],
+ ["Wildlife","Bees and butterflies","nectar and pollen in every season",{sun:"f",water:"d",ft:"B",m:has("B"),cnt:{g:0,p:4}}],
+ ["Wildlife","Monarch stop","milkweed with nectar plants around it",{sun:"f",water:"d",ft:"B",m:has("B"),pick:["narrowleaf-milkweed"],cnt:{t:0,s:3,p:4,g:0}}],
+ ["Wildlife","Deer country","plants deer mostly leave alone",{sun:"f",water:"d",ft:"R",m:has("R")}],
+ ["Color and scent","White evening garden","pale flowers and scent at dusk",{sun:"a",water:"m",fl:"w",ft:"F",m:flw("w"),cnt:{v:1}}],
+ ["Color and scent","Hot colors","red, orange and yellow",{sun:"f",water:"d",fl:"roy",m:flw("roy")}],
+ ["Color and scent","Cool blues and purples","blue, lavender and violet",{sun:"f",water:"d",fl:"bv",m:flw("bv")}],
+ ["Color and scent","Pink and white","soft and pale",{sun:"a",water:"m",fl:"pw",m:flw("pw")}],
+ ["Color and scent","Gold and yellow","sunny from spring to fall",{sun:"f",water:"d",fl:"y",m:flw("y")}],
+ ["Color and scent","Silver and gray leaves","foliage that glows in dry light",{sun:"f",water:"d",fo:"s",m:fol("s"),cnt:{g:0,c:2}}],
+ ["Color and scent","Dark and bronze leaves","purple, red and bronze foliage",{sun:"a",water:"m",fo:"r",m:fol("r")}],
+ ["Color and scent","Fall color","leaves that turn",{sun:"f",water:"m",ft:"C",m:p=>p.x.includes("C"),cnt:{t:3,s:3,p:1,g:1,c:0,v:1}}],
+ ["Color and scent","Fragrant","scented flowers and leaves",{sun:"a",water:"m",ft:"F",m:p=>p.x.includes("F"),cnt:{v:1,g:0}}],
+ ["Color and scent","Winter bloom","flowers from December to February",{sun:"a",water:"d",m:p=>p.b.includes("w"),tag:"blooms in winter",cnt:{g:0,p:4}}],
+ ["The spot","Dry and sunny","little water once established",{sun:"f",water:"d"}],
+ ["The spot","Dry shade","the hard spot under eaves and trees",{sun:"s",water:"d",cnt:{t:0,s:2,p:4,g:1,c:2}}],
+ ["The spot","Under oaks","dry in summer, part shade",{sun:"p",water:"d",site:"o",cnt:{t:0,p:4}}],
+ ["The spot","Hot west wall","reflected heat all afternoon",{sun:"a",water:"d",site:"h",cnt:{t:0,s:4,v:1}}],
+ ["The spot","Frost pocket","a low spot that freezes",{sun:"f",water:"m",site:"f"}],
+ ["The spot","Heavy clay","sticky in winter, cracked in summer",{sun:"f",water:"m",site:"c"}],
+ ["The spot","Curb strip","low, tough and out of the way",{sun:"f",water:"d",maxh:4,cnt:{t:0,s:2,p:3,g:2,c:2}}],
+ ["The spot","Narrow side yard","shade and not much room",{sun:"s",water:"m",maxh:10,cnt:{t:0,s:3,p:3,g:1,c:2}}],
+ ["The spot","Sunny pots","containers on a patio or balcony",{sun:"f",water:"r",place:"c",cnt:{t:0,s:2,p:3,g:1,c:1,a:2,h:2}}],
+ ["The spot","Pots in shade","containers for a porch or north side",{sun:"s",water:"r",place:"c",cnt:{t:0,s:2,p:4,g:1,c:1,a:1}}],
+ ["The spot","Instead of lawn","low plants to walk past, not mow",{sun:"f",water:"d",ft:"L",m:has("L"),cnt:{t:0,s:0,p:2,g:2,c:4}}],
+ ["The spot","Screen or hedge","evergreen cover for privacy",{sun:"f",water:"m",ev:"e",ft:"S",m:has("S"),cnt:{t:2,s:5,p:0,g:0,c:0,v:1}}],
+ ["The spot","Cover a fence","vines and plants for the foot of it",{sun:"f",water:"m",cnt:{t:0,s:2,p:2,g:0,c:1,v:4}}],
+ ["Food and flowers to pick","Kitchen garden","vegetables, herbs and fruit",{sun:"f",water:"r",food:"f",cnt:{s:1,p:0,g:0,c:0,e:5,h:3}}],
+ ["Food and flowers to pick","Herb garden","for the pot and the teapot",{sun:"f",water:"m",food:"f",pick:["thyme"],cnt:{t:0,s:2,p:2,g:0,c:1,h:5}}],
+ ["Food and flowers to pick","Salsa garden","tomato, pepper, onion and cilantro",{sun:"f",water:"r",pick:["tomato","pepper","onion","garlic","cilantro"],cnt:{t:0,s:0,p:0,g:0,c:0,e:4,h:1}}],
+ ["Food and flowers to pick","Mediterranean table","olive, fig, grape and pomegranate",{sun:"f",water:"d",food:"f",pick:["olive","fig","pomegranate","grape","rosemary"],cnt:{t:2,s:2,p:1,g:0,c:0,v:1,h:2}}],
+ ["Food and flowers to pick","Food forest","fruit in every layer",{sun:"f",water:"m",food:"f",cnt:{t:2,s:3,p:2,g:0,c:1,v:1,h:2}}],
+ ["Food and flowers to pick","Citrus patio","citrus with herbs and flowers in pots",{sun:"f",water:"r",place:"c",pick:["citrus"],cnt:{t:1,s:1,p:2,g:0,c:0,a:2,h:2}}],
+ ["Food and flowers to pick","Cut flowers","stems for the vase",{sun:"f",water:"m",ft:"Q",m:has("Q"),cnt:{t:0,s:2,p:4,g:0,c:0,b:2,a:3}}],
+ ["Food and flowers to pick","Rose garden","roses with companions",{sun:"f",water:"r",sty:"C",pick:["garden-roses"],cnt:{t:0,s:3,p:4,g:0,c:1}}],
+ ["Food and flowers to pick","Spring bulbs and annuals","a burst from February to May",{sun:"f",water:"m",m:p=>p.b.includes("s"),cnt:{t:0,s:1,p:2,g:0,c:0,b:4,a:4}}]
 ];
-$("starters").innerHTML=STARTS.map((x,i)=>`<button type="button" data-start="${i}">${x[0]}<small>${x[1]}</small></button>`).join("");
-function wipe(){Object.assign(st,{sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,picks:[],cnt:{...CNT0},auto:{sun:false,water:false}});st.lock.clear();passed.clear();for(const k of SETS)st[k].clear();full.clear();$("bnote").hidden=true}
+{const G=[...new Set(STARTS.map(x=>x[0]))];
+$("starters").innerHTML=G.map(g=>`<h3>${g}</h3><div class="opts">${STARTS.map((x,i)=>x[0]===g?`<button type="button" data-start="${i}">${x[1]}<small>${x[2]}</small></button>`:"").join("")}</div>`).join("");
+$("idean").textContent=STARTS.length+" ideas";}
+function wipe(){Object.assign(st,{idea:-1,sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,picks:[],cnt:{...CNT0},auto:{sun:false,water:false}});st.lock.clear();passed.clear();for(const k of SETS)st[k].clear();full.clear();$("bnote").hidden=true}
 function start(i){
   if(st.picks.length>3&&!confirm("Replace your palette of "+st.picks.length+" plants?"))return;
-  const o=STARTS[i][2];wipe();
-  for(const k of ["sun","water","place","food"])if(o[k])st[k]=o[k];
+  const o=STARTS[i][3];wipe();st.idea=i;
+  for(const k of ["sun","water","place","food","ev"])if(o[k])st[k]=o[k];
+  st.maxh=o.maxh||0;
   st.nat=!!o.nat;Object.assign(st.cnt,o.cnt||{});
   for(const k of SETS)[...(o[k]||"")].forEach(c=>st[k].add(c));
   for(const s of o.pick||[])if(BY[s]){st.picks.push(s);st.lock.add(s)}
-  $("spot").open=!!(st.place||st.site.size||st.food||st.nat||st.comm.size);$("wish").open=WG.some(k=>st[k].size);
+  $("spot").open=!!(st.place||st.maxh||st.ev||st.site.size||st.food||st.nat||st.comm.size);$("wish").open=WG.some(k=>st[k].size);$("ideas").open=false;
   build();
 }
 $("barbtn").onclick=()=>$("panel").scrollIntoView({behavior:"smooth"});
@@ -486,6 +555,8 @@ $("share").onclick=()=>copy(location.href,"Link copied.");
   st.picks=(q.get("p")||"").split(".").filter(s=>BY[s]);
   (q.get("k")||"").split(".").forEach(s=>st.picks.includes(s)&&st.lock.add(s));
   for(const m of (q.get("n")||"").matchAll(/([a-z])(\d)/g))if(m[1] in st.cnt)st.cnt[m[1]]=Math.min(8,+m[2]);
+  st.idea=STARTS.findIndex(x=>x[1].toLowerCase().replace(/[^a-z]+/g,"-")===q.get("i"));
+  if(st.picks.length||st.idea>=0)$("ideas").open=false;
   const add=BY[q.get("add")];
   if(add){
     if(!st.picks.includes(add.s))st.picks.push(add.s);

@@ -112,3 +112,6 @@ Picks are ranked by `score()`: bloom in a season nothing else covers, style and 
 Next step Duncan has in mind: enter the size of the area and get counts and choices from spacing and height. The counts are the hook for that; the data has mature height (`h`) but no mature width yet, which that step needs.
 
 Correction, same day: the specimen filed in Drive as *Corymbia citriodora* (OA-S00008) was re-identified by Duncan as river red gum. Its five photos moved to the river red gum page; lemon-scented gum has no photo.
+
+Later the same day the eight starters became 54 ideas in seven groups (Styles, California wild, Wildlife, Color and scent, The spot, Food and flowers to pick). Each `STARTS` entry is `[group, name, note, answers]`. An idea may carry its own test `m` (for example the Japanese flag, a list of desert genera, or "blooms in winter"): plants that pass are chosen first, and others fill a slot only when none pass. The idea in use is shown above the questions, travels in the link (`i`), survives Swap and Shuffle, and can be dropped.
+
