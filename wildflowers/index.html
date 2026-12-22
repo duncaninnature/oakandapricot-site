@@ -58,7 +58,7 @@ legend button{margin-inline-start:auto;border:0;background:none;color:var(--mute
 .bloom span.pk{background:light-dark(#8f5a1c,#d9964a);color:light-dark(#ffffff,#0f1711);font-weight:700}
 .sp li>button[aria-expanded=true]{padding-bottom:18px}
 .st{align-self:flex-start;font-size:13px;font-weight:700;padding:1px 9px;border-radius:999px;margin-top:4px;border:1.5px solid light-dark(#8f5a1c,#d9964a);color:light-dark(#7a4a12,#ecb678)}
-.st.peak{background:light-dark(#8f5a1c,#d9964a);color:light-dark(#ffffff,#0f1711)}
+.st.st-peak{background:light-dark(#8f5a1c,#d9964a);color:light-dark(#ffffff,#0f1711)}
 #season{margin:0 0 10px}
 .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .links a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:var(--field);color:var(--fieldink);font-weight:700;text-decoration:none}
@@ -138,7 +138,7 @@ function buildQs(){let h="";for(const q of Q){h+=`<fieldset data-k="${q.k}"><leg
  $("qs").innerHTML=h}
 function card(s,out){const col=s.col.map(c=>`<span style="background:${COLORS[c]}" title="${c}"></span>`).join("");
  const isOpen=open===s.slug,w=out?why(s):"",st=out?"":stage(s,nowM());
- let h=`<li class="${out?"out":""}" id="sp-${s.slug}"><button type="button" aria-expanded="${isOpen}" data-sp="${s.slug}"><span class="nm"><b>${esc(s.common)}</b><i>${esc(s.sci)}</i>${w?`<em class="why">${esc(w)}</em>`:""}${st?`<span class="st ${st}">${STAGE[st]}</span>`:""}</span><span class="dots">${col}</span></button>`;
+ let h=`<li class="${out?"out":""}" id="sp-${s.slug}"><button type="button" aria-expanded="${isOpen}" data-sp="${s.slug}"><span class="nm"><b>${esc(s.common)}</b><i>${esc(s.sci)}</i>${w?`<em class="why">${esc(w)}</em>`:""}${st?`<span class="st st-${st}">${STAGE[st]}</span>`:""}</span><span class="dots">${col}</span></button>`;
  if(isOpen){let b="";const mm=months(s);for(let m=1;m<=12;m++)b+=`<span class="${mm.includes(m)?"on":""}${s.pk&&s.pk.includes(m)?" pk":""}">${MON[m-1][0]}</span>`;
   h+=`<div class="det"><div class="tags"><span class="tag ${s.origin}">${esc(s.originText)}</span></div>
   <p>${esc(s.clue)}</p><div class="bloom" aria-label="Blooms ${MON[s.mo[0]-1]} to ${MON[s.mo[1]-1]}${s.pk?", peak "+s.pk.map(m=>MON[m-1]).join(", "):""}" role="img">${b}</div>
