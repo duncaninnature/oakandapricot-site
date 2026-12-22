@@ -30,6 +30,8 @@ header p{margin:4px 0 0;opacity:.85;font-size:15px}
 .tally{display:flex;align-items:baseline;gap:10px;margin-top:14px;flex-wrap:wrap}
 .tally b{font:700 clamp(40px,9vw,64px)/1 Arial,Helvetica,sans-serif;color:var(--accent)}
 .tally span{font-size:16px}
+.tally a{color:var(--fieldink);font-weight:700;min-height:44px;display:inline-flex;align-items:center}
+@media(min-width:900px){.tally a{display:none}}
 .tally button{margin-inline-start:auto;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--fieldink);background:transparent;color:var(--fieldink);cursor:pointer}
 </style>
 <header>
@@ -39,13 +41,13 @@ header p{margin:4px 0 0;opacity:.85;font-size:15px}
    <div><h1>Identify a Tree</h1><p>Answer any question, in any order. Conflicting species grey out.</p></div>
    <label class="genus">Group <select id="genus" aria-label="Genus"></select></label>
   </div>
-  <div class="tally"><b id="left"></b><span id="leftTxt"></span><button id="reset" type="button">Clear answers</button></div>
+  <div class="tally"><b id="left"></b><span id="leftTxt"></span><a id="seeList" href="#spH">See list ↓</a><button id="reset" type="button">Clear answers</button></div>
  </div>
 </header>
 
 <style>
 main{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;padding-top:18px;padding-bottom:40px}
-@media(min-width:900px){main{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}.sp{position:sticky;top:12px}}
+@media(min-width:900px){main{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}.sp{position:sticky;top:12px;order:-1}}
 h2{font-size:24px;margin-bottom:8px}
 .sp ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .sp li button{width:100%;text-align:start;display:flex;gap:10px;align-items:center;min-height:48px;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);cursor:pointer}
@@ -82,8 +84,15 @@ details.pick summary{min-height:44px;display:flex;align-items:center;cursor:poin
 .note{font-size:13px;color:var(--mute);margin-top:10px}
 </style>
 <main class="wrap">
+ <section aria-label="Questions">
+  <div class="qhead"><h2>Questions</h2>
+   <div class="seg" role="group" aria-label="Order"><button type="button" id="oPart">By plant part</button><button type="button" id="oBest">Best split first</button></div>
+  </div>
+  <div id="qList"></div>
+  <div class="ans" id="ansWrap"><h2>Answered</h2><div id="aList"></div></div>
+ </section>
  <section class="sp" aria-label="Species">
-  <h2>Species</h2>
+  <h2 id="spH">Species</h2>
   <div id="msg"></div>
   <ul id="spList"></ul>
   <details class="pick" id="pick"><summary id="pickSum">Species in play</summary><div class="row"><button type="button" id="allOn">All</button><button type="button" id="nativeOnly">Natives only</button></div><div class="boxes" id="boxes"></div></details>
@@ -122,13 +131,6 @@ main{padding-bottom:24px!important}
 .exd dt{font-weight:700}.exd dd{margin:0 0 6px}
 .exd dd:last-child{margin-bottom:0}
 </style>
- <section aria-label="Questions">
-  <div class="qhead"><h2>Questions</h2>
-   <div class="seg" role="group" aria-label="Order"><button type="button" id="oPart">By plant part</button><button type="button" id="oBest">Best split first</button></div>
-  </div>
-  <div id="qList"></div>
-  <div class="ans" id="ansWrap"><h2>Answered</h2><div id="aList"></div></div>
- </section>
 </main>
 <footer style="text-align:center;font-size:14px;color:var(--mute);padding:0 16px 110px"><a href="/" style="color:var(--acorn)">Oak &amp; Apricot</a> · A local botanical resource for Santa Clara County</footer>
 <div class="float" id="float" role="status" aria-live="polite" title="Jump to species list"><b id="fN"></b><div class="ft"><span id="fTxt"></span><i id="fNames"></i></div><button type="button" id="fUndo">Undo last</button></div>
