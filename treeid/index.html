@@ -5,14 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Identify a Tree | Oak &amp; Apricot</title>
 <meta name="description" content="A multi-access key for identifying Santa Clara Valley trees by elimination: oaks, gums, willows, pines, ashes, maples, cherries, elms and more.">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1711);--ink:light-dark(#18211a,#e8efe8);--mute:light-dark(#5d6b60,#9fb0a2);--line:light-dark(#dfe6df,#26332a);--field:light-dark(#1f4a2c,#163a22);--fieldink:#f2f7ef;--acorn:light-dark(#8a5a2b,#d9a465);--accent:light-dark(#d8ef6a,#d8ef6a);--card:light-dark(#f5f8f3,#16211a);--off:light-dark(#b8c2ba,#4a564d)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
-h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.05;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Arial,Helvetica,sans-serif;overflow-x:clip}
+h1,h2{font-family:Arial,Helvetica,sans-serif;line-height:1.05;margin:0}
 button,select{font:inherit;color:inherit}
 button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--acorn);outline-offset:2px}
 .wrap{max-width:1240px;margin:0 auto;padding:0 16px}
@@ -30,7 +28,7 @@ header p{margin:4px 0 0;opacity:.85;font-size:15px}
 .genus{display:flex;gap:8px;align-items:center}
 .genus select{min-height:44px;font-size:17px;border-radius:10px;border:0;padding:0 12px;background:var(--fieldink);color:#18211a;font-weight:700;max-width:100%}
 .tally{display:flex;align-items:baseline;gap:10px;margin-top:14px;flex-wrap:wrap}
-.tally b{font:700 clamp(40px,9vw,64px)/1 Alegreya,serif;color:var(--accent)}
+.tally b{font:700 clamp(40px,9vw,64px)/1 Arial,Helvetica,sans-serif;color:var(--accent)}
 .tally span{font-size:16px}
 .tally button{margin-inline-start:auto;min-height:44px;padding:0 16px;border-radius:22px;border:1.5px solid var(--fieldink);background:transparent;color:var(--fieldink);cursor:pointer}
 </style>
@@ -107,12 +105,12 @@ details.pick summary{min-height:44px;display:flex;align-items:center;cursor:poin
 .yn button[aria-pressed=true]{background:var(--field);border-color:var(--field);color:var(--fieldink)}
 .q.idle .t,.q.idle .h{color:var(--off)}
 .q.idle .s{color:var(--off)}
-.grp{font:700 19px/1.2 Alegreya,Georgia,serif;color:var(--acorn);margin:24px 0 0;padding-bottom:4px;border-bottom:2px solid var(--acorn)}
+.grp{font:700 19px/1.2 Arial,Helvetica,sans-serif;color:var(--acorn);margin:24px 0 0;padding-bottom:4px;border-bottom:2px solid var(--acorn)}
 .grp:first-child{margin-top:4px}
 .ans{margin-top:22px}
 .float{position:fixed;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translate(-50%,140%);z-index:20;display:flex;align-items:center;gap:10px;max-width:min(560px,calc(100vw - 24px));padding:8px 8px 8px 16px;border-radius:28px;background:var(--field);color:var(--fieldink);box-shadow:0 6px 24px rgba(0,0,0,.28);transition:transform .2s ease;cursor:pointer}
 .float.show{transform:translate(-50%,0)}
-.float b{font:700 28px/1 Alegreya,serif;color:var(--accent)}
+.float b{font:700 28px/1 Arial,Helvetica,sans-serif;color:var(--accent)}
 .float .ft{font-size:14px;line-height:1.25;overflow:hidden}
 .float .ft i{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.9}
 .float.one{background:var(--accent);color:#18211a}.float.one b{color:#18211a}
