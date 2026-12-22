@@ -57,6 +57,10 @@ CSS = """
     .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:0.5rem; margin:-0.4rem 0 1rem; }
     .gallery a { display:block; border-radius:8px; overflow:hidden; aspect-ratio:1; background:var(--line); }
     .gallery img { display:block; width:100%; height:100%; object-fit:cover; }
+    .morephotos { display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; margin:-0.3rem 0 1rem; font-size:0.95rem; }
+    .morephotos b { color:var(--muted); font-weight:700; margin-right:0.1rem; }
+    .morephotos a { display:inline-flex; align-items:center; min-height:40px; padding:0 0.8rem; border-radius:999px; border:1.5px solid var(--oak); background:var(--card); color:var(--oak); font-weight:700; text-decoration:none; }
+    .morephotos a::after { content:"↗"; margin-left:0.3rem; font-size:0.85em; }
     .photo.empty { border:2px dashed var(--line); color:var(--muted); min-height:140px; display:flex; align-items:center; justify-content:center; font-style:italic; }
     .summary { font-size:1.08rem; }
     h2 { color:var(--oak); font-size:1.3rem; margin:1.75rem 0 0.6rem; border-bottom:2px solid var(--oak); padding-bottom:0.3rem; }
@@ -123,6 +127,20 @@ def taxon(sci):
         t = t.split()[0]
     t = re.sub(r"\s+and\b.*$", "", t)
     return re.sub(r"\s+", " ", t).strip()
+
+
+def photo_name(p):
+    """Name to search photo sites with: the binomial, or just the genus for group entries and hybrids."""
+    tx = taxon(p["sci"])
+    loose = re.sub(r"\s+", " ", re.sub(r"\b(subsp|var)\.\s*", "", tx.replace("×", ""))).strip()
+    w = loose.split()
+    if re.search(r"\b(hybrids?|relatives|species|spp\.|others|group)\b| and |,|\(|×|'", p["sci"], flags=re.I) or len(w) < 2 or not re.fullmatch(r"[a-z-]+", w[1]):
+        return loose.split()[0]
+    return " ".join(loose.split()[:2])
+
+
+def inat_photos(p):
+    return "https://www.inaturalist.org/taxa/search?q=" + urllib.parse.quote(photo_name(p))
 
 
 def keyurl(k):
@@ -218,6 +236,12 @@ for p in pages:
         refs.append(("Cal-IPC", "https://www.cal-ipc.org/plants/profile/" + CALIPC[p["slug"]] + "/"))
     if p["slug"] in UCIPM:
         refs.append(("UC IPM Weed Gallery", "https://ipm.ucanr.edu/PMG/WEEDS/" + UCIPM[p["slug"]] + ".html"))
+    pn = photo_name(p)
+    more = [("iNaturalist", inat_photos(p)),
+            ("CalPhotos", "https://calphotos.berkeley.edu/cgi/img_query?where-taxon=" + pn.replace(" ", "+") + ("" if " " in pn else "&rel-taxon=begins+with"))]
+    more += [(n, u) for n, u in refs if n in ("Calscape", "SelecTree")]
+    photo += ('\n    <p class="morephotos"><b>More photos:</b> ' + "".join(
+        f'<a href="{E(u)}" target="_blank" rel="noopener">{n}</a>' for n, u in more) + "</p>")
     body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
       <a href="/nature/">← Santa Clara County Species List</a>
@@ -340,16 +364,18 @@ for p in rows:
         lis += f'      <li class="letter"><h2 class="lt">{L}</h2></li>\n'
     slug, v = p["slug"], WTP.get(p["slug"])
     th = thumb_for(nat / slug)
-    ph = (f'<span class="ph"><img src="/nature/{slug}/{th}" alt="" loading="lazy"></span>' if th
-          else '<span class="ph none">Photo to come</span>')
+    ipx = E(inat_photos(p))
+    ph = (f'<a class="ph" href="/nature/{slug}/" tabindex="-1" aria-hidden="true"><img src="/nature/{slug}/{th}" alt="" loading="lazy"></a>' if th
+          else f'<a class="ph none" href="{ipx}" target="_blank" rel="noopener"><span>No photo here yet</span><u>See photos on iNaturalist ↗</u></a>')
     hay = E((p["common"] + " " + p["sci"] + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
     tell = re.split(r"(?<=[.!?]) ", p["summary"])[0]
-    links = ((f'<a href="{keyurl(p["key"])}">Identify a Tree →</a>' if p.get("key") else "")
+    links = ((f'<a href="{ipx}" target="_blank" rel="noopener">More photos ↗</a>' if th else "")
+             + (f'<a href="{keyurl(p["key"])}">Identify a Tree →</a>' if p.get("key") else "")
              + (f'<a href="/wildflowers/?sp={slug}">Wildflower key →</a>' if p.get("wf") else ""))
     lis += (f'      <li class="pc" data-k="{slug}" data-o="{p["origin"]}" data-ph="{1 if th else 0}" data-n="{1 if p.get("nursery") else 0}" '
             f'data-e="{1 if p.get("habit") in ("vegetable", "herb") or slug in MG_VEG_EXIST else 0}" data-a="{1 if p.get("habit") == "annual" else 0}" '
             f'data-w="{where(p)}" data-s="{hay}">'
-            f'<a class="pm" href="/nature/{slug}/">{ph}<b>{E(p["common"])}</b><span class="az-sci">{fmt_sci(p["sci"])}</span></a>'
+            f'{ph}<a class="pm" href="/nature/{slug}/"><b>{E(p["common"])}</b><span class="az-sci">{fmt_sci(p["sci"])}</span></a>'
             f'<span class="tag {p["origin"]}">{E(p["origin"].capitalize())}</span>'
             + '<span class="kx">' + (f'<span class="fx">{E(facts(v))}</span>' if v else "") + f'<span>{E(tell)}</span>'
             + (f'<span class="lk">{links}</span>' if links else "") + '</span></li>\n')
@@ -407,7 +433,8 @@ idx_css = """
     .az-sci { display:block; padding:0.1rem 0.65rem 0; color:var(--muted); font-size:0.88rem; line-height:1.3; }
     .ph { display:flex; align-items:center; justify-content:center; width:100%; aspect-ratio:1; background:#e9e3d6; }
     .ph img { display:block; width:100%; height:100%; object-fit:cover; }
-    .ph.none { background:repeating-linear-gradient(135deg,#efe9dd 0 10px,#f4efe6 10px 20px); border-bottom:1px dashed var(--line); color:var(--muted); font-size:0.88rem; font-style:italic; }
+    .ph.none { flex-direction:column; gap:0.35rem; padding:0.5rem; text-align:center; text-decoration:none; background:repeating-linear-gradient(135deg,#efe9dd 0 10px,#f4efe6 10px 20px); border-bottom:1px dashed var(--line); color:var(--muted); font-size:0.85rem; }
+    .ph.none span { font-style:italic; } .ph.none u { color:var(--oak); font-weight:700; text-underline-offset:3px; }
     li.pc .tag { font-size:0.78rem; padding:0.1rem 0.5rem; margin:0.4rem 0.65rem 0.6rem; }
     .kx { display:none; padding:0 0.65rem 0.65rem; font-size:0.86rem; line-height:1.35; }
     .kx > span { display:block; margin:0 0 0.3rem; } .kx .fx { color:var(--muted); }
@@ -743,7 +770,7 @@ for s, v in PAL.items():
                      "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": len(p.get("cultivars", [])) + len(p.get("varieties", [])),
                      "g": v.get("g", ""), "col": WTP.get(s, {}).get("col", "").replace("g", ""), "fc": WTP.get(s, {}).get("fc", "").replace("g", ""),
                      "ev": WTP.get(s, {}).get("ev", ""), "x": ("C" if "C" in WTP.get(s, {}).get("ft", "") else "") + ("F" if set("FA") & set(WTP.get(s, {}).get("ft", "")) else ""),
-                     "ph": thumb_for(nat / s) or ""})
+                     "ph": thumb_for(nat / s) or "", "iq": photo_name(p)})
 pt = palp.read_text()
 pt = re.sub(r"/\*PAL\*/.*?/\*END PAL\*/", lambda m: "/*PAL*/" + json.dumps(pal_rows, ensure_ascii=False, separators=(",", ":")) + "/*END PAL*/", pt, flags=re.S)
 palp.write_text(pt)

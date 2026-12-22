@@ -29,6 +29,10 @@
     .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:0.5rem; margin:-0.4rem 0 1rem; }
     .gallery a { display:block; border-radius:8px; overflow:hidden; aspect-ratio:1; background:var(--line); }
     .gallery img { display:block; width:100%; height:100%; object-fit:cover; }
+    .morephotos { display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; margin:-0.3rem 0 1rem; font-size:0.95rem; }
+    .morephotos b { color:var(--muted); font-weight:700; margin-right:0.1rem; }
+    .morephotos a { display:inline-flex; align-items:center; min-height:40px; padding:0 0.8rem; border-radius:999px; border:1.5px solid var(--oak); background:var(--card); color:var(--oak); font-weight:700; text-decoration:none; }
+    .morephotos a::after { content:"↗"; margin-left:0.3rem; font-size:0.85em; }
     .photo.empty { border:2px dashed var(--line); color:var(--muted); min-height:140px; display:flex; align-items:center; justify-content:center; font-style:italic; }
     .summary { font-size:1.08rem; }
     h2 { color:var(--oak); font-size:1.3rem; margin:1.75rem 0 0.6rem; border-bottom:2px solid var(--oak); padding-bottom:0.3rem; }
@@ -53,6 +57,7 @@
     <p class="facts"><span class="tag native">Native</span></p>
     <div class="photo"><img src="photo.jpg" alt="Poison oak"></div>
     <div class="gallery" aria-label="More photos"><a href="photo-2.jpg"><img src="photo-2.jpg" alt="Poison oak, photo 2" loading="lazy"></a><a href="photo-3.jpg"><img src="photo-3.jpg" alt="Poison oak, photo 3" loading="lazy"></a><a href="photo-4.jpg"><img src="photo-4.jpg" alt="Poison oak, photo 4" loading="lazy"></a><a href="photo-5.jpg"><img src="photo-5.jpg" alt="Poison oak, photo 5" loading="lazy"></a><a href="photo-6.jpg"><img src="photo-6.jpg" alt="Poison oak, photo 6" loading="lazy"></a><a href="photo-7.jpg"><img src="photo-7.jpg" alt="Poison oak, photo 7" loading="lazy"></a><a href="photo-8.jpg"><img src="photo-8.jpg" alt="Poison oak, photo 8" loading="lazy"></a><a href="photo-9.jpg"><img src="photo-9.jpg" alt="Poison oak, photo 9" loading="lazy"></a><a href="photo-10.jpg"><img src="photo-10.jpg" alt="Poison oak, photo 10" loading="lazy"></a></div>
+    <p class="morephotos"><b>More photos:</b> <a href="https://www.inaturalist.org/taxa/search?q=Toxicodendron%20diversilobum" target="_blank" rel="noopener">iNaturalist</a><a href="https://calphotos.berkeley.edu/cgi/img_query?where-taxon=Toxicodendron+diversilobum" target="_blank" rel="noopener">CalPhotos</a><a href="https://calscape.org/Toxicodendron-diversilobum-()" target="_blank" rel="noopener">Calscape</a></p>
     <p class="summary">A shrub or climbing vine of oak woodland, chaparral and creek banks, with leaves of three oak-lobed leaflets. New leaves open glossy bronze-red in spring, and in fall the plant turns red, orange or yellow before dropping its leaves. Clusters of small whitish berries hang from the stems from late summer into winter. Every part carries urushiol, the oil behind its itchy rash, even bare winter stems and the smoke from burning it, so wash skin and clothes with soap and cool water soon after brushing against it. California peoples such as the Pomo still put it to use, weaving the stems into baskets and dyeing them black with its sap.</p>
 
     <h2>Related</h2>

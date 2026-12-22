@@ -66,3 +66,7 @@ Homepage buttons, in order: Species List (`/nature/`), Wild Edibles (`/ethnobota
 
 Wild Edibles profiles no longer carry recipes (removed December 2026; they remain in the git history before that change). Each profile keeps identification, look-alikes, safety notes, history and uses, harvest and sources.
 
+## Photo links
+
+Outside photo sources are a core feature, not a fallback. Every species page has a "More photos" row under the photo (iNaturalist and CalPhotos always; Calscape for natives; SelecTree for trees), and it stays when Duncan's own photo is added. On the Species List, a card with no photo links to iNaturalist from the photo area, and in key results a card with a photo gets a "More photos" link. Plan a Garden rows without a photo link the same way. `photo_name()` in `scripts/build_site.py` picks the search name: the binomial, or the genus alone for group entries, hybrids and cultivars. These are plain links, so nothing loads from those sites until a visitor taps.
+
