@@ -12522,6 +12522,17 @@
    "habit": "perennial"
   },
   {
+   "slug": "hounds-tongue",
+   "sci": "Adelinia grandis",
+   "common": "Hound's tongue",
+   "kingdom": "Plants",
+   "family": "Borage family (Boraginaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A native woodland perennial with large, tongue-shaped leaves at the base and tall stalks of blue flowers, each with a raised white ring at the center. It blooms from late winter into spring under oaks and in mixed forest, then dies back for the dry season. Formerly named Cynoglossum grande.",
+   "habit": "perennial"
+  },
+  {
    "slug": "pacific-coast-iris",
    "sci": "Iris Pacific Coast Hybrids",
    "common": "Pacific Coast hybrid irises",
