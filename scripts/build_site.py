@@ -181,7 +181,7 @@ for p in pages:
             f'<a href="{f.name}"><img src="{f.name}" alt="{E(p["common"])}, photo {i}" loading="lazy"></a>' for i, f in enumerate(extra, 2)) + '</div>')
     cards = []
     if p.get("key"):
-        cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in the Tree ID Field Guide</span></a>')
+        cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in Identify a Tree</span></a>')
     if p.get("sj"):
         cards.append('<a class="card" href="/sjtrees/"><b>San José Street Tree Project →</b><span>Street tree survival and replacement in San José District 10</span></a>')
     if p.get("wf"):
@@ -190,7 +190,7 @@ for p in pages:
         cards.append(f'<a class="card" href="/palette/?add={p["slug"]}"><b>Plan a garden with it →</b><span>See plants that share its sun and water in Plan a Garden</span></a>')
     if p.get("eth"):
         e = p["eth"]
-        cards.append(f'<a class="card" href="/ethnobotany/{e["page"]}/"><b>Edible {E(e["label"])} →</b><span>History, harvest and recipes in the South Bay Ethnobotany guide</span></a>')
+        cards.append(f'<a class="card" href="/ethnobotany/{e["page"]}/"><b>Edible {E(e["label"])} →</b><span>History and harvest in Wild Edibles</span></a>')
     same = sorted((q for q in pages if q is not p and genus(q["sci"]) == genus(p["sci"])), key=lambda q: q["common"])
     looks = [by_slug[s] for s in look.get(p["slug"], []) if by_slug[s] not in same]
     rel = "".join(rel_item(q) for q in same) + "".join(rel_item(q, "look-alike") for q in looks)
@@ -344,7 +344,7 @@ for p in rows:
           else '<span class="ph none">Photo to come</span>')
     hay = E((p["common"] + " " + p["sci"] + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
     tell = re.split(r"(?<=[.!?]) ", p["summary"])[0]
-    links = ((f'<a href="{keyurl(p["key"])}">Tree ID key →</a>' if p.get("key") else "")
+    links = ((f'<a href="{keyurl(p["key"])}">Identify a Tree →</a>' if p.get("key") else "")
              + (f'<a href="/wildflowers/?sp={slug}">Wildflower key →</a>' if p.get("wf") else ""))
     lis += (f'      <li class="pc" data-k="{slug}" data-o="{p["origin"]}" data-ph="{1 if th else 0}" data-n="{1 if p.get("nursery") else 0}" '
             f'data-e="{1 if p.get("habit") in ("vegetable", "herb") or slug in MG_VEG_EXIST else 0}" data-a="{1 if p.get("habit") == "annual" else 0}" '
@@ -655,7 +655,7 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
     <section id="key" aria-label="Narrow the list by what you can see" hidden>
       <p>Answer what you can see, in any order, and skip what you can't. Each answer rules plants out, so a guess can rule out the right one: when in doubt, skip. Two or three sure answers beat ten shaky ones.</p>
       <div id="qs"></div>
-      <p class="aside">These answers are first drafts and have not been checked plant by plant. Many entries stand for a whole group, such as "Ceanothus" or "Viburnums", so expect a shortlist more often than a single answer. For a tree, the <a href="/treeid/">Tree ID Field Guide</a> goes further, genus by genus. For a wildflower, the <a href="/wildflowers/">Seasonal Wildflowers</a> key asks about flower shape and petals.</p>
+      <p class="aside">These answers are first drafts and have not been checked plant by plant. Many entries stand for a whole group, such as "Ceanothus" or "Viburnums", so expect a shortlist more often than a single answer. For a tree, <a href="/treeid/">Identify a Tree</a> goes further, genus by genus. For a wildflower, the <a href="/wildflowers/">Seasonal Wildflowers</a> key asks about flower shape and petals.</p>
     </section>
     <div class="filter" role="group" aria-label="Filter by origin">
       <button type="button" data-o="all" aria-pressed="true">All</button>
@@ -712,7 +712,7 @@ for f in sorted((root / "ethnobotany").glob("*/index.html")):
         primary = any(p["eth"].get("primary") for p in plants if p.get("eth", {}).get("page") == pg)
         qs = "g=" + urllib.parse.quote(k[0]["g"]) + (f"&amp;sp={k[0]['sp']}" if len(k) == 1 or primary else "")
         t = t.replace("\n\n    <h2>History and uses</h2>",
-                      f'\n    <!-- key-link --><a class="keylink" href="/treeid/?{qs}">Not sure? Key it out in the Tree ID Field Guide →</a><!-- /key-link -->\n\n    <h2>History and uses</h2>', 1)
+                      f'\n    <!-- key-link --><a class="keylink" href="/treeid/?{qs}">Not sure? Key it out in Identify a Tree →</a><!-- /key-link -->\n\n    <h2>History and uses</h2>', 1)
         if ".keylink {" not in t:
             t = t.replace("  </style>", "    " + KEYCSS + "\n  </style>", 1)
     s = specs.get(pg)

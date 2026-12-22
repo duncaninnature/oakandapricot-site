@@ -59,3 +59,10 @@ Safeguards against over-eliminating: a blank value never rules a plant out; one-
 A species with no entry in `data/whatsthat.json` is never ruled out by those questions. It is listed under "Might also match (details not yet recorded)" until its traits are added, so that group doubles as the to-do list. Vegetables and kitchen herbs have no entries yet.
 
 Cards show `nature/<slug>/thumb.jpg`, which the build makes from `photo.jpg` when Pillow is installed (`pip install pillow`); without it the card uses `photo.jpg`. Species without a photo get a "Photo to come" card.
+
+## Page names (December 2026)
+
+Homepage buttons, in order: Species List (`/nature/`), Wild Edibles (`/ethnobotany/`, formerly the South Bay Ethnobotany Guide), Plan a Garden (`/palette/`), Identify a Tree (`/treeid/`, formerly the Tree ID Field Guide), Seasonal Wildflowers (`/wildflowers/`) and Research (`/research/`). Addresses did not change. Research is a hub page listing research projects; the San José Street Tree Project (`/sjtrees/`) is the first. Older sections of this README still use the former names.
+
+Wild Edibles profiles no longer carry recipes (removed December 2026; they remain in the git history before that change). Each profile keeps identification, look-alikes, safety notes, history and uses, harvest and sources.
+
