@@ -181,17 +181,15 @@ def rel_item(q, why=""):
 
 SEEN_TAG = ' <span class="tag seen">Seen by Duncan in the county</span>'
 
-NURSERIES = {"ocf": "Our City Forest's community nursery", "sw": "SummerWinds Nursery"}
+# Nursery names stay off the site (Duncan, December 2026): only say that a plant is sold locally.
 def cv_base(p):
     """Species part of a cultivar's name: the genus alone when the parent page is a group ("spp.", "hybrids")."""
     sci = by_slug[p["cultivarOf"]]["sci"]
     return f"<i>{E(sci.split()[0])}</i>" if re.search(r"\bspp\.|\bhybrids\b", sci) else fmt_sci(sci)
 
 def nursery_line(src):
-    named = [NURSERIES[x] for x in src if x != "wt"]
-    if named and "wt" in src: return "Listed by " + " and ".join(named) + ", and sold in the regional wholesale nursery trade (December 2026)."
-    if named: return "Listed by " + " and ".join(named) + " (December 2026)."
-    return "Sold in the regional wholesale nursery trade (December 2026)."
+    if src == ["wt"]: return "Sold in the regional wholesale nursery trade (December 2026)."
+    return "Sold at local nurseries (December 2026)."
 PAL = json.loads((root / "data" / "palette.json").read_text())
 WTP = json.loads((root / "data" / "whatsthat.json").read_text())
 MG_VEG_EXIST = {"artichoke", "fennel", "rosemary", "thyme", "sweet-bay", "lavender", "lemon-verbena", "spearmint"}
