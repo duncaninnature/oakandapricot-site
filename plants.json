@@ -3806,7 +3806,7 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A native bulb of grassland and chaparral with sprays of creamy white starry flowers. All of it is highly poisonous, so it is sometimes called death camas.",
-   "wf": true
+   "warn": "Highly poisonous: every part, fresh or dried, to people, pets and livestock.", "wf": true
   },
   {
    "slug": "giant-wakerobin",

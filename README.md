@@ -120,3 +120,7 @@ Later the same day the eight starters became 54 ideas in seven groups (Styles, C
 `data/phenology.json` holds monthly flowering counts for each wildflower (research-grade iNaturalist observations in Santa Clara County annotated "Flowers") and `effort`, all verifiable county observations by month. Refresh it with `python3 scripts/fetch_phenology.py --fresh`, then rebuild. The build divides counts by effort and marks as peak the highest month plus adjoining months at 60% of it or more, kept within the listed bloom months (`mo`). No peak is given with fewer than 30 records, fewer than 20 within the peak months, or when the highest month falls outside `mo`.
 
 `"fruit"` in the same file holds monthly counts of the "Fruits or Seeds" annotation for Wild Edibles entries. That annotation includes unripe fruit, so the strips on `/ethnobotany/` say so and never drive the "In season" tag, which comes only from each entry's hand-set `data-months`. Entries with fewer than 100 fruiting records get no strip.
+
+## Poison warnings
+
+`"warn"` in `plants.json` is an optional safety sentence. The build shows it as a red box on the species page and passes it to Plan a Garden, where it appears on the plant's row, in the palette and in the copied list. The Seasonal Wildflowers warning is written into that plant's `clue` in `data/wildflowers.json`. Fremont's star lily (deathcamas) is the first plant with one; other poisonous plants have not been reviewed, so a missing warning does not mean a plant is safe.
