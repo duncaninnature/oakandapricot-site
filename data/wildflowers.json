@@ -4151,6 +4151,49 @@
     "p"
    ],
    "clue": "Nodding red flowers with five upswept spurs over a short yellow skirt and a dangling brush of yellow stamens. Leaves split in threes, on shaded creek banks."
+  },
+  {
+   "slug": "hounds-tongue",
+   "obs": 2279,
+   "col": [
+    "blue",
+    "purple"
+   ],
+   "tt": "1",
+   "form": [
+    "open"
+   ],
+   "pet": "5",
+   "fs": [
+    "s",
+    "m"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid",
+    "tall"
+   ],
+   "mo": [
+    2,
+    5
+   ],
+   "hab": [
+    "w"
+   ],
+   "tex": [
+    "smooth",
+    "hairy"
+   ],
+   "sc": 0,
+   "life": [
+    "p"
+   ],
+   "clue": "Blue flowers with a raised white ring at the center, on a tall stalk above big, tongue-shaped leaves at the base. The seeds are burs that cling to clothing."
   }
  ]
 }
