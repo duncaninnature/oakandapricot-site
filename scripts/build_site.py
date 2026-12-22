@@ -713,7 +713,7 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
       <ul class="cards keyed" id="maybe"></ul>
     </details>
     <details class="out" id="outbox" hidden><summary id="outsum"></summary><ul id="out"></ul></details>
-    <div id="bar" hidden><div class="in"><b id="barn"></b><a href="#shown">See list</a><button type="button" id="reset">Start over</button></div></div>
+    <div id="bar" hidden><div class="in"><b id="barn"></b><a href="#shown">See list</a><button type="button" id="reset">Reset</button></div></div>
     <script>{IDX_JS.replace("__TRAITS__", json.dumps(traits, ensure_ascii=False, separators=(",", ":"))).replace("__TOTAL__", str(n))}</script>"""
 (nat / "index.html").write_text(page("Santa Clara County Species List | Oak & Apricot",
     "Wild, naturalized and planted species of Santa Clara County. Search by name, or identify a plant in plain language by what you can see.", idx_body, idx_css))
