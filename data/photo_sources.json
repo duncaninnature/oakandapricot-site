@@ -320,7 +320,7 @@
    "source": "IMG_8695"
   }
  ],
- "lemon-scented-gum": [
+ "river-red-gum": [
   {
    "file": "photo.jpg",
    "specimen": "OA-S00008",
@@ -330,27 +330,32 @@
     0,
     1,
     1
-   ]
+   ],
+   "note": "Drive folder says Corymbia citriodora; Duncan re-identified as Eucalyptus camaldulensis, Dec 22 2026"
   },
   {
    "file": "photo-2.jpg",
    "specimen": "OA-S00008",
-   "source": "IMG_8210"
+   "source": "IMG_8210",
+   "note": "Drive folder says Corymbia citriodora; Duncan re-identified as Eucalyptus camaldulensis, Dec 22 2026"
   },
   {
    "file": "photo-3.jpg",
    "specimen": "OA-S00008",
-   "source": "IMG_8212"
+   "source": "IMG_8212",
+   "note": "Drive folder says Corymbia citriodora; Duncan re-identified as Eucalyptus camaldulensis, Dec 22 2026"
   },
   {
    "file": "photo-4.jpg",
    "specimen": "OA-S00008",
-   "source": "IMG_8209"
+   "source": "IMG_8209",
+   "note": "Drive folder says Corymbia citriodora; Duncan re-identified as Eucalyptus camaldulensis, Dec 22 2026"
   },
   {
    "file": "photo-5.jpg",
    "specimen": "OA-S00008",
-   "source": "IMG_8208"
+   "source": "IMG_8208",
+   "note": "Drive folder says Corymbia citriodora; Duncan re-identified as Eucalyptus camaldulensis, Dec 22 2026"
   }
  ],
  "silver-dollar-gum": [

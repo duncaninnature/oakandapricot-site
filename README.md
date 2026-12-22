@@ -111,3 +111,4 @@ Picks are ranked by `score()`: bloom in a season nothing else covers, style and 
 
 Next step Duncan has in mind: enter the size of the area and get counts and choices from spacing and height. The counts are the hook for that; the data has mature height (`h`) but no mature width yet, which that step needs.
 
+Correction, same day: the specimen filed in Drive as *Corymbia citriodora* (OA-S00008) was re-identified by Duncan as river red gum. Its five photos moved to the river red gum page; lemon-scented gum has no photo.
