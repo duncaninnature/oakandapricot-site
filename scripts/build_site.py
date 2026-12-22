@@ -711,7 +711,7 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
       <button type="button" data-o="invasive" aria-pressed="false">Invasive {counts["invasive"]}</button>
       <button type="button" data-o="planted" aria-pressed="false">Planted {counts["planted"]}</button>
     </div>
-    <details class="more"><summary id="moresum">More filters</summary>
+    <details class="more" open><summary id="moresum">More filters</summary>
 {f'      <label class="seenbox"><input type="checkbox" id="photo"> Only plants with photos ({nph})</label>' if nph else ""}
       <label class="seenbox"><input type="checkbox" id="nurs"> Only plants listed by local nurseries ({nnurs})</label>
       <label class="seenbox"><input type="checkbox" id="veg"> Only vegetables and herbs ({nveg})</label>
