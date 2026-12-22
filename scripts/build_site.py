@@ -802,6 +802,32 @@ for s in wfd:
 wt = wfp.read_text()
 wt = re.sub(r"/\*WF\*/.*?/\*END WF\*/", lambda m: "/*WF*/" + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + "/*END WF*/", wt, flags=re.S)
 wfp.write_text(wt)
+# ---- Wild Edibles: strip of months when fruit (any stage) is recorded in the county
+FRUIT_NOUN = {"acorns": "acorns", "california-bay-nuts": "bay nuts", "california-rose-hips": "rose hips"}
+MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+wep = root / "ethnobotany" / "index.html"
+we = re.sub(r"\s*<!-- fruit -->.*?<!-- /fruit -->", "", wep.read_text(), flags=re.S)
+nfruit = 0
+for key, v in PHEN["fruit"].items():
+    if sum(v["fr"]) < 100:  # too few records for a trustworthy shape
+        continue
+    m = re.search(rf'<details class="plant" id="{key}" data-months="([^"]*)">.*?(\n\s*<a class="more")', we, re.S)
+    pick = {int(x) for x in m.group(1).split(",")}
+    rate = [f / e for f, e in zip(v["fr"], PHEN["effort"])]
+    top, noun, cells, most = max(rate), FRUIT_NOUN.get(key, "fruit"), "", []
+    for i, r in enumerate(rate):
+        lv = 2 if r >= 0.6 * top else 1 if r >= 0.15 * top else 0
+        if lv == 2:
+            most.append(MONTHS[i])
+        cells += f'<span class="l{lv}{" pick" if i + 1 in pick else ""}">{MONTHS[i][0]}</span>'
+    block = f"""
+          <!-- fruit --><p class="fh"><b>When {noun} {"is" if noun == "fruit" else "are"} seen here</b></p>
+          <div class="fr" role="img" aria-label="Most often recorded in {", ".join(most)}">{cells}</div>
+          <p class="fn">Darker means recorded more often in the county, <b>unripe included</b>. Outlined months are the picking season.</p><!-- /fruit -->"""
+    we = we[:m.start(2)] + block + we[m.start(2):]
+    nfruit += 1
+wep.write_text(we)
+print(nfruit, "fruiting strips")
 # ---- Plan a Garden (formerly Plant Palette Builder): inject traits merged with names from plants.json
 palp = root / "palette" / "index.html"
 pal_rows = []

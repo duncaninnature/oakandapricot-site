@@ -1,6 +1,8 @@
-"""Pull month-by-month flowering counts for the Seasonal Wildflowers from iNaturalist.
+"""Pull month-by-month flowering and fruiting counts from iNaturalist.
 
-Writes data/phenology.json. Counts are research-grade observations in Santa Clara
+Writes data/phenology.json. "species" holds flowering for the Seasonal Wildflowers;
+"fruit" holds the "Fruits or Seeds" annotation for Wild Edibles entries, which
+includes unripe fruit, so it must never be shown as "ripe". Flowering counts are research-grade observations in Santa Clara
 County (place 1250) that iNaturalist users annotated "Flowers". "effort" is every
 verifiable observation of anything in the county by month, used to correct for
 people observing more in spring. Run once or twice a year, then build_site.py.
@@ -16,6 +18,37 @@ PLACE = 1250
 
 # Entries whose listed name iNaturalist has no single taxon for: use this taxon instead.
 OVERRIDE = {"wild-radish": "Raphanus"}  # hybrid swarm; the genus covers all of it here
+
+# Fruit, nut and seed entries in Wild Edibles (by their id on that page) and the taxa counted for each.
+FRUIT = {
+    "california-blackberry": ["Rubus ursinus"],
+    "cherry-plum": ["Prunus cerasifera"],
+    "manzanita": ["Arctostaphylos"],
+    "fig": ["Ficus carica"],
+    "himalayan-blackberry": ["Rubus armeniacus"],
+    "elderberry": ["Sambucus cerulea"],
+    "catalina-cherry": ["Prunus ilicifolia"],
+    "prickly-pear-fruit": ["Opuntia ficus-indica"],
+    "olive": ["Olea europaea"],
+    "toyon": ["Heteromeles arbutifolia"],
+    "wild-currants": ["Ribes"],
+    "evergreen-huckleberry": ["Vaccinium ovatum"],
+    "oregon-grape": ["Berberis"],
+    "wild-grape": ["Vitis californica"],
+    "wild-strawberries": ["Fragaria vesca"],
+    "thimbleberry": ["Rubus parviflorus"],
+    "madrone": ["Arbutus menziesii"],
+    "osoberry": ["Oemleria cerasiformis"],
+    "blackcap-raspberry": ["Rubus leucodermis"],
+    "california-rose-hips": ["Rosa californica"],
+    "chia": ["Salvia columbariae"],
+    "almond": ["Prunus dulcis"],
+    "acorns": ["Quercus agrifolia", "Quercus lobata", "Quercus kelloggii"],
+    "california-black-walnut": ["Juglans hindsii"],
+    "california-bay-nuts": ["Umbellularia californica"],
+    "hazelnut": ["Corylus cornuta"],
+    "gray-pine": ["Pinus sabiniana"],
+}
 
 
 def get(path, **q):
@@ -64,7 +97,15 @@ def main():
         out["species"][s["slug"]] = {"taxon": t["id"], "name": t["name"], "match": how,
             "fl": hist(taxon_id=t["id"], quality_grade="research", term_id=12, term_value_id=13)} if t else None
         OUT.write_text(json.dumps(out, ensure_ascii=False, indent=0))
-    print(len(out["species"]), "species")
+    out.setdefault("fruit", {})
+    for k, names in FRUIT.items():
+        if k in out["fruit"]:
+            continue
+        ts = [resolve([n])[0] for n in names]
+        out["fruit"][k] = {"names": [t["name"] for t in ts],
+            "fr": hist(taxon_id=",".join(str(t["id"]) for t in ts), quality_grade="research", term_id=12, term_value_id=14)}
+        OUT.write_text(json.dumps(out, ensure_ascii=False, indent=0))
+    print(len(out["species"]), "species,", len(out["fruit"]), "fruit entries")
 
 
 main()

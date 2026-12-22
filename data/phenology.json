@@ -6020,5 +6020,522 @@
 94922,
 87514,
 96114
+],
+"fruit": {
+"california-blackberry": {
+"names": [
+"Rubus ursinus"
+],
+"fr": [
+1,
+0,
+1,
+6,
+14,
+16,
+6,
+0,
+1,
+2,
+1,
+0
 ]
+},
+"cherry-plum": {
+"names": [
+"Prunus cerasifera"
+],
+"fr": [
+0,
+0,
+0,
+2,
+2,
+0,
+2,
+0,
+0,
+0,
+0,
+0
+]
+},
+"manzanita": {
+"names": [
+"Arctostaphylos"
+],
+"fr": [
+18,
+36,
+97,
+156,
+96,
+54,
+53,
+33,
+32,
+25,
+13,
+7
+]
+},
+"fig": {
+"names": [
+"Ficus carica"
+],
+"fr": [
+2,
+1,
+5,
+6,
+3,
+4,
+9,
+4,
+7,
+4,
+0,
+1
+]
+},
+"himalayan-blackberry": {
+"names": [
+"Rubus armeniacus"
+],
+"fr": [
+1,
+1,
+2,
+1,
+8,
+20,
+52,
+37,
+15,
+10,
+5,
+3
+]
+},
+"elderberry": {
+"names": [
+"Sambucus cerulea"
+],
+"fr": [
+0,
+1,
+0,
+12,
+60,
+130,
+238,
+90,
+49,
+55,
+9,
+1
+]
+},
+"catalina-cherry": {
+"names": [
+"Prunus ilicifolia"
+],
+"fr": [
+0,
+0,
+0,
+0,
+4,
+16,
+26,
+41,
+49,
+12,
+2,
+0
+]
+},
+"prickly-pear-fruit": {
+"names": [
+"Opuntia ficus-indica"
+],
+"fr": [
+3,
+1,
+1,
+0,
+2,
+2,
+8,
+1,
+3,
+9,
+1,
+4
+]
+},
+"olive": {
+"names": [
+"Olea europaea"
+],
+"fr": [
+0,
+1,
+0,
+0,
+0,
+0,
+4,
+2,
+3,
+7,
+5,
+6
+]
+},
+"toyon": {
+"names": [
+"Heteromeles arbutifolia"
+],
+"fr": [
+327,
+159,
+130,
+90,
+28,
+18,
+77,
+105,
+193,
+304,
+528,
+431
+]
+},
+"wild-currants": {
+"names": [
+"Ribes"
+],
+"fr": [
+2,
+33,
+59,
+57,
+42,
+20,
+8,
+6,
+11,
+4,
+3,
+0
+]
+},
+"evergreen-huckleberry": {
+"names": [
+"Vaccinium ovatum"
+],
+"fr": [
+0,
+0,
+0,
+0,
+0,
+0,
+3,
+4,
+5,
+1,
+0,
+1
+]
+},
+"oregon-grape": {
+"names": [
+"Berberis"
+],
+"fr": [
+0,
+0,
+2,
+1,
+0,
+1,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"wild-grape": {
+"names": [
+"Vitis californica"
+],
+"fr": [
+0,
+0,
+0,
+0,
+0,
+0,
+1,
+1,
+1,
+0,
+0,
+0
+]
+},
+"wild-strawberries": {
+"names": [
+"Fragaria vesca"
+],
+"fr": [
+0,
+0,
+1,
+2,
+6,
+8,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"thimbleberry": {
+"names": [
+"Rubus parviflorus"
+],
+"fr": [
+0,
+0,
+0,
+1,
+3,
+4,
+2,
+0,
+0,
+0,
+0,
+0
+]
+},
+"madrone": {
+"names": [
+"Arbutus menziesii"
+],
+"fr": [
+4,
+1,
+0,
+5,
+2,
+2,
+3,
+2,
+13,
+26,
+34,
+18
+]
+},
+"osoberry": {
+"names": [
+"Oemleria cerasiformis"
+],
+"fr": [
+0,
+1,
+3,
+17,
+11,
+2,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"blackcap-raspberry": {
+"names": [
+"Rubus leucodermis"
+],
+"fr": [
+0,
+0,
+2,
+2,
+1,
+8,
+10,
+0,
+0,
+0,
+0,
+0
+]
+},
+"california-rose-hips": {
+"names": [
+"Rosa californica"
+],
+"fr": [
+7,
+4,
+2,
+3,
+0,
+15,
+41,
+56,
+66,
+39,
+36,
+20
+]
+},
+"chia": {
+"names": [
+"Salvia columbariae"
+],
+"fr": [
+0,
+0,
+0,
+1,
+1,
+3,
+0,
+0,
+3,
+0,
+0,
+1
+]
+},
+"almond": {
+"names": [
+"Prunus amygdalus"
+],
+"fr": [
+0,
+0,
+6,
+2,
+0,
+0,
+2,
+0,
+2,
+1,
+1,
+0
+]
+},
+"acorns": {
+"names": [
+"Quercus agrifolia",
+"Quercus lobata",
+"Quercus kelloggii"
+],
+"fr": [
+18,
+10,
+4,
+6,
+12,
+34,
+55,
+124,
+212,
+109,
+55,
+26
+]
+},
+"california-black-walnut": {
+"names": [
+"Juglans hindsii"
+],
+"fr": [
+0,
+0,
+0,
+0,
+1,
+4,
+3,
+4,
+0,
+5,
+3,
+0
+]
+},
+"california-bay-nuts": {
+"names": [
+"Umbellularia californica"
+],
+"fr": [
+4,
+7,
+2,
+6,
+9,
+26,
+34,
+26,
+38,
+35,
+28,
+25
+]
+},
+"hazelnut": {
+"names": [
+"Corylus cornuta"
+],
+"fr": [
+0,
+0,
+0,
+0,
+2,
+3,
+5,
+0,
+0,
+0,
+0,
+0
+]
+},
+"gray-pine": {
+"names": [
+"Pinus sabiniana"
+],
+"fr": [
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+}
+}
 }
