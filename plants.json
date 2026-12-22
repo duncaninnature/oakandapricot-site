@@ -12511,6 +12511,17 @@
    ]
   },
   {
+   "slug": "fernalds-iris",
+   "sci": "Iris fernaldii",
+   "common": "Fernald's iris",
+   "kingdom": "Plants",
+   "family": "Iris family (Iridaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A small native iris of shaded slopes in the Santa Cruz Mountains, with pale yellow to cream flowers veined in a darker shade. Its narrow gray-green leaves are often tinted wine-red at the base, and it blooms in April and May.",
+   "habit": "perennial"
+  },
+  {
    "slug": "pacific-coast-iris",
    "sci": "Iris Pacific Coast Hybrids",
    "common": "Pacific Coast hybrid irises",

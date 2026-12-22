@@ -1,7 +1,7 @@
 """Build the cross-linked parts of oakandapricot.com from plants.json.
 
 - /nature/<slug>/   one page per species (entries without "page": false)
-- /nature/          the A-Z index of Santa Clara County Species List
+- /nature/          the Species List: photo cards, search and the plain-language key
 - ethnobotany profiles: "Key it out" button and links to species pages
 The Tree ID Field Guide reads plants.json itself when it loads.
 Run from anywhere: python3 scripts/build_site.py
@@ -285,54 +285,275 @@ for d in nat.iterdir():
             f.unlink()
         d.rmdir()
 
-# ---- A-Z index
+# ---- Species List: photo cards, search, filters and the plain-language key
+# The key (formerly its own page, What's That Plant?) reads data/whatsthat.json. A species with no entry
+# there is never ruled out by a trait question: it is listed under "Might also match" instead.
+try:
+    from PIL import Image, ImageOps
+except ImportError:
+    Image = None
+
+
+def thumb_for(d):
+    """Card thumbnail for a species folder: thumb.jpg, made from photo.jpg when Pillow is installed."""
+    src, dst = d / "photo.jpg", d / "thumb.jpg"
+    if not src.exists():
+        return None
+    if Image and (not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime):
+        im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
+        s = 400 / min(im.size)
+        if s < 1:
+            im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+        im.save(dst, "JPEG", quality=75, optimize=True, progressive=True)
+    return "thumb.jpg" if dst.exists() else "photo.jpg"
+
+
+KIND = {"t": "Tree", "s": "Shrub", "p": "Perennial", "g": "Grass-like", "v": "Vine", "c": "Groundcover", "b": "Bulb", "a": "Annual"}
+COLN = {"w": "white", "y": "yellow", "o": "orange", "r": "red", "p": "pink", "v": "purple", "b": "blue", "g": "not showy"}
+
+
+def facts(v):
+    h = v["h"]
+    hs = f"{round(h * 12)} in" if h < 1 else f"{h:g} ft"
+    fl = ", ".join(COLN[c] for c in v["col"]) + " flowers" if v["col"] else ""
+    return " · ".join(x for x in (KIND[v["t"]], "to " + hs, fl, {"e": "evergreen", "d": "bare in winter", "m": ""}[v["ev"]]) if x)
+
+
+def where(p):
+    """Where a plant turns up: g planted on purpose, w growing wild, x a weed."""
+    ot, w = p["originText"].lower(), ""
+    if p["origin"] == "planted" or p.get("nursery") or p.get("sjTrees") or p.get("habit") in ("vegetable", "herb", "annual"):
+        w += "g"
+    if p["origin"] != "planted" or "invasive" in ot or "naturaliz" in ot:
+        w += "w"
+    if p["origin"] in ("naturalized", "invasive") or "invasive" in ot or p["slug"] in UCIPM:
+        w += "x"
+    return w
+
+
 rows = sorted(pages, key=lambda p: p["common"].lower())
-groups = collections.OrderedDict()
+lis, letter = "", None
 for p in rows:
-    groups.setdefault(p["common"][0].upper(), []).append(p)
-lis = ""
-for L, ps in groups.items():
-    lis += f'    <h3 class="letter">{L}</h3>\n    <ul class="az">\n'
-    for p in ps:
-        hay = E((p["common"] + " " + p["sci"] + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
-        lis += (f'      <li data-o="{p["origin"]}" data-ph="{1 if (root / "nature" / p["slug"] / "photo.jpg").exists() else 0}" data-n="{1 if p.get("nursery") else 0}" data-e="{1 if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST else 0}" data-a="{1 if p.get("habit") == "annual" else 0}" data-s="{hay}"><a href="/nature/{p["slug"]}/"><b>{E(p["common"])}</b>'
-                f'<span class="az-sci">{fmt_sci(p["sci"])}</span></a><span class="tag {p["origin"]}">{E(p["origin"].capitalize())}</span></li>\n')
-    lis += "    </ul>\n"
+    L = p["common"][0].upper()
+    if L != letter:
+        letter = L
+        lis += f'      <li class="letter"><h2 class="lt">{L}</h2></li>\n'
+    slug, v = p["slug"], WTP.get(p["slug"])
+    th = thumb_for(nat / slug)
+    ph = (f'<span class="ph"><img src="/nature/{slug}/{th}" alt="" loading="lazy"></span>' if th
+          else '<span class="ph none">Photo to come</span>')
+    hay = E((p["common"] + " " + p["sci"] + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
+    tell = re.split(r"(?<=[.!?]) ", p["summary"])[0]
+    links = ((f'<a href="{keyurl(p["key"])}">Tree ID key →</a>' if p.get("key") else "")
+             + (f'<a href="/wildflowers/?sp={slug}">Wildflower key →</a>' if p.get("wf") else ""))
+    lis += (f'      <li class="pc" data-k="{slug}" data-o="{p["origin"]}" data-ph="{1 if th else 0}" data-n="{1 if p.get("nursery") else 0}" '
+            f'data-e="{1 if p.get("habit") in ("vegetable", "herb") or slug in MG_VEG_EXIST else 0}" data-a="{1 if p.get("habit") == "annual" else 0}" '
+            f'data-w="{where(p)}" data-s="{hay}">'
+            f'<a class="pm" href="/nature/{slug}/">{ph}<b>{E(p["common"])}</b><span class="az-sci">{fmt_sci(p["sci"])}</span></a>'
+            f'<span class="tag {p["origin"]}">{E(p["origin"].capitalize())}</span>'
+            + '<span class="kx">' + (f'<span class="fx">{E(facts(v))}</span>' if v else "") + f'<span>{E(tell)}</span>'
+            + (f'<span class="lk">{links}</span>' if links else "") + '</span></li>\n')
 counts = collections.Counter(p["origin"] for p in pages)
 idx_css = """
     .lede { margin:0.25rem 0 1rem; }
-    .branches { display:flex; flex-wrap:wrap; gap:0.5rem; margin:0 0 1rem; }
-    .branches span { padding:0.45rem 0.9rem; border-radius:10px; font-weight:700; }
-    .branches .on { background:var(--oak); color:#fff; } .branches .off { border:1px dashed var(--line); color:var(--muted); font-weight:400; }
     input[type=search] { width:100%; font:inherit; min-height:48px; padding:0 0.9rem; border-radius:10px; border:1px solid var(--line); background:var(--card); }
-    .filter { display:flex; flex-wrap:wrap; gap:0.4rem; margin:0.75rem 0 0.5rem; }
+    .keybtn { display:flex; align-items:center; gap:0.6rem; width:100%; margin:0.6rem 0 0; min-height:56px; padding:0.5rem 0.9rem; border-radius:10px; border:2px solid var(--oak); background:var(--oak); color:#fff; font:inherit; text-align:left; cursor:pointer; }
+    .keybtn b { display:block; } .keybtn small { display:block; font-size:0.88rem; opacity:0.9; }
+    .keybtn .lab { flex:1; }
+    .keybtn .chev { flex:none; width:10px; height:10px; border-right:2.5px solid #fff; border-bottom:2.5px solid #fff; transform:rotate(45deg); margin:0 6px 4px 0; }
+    .keybtn[aria-expanded="true"] .chev { transform:rotate(-135deg); margin:4px 6px 0 0; }
+    #key { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:0.8rem; margin:0.5rem 0 0; }
+    #key > p { margin:0 0 0.6rem; }
+    details.q { border-top:1px solid var(--line); }
+    details.q summary { display:flex; align-items:center; gap:0.5rem; min-height:48px; cursor:pointer; list-style:none; }
+    details.q summary::-webkit-details-marker { display:none; }
+    details.q .qq { flex:1; font-weight:700; color:var(--oak); }
+    details.q .qa { flex:none; max-width:48%; font-size:0.9rem; padding:0.15rem 0.6rem; border-radius:999px; background:#e7e1d4; color:var(--muted); text-align:right; }
+    details.q .qa.on { background:var(--oak); color:#fff; font-weight:700; }
+    .help { color:var(--muted); font-size:0.92rem; margin:0 0 0.4rem; }
+    .opts { display:flex; flex-wrap:wrap; gap:0.45rem; padding:0 0 0.8rem; }
+    .opts button, .act { min-height:44px; padding:0.35rem 0.85rem; border-radius:10px; border:1.5px solid var(--line); background:#fff; color:var(--text); font:inherit; cursor:pointer; text-align:left; }
+    .opts button small { display:block; color:var(--muted); font-size:0.84rem; }
+    .opts button[aria-pressed=true] { background:var(--oak); border-color:var(--oak); color:#fff; }
+    .opts button[aria-pressed=true] small { color:#dbe7dc; }
+    .opts button.skip, .opts button.nx { border-style:dashed; color:var(--muted); }
+    .opts button.nx { border-style:solid; border-color:var(--oak); color:var(--oak); font-weight:700; }
+    .sw { display:inline-block; width:0.85em; height:0.85em; border-radius:50%; border:1px solid #0003; margin-right:0.35em; vertical-align:-1px; }
+    button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visible { outline:3px solid #c98a3a; outline-offset:2px; }
+    .aside { font-size:0.93rem; color:var(--muted); border-top:1px solid var(--line); padding-top:0.6rem; margin:0 !important; }
+    .aside a { color:var(--oak); font-weight:700; }
+    .filter { display:flex; flex-wrap:wrap; gap:0.4rem; margin:0.75rem 0 0.25rem; }
     .filter button { font:inherit; font-size:0.95rem; font-weight:700; min-height:40px; padding:0 0.85rem; border-radius:999px; border:2px solid var(--oak); background:var(--card); color:var(--oak); cursor:pointer; }
     .filter button[aria-pressed="true"] { background:var(--oak); color:#fff; }
-    .shown { color:var(--muted); margin:0 0 0.5rem; }
-    h3.letter { color:var(--oak); margin:1.2rem 0 0.4rem; font-size:1.1rem; }
-    ul.az { list-style:none; padding:0; margin:0; }
-    ul.az li { display:flex; align-items:center; gap:0.5rem; background:var(--card); border:1px solid var(--line); border-radius:10px; margin:0 0 0.4rem; padding:0.55rem 0.8rem; }
-    ul.az a { flex:1; color:var(--oak); text-decoration:none; } ul.az b { display:block; } .az-sci { display:block; color:var(--muted); font-size:0.92rem; }
-    ul.az .tag { font-size:0.8rem; padding:0.15rem 0.55rem; }
-    .hide { display:none !important; }
+    details.more summary { display:flex; align-items:center; min-height:44px; font-weight:700; color:var(--oak); cursor:pointer; }
     .seenbox { display:flex; align-items:center; gap:0.5rem; min-height:44px; font-weight:700; color:var(--oak); }
     .seenbox input { width:20px; height:20px; accent-color:var(--oak); }
+    .shown { color:var(--muted); margin:0.25rem 0 0.5rem; scroll-margin-top:0.5rem; }
+    .shown.keyed { color:var(--oak); font-weight:700; font-size:1.08rem; }
+    ul.cards { list-style:none; padding:0; margin:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:0.6rem; }
+    ul.cards li.letter { grid-column:1/-1; }
+    h2.lt { border:0; padding:0; margin:0.7rem 0 0; font-size:1.1rem; }
+    li.pc { display:flex; flex-direction:column; align-items:flex-start; background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; content-visibility:auto; contain-intrinsic-size:auto 260px; }
+    .pm { display:block; width:100%; color:var(--oak); text-decoration:none; }
+    .pm b { display:block; padding:0.5rem 0.65rem 0; line-height:1.25; }
+    .az-sci { display:block; padding:0.1rem 0.65rem 0; color:var(--muted); font-size:0.88rem; line-height:1.3; }
+    .ph { display:flex; align-items:center; justify-content:center; width:100%; aspect-ratio:1; background:#e9e3d6; }
+    .ph img { display:block; width:100%; height:100%; object-fit:cover; }
+    .ph.none { background:repeating-linear-gradient(135deg,#efe9dd 0 10px,#f4efe6 10px 20px); border-bottom:1px dashed var(--line); color:var(--muted); font-size:0.88rem; font-style:italic; }
+    li.pc .tag { font-size:0.78rem; padding:0.1rem 0.5rem; margin:0.4rem 0.65rem 0.6rem; }
+    .kx { display:none; padding:0 0.65rem 0.65rem; font-size:0.86rem; line-height:1.35; }
+    .kx > span { display:block; margin:0 0 0.3rem; } .kx .fx { color:var(--muted); }
+    .kx a { display:inline-block; color:var(--oak); font-weight:700; padding:0.25rem 0; margin-right:0.6rem; }
+    ul.cards.keyed .kx { display:block; } ul.cards.keyed li.pc .tag { margin-bottom:0.4rem; }
+    details.maybe, details.out { margin-top:1.2rem; }
+    details.maybe summary, details.out summary { min-height:44px; display:flex; align-items:center; font-weight:700; color:var(--oak); cursor:pointer; }
+    details.maybe p { margin:0 0 0.6rem; color:var(--muted); font-size:0.93rem; }
+    details.out ul { margin:0.2rem 0; padding-left:1.1rem; color:var(--muted); font-size:0.93rem; } details.out a { color:var(--oak); }
+    .note { color:var(--muted); font-size:0.9rem; margin-top:2rem; }
+    #bar { position:fixed; left:0; right:0; bottom:0; background:var(--oak); color:#fff; z-index:5; }
+    #bar .in { max-width:720px; margin:0 auto; padding:0.5rem 1rem; display:flex; align-items:center; gap:0.6rem; }
+    #bar b { flex:1; }
+    #bar button, #bar a { min-height:44px; display:inline-flex; align-items:center; border-radius:10px; border:1.5px solid #fff; background:transparent; color:#fff; font:inherit; font-weight:700; padding:0 0.9rem; cursor:pointer; text-decoration:none; }
+    body.hasbar .wrap { padding-bottom:6rem; }
+    [hidden] { display:none !important; }
 """
 n = len(pages)
-nph = sum(1 for p in pages if (root / "nature" / p["slug"] / "photo.jpg").exists())
+nph = sum(1 for p in pages if (nat / p["slug"] / "photo.jpg").exists())
 nnurs = sum(1 for p in pages if p.get("nursery"))
-NURS_CHIP = f'    <label class="seenbox"><input type="checkbox" id="nurs"> Only plants listed by local nurseries ({nnurs})</label>\n'
-nveg = sum(1 for p in pages if p.get('habit') in ('vegetable', 'herb') or p['slug'] in MG_VEG_EXIST)
-nann = sum(1 for p in pages if p.get('habit') == 'annual')
-NURS_CHIP += f'    <label class="seenbox"><input type="checkbox" id="veg"> Only vegetables and herbs ({nveg})</label>\n'
-NURS_CHIP += f'    <label class="seenbox"><input type="checkbox" id="ann"> Only garden annuals ({nann})</label>\n'
-PHOTO_CHIP = (f'    <label class="seenbox"><input type="checkbox" id="photo"> Only plants with photos ({nph})</label>\n' if nph else "")
+nveg = sum(1 for p in pages if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST)
+nann = sum(1 for p in pages if p.get("habit") == "annual")
+traits = {s: {k: x for k, x in v.items() if k != "wild"} for s, v in WTP.items() if s in by_slug}
+IDX_JS = r"""
+const T=__TRAITS__, TOTAL=__TOTAL__;
+const COL={w:["White","#ffffff"],y:["Yellow","#f2d21b"],o:["Orange","#f08a1c"],r:["Red","#c8231d"],p:["Pink","#f08fb4"],v:["Purple","#7b3fa0"],b:["Blue","#3b6fd0"],g:["Green or not showy","#8fae6b"]};
+const Q=[
+ {k:"wh",q:"Where is it growing?",opts:[["g","Planted","in a yard, along a street or in park landscaping"],["w","Growing wild","along a trail, creek, hillside or roadside"],["x","A weed","came up on its own in a lawn, garden bed or pavement"]]},
+ {k:"type",q:"What kind of plant is it?",opts:[["t","Tree","one trunk, taller than a person"],["s","Shrub or hedge","woody, many stems from the base"],["p","Soft-stemmed flower","not woody; a clump, a single stem or a wildflower"],["g","Grass-like","a tuft of narrow blades"],["v","Vine or climber","twines, clings or sprawls over a support"],["c","Low groundcover","a mat under knee height"],["m","Palm-like","fronds or sword leaves on a trunk"],["a","Seasonal flower","a bedding plant or an annual wildflower that lasts one season"]]},
+ {k:"ht",q:"How tall is it?",help:"The key allows for pruning and young plants.",opts:[["1","Ankle-high","under 9 in"],["2","Knee-high","to 2 ft"],["3","Waist-high","to 4 ft"],["4","Head-high","to 7 ft"],["5","One story","to 20 ft"],["6","Taller","over 20 ft"]]},
+ {k:"col",q:"What color are the flowers?",help:"Pick up to two if you're between colors or it has both. Skip this if it isn't in flower.",multi:2,opts:Object.entries(COL).map(([k,[n,c]])=>[k,n,"",c])},
+ {k:"mo",q:"What month did you see it in bloom?",opts:[["now","This month",""],...["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"].map((m,i)=>[String(i+1),m,""])]},
+ {k:"lf",q:"What are the leaves like?",help:"Look at one whole leaf, from where its stalk joins the stem.",opts:[["s","Ordinary single leaf","one flat piece: oval, heart-shaped, toothed or lobed, like ivy, oak or camellia"],["c","Made of leaflets, or lacy","several small leaflets on one stalk, like a rose, or finely cut like a fern"],["n","Needles or scales","like a pine, juniper or rosemary"],["g","Long and narrow","straps or swords, like an iris, flax, agapanthus or grass"],["p","Fronds","palm or cycad leaves"],["u","Fleshy","thick and juicy, like a succulent"]]},
+ {k:"fc",q:"What color are the leaves?",opts:[["g","Green",""],["s","Gray or silver",""],["b","Blue-green",""],["r","Purple, bronze or red",""],["v","Striped, edged or gold",""]]},
+ {k:"ev",q:"Does it keep its leaves in winter?",opts:[["e","Yes, evergreen",""],["d","No, it goes bare or dies back",""]]},
+ {k:"ft",q:"Does anything stand out?",help:"Pick any that apply.",multi:9,opts:[["T","Thorns or spines",""],["A","Leaves smell when crushed",""],["S","Sticky or resinous leaves",""],["H","Fuzzy, woolly or velvety leaves",""],["M","Milky sap","from a snapped leaf or stem"],["F","Fragrant flowers",""],["B","Berries or showy fruit",""],["P","Pods","like beans, peas or long capsules"],["N","Cones, acorns or nuts","including eucalyptus gumnuts"],["Y","Catkins or dangling tassels",""],["X","Fluffy or feathery seeds","seed fluff, silky plumes"],["W","Winged seeds","that spin or flutter down"],["U","Burs or seeds that stick to clothes","or spiky seed balls"],["K","Peeling, patchy or showy bark",""],["R","Red, purple or colorful stems or twigs",""],["D","Weeping or drooping branches",""],["C","Fall color",""]]}
+];
+const TK=Q.map(x=>x.k).filter(k=>k!=="wh");
+const HT={1:[0,.75],2:[.75,2],3:[2,4],4:[4,7],5:[7,20],6:[20,999]}, SEASON=m=>m===12||m<=2?"w":m<=5?"s":m<=8?"u":"f";
+const st={}; Q.forEach(x=>st[x.k]=[]);
+const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function typeOK(p,v){
+  if(p.t2&&p.t2===v)return true;
+  if(v==="m")return p.lf==="p"||(p.lf==="g"&&(p.t==="t"||p.t==="s")&&p.h>=6);
+  if(v==="t")return p.t==="t"||(p.t==="s"&&p.h>=12);
+  if(v==="s")return p.t==="s"||(p.t==="t"&&p.h<=25)||(p.t==="p"&&p.h>=4);
+  if(v==="p")return p.t==="p"||p.t==="b"||(p.t==="c"&&p.h>=1)||(p.t==="s"&&p.h<=4);
+  if(v==="c")return p.t==="c"||((p.t==="p"||p.t==="s"||p.t==="a")&&p.h<=1.5);
+  if(v==="g")return p.t==="g"||p.lf==="g";
+  if(v==="a")return p.t==="a"||(p.t==="p"&&p.h<=2)||(p.t==="c"&&!!p.col);
+  return p.t===v;
+}
+const TESTS={
+ type:(p,v)=>typeOK(p,v[0])?"":"a different kind of plant",
+ ht:(p,v)=>{const [lo,hi]=HT[v[0]];if(p.h<lo*.7)return"doesn't get that tall";if(p.t==="t"?hi<=4:p.h>hi*3)return"much larger than that";return""},
+ col:(p,v)=>v.some(c=>p.col.includes(c))?"":(p.col?"flowers are "+[...p.col].map(c=>COL[c][0].toLowerCase()).join(" or "):"no flowers to speak of"),
+ mo:(p,v)=>{if(!p.b)return"";const m=v[0]==="now"?new Date().getMonth()+1:+v[0];return p.b.includes(SEASON(m))?"":"not in bloom then"},
+ lf:(p,v)=>p.lf.includes(v[0])?"":"leaves are "+({s:"ordinary single leaves",c:"made of leaflets or lacy",n:"needles or scales",g:"long and narrow",p:"fronds",u:"fleshy"}[p.lf[0]]),
+ fc:(p,v)=>p.fc.includes(v[0])?"":"leaves are a different color",
+ ev:(p,v)=>p.ev==="m"||p.ev===v[0]?"":(p.ev==="e"?"evergreen":"bare in winter"),
+ ft:(p,v)=>{const miss=v.filter(f=>!p.ft.includes(f));return miss.length?"no "+miss.map(f=>({T:"thorns",A:"leaf scent",S:"sticky leaves",H:"fuzzy leaves",M:"milky sap",F:"flower scent",B:"showy fruit",P:"pods",N:"cones or nuts",Y:"catkins",X:"fluffy seeds",W:"winged seeds",U:"burs",K:"showy bark",R:"colorful stems",D:"weeping branches",C:"fall color"}[f])).join(" or "):""}
+};
+const WHY={g:"not planted in gardens here",w:"only grows where it's planted",x:"not a weed here"};
+// A plant with no traits on file (it.tr is null) is never ruled out by a trait question.
+function why(it){
+  if(st.wh.length&&!it.w.includes(st.wh[0]))return WHY[st.wh[0]];
+  if(it.tr)for(const k of TK)if(st[k].length){const r=TESTS[k](it.tr,st[k]);if(r)return r}
+  return "";
+}
+const list=$("list"), maybe=$("maybe"), q=$("q"), keybtn=$("keybtn"), key=$("key");
+const boxes=["photo","nurs","veg","ann"].map($).filter(Boolean), picked=new Set(), items=[];
+{let cur=null;for(const li of [...list.children]){if(li.classList.contains("letter"))cur=li;else items.push({li,L:cur,d:li.dataset,w:li.dataset.w,tr:T[li.dataset.k]||null,n:li.querySelector("b").textContent})}}
+const KEYS={photo:"ph",nurs:"n",veg:"e",ann:"a"};
+function base(){
+  const t=q.value.trim().toLowerCase(), on=boxes.filter(b=>b.checked).map(b=>KEYS[b.id]);
+  return items.filter(it=>(!picked.size||picked.has(it.d.o))&&(!t||it.d.s.includes(t))&&on.every(k=>it.d[k]==="1"));
+}
+function sort(pool){
+  const anyTrait=TK.some(k=>st[k].length), fit=[], may=[], out=[];
+  for(const it of pool){const r=why(it);if(r)out.push([it,r]);else if(anyTrait&&!it.tr)may.push(it);else fit.push(it)}
+  return {fit,may,out};
+}
+function draw(){
+  $("qs").innerHTML=Q.map((x,i)=>`<details class="q" data-k="${x.k}"${i?"":" open"}><summary><span class="qq">${i+1}. ${x.q}</span><span class="qa"></span></summary>${x.help?`<p class="help">${x.help}</p>`:""}<div class="opts" data-k="${x.k}">${x.opts.map(o=>`<button type="button" data-v="${o[0]}" aria-pressed="false">${o[3]?`<span class="sw" style="background:${o[3]}"></span>`:""}${o[1]}${o[2]?`<small>${o[2]}</small>`:""}</button>`).join("")}<button type="button" class="skip" data-v="">Not sure, skip</button>${x.multi?`<button type="button" class="nx" data-nx="1">Next question</button>`:""}</div></details>`).join("");
+}
+function apply(){
+  const any=Q.some(x=>st[x.k].length), pool=base(), {fit,may,out}=sort(pool);
+  document.querySelectorAll(".filter button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.o==="all"?String(!picked.size):String(picked.has(b.dataset.o))));
+  document.querySelectorAll("details.q").forEach(d=>{
+    const k=d.dataset.k, x=Q.find(y=>y.k===k), a=st[k], qa=d.querySelector(".qa");
+    d.querySelectorAll(".opts button[data-v]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===""?String(!a.length):String(a.includes(b.dataset.v))));
+    qa.textContent=a.length?a.map(v=>x.opts.find(o=>o[0]===v)[1]).join(", "):"Not answered";qa.classList.toggle("on",!!a.length);
+  });
+  const f=document.createDocumentFragment();let L=null;
+  for(const it of fit){if(!any&&it.L!==L){L=it.L;f.appendChild(L)}f.appendChild(it.li)}
+  list.replaceChildren(f);list.classList.toggle("keyed",any);
+  maybe.replaceChildren(...may.map(it=>it.li));
+  $("maybebox").hidden=!may.length;$("maybesum").textContent="Might also match ("+may.length+"): details not yet recorded";
+  const n=fit.length, sh=$("shown");sh.classList.toggle("keyed",any);
+  sh.textContent=!any?n+" of "+TOTAL+" species":n===0?"Nothing fits every answer. Undo the one you're least sure of.":n===1?"One plant fits.":n+" plants fit."+(n>25?" Answer another question to narrow it.":"");
+  $("barn").textContent=any?(n===1?"1 plant fits":n+" plants fit"):n+" plants";
+  let rescue="";
+  if(any&&!n){
+    const alt=[];
+    for(const x of Q)if(st[x.k].length){const keep=st[x.k];st[x.k]=[];const m=sort(pool).fit.length;st[x.k]=keep;if(m)alt.push([m,x])}
+    alt.sort((a,b)=>b[0]-a[0]);
+    rescue=alt.length?"<p class='help'><b>One answer may be off.</b> Dropping it brings plants back:</p><div class='opts'>"+alt.map(([m,x])=>`<button type="button" data-drop="${x.k}">${esc(x.q)}<small>skip this one: ${m} ${m===1?"plant fits":"plants fit"}</small></button>`).join("")+"</div>":"";
+  }
+  $("rescue").innerHTML=rescue;
+  $("outbox").hidden=!out.length;$("outsum").textContent="Ruled out ("+out.length+"), and why";
+  $("out").innerHTML=out.slice(0,400).map(([it,r])=>`<li><a href="/nature/${it.d.k}/">${esc(it.n)}</a>: ${r}</li>`).join("");
+  const open=!key.hidden;
+  $("bar").hidden=!(open||any);document.body.classList.toggle("hasbar",open||any);
+  const on=boxes.filter(b=>b.checked).length;$("moresum").textContent="More filters"+(on?" ("+on+" on)":"");
+  const u=new URLSearchParams();for(const x of Q)if(st[x.k].length)u.set(x.k,st[x.k].join("."));
+  if(open&&!any)u.set("key","1");
+  history.replaceState(null,"",location.pathname+(u.toString()?"?"+u:""));
+}
+function showKey(on){key.hidden=!on;keybtn.setAttribute("aria-expanded",String(on));apply()}
+keybtn.addEventListener("click",()=>showKey(key.hidden));
+document.addEventListener("click",e=>{
+  const d=e.target.closest("[data-drop]");if(d){st[d.dataset.drop]=[];apply();return}
+  const fb=e.target.closest(".filter button");
+  if(fb){const o=fb.dataset.o;if(o==="all")picked.clear();else picked.has(o)?picked.delete(o):picked.add(o);apply();return}
+  const b=e.target.closest("#qs .opts button");if(!b)return;
+  const det=b.closest("details"), k=det.dataset.k, x=Q.find(y=>y.k===k), a=st[k], v=b.dataset.v;
+  let next=!!b.dataset.nx;
+  if(v===""){a.length=0;next=true}
+  else if(v!==undefined){const i=a.indexOf(v);if(i>=0)a.splice(i,1);else{a.push(v);while(a.length>(x.multi||1))a.shift();next=!x.multi}}
+  apply();
+  if(next){det.open=false;const nx=det.nextElementSibling;if(nx&&nx.matches("details.q"))nx.open=true}
+});
+boxes.forEach(b=>b.addEventListener("change",apply));
+q.addEventListener("input",apply);
+$("reset").addEventListener("click",()=>{for(const k in st)st[k]=[];document.querySelectorAll("details.q").forEach((d,i)=>d.open=!i);apply();keybtn.scrollIntoView({behavior:"smooth",block:"start"})});
+(function init(){
+  const u=new URLSearchParams(location.search);let any=false;
+  for(const x of Q){const ok=new Set(x.opts.map(o=>o[0]));st[x.k]=(u.get(x.k)||"").split(".").filter(v=>ok.has(v)).slice(0,x.multi||1);if(st[x.k].length)any=true}
+  draw();if(any){const qs=[...document.querySelectorAll("details.q")],first=qs.find(d=>!st[d.dataset.k].length);qs.forEach(d=>d.open=d===first)}
+  showKey(any||u.has("key"));
+})();
+"""
 idx_body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
     </nav>
     <h1>Santa Clara County Species List</h1>
-    <p class="lede">Every plant on Oak &amp; Apricot in one place: what it is, where it comes from, and links to key it out, eat it or learn more. Wild, naturalized and planted species from the Valley floor to the hills.</p>
-    <input type="search" id="q" placeholder="Search by common, scientific or variety name" aria-label="Search species">
+    <p class="lede">Every plant on Oak &amp; Apricot in one place: wild, naturalized and planted species from the Valley floor to the hills. Search by name, or narrow the list by what you can see.</p>
+    <input type="search" id="q" placeholder="Search by name or variety" aria-label="Search species">
+    <button type="button" class="keybtn" id="keybtn" aria-expanded="false" aria-controls="key"><span class="lab"><b>Don't know the name?</b><small>Narrow the list by what you can see</small></span><span class="chev" aria-hidden="true"></span></button>
+    <section id="key" aria-label="Narrow the list by what you can see" hidden>
+      <p>Answer what you can see, in any order, and skip what you can't. Each answer rules plants out.</p>
+      <div id="qs"></div>
+      <p class="aside">These answers are first drafts and have not been checked plant by plant. Many entries stand for a whole group, such as "Ceanothus" or "Viburnums", so expect a shortlist more often than a single answer. For a tree, the <a href="/treeid/">Tree ID Field Guide</a> goes further, genus by genus. For a wildflower, the <a href="/wildflowers/">Seasonal Wildflowers</a> key asks about flower shape and petals.</p>
+    </section>
     <div class="filter" role="group" aria-label="Filter by origin">
       <button type="button" data-o="all" aria-pressed="true">All</button>
       <button type="button" data-o="native" aria-pressed="false">Native {counts["native"]}</button>
@@ -340,25 +561,25 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
       <button type="button" data-o="invasive" aria-pressed="false">Invasive {counts["invasive"]}</button>
       <button type="button" data-o="planted" aria-pressed="false">Planted {counts["planted"]}</button>
     </div>
-{PHOTO_CHIP}{NURS_CHIP}
-    <p class="shown" id="shown"></p>
-{lis}    <script>
-      const picked = new Set(), q = document.getElementById("q"), sb = document.getElementById("photo");
-      const photoOnly = () => !!(sb && sb.checked);
-      if (sb) sb.addEventListener("change", () => apply());
-      const nb = document.getElementById("nurs"); nb.addEventListener("change", () => apply()); const vb = document.getElementById("veg"); vb.addEventListener("change", () => apply()); const ab = document.getElementById("ann"); ab.addEventListener("change", () => apply());
-      function apply() {{
-        const t = q.value.trim().toLowerCase(); let n = 0;
-        document.querySelectorAll(".filter button").forEach(b => b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o))));
-        document.querySelectorAll("ul.az li").forEach(li => {{ const ok = (!picked.size || picked.has(li.dataset.o)) && (!t || li.dataset.s.includes(t)) && (!photoOnly() || li.dataset.ph === "1") && (!nb.checked || li.dataset.n === "1") && (!vb.checked || li.dataset.e === "1") && (!ab.checked || li.dataset.a === "1"); li.classList.toggle("hide", !ok); if (ok) n++; }});
-        document.querySelectorAll("ul.az").forEach(ul => {{ const any = ul.querySelector("li:not(.hide)"); ul.classList.toggle("hide", !any); ul.previousElementSibling.classList.toggle("hide", !any); }});
-        document.getElementById("shown").textContent = n + " of {n} species";
-      }}
-      document.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => {{ const o = b.dataset.o; if (o === "all") picked.clear(); else picked.has(o) ? picked.delete(o) : picked.add(o); apply(); }}));
-      q.addEventListener("input", apply); apply();
-    </script>"""
+    <details class="more"><summary id="moresum">More filters</summary>
+{f'      <label class="seenbox"><input type="checkbox" id="photo"> Only plants with photos ({nph})</label>' if nph else ""}
+      <label class="seenbox"><input type="checkbox" id="nurs"> Only plants listed by local nurseries ({nnurs})</label>
+      <label class="seenbox"><input type="checkbox" id="veg"> Only vegetables and herbs ({nveg})</label>
+      <label class="seenbox"><input type="checkbox" id="ann"> Only garden annuals ({nann})</label>
+    </details>
+    <p class="shown" id="shown" aria-live="polite">{n} of {n} species</p>
+    <div id="rescue"></div>
+    <ul class="cards" id="list">
+{lis}    </ul>
+    <details class="maybe" id="maybebox" hidden><summary id="maybesum"></summary>
+      <p>The key has no details on file for these plants yet, so it can't rule them in or out.</p>
+      <ul class="cards keyed" id="maybe"></ul>
+    </details>
+    <details class="out" id="outbox" hidden><summary id="outsum"></summary><ul id="out"></ul></details>
+    <div id="bar" hidden><div class="in"><b id="barn"></b><a href="#shown">See list</a><button type="button" id="reset">Start over</button></div></div>
+    <script>{IDX_JS.replace("__TRAITS__", json.dumps(traits, ensure_ascii=False, separators=(",", ":"))).replace("__TOTAL__", str(n))}</script>"""
 (nat / "index.html").write_text(page("Santa Clara County Species List | Oak & Apricot",
-    "Wild, naturalized and planted species of Santa Clara County, linked to Oak & Apricot's tree key and ethnobotany guide.", idx_body, idx_css))
+    "Wild, naturalized and planted species of Santa Clara County. Search by name, or identify a plant in plain language by what you can see.", idx_body, idx_css))
 
 # ---- ethnobotany profiles: key-it-out button and species-page links
 KEYCSS = ".keylink { display:flex; align-items:center; justify-content:center; min-height:48px; margin:0.9rem 0 0; padding:0 1rem; border-radius:10px; border:2px solid var(--oak); color:var(--oak); font-weight:700; text-decoration:none; text-align:center; }"
@@ -405,19 +626,6 @@ for s in wfd:
 wt = wfp.read_text()
 wt = re.sub(r"/\*WF\*/.*?/\*END WF\*/", lambda m: "/*WF*/" + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + "/*END WF*/", wt, flags=re.S)
 wfp.write_text(wt)
-# ---- What's That Plant?: inject identification traits merged with names from plants.json
-wtpp = root / "whatsthat" / "index.html"
-wtp_rows = []
-for s, v in WTP.items():
-    p = allp[s]
-    tell = re.split(r"(?<=[.!?]) ", p["summary"])[0]
-    wtp_rows.append({"s": s, "n": p["common"], "i": p["sci"], "o": "n" if p["origin"] == "native" else ("x" if p["origin"] == "invasive" or "invasive" in p["originText"].lower() else ""),
-                     "t": v["t"], "t2": v.get("t2", ""), "h": v["h"], "b": v["b"], "col": v["col"], "lf": v["lf"], "fc": v["fc"], "ev": v["ev"], "ft": v["ft"], "d": tell,
-                     "k": keyurl(p["key"]) if p.get("key") else "", "wf": 1 if p.get("wf") else 0, "ph": 1 if (nat / s / "photo.jpg").exists() else 0})
-wtp_rows.sort(key=lambda r: r["n"].lower())
-wt2 = wtpp.read_text()
-wt2 = re.sub(r"/\*WTP\*/.*?/\*END WTP\*/", lambda m: "/*WTP*/" + json.dumps(wtp_rows, ensure_ascii=False, separators=(",", ":")) + "/*END WTP*/", wt2, flags=re.S)
-wtpp.write_text(wt2)
 # ---- Plant Palette Builder: inject traits merged with names from plants.json
 palp = root / "palette" / "index.html"
 pal_rows = []
