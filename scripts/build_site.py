@@ -188,6 +188,24 @@ MG_VEG_EXIST = {"artichoke", "fennel", "rosemary", "thyme", "sweet-bay", "lavend
 SJ_TAG = ' <span class="tag sj">{n:,} San José street trees</span>'
 INAT_TAG = ' <span class="tag">{n:,} iNaturalist sightings in the county</span>'
 INATC_TAG = ' <span class="tag">{n:,} garden records on iNaturalist in the county</span>'
+try:
+    from PIL import Image as _GImage
+except ImportError:
+    _GImage = None
+
+
+def gallery_thumb(f):
+    """Small tile for a gallery photo: photo-2.jpg -> t-2.jpg, made when Pillow is installed. The tile links to the full photo."""
+    dst = f.with_name("t-" + f.name[len("photo-"):])
+    if _GImage and (not dst.exists() or dst.stat().st_mtime < f.stat().st_mtime):
+        im = _GImage.open(f).convert("RGB")
+        s = 240 / min(im.size)
+        if s < 1:
+            im = im.resize((round(im.width * s), round(im.height * s)), _GImage.LANCZOS)
+        im.save(dst, "JPEG", quality=72, optimize=True, progressive=True)
+    return dst.name if dst.exists() else f.name
+
+
 nat = root / "nature"
 nat.mkdir(exist_ok=True)
 for p in pages:
@@ -198,7 +216,7 @@ for p in pages:
     extra = sorted(d.glob("photo-*.jpg"), key=lambda f: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", f.name)])
     if extra and (d / "photo.jpg").exists():
         photo += ('\n    <div class="gallery" aria-label="More photos">' + "".join(
-            f'<a href="{f.name}"><img src="{f.name}" alt="{E(p["common"])}, photo {i}" loading="lazy"></a>' for i, f in enumerate(extra, 2)) + '</div>')
+            f'<a href="{f.name}"><img src="{gallery_thumb(f)}" alt="{E(p["common"])}, photo {i}" loading="lazy"></a>' for i, f in enumerate(extra, 2)) + '</div>')
     cards = []
     if p.get("key"):
         cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in Identify a Tree</span></a>')
