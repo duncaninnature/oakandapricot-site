@@ -12,6 +12,9 @@ data = json.loads((root / "plants.json").read_text())
 plants = data["plants"]
 pages = [p for p in plants if p.get("page", True)]
 by_slug = {p["slug"]: p for p in pages}
+# Cultivar pages ("cultivarOf") hang off their species page and stay out of the Species List itself.
+listed = [p for p in pages if not p.get("cultivarOf")]
+CVPAGE = {(p["cultivarOf"], p["cultivar"]): p for p in pages if p.get("cultivarOf")}
 E = html.escape
 
 # Look-alikes worth linking beyond the same genus (both directions).
@@ -131,6 +134,8 @@ def taxon(sci):
 
 def photo_name(p):
     """Name to search photo sites with: the binomial, or just the genus for group entries and hybrids."""
+    if p.get("cultivarOf"):
+        p = by_slug[p["cultivarOf"]]
     tx = taxon(p["sci"])
     loose = re.sub(r"\s+", " ", re.sub(r"\b(subsp|var)\.\s*", "", tx.replace("×", ""))).strip()
     w = loose.split()
@@ -229,7 +234,10 @@ for p in pages:
     if p.get("eth"):
         e = p["eth"]
         cards.append(f'<a class="card" href="/ethnobotany/{e["page"]}/"><b>Edible {E(e["label"])} →</b><span>History and harvest in Wild Edibles</span></a>')
-    same = sorted((q for q in pages if q is not p and genus(q["sci"]) == genus(p["sci"])), key=lambda q: q["common"])
+    if p.get("cultivarOf"):
+        same = [by_slug[p["cultivarOf"]]] + sorted((q for q in CVPAGE.values() if q is not p and q["cultivarOf"] == p["cultivarOf"]), key=lambda q: q["common"])
+    else:
+        same = sorted((q for q in listed if q is not p and genus(q["sci"]) == genus(p["sci"])), key=lambda q: q["common"])
     looks = [by_slug[s] for s in look.get(p["slug"], []) if by_slug[s] not in same]
     rel = "".join(rel_item(q) for q in same) + "".join(rel_item(q, "look-alike") for q in looks)
     tx = taxon(p["sci"])
@@ -264,13 +272,16 @@ for p in pages:
         f'<a href="{E(u)}" target="_blank" rel="noopener">{n}</a>' for n, u in more) + "</p>")
     body = f"""    <nav class="crumbs" aria-label="Back">
       {HOME}
-      <a href="/nature/">← Santa Clara County Species List</a>
+      {f'<a href="/nature/{p["cultivarOf"]}/">← {E(by_slug[p["cultivarOf"]]["common"])}</a>' if p.get("cultivarOf") else '<a href="/nature/">← Santa Clara County Species List</a>'}
     </nav>
     <h1>{E(p["common"])}</h1>
-    <p class="sci">{fmt_sci(p["sci"])} · {E(p["family"])}{"<br>Formerly " + ", ".join(fmt_sci(x) for x in p["syn"]) if p.get("syn") else ""}</p>
+    <p class="sci">{fmt_sci(by_slug[p["cultivarOf"]]["sci"]) + " " + E(p["cultivar"]) if p.get("cultivarOf") else fmt_sci(p["sci"])} · {E(p["family"])}{"<br>Formerly " + ", ".join(fmt_sci(x) for x in p["syn"]) if p.get("syn") else ""}</p>
     <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}{INAT_TAG.format(n=p["inat"]) if p.get("inat") else ""}{INATC_TAG.format(n=p["inatCult"]) if p.get("inatCult") else ""}</p>
     {photo}
     <p class="summary">{E(p["summary"])}</p>{f'<p style="background:#f3d3cc;color:#7a2316;border-radius:10px;padding:0.6rem 0.8rem"><b>⚠ Warning.</b> {E(p["warn"])}</p>' if p.get("warn") else ""}
+"""
+    if p.get("glance"):
+        body += f"""    <p class="glance">{E(p["glance"])}</p>
 """
     if p.get("habit") == "annual":
         body += f"""    <p class="glance"><b>{"Cool" if p["season"] == "cool" else "Warm"}-season annual</b> · {E(p["sun"])} · {E(p["ht"])} · Blooms {E(p["bloom"])}</p>
@@ -284,6 +295,8 @@ for p in pages:
             latin = bool(re.match(r"^(?:[A-Z]\.|Tilia|Lavandula|Arctostaphylos|Cistus) [a-z×]", c["name"]))
             nm = (f'{E(c["trade"])} <small>({fmt_sci(c["name"]) if latin else E(c["name"])})</small>' if c.get("trade")
                   else (fmt_sci(c["name"]) if latin else E(c["name"])))
+            if (p["slug"], c["name"]) in CVPAGE:
+                nm = f'<a href="/nature/{CVPAGE[p["slug"], c["name"]]["slug"]}/" style="color:inherit">{nm} →</a>'
             rows += f'<li><b>{nm}</b>{" · " + E(c["note"]) if c.get("note") else ""}</li>'
         body += f"""
     <h2>Selections sold locally</h2>
@@ -319,7 +332,7 @@ for p in pages:
     body += f"""
     <h2>Learn more</h2>
     <ul class="refs">{"".join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{n}</a> <small>{REFNOTE[n]}</small></li>' for n, u in refs)}</ul>"""
-    (d / "index.html").write_text(page(f'{p["common"]} ({tx or p["sci"]}) | Santa Clara County Species List | Oak & Apricot',
+    (d / "index.html").write_text(page(f'{p["common"]} ({p["sci"] if p.get("cultivarOf") else tx or p["sci"]}) | Santa Clara County Species List | Oak & Apricot',
                                        f'{p["common"]} in Santa Clara County. {p["summary"][:140]}', body))
 
 # remove pages for species no longer listed (keep any folder holding a photo)
@@ -375,7 +388,7 @@ def where(p):
     return w
 
 
-rows = sorted(pages, key=lambda p: p["common"].lower())
+rows = sorted(listed, key=lambda p: p["common"].lower())
 lis, letter = "", None
 for p in rows:
     L = p["common"][0].upper()
@@ -399,7 +412,7 @@ for p in rows:
             f'<span class="tag {p["origin"]}">{E(p["origin"].capitalize())}</span>'
             + '<span class="kx">' + (f'<span class="fx">{E(facts(v))}</span>' if v else "") + f'<span>{E(tell)}</span>'
             + (f'<span class="lk">{links}</span>' if links else "") + '</span></li>\n')
-counts = collections.Counter(p["origin"] for p in pages)
+counts = collections.Counter(p["origin"] for p in listed)
 idx_css = """
     .lede { margin:0.25rem 0 1rem; }
     input[type=search] { width:100%; font:inherit; min-height:48px; padding:0 0.9rem; border-radius:10px; border:1px solid var(--line); background:var(--card); }
@@ -472,11 +485,11 @@ idx_css = """
     body.hasbar .wrap { padding-bottom:6rem; }
     [hidden] { display:none !important; }
 """
-n = len(pages)
-nph = sum(1 for p in pages if (nat / p["slug"] / "photo.jpg").exists())
-nnurs = sum(1 for p in pages if p.get("nursery"))
-nveg = sum(1 for p in pages if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST)
-nann = sum(1 for p in pages if p.get("habit") == "annual")
+n = len(listed)
+nph = sum(1 for p in listed if (nat / p["slug"] / "photo.jpg").exists())
+nnurs = sum(1 for p in listed if p.get("nursery"))
+nveg = sum(1 for p in listed if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST)
+nann = sum(1 for p in listed if p.get("habit") == "annual")
 WFHAB = {s["slug"]: s["hab"] for s in json.loads((root / "data" / "wildflowers.json").read_text())["species"]}
 SQUARE = {"california-bee-plant", "stinging-nettle", "sweet-woodruff", "princess-flower"}  # square stems outside the mint and verbena families
 traits = {}

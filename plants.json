@@ -3892,6 +3892,7 @@
    "nursery": ["wt"],
    "cultivars": [{"name": "'Blue Springs'"}, {"name": "'Catherine de la Mare'"}, {"name": "'Electric Blue'"}, {"name": "'Margarita BOP'"}]
   },
+  {"slug": "catherine-de-la-mare-penstemon", "cultivarOf": "foothill-penstemon", "cultivar": "'Catherine de la Mare'", "sci": "Penstemon heterophyllus 'Catherine de la Mare'", "common": "Catherine de la Mare penstemon", "kingdom": "Plants", "family": "Plantain family (Plantaginaceae)", "origin": "native", "originText": "Garden selection of a native", "summary": "A garden selection of foothill penstemon with violet-blue flowers on reddish stems. The buds start out pink, and the open flowers often keep a magenta tube behind blue lobes. It makes a low, spreading mound with broader leaves than most foothill penstemons, and bees like it.", "glance": "Perennial · 1 to 2 ft tall, 2 to 3 ft wide · Sun to part shade · Low to moderate water, good drainage · Blooms spring into summer", "nursery": ["wt"]},
   {
    "slug": "chicory",
    "sci": "Cichorium intybus",
