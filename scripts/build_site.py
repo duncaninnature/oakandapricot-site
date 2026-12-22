@@ -187,7 +187,7 @@ for p in pages:
     if p.get("wf"):
         cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Seasonal Wildflowers key</span></a>')
     if p["slug"] in PAL:
-        cards.append(f'<a class="card" href="/palette/?add={p["slug"]}"><b>Build a palette with it →</b><span>See plants that share its sun and water in the Plant Palette Builder</span></a>')
+        cards.append(f'<a class="card" href="/palette/?add={p["slug"]}"><b>Plan a garden with it →</b><span>See plants that share its sun and water in Plan a Garden</span></a>')
     if p.get("eth"):
         e = p["eth"]
         cards.append(f'<a class="card" href="/ethnobotany/{e["page"]}/"><b>Edible {E(e["label"])} →</b><span>History, harvest and recipes in the South Bay Ethnobotany guide</span></a>')
@@ -734,13 +734,16 @@ for s in wfd:
 wt = wfp.read_text()
 wt = re.sub(r"/\*WF\*/.*?/\*END WF\*/", lambda m: "/*WF*/" + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + "/*END WF*/", wt, flags=re.S)
 wfp.write_text(wt)
-# ---- Plant Palette Builder: inject traits merged with names from plants.json
+# ---- Plan a Garden (formerly Plant Palette Builder): inject traits merged with names from plants.json
 palp = root / "palette" / "index.html"
 pal_rows = []
 for s, v in PAL.items():
     p = allp[s]
     pal_rows.append({"s": s, "n": p["common"], "i": p["sci"], "o": {"native": "n", "naturalized": "z"}.get(p["origin"], "p"), "t": v["t"], "u": v["sun"], "w": v["w"],
-                     "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": len(p.get("cultivars", [])) + len(p.get("varieties", []))})
+                     "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": len(p.get("cultivars", [])) + len(p.get("varieties", [])),
+                     "g": v.get("g", ""), "col": WTP.get(s, {}).get("col", "").replace("g", ""), "fc": WTP.get(s, {}).get("fc", "").replace("g", ""),
+                     "ev": WTP.get(s, {}).get("ev", ""), "x": ("C" if "C" in WTP.get(s, {}).get("ft", "") else "") + ("F" if set("FA") & set(WTP.get(s, {}).get("ft", "")) else ""),
+                     "ph": thumb_for(nat / s) or ""})
 pt = palp.read_text()
 pt = re.sub(r"/\*PAL\*/.*?/\*END PAL\*/", lambda m: "/*PAL*/" + json.dumps(pal_rows, ensure_ascii=False, separators=(",", ":")) + "/*END PAL*/", pt, flags=re.S)
 palp.write_text(pt)

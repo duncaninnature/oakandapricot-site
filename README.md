@@ -40,9 +40,11 @@ Vegetables and herbs carry `"habit"` (`vegetable` or `herb`), `"plant"` (when to
 The ethnobotany guide covers only native, naturalized and invasive plants (December 2026). Planted-only species have species pages but no profile; removed profiles remain in the git history before this change.
 Garden annuals carry `"habit": "annual"` plus `"season"` (cool or warm), `"sun"`, `"ht"` and `"bloom"`, shown as an at-a-glance line; these fields are the start of a plant-selection index. Annuals with `"mg"` come from the UC Master Gardeners of Santa Clara County ornamental trial and plant-sale lists.
 
-## Plant Palette Builder
+## Plan a Garden (formerly Plant Palette Builder)
 
-`/palette/` suggests plants for a spot by sun and summer water, grouped into layers, with a bloom-season tally. Traits live in `data/palette.json` (per slug: `t` type, `sun` the spots it suits from f full sun, a afternoon sun, p morning sun or dappled light, s shade, `w` water 1–4, `h` height in feet, `b` bloom seasons from w/s/u/f, `c` native communities, `e` edible) and are injected by `scripts/build_site.py`. A species appears in the builder only if it is in that file; invasive plants are left out. Traits are unchecked first drafts.
+`/palette/` is Plan a Garden: every question is optional. Sun, water and the "More about the spot" answers rule plants out; the "Nice to have" answers (style, flower and foliage color, features) only mark matching plants and list them first. Plants are grouped into layers, with a bloom-season tally for the plants picked. Traits live in `data/palette.json` (per slug: `t` type, `sun` the spots it suits from f full sun, a afternoon sun, p morning sun or dappled light, s shade, `w` water 1–4, `h` height in feet, `b` bloom seasons from w/s/u/f, `c` native communities, `e` edible, `g` garden flags) and are injected by `scripts/build_site.py`, which adds flower color, foliage color, evergreen or deciduous, fall color and fragrance from `data/whatsthat.json`. A species appears only if it is in `data/palette.json`; invasive plants are left out.
+
+`g` flags (December 2026): styles D modern, J Japanese, T tropical, C cottage, M Mediterranean; limits X frost tender, N not for hot spots, Z needs fast drainage (left out for heavy clay); uses P good in pots, B bees and butterflies, U hummingbirds, R deer resistant, Q cut flowers, S screen or hedge, L lawn replacement. Oak woodland and xeriscape styles, food forest, raised bed, container (for small plants) and "under oaks" are worked out on the page from type, height, water, sun and community. All traits are unchecked first drafts. Safety filters (pet- and kid-safe, low pollen, fire-resistant) are deliberately not included yet.
 
 ## Species List key (formerly What's That Plant?)
 
