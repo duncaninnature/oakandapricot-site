@@ -365,6 +365,13 @@ idx_css = """
     #key { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:0.8rem; margin:0.5rem 0 0; }
     #key > p { margin:0 0 0.6rem; }
     details.q { border-top:1px solid var(--line); }
+    h2.gh { border:0; padding:0; margin:1.1rem 0 0.3rem; font-size:0.82rem; letter-spacing:0.06em; text-transform:uppercase; color:var(--muted); }
+    #qs > h2.gh:first-child { margin-top:0.2rem; }
+    details.grp { border-top:2px solid var(--oak); margin-top:0.9rem; }
+    details.grp > summary { display:flex; align-items:center; gap:0.5rem; min-height:48px; cursor:pointer; font-weight:700; color:var(--oak); }
+    details.grp > summary .gt { flex:1; } details.grp > summary small { font-weight:400; color:var(--muted); }
+    #flhint { padding:0.5rem 0 0; }
+    .miss { display:block; padding:0 0.65rem 0.65rem; font-size:0.86rem; font-weight:700; color:#7a2316; }
     details.q summary { display:flex; align-items:center; gap:0.5rem; min-height:48px; cursor:pointer; list-style:none; }
     details.q summary::-webkit-details-marker { display:none; }
     details.q .qq { flex:1; font-weight:700; color:var(--oak); }
@@ -377,6 +384,7 @@ idx_css = """
     .opts button[aria-pressed=true] { background:var(--oak); border-color:var(--oak); color:#fff; }
     .opts button[aria-pressed=true] small { color:#dbe7dc; }
     .opts button.skip, .opts button.nx { border-style:dashed; color:var(--muted); }
+    .opts button.skip[aria-pressed=true] { background:#e7e1d4; border-color:var(--line); color:var(--text); }
     .opts button.nx { border-style:solid; border-color:var(--oak); color:var(--oak); font-weight:700; }
     .sw { display:inline-block; width:0.85em; height:0.85em; border-radius:50%; border:1px solid #0003; margin-right:0.35em; vertical-align:-1px; }
     button:focus-visible, a:focus-visible, summary:focus-visible, input:focus-visible { outline:3px solid #c98a3a; outline-offset:2px; }
@@ -422,22 +430,66 @@ nph = sum(1 for p in pages if (nat / p["slug"] / "photo.jpg").exists())
 nnurs = sum(1 for p in pages if p.get("nursery"))
 nveg = sum(1 for p in pages if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST)
 nann = sum(1 for p in pages if p.get("habit") == "annual")
-traits = {s: {k: x for k, x in v.items() if k != "wild"} for s, v in WTP.items() if s in by_slug}
+WFHAB = {s["slug"]: s["hab"] for s in json.loads((root / "data" / "wildflowers.json").read_text())["species"]}
+SQUARE = {"california-bee-plant", "stinging-nettle", "sweet-woodruff", "princess-flower"}  # square stems outside the mint and verbena families
+traits = {}
+for s, v in WTP.items():
+    if s not in by_slug:
+        continue
+    p, x = by_slug[s], {k: y for k, y in v.items() if k != "wild"}
+    x["sq"] = 1 if "(Lamiaceae)" in p["family"] or "(Verbenaceae)" in p["family"] or s in SQUARE else 0
+    pal = PAL.get(s)
+    if pal:
+        x["su"], x["wa"] = pal["sun"], pal["w"]
+    # setting: g grassland, o oak woodland, c chaparral or scrub, r creekside or marsh, w redwood or mixed forest, d roadside
+    hb = "".join({"o": "o", "c": "c", "k": "c", "g": "g", "r": "r", "m": "r", "w": "w"}[c] for c in (pal["c"] if pal else ""))
+    hb += "".join({"g": "g", "w": "ow", "c": "c", "m": "r", "d": "d", "s": "g"}[c] for c in WFHAB.get(s, []))
+    if p["origin"] in ("naturalized", "invasive"):
+        hb += "d"
+    if hb and p["origin"] != "planted":
+        x["hb"] = "".join(dict.fromkeys(hb))
+    traits[s] = x
 IDX_JS = r"""
 const T=__TRAITS__, TOTAL=__TOTAL__;
 const COL={w:["White","#ffffff"],y:["Yellow","#f2d21b"],o:["Orange","#f08a1c"],r:["Red","#c8231d"],p:["Pink","#f08fb4"],v:["Purple","#7b3fa0"],b:["Blue","#3b6fd0"],g:["Green or not showy","#8fae6b"]};
-const Q=[
- {k:"wh",q:"Where is it growing?",opts:[["g","Planted","in a yard, along a street or in park landscaping"],["w","Growing wild","along a trail, creek, hillside or roadside"],["x","A weed","came up on its own in a lawn, garden bed or pavement"]]},
- {k:"type",q:"What kind of plant is it?",opts:[["t","Tree","one trunk, taller than a person"],["s","Shrub or hedge","woody, many stems from the base"],["p","Soft-stemmed flower","not woody; a clump, a single stem or a wildflower"],["g","Grass-like","a tuft of narrow blades"],["v","Vine or climber","twines, clings or sprawls over a support"],["c","Low groundcover","a mat under knee height"],["m","Palm-like","fronds or sword leaves on a trunk"],["a","Seasonal flower","a bedding plant or an annual wildflower that lasts one season"]]},
- {k:"ht",q:"How tall is it?",help:"The key allows for pruning and young plants.",opts:[["1","Ankle-high","under 9 in"],["2","Knee-high","to 2 ft"],["3","Waist-high","to 4 ft"],["4","Head-high","to 7 ft"],["5","One story","to 20 ft"],["6","Taller","over 20 ft"]]},
- {k:"col",q:"What color are the flowers?",help:"Pick up to two if you're between colors or it has both. Skip this if it isn't in flower.",multi:2,opts:Object.entries(COL).map(([k,[n,c]])=>[k,n,"",c])},
- {k:"mo",q:"What month did you see it in bloom?",opts:[["now","This month",""],...["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"].map((m,i)=>[String(i+1),m,""])]},
- {k:"lf",q:"What are the leaves like?",help:"Look at one whole leaf, from where its stalk joins the stem.",opts:[["s","Ordinary single leaf","one flat piece: oval, heart-shaped, toothed or lobed, like ivy, oak or camellia"],["c","Made of leaflets, or lacy","several small leaflets on one stalk, like a rose, or finely cut like a fern"],["n","Needles or scales","like a pine, juniper or rosemary"],["g","Long and narrow","straps or swords, like an iris, flax, agapanthus or grass"],["p","Fronds","palm or cycad leaves"],["u","Fleshy","thick and juicy, like a succulent"]]},
- {k:"fc",q:"What color are the leaves?",opts:[["g","Green",""],["s","Gray or silver",""],["b","Blue-green",""],["r","Purple, bronze or red",""],["v","Striped, edged or gold",""]]},
- {k:"ev",q:"Does it keep its leaves in winter?",opts:[["e","Yes, evergreen",""],["d","No, it goes bare or dies back",""]]},
- {k:"ft",q:"Does anything stand out?",help:"Pick any that apply.",multi:9,opts:[["T","Thorns or spines",""],["A","Leaves smell when crushed",""],["S","Sticky or resinous leaves",""],["H","Fuzzy, woolly or velvety leaves",""],["M","Milky sap","from a snapped leaf or stem"],["F","Fragrant flowers",""],["B","Berries or showy fruit",""],["P","Pods","like beans, peas or long capsules"],["N","Cones, acorns or nuts","including eucalyptus gumnuts"],["Y","Catkins or dangling tassels",""],["X","Fluffy or feathery seeds","seed fluff, silky plumes"],["W","Winged seeds","that spin or flutter down"],["U","Burs or seeds that stick to clothes","or spiky seed balls"],["K","Peeling, patchy or showy bark",""],["R","Red, purple or colorful stems or twigs",""],["D","Weeping or drooping branches",""],["C","Fall color",""]]}
+const FRC={r:["Red","#c8231d"],o:["Orange","#f08a1c"],y:["Yellow","#f2d21b"],p:["Pink","#f08fb4"],v:["Purple","#7b3fa0"],b:["Blue","#3b6fd0"],k:["Black","#1d1d1d"],w:["White","#ffffff"],g:["Green","#8fae6b"],n:["Brown or tan","#a07a4a"]};
+// Groups run from what anyone can see at a glance to what takes a closer look. Groups marked fold start closed.
+const G=[
+ {t:"Start here"},
+ {t:"Leaves"},
+ {t:"Flowers",h:"Skip this group if it isn't in flower."},
+ {t:"Fruit and features"},
+ {t:"A closer look",h:"These take more care to check. Use them when the list is still long, and skip any you aren't sure of.",fold:1},
+ {t:"The spot it's growing in",h:"Plants turn up outside their usual spots, so answer these only at the extremes.",fold:1}
 ];
-const TK=Q.map(x=>x.k).filter(k=>k!=="wh");
+const Q=[
+ {g:0,k:"wh",q:"Where is it growing?",opts:[["g","Planted","in a yard, along a street or in park landscaping"],["w","Growing wild","along a trail, creek, hillside or roadside"],["x","A weed","came up on its own in a lawn, garden bed or pavement"]]},
+ {g:0,k:"type",q:"What kind of plant is it?",opts:[["t","Tree","one trunk, taller than a person"],["s","Shrub or hedge","woody, many stems from the base"],["p","Soft-stemmed flower","not woody; a clump, a single stem or a wildflower"],["g","Grass-like","a tuft of narrow blades"],["v","Vine or climber","twines, clings or sprawls over a support"],["c","Low groundcover","a mat under knee height"],["m","Palm-like","fronds or sword leaves on a trunk"],["a","Seasonal flower","a bedding plant or an annual wildflower that lasts one season"]]},
+ {g:0,k:"ht",q:"How tall is it?",help:"The key allows for pruning and young plants.",opts:[["1","Ankle-high","under 9 in"],["2","Knee-high","to 2 ft"],["3","Waist-high","to 4 ft"],["4","Head-high","to 7 ft"],["5","One story","to 20 ft"],["6","Taller","over 20 ft"]]},
+ {g:1,k:"lf",q:"What are the leaves like?",help:"Look at one whole leaf, from where its stalk joins the stem.",opts:[["s","Ordinary single leaf","one flat piece: oval, heart-shaped, toothed or lobed, like ivy, oak or camellia"],["c","Made of leaflets, or lacy","several small leaflets on one stalk, like a rose, or finely cut like a fern"],["n","Needles or scales","like a pine, juniper or rosemary"],["g","Long and narrow","straps or swords, like an iris, flax, agapanthus or grass"],["p","Fronds","palm or cycad leaves"],["u","Fleshy","thick and juicy, like a succulent"]]},
+ {g:1,k:"ls",q:"How big is one leaf?",help:"Size up one leaf blade. If the leaf is made of leaflets, size up one leaflet. Skip this for needles, grass blades and fronds.",opts:[["1","Tiny","smaller than a fingernail"],["2","Small","fingernail to thumb length"],["3","Medium","thumb length to palm-sized"],["4","Large","bigger than your hand"]]},
+ {g:1,k:"fc",q:"What color are the leaves?",opts:[["g","Green",""],["s","Gray or silver",""],["b","Blue-green",""],["r","Purple, bronze or red",""],["v","Striped, edged or gold",""]]},
+ {g:1,k:"ev",q:"Does it keep its leaves in winter?",opts:[["e","Yes, evergreen",""],["d","No, it goes bare or dies back",""]]},
+ {g:2,k:"col",q:"What color are the flowers?",help:"Pick up to two if you're between colors or it has both.",multi:2,opts:Object.entries(COL).map(([k,[n,c]])=>[k,n,"",c])},
+ {g:2,k:"mo",q:"What month did you see it in bloom?",opts:[["now","This month",""],...["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"].map((m,i)=>[String(i+1),m,""])]},
+ {g:2,k:"fs",need:1,q:"What shape is one flower?",opts:[["d","Daisy","petals around a button center"],["o","Open and flat, or a cup","separate petals, like a wild rose or poppy"],["t","Trumpet or tube","like a petunia or honeysuckle"],["b","Bell or urn","often hanging, like a fuchsia or manzanita flower"],["p","Pea-like","like a sweet pea or lupine"],["l","Two-lipped","like a snapdragon or sage"],["m","Pompom, brush or ball","a puff of threads or tiny flowers, like bottlebrush or clover"]]},
+ {g:2,k:"pc",need:1,q:"How many petals does one flower have?",help:"Skip this if they're hard to count.",opts:[["3","3",""],["4","4",""],["5","5",""],["6","6",""],["m","Many","more than 6, or a daisy"]]},
+ {g:2,k:"fz",need:1,q:"How big is one flower?",help:"For a daisy, size up the whole flower head.",opts:[["1","Tiny","smaller than a pea"],["2","Small","pea to dime"],["3","Medium","dime to golf ball"],["4","Large","bigger than a golf ball"]]},
+ {g:2,k:"fi",need:1,q:"How are the flowers carried?",opts:[["s","One at a time","single flowers, or scattered along the stems"],["c","In bunches","rounded or loose clusters"],["k","In spikes","upright wands, candles or brushes"],["u","In flat-topped heads","like an umbrella or a plate"],["h","Hanging","drooping chains or dangling bells"]]},
+ {g:3,k:"ft",q:"Does anything stand out?",help:"Pick any that apply.",multi:9,opts:[["T","Thorns or spines",""],["A","Leaves smell when crushed",""],["S","Sticky or resinous leaves",""],["H","Fuzzy, woolly or velvety leaves",""],["M","Milky sap","from a snapped leaf or stem"],["F","Fragrant flowers",""],["B","Berries or showy fruit",""],["P","Pods","like beans, peas or long capsules"],["N","Cones, acorns or nuts","including eucalyptus gumnuts"],["Y","Catkins or dangling tassels",""],["X","Fluffy or feathery seeds","seed fluff, silky plumes"],["W","Winged seeds","that spin or flutter down"],["U","Burs or seeds that stick to clothes","or spiky seed balls"],["K","Peeling, patchy or showy bark",""],["R","Red, purple or colorful stems or twigs",""],["D","Weeping or drooping branches",""],["C","Fall color",""]]},
+ {g:3,k:"fr",q:"What color is the fruit or berries?",help:"Pick up to two, for unripe and ripe. Skip this if you can't see any.",multi:2,opts:Object.entries(FRC).map(([k,[n,c]])=>[k,n,"",c])},
+ {g:4,k:"la",q:"How do the leaves sit on the stem?",opts:[["o","In pairs","two leaves opposite each other"],["a","Staggered","one leaf at a time, on alternating sides"],["w","In rings","three or more around the stem at one point"],["b","All from the base","a rosette or clump at ground level"]]},
+ {g:4,k:"le",q:"What is the leaf edge like?",opts:[["s","Smooth",""],["t","Toothed or scalloped","like a saw blade or a rose leaf"],["l","Lobed or deeply cut","like an oak, maple or fern"],["p","Spiny","prickly points, like holly"]]},
+ {g:4,k:"gl",q:"Is the top of the leaf glossy or dull?",help:"Skip this if it's somewhere in between.",opts:[["g","Glossy","shines like a camellia or citrus leaf"],["d","Dull","matte, dusty, rough or fuzzy"]]},
+ {g:4,k:"un",q:"Turn a leaf over. Is the underside a different color?",opts:[["y","Yes","white, silver, tan or rusty underneath"],["n","No","about the same green, or only a little paler"]]},
+ {g:4,k:"ng",q:"What color is the new growth at the branch tips?",help:"Skip this unless you can see fresh leaves.",opts:[["r","Red, bronze or purple",""],["g","Green",""]]},
+ {g:4,k:"sq",q:"Roll a young stem between your fingers. Is it square?",opts:[["y","Square","four flat sides, like mint"],["n","Round",""]]},
+ {g:4,k:"sh",q:"What is its overall shape?",help:"Pruning changes this, so skip it for a clipped hedge.",opts:[["n","Narrow and upright",""],["c","Cone or pyramid","like a Christmas tree"],["r","Rounded",""],["v","Wide-spreading or vase","broader than tall, or fanning out from the trunk"],["m","Low mound",""],["s","Mat, trailing or sprawling",""],["f","Fountain of blades","a clump of strap or grass leaves"]]},
+ {g:5,k:"su",q:"How much sun does the spot get?",help:"Skip this for anything in between.",opts:[["f","Sun most of the day",""],["s","Shade most of the day",""]]},
+ {g:5,k:"wa",q:"How wet is the spot?",help:"Skip this for an ordinary watered garden.",opts:[["d","Dry","never watered in summer"],["w","Wet","by a creek or pond, or in soggy ground"]]},
+ {g:5,k:"hb",q:"For a wild plant, what is around it?",opts:[["g","Open grassland",""],["o","Oak woodland",""],["c","Chaparral or scrub",""],["r","Creekside or marsh",""],["w","Redwood or mixed forest",""],["d","Roadside or disturbed ground",""]]}
+];
+const TK=Q.map(x=>x.k).filter(k=>k!=="wh"), FLOWER=Q.filter(x=>x.need).map(x=>x.k);
 const HT={1:[0,.75],2:[.75,2],3:[2,4],4:[4,7],5:[7,20],6:[20,999]}, SEASON=m=>m===12||m<=2?"w":m<=5?"s":m<=8?"u":"f";
 const st={}; Q.forEach(x=>st[x.k]=[]);
 const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -452,57 +504,98 @@ function typeOK(p,v){
   if(v==="a")return p.t==="a"||(p.t==="p"&&p.h<=2)||(p.t==="c"&&!!p.col);
   return p.t===v;
 }
+// A blank value never rules a plant out: any() passes when the plant has nothing recorded for that trait.
+const any=(k,msg)=>(p,v)=>!p[k]||v.some(c=>p[k].includes(c))?"":msg;
 const TESTS={
  type:(p,v)=>typeOK(p,v[0])?"":"a different kind of plant",
  ht:(p,v)=>{const [lo,hi]=HT[v[0]];if(p.h<lo*.7)return"doesn't get that tall";if(p.t==="t"?hi<=4:p.h>hi*3)return"much larger than that";return""},
  col:(p,v)=>v.some(c=>p.col.includes(c))?"":(p.col?"flowers are "+[...p.col].map(c=>COL[c][0].toLowerCase()).join(" or "):"no flowers to speak of"),
  mo:(p,v)=>{if(!p.b)return"";const m=v[0]==="now"?new Date().getMonth()+1:+v[0];return p.b.includes(SEASON(m))?"":"not in bloom then"},
  lf:(p,v)=>p.lf.includes(v[0])?"":"leaves are "+({s:"ordinary single leaves",c:"made of leaflets or lacy",n:"needles or scales",g:"long and narrow",p:"fronds",u:"fleshy"}[p.lf[0]]),
+ ls:any("ls","leaves are a different size"),
  fc:(p,v)=>p.fc.includes(v[0])?"":"leaves are a different color",
  ev:(p,v)=>p.ev==="m"||p.ev===v[0]?"":(p.ev==="e"?"evergreen":"bare in winter"),
- ft:(p,v)=>{const miss=v.filter(f=>!p.ft.includes(f));return miss.length?"no "+miss.map(f=>({T:"thorns",A:"leaf scent",S:"sticky leaves",H:"fuzzy leaves",M:"milky sap",F:"flower scent",B:"showy fruit",P:"pods",N:"cones or nuts",Y:"catkins",X:"fluffy seeds",W:"winged seeds",U:"burs",K:"showy bark",R:"colorful stems",D:"weeping branches",C:"fall color"}[f])).join(" or "):""}
+ fs:any("fs","flowers are a different shape"),
+ pc:any("pc","a different number of petals"),
+ fz:any("fz","flowers are a different size"),
+ fi:any("fi","flowers are carried differently"),
+ ft:(p,v)=>{const miss=v.filter(f=>!p.ft.includes(f));return miss.length?"no "+miss.map(f=>({T:"thorns",A:"leaf scent",S:"sticky leaves",H:"fuzzy leaves",M:"milky sap",F:"flower scent",B:"showy fruit",P:"pods",N:"cones or nuts",Y:"catkins",X:"fluffy seeds",W:"winged seeds",U:"burs",K:"showy bark",R:"colorful stems",D:"weeping branches",C:"fall color"}[f])).join(" or "):""},
+ fr:any("fr","fruit is a different color"),
+ la:any("la","leaves sit differently on the stem"),
+ le:any("le","a different leaf edge"),
+ gl:(p,v)=>p.gl&&p.gl!==v[0]?(p.gl==="g"?"leaves are glossy":"leaves are dull"):"",
+ un:(p,v)=>!p.un||(p.un==="p")===(v[0]==="y")?"":(p.un==="p"?"underside is pale or rusty":"underside is plain green"),
+ ng:(p,v)=>p.ng&&p.ng!==v[0]?(p.ng==="r"?"new growth is red or bronze":"new growth is green"):"",
+ sq:(p,v)=>v[0]==="y"?(p.sq?"":"stems are round"):(p.sq&&p.t!=="s"&&p.t!=="t"?"stems are square":""),
+ sh:any("sh","a different overall shape"),
+ su:(p,v)=>!p.su||[...(v[0]==="f"?"fa":"sp")].some(c=>p.su.includes(c))?"":(v[0]==="f"?"a shade plant":"needs sun"),
+ wa:(p,v)=>!p.wa||(v[0]==="d"?p.wa<=2:p.wa>=3)?"":(v[0]==="d"?"needs regular water":"a dry-ground plant"),
+ hb:any("hb","grows in a different setting")
 };
 const WHY={g:"not planted in gardens here",w:"only grows where it's planted",x:"not a weed here"};
-// A plant with no traits on file (it.tr is null) is never ruled out by a trait question.
-function why(it){
-  if(st.wh.length&&!it.w.includes(st.wh[0]))return WHY[st.wh[0]];
-  if(it.tr)for(const k of TK)if(st[k].length){const r=TESTS[k](it.tr,st[k]);if(r)return r}
-  return "";
+// Every answer a plant fails, as [question, reason]. A plant with no traits on file (it.tr is null) can only fail "Where is it growing?".
+function fails(it){
+  const out=[];
+  if(st.wh.length&&!it.w.includes(st.wh[0]))out.push(["wh",WHY[st.wh[0]]]);
+  if(it.tr)for(const k of TK)if(st[k].length){const r=TESTS[k](it.tr,st[k]);if(r)out.push([k,r])}
+  return out;
 }
-const list=$("list"), maybe=$("maybe"), q=$("q"), keybtn=$("keybtn"), key=$("key");
+const list=$("list"), maybe=$("maybe"), close=$("close"), q=$("q"), keybtn=$("keybtn"), key=$("key");
 const boxes=["photo","nurs","veg","ann"].map($).filter(Boolean), picked=new Set(), items=[];
-{let cur=null;for(const li of [...list.children]){if(li.classList.contains("letter"))cur=li;else items.push({li,L:cur,d:li.dataset,w:li.dataset.w,tr:T[li.dataset.k]||null,n:li.querySelector("b").textContent})}}
+{let cur=null;for(const li of [...list.children]){if(li.classList.contains("letter"))cur=li;else{const m=document.createElement("span");m.className="miss";m.hidden=true;li.appendChild(m);items.push({li,m,L:cur,d:li.dataset,w:li.dataset.w,tr:T[li.dataset.k]||null,n:li.querySelector("b").textContent})}}}
 const KEYS={photo:"ph",nurs:"n",veg:"e",ann:"a"};
 function base(){
   const t=q.value.trim().toLowerCase(), on=boxes.filter(b=>b.checked).map(b=>KEYS[b.id]);
   return items.filter(it=>(!picked.size||picked.has(it.d.o))&&(!t||it.d.s.includes(t))&&on.every(k=>it.d[k]==="1"));
 }
+// fit: passes every answer. near: fails exactly one answer (shown as close matches once three or more
+// questions are answered). may: no traits on file. out: everything else.
 function sort(pool){
-  const anyTrait=TK.some(k=>st[k].length), fit=[], may=[], out=[];
-  for(const it of pool){const r=why(it);if(r)out.push([it,r]);else if(anyTrait&&!it.tr)may.push(it);else fit.push(it)}
-  return {fit,may,out};
+  const answered=Q.filter(x=>st[x.k].length).length, anyTrait=TK.some(k=>st[k].length), fit=[], near=[], may=[], out=[];
+  for(const it of pool){
+    const f=fails(it);
+    if(!f.length){(anyTrait&&!it.tr?may:fit).push(it);continue}
+    if(f.length===1&&answered>=3&&it.tr)near.push([it,f[0][1]]);
+    out.push([it,f[0][1]]);
+  }
+  return {fit,near,may,out,answered};
 }
 function draw(){
-  $("qs").innerHTML=Q.map((x,i)=>`<details class="q" data-k="${x.k}"${i?"":" open"}><summary><span class="qq">${i+1}. ${x.q}</span><span class="qa"></span></summary>${x.help?`<p class="help">${x.help}</p>`:""}<div class="opts" data-k="${x.k}">${x.opts.map(o=>`<button type="button" data-v="${o[0]}" aria-pressed="false">${o[3]?`<span class="sw" style="background:${o[3]}"></span>`:""}${o[1]}${o[2]?`<small>${o[2]}</small>`:""}</button>`).join("")}<button type="button" class="skip" data-v="">Not sure, skip</button>${x.multi?`<button type="button" class="nx" data-nx="1">Next question</button>`:""}</div></details>`).join("");
+  let n=0;
+  $("qs").innerHTML=G.map((g,gi)=>{
+    const qs=Q.filter(x=>x.g===gi), body=(g.h?`<p class="help">${g.h}</p>`:"")+qs.map(x=>{n++;return `<details class="q" data-k="${x.k}"${n===1?" open":""}><summary><span class="qq">${n}. ${x.q}</span><span class="qa"></span></summary>${x.help?`<p class="help">${x.help}</p>`:""}<div class="opts" data-k="${x.k}">${x.opts.map(o=>`<button type="button" data-v="${o[0]}" aria-pressed="false">${o[3]?`<span class="sw" style="background:${o[3]}"></span>`:""}${o[1]}${o[2]?`<small>${o[2]}</small>`:""}</button>`).join("")}<button type="button" class="skip" data-v="">Not sure, skip</button>${x.multi?`<button type="button" class="nx" data-nx="1">Next question</button>`:""}</div></details>`}).join("")+(gi===2?`<p class="help" id="flhint">Answer either question above and four more about the flowers appear.</p>`:"");
+    return g.fold?`<details class="grp" data-g="${gi}"><summary><span class="gt">${g.t}</span><small>${qs.length} more questions</small></summary>${body}</details>`:`<h2 class="gh">${g.t}</h2>${body}`;
+  }).join("");
 }
 function apply(){
-  const any=Q.some(x=>st[x.k].length), pool=base(), {fit,may,out}=sort(pool);
+  const inFlower=st.col.length||st.mo.length;
+  if(!inFlower)FLOWER.forEach(k=>st[k]=[]);
+  const anyQ=Q.some(x=>st[x.k].length), pool=base(), {fit,near,may,out,answered}=sort(pool);
   document.querySelectorAll(".filter button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.o==="all"?String(!picked.size):String(picked.has(b.dataset.o))));
   document.querySelectorAll("details.q").forEach(d=>{
     const k=d.dataset.k, x=Q.find(y=>y.k===k), a=st[k], qa=d.querySelector(".qa");
+    d.hidden=!!x.need&&!inFlower;
     d.querySelectorAll(".opts button[data-v]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.v===""?String(!a.length):String(a.includes(b.dataset.v))));
     qa.textContent=a.length?a.map(v=>x.opts.find(o=>o[0]===v)[1]).join(", "):"Not answered";qa.classList.toggle("on",!!a.length);
   });
+  $("flhint").hidden=!!inFlower;
+  document.querySelectorAll("details.grp").forEach(d=>{const n=Q.filter(x=>x.g===+d.dataset.g&&st[x.k].length).length;d.querySelector("small").textContent=n?n+" answered":Q.filter(x=>x.g===+d.dataset.g).length+" more questions"});
   const f=document.createDocumentFragment();let L=null;
-  for(const it of fit){if(!any&&it.L!==L){L=it.L;f.appendChild(L)}f.appendChild(it.li)}
-  list.replaceChildren(f);list.classList.toggle("keyed",any);
+  for(const it of fit){it.m.hidden=true;if(!anyQ&&it.L!==L){L=it.L;f.appendChild(L)}f.appendChild(it.li)}
+  list.replaceChildren(f);list.classList.toggle("keyed",anyQ);
+  for(const it of may)it.m.hidden=true;
   maybe.replaceChildren(...may.map(it=>it.li));
   $("maybebox").hidden=!may.length;$("maybesum").textContent="Might also match ("+may.length+"): details not yet recorded";
-  const n=fit.length, sh=$("shown");sh.classList.toggle("keyed",any);
-  sh.textContent=!any?n+" of "+TOTAL+" species":n===0?"Nothing fits every answer. Undo the one you're least sure of.":n===1?"One plant fits.":n+" plants fit."+(n>25?" Answer another question to narrow it.":"");
-  $("barn").textContent=any?(n===1?"1 plant fits":n+" plants fit"):n+" plants";
+  const shown=near.slice(0,60);
+  for(const [it,r] of shown){it.m.hidden=false;it.m.textContent="Left out because: "+r}
+  close.replaceChildren(...shown.map(x=>x[0].li));
+  $("closebox").hidden=!near.length;$("closesum").textContent="Close matches ("+near.length+"): left out by one answer only";
+  $("closemore").hidden=near.length<=60;
+  const n=fit.length, sh=$("shown");sh.classList.toggle("keyed",anyQ);
+  sh.textContent=!anyQ?n+" of "+TOTAL+" species":n===0?"Nothing fits every answer."+(near.length?" Look under Close matches, or undo the answer you're least sure of.":" Undo the answer you're least sure of."):n===1?"One plant fits. If it doesn't look right, check Close matches below the list.":n<=10?n+" plants fit. That's a shortlist: compare the cards before answering more.":n+" plants fit."+(n>25?" Answer another question to narrow it.":"");
+  $("barn").textContent=anyQ?(n===1?"1 plant fits":n+" plants fit"):n+" plants";
   let rescue="";
-  if(any&&!n){
+  if(anyQ&&!n){
     const alt=[];
     for(const x of Q)if(st[x.k].length){const keep=st[x.k];st[x.k]=[];const m=sort(pool).fit.length;st[x.k]=keep;if(m)alt.push([m,x])}
     alt.sort((a,b)=>b[0]-a[0]);
@@ -512,10 +605,10 @@ function apply(){
   $("outbox").hidden=!out.length;$("outsum").textContent="Ruled out ("+out.length+"), and why";
   $("out").innerHTML=out.slice(0,400).map(([it,r])=>`<li><a href="/nature/${it.d.k}/">${esc(it.n)}</a>: ${r}</li>`).join("");
   const open=!key.hidden;
-  $("bar").hidden=!(open||any);document.body.classList.toggle("hasbar",open||any);
+  $("bar").hidden=!(open||anyQ);document.body.classList.toggle("hasbar",open||anyQ);
   const on=boxes.filter(b=>b.checked).length;$("moresum").textContent="More filters"+(on?" ("+on+" on)":"");
   const u=new URLSearchParams();for(const x of Q)if(st[x.k].length)u.set(x.k,st[x.k].join("."));
-  if(open&&!any)u.set("key","1");
+  if(open&&!anyQ)u.set("key","1");
   history.replaceState(null,"",location.pathname+(u.toString()?"?"+u:""));
 }
 function showKey(on){key.hidden=!on;keybtn.setAttribute("aria-expanded",String(on));apply()}
@@ -525,21 +618,31 @@ document.addEventListener("click",e=>{
   const fb=e.target.closest(".filter button");
   if(fb){const o=fb.dataset.o;if(o==="all")picked.clear();else picked.has(o)?picked.delete(o):picked.add(o);apply();return}
   const b=e.target.closest("#qs .opts button");if(!b)return;
-  const det=b.closest("details"), k=det.dataset.k, x=Q.find(y=>y.k===k), a=st[k], v=b.dataset.v;
+  const det=b.closest("details.q"), k=det.dataset.k, x=Q.find(y=>y.k===k), a=st[k], v=b.dataset.v;
   let next=!!b.dataset.nx;
   if(v===""){a.length=0;next=true}
   else if(v!==undefined){const i=a.indexOf(v);if(i>=0)a.splice(i,1);else{a.push(v);while(a.length>(x.multi||1))a.shift();next=!x.multi}}
   apply();
-  if(next){det.open=false;const nx=det.nextElementSibling;if(nx&&nx.matches("details.q"))nx.open=true}
+  if(next){
+    det.open=false;
+    // open the next visible question in the same group; never unfold a closed group for the user
+    let nx=det.nextElementSibling;while(nx&&!(nx.matches("details.q")&&!nx.hidden))nx=nx.matches("h2,details.grp")?null:nx.nextElementSibling;
+    if(!nx&&!det.closest("details.grp")){const all=[...document.querySelectorAll("#qs > details.q")],i=all.indexOf(det);nx=all.slice(i+1).find(d=>!d.hidden)}
+    if(nx)nx.open=true;
+  }
 });
 boxes.forEach(b=>b.addEventListener("change",apply));
 q.addEventListener("input",apply);
-$("reset").addEventListener("click",()=>{for(const k in st)st[k]=[];document.querySelectorAll("details.q").forEach((d,i)=>d.open=!i);apply();keybtn.scrollIntoView({behavior:"smooth",block:"start"})});
+$("reset").addEventListener("click",()=>{for(const k in st)st[k]=[];document.querySelectorAll("details.q").forEach((d,i)=>d.open=!i);document.querySelectorAll("details.grp").forEach(d=>d.open=false);apply();keybtn.scrollIntoView({behavior:"smooth",block:"start"})});
 (function init(){
-  const u=new URLSearchParams(location.search);let any=false;
-  for(const x of Q){const ok=new Set(x.opts.map(o=>o[0]));st[x.k]=(u.get(x.k)||"").split(".").filter(v=>ok.has(v)).slice(0,x.multi||1);if(st[x.k].length)any=true}
-  draw();if(any){const qs=[...document.querySelectorAll("details.q")],first=qs.find(d=>!st[d.dataset.k].length);qs.forEach(d=>d.open=d===first)}
-  showKey(any||u.has("key"));
+  const u=new URLSearchParams(location.search);let anyQ=false;
+  for(const x of Q){const ok=new Set(x.opts.map(o=>o[0]));st[x.k]=(u.get(x.k)||"").split(".").filter(v=>ok.has(v)).slice(0,x.multi||1);if(st[x.k].length)anyQ=true}
+  draw();
+  if(anyQ){
+    const qs=[...document.querySelectorAll("details.q")],first=qs.find(d=>!st[d.dataset.k].length&&!Q.find(y=>y.k===d.dataset.k).need&&!d.closest("details.grp"));qs.forEach(d=>d.open=d===first);
+    document.querySelectorAll("details.grp").forEach(d=>d.open=Q.some(x=>x.g===+d.dataset.g&&st[x.k].length));
+  }
+  showKey(anyQ||u.has("key"));
 })();
 """
 idx_body = f"""    <nav class="crumbs" aria-label="Back">
@@ -550,7 +653,7 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
     <input type="search" id="q" placeholder="Search by name or variety" aria-label="Search species">
     <button type="button" class="keybtn" id="keybtn" aria-expanded="false" aria-controls="key"><span class="lab"><b>Don't know the name?</b><small>Narrow the list by what you can see</small></span><span class="chev" aria-hidden="true"></span></button>
     <section id="key" aria-label="Narrow the list by what you can see" hidden>
-      <p>Answer what you can see, in any order, and skip what you can't. Each answer rules plants out.</p>
+      <p>Answer what you can see, in any order, and skip what you can't. Each answer rules plants out, so a guess can rule out the right one: when in doubt, skip. Two or three sure answers beat ten shaky ones.</p>
       <div id="qs"></div>
       <p class="aside">These answers are first drafts and have not been checked plant by plant. Many entries stand for a whole group, such as "Ceanothus" or "Viburnums", so expect a shortlist more often than a single answer. For a tree, the <a href="/treeid/">Tree ID Field Guide</a> goes further, genus by genus. For a wildflower, the <a href="/wildflowers/">Seasonal Wildflowers</a> key asks about flower shape and petals.</p>
     </section>
@@ -571,6 +674,11 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
     <div id="rescue"></div>
     <ul class="cards" id="list">
 {lis}    </ul>
+    <details class="maybe" id="closebox" hidden><summary id="closesum"></summary>
+      <p>Each of these fits every answer but one. If one answer was a guess, or a plant's details on file are off, the right plant may be here.</p>
+      <ul class="cards keyed" id="close"></ul>
+      <p id="closemore" hidden>Only the first 60 are shown. Skip an answer you aren't sure of to bring more back into the main list.</p>
+    </details>
     <details class="maybe" id="maybebox" hidden><summary id="maybesum"></summary>
       <p>The key has no details on file for these plants yet, so it can't rule them in or out.</p>
       <ul class="cards keyed" id="maybe"></ul>
