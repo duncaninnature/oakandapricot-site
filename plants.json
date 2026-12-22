@@ -18903,7 +18903,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small succulent of rock outcrops with a rosette of narrow, pointed, gray-green leaves and pale yellow flowers finely streaked with red. The Santa Clara Valley dudleya, a rare form that grows only on serpentine in this county, belongs to this species.",
-   "inat": 826
+   "inat": 826,
+   "wf": true
   },
   {
    "slug": "false-solomons-seal",
@@ -19181,7 +19182,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A rare native thistle of serpentine seeps and springs with large, nodding, whitish to pinkish flower heads and spiny, gray-green leaves. The Mount Hamilton thistle, a form centered on the hills of this county, belongs to this species.",
-   "inat": 448
+   "inat": 448,
+   "wf": true
   },
   {
    "slug": "chaparral-pea",
@@ -19214,7 +19216,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A rare, strong-smelling perennial of serpentine seeps and moist chaparral edges in the Santa Cruz Mountains, with leaves of three large leaflets and dense spikes of purple pea flowers.",
-   "inat": 420
+   "inat": 420,
+   "wf": true
   },
   {
    "slug": "sacred-datura",
@@ -19389,7 +19392,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A wiry, much-branched annual of serpentine outcrops with small pale lavender to white flower heads in late summer, when the hills are dry. The local form is a rare plant known almost entirely from this county.",
-   "inat": 330
+   "inat": 330,
+   "wf": true
   },
   {
    "slug": "imbricate-phacelia",

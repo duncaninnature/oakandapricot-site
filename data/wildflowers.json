@@ -1,5 +1,5 @@
 {
- "about": "Traits for the Seasonal Wildflowers key (/wildflowers/). One entry per species; names, family and origin come from plants.json. obs = iNaturalist research-grade observations in Santa Clara County via GBIF (Dec 2026). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Run scripts/build_site.py after editing.",
+ "about": "Traits for the Seasonal Wildflowers key (/wildflowers/). One entry per species; names, family and origin come from plants.json. obs = iNaturalist research-grade observations in Santa Clara County via GBIF (Dec 2026). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Run scripts/build_site.py after editing.",
  "species": [
   {
    "slug": "california-poppy",
@@ -9408,6 +9408,185 @@
    "clue": "A spring bulb of moist, shaded gardens and creek banks with three-angled flower stalks and nodding white bells, each petal marked with a green stripe. The whole plant smells of onion.",
    "life": [
     "p"
+   ]
+  },
+  {
+   "slug": "abrams-liveforever",
+   "obs": 826,
+   "col": [
+    "yellow",
+    "white"
+   ],
+   "tt": "b",
+   "form": [
+    "bell",
+    "open",
+    "cluster"
+   ],
+   "pet": "5",
+   "fs": [
+    "s"
+   ],
+   "lt": [
+    "simple"
+   ],
+   "ls": [
+    "m",
+    "l"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    4,
+    7
+   ],
+   "hab": [
+    "s",
+    "c"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "clue": "A small rosette of narrow, pointed, gray-green succulent leaves wedged into a serpentine rock outcrop, with short stalks of pale yellow, star-like flowers. Narrower-leaved and paler-flowered than canyon liveforever. Rare: look, don't pick.",
+   "life": [
+    "p"
+   ]
+  },
+  {
+   "slug": "fountain-thistle",
+   "obs": 448,
+   "col": [
+    "white",
+    "pink"
+   ],
+   "tt": "0",
+   "form": [
+    "button"
+   ],
+   "pet": null,
+   "fs": [
+    "l"
+   ],
+   "lt": [
+    "toothed",
+    "divided"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    4,
+    10
+   ],
+   "hab": [
+    "s",
+    "m"
+   ],
+   "tex": [
+    "bristly",
+    "hairy"
+   ],
+   "sc": 0,
+   "clue": "A tall thistle of serpentine seeps and springs, with nodding, dull white to pale pink flower heads whose spiny bracts curl back. Rare: look, don't pick.",
+   "life": [
+    "p"
+   ]
+  },
+  {
+   "slug": "loma-prieta-hoita",
+   "obs": 420,
+   "col": [
+    "purple"
+   ],
+   "tt": "0",
+   "form": [
+    "pea",
+    "spike"
+   ],
+   "pet": null,
+   "fs": [
+    "s",
+    "m"
+   ],
+   "lt": [
+    "three"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "mid",
+    "tall"
+   ],
+   "mo": [
+    5,
+    8
+   ],
+   "hab": [
+    "s",
+    "c",
+    "w",
+    "m"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 1,
+   "clue": "A tall, leafy perennial with large leaves of three leaflets and dense, cone-like spikes of purple pea flowers set among broad bracts. Moist spots in serpentine chaparral and woodland. Rare: look, don't pick.",
+   "life": [
+    "p"
+   ]
+  },
+  {
+   "slug": "smooth-lessingia",
+   "obs": 330,
+   "col": [
+    "white",
+    "purple",
+    "pink"
+   ],
+   "tt": "0",
+   "form": [
+    "button",
+    "daisy"
+   ],
+   "pet": null,
+   "fs": [
+    "t",
+    "s"
+   ],
+   "lt": [
+    "simple",
+    "toothed"
+   ],
+   "ls": [
+    "s"
+   ],
+   "ht": [
+    "low",
+    "mid"
+   ],
+   "mo": [
+    7,
+    11
+   ],
+   "hab": [
+    "s",
+    "g"
+   ],
+   "tex": [
+    "smooth"
+   ],
+   "sc": 0,
+   "clue": "A wispy summer annual of bare serpentine, with thread-thin, much-branched stems, tiny leaves and small white to pale lavender flower heads, each at the tip of a hair-like stalk. Rare: look, don't pick.",
+   "life": [
+    "a"
    ]
   }
  ]
