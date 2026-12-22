@@ -115,3 +115,6 @@ Correction, same day: the specimen filed in Drive as *Corymbia citriodora* (OA-S
 
 Later the same day the eight starters became 54 ideas in seven groups (Styles, California wild, Wildlife, Color and scent, The spot, Food and flowers to pick). Each `STARTS` entry is `[group, name, note, answers]`. An idea may carry its own test `m` (for example the Japanese flag, a list of desert genera, or "blooms in winter"): plants that pass are chosen first, and others fill a slot only when none pass. The idea in use is shown above the questions, travels in the link (`i`), survives Swap and Shuffle, and can be dropped.
 
+## Bloom timing
+
+`data/phenology.json` holds monthly flowering counts for each wildflower (research-grade iNaturalist observations in Santa Clara County annotated "Flowers") and `effort`, all verifiable county observations by month. Refresh it with `python3 scripts/fetch_phenology.py --fresh`, then rebuild. The build divides counts by effort and marks as peak the highest month plus adjoining months at 60% of it or more, kept within the listed bloom months (`mo`). No peak is given with fewer than 30 records, fewer than 20 within the peak months, or when the highest month falls outside `mo`.

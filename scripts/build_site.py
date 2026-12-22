@@ -773,10 +773,31 @@ for f in sorted((root / "ethnobotany").glob("*/index.html")):
 wfp = root / "wildflowers" / "index.html"
 wfd = json.loads((root / "data" / "wildflowers.json").read_text())["species"]
 allp = {p["slug"]: p for p in plants if p.get("slug")}
+PHEN = json.loads((root / "data" / "phenology.json").read_text())
+def peak_months(s):
+    """Peak bloom months, or None. See "Bloom timing" in README.md for the rule."""
+    fl = (PHEN["species"].get(s["slug"]) or {}).get("fl")
+    if not fl or sum(fl) < 30:
+        return None
+    rate = [f / e for f, e in zip(fl, PHEN["effort"])]
+    k = max(range(12), key=lambda i: rate[i])
+    listed = [(s["mo"][0] - 1 + i) % 12 for i in range((s["mo"][1] - s["mo"][0]) % 12 + 1)]
+    if k not in listed:
+        return None
+    a = b = k
+    while b - a < 11 and rate[(a - 1) % 12] >= 0.6 * rate[k]:
+        a -= 1
+    while b - a < 11 and rate[(b + 1) % 12] >= 0.6 * rate[k]:
+        b += 1
+    span = {i % 12 for i in range(a, b + 1)}
+    if sum(fl[i] for i in span) < 20:  # too thin to call a peak
+        return None
+    return [m + 1 for m in listed if m in span]
 merged = []
 for s in wfd:
     p = allp[s["slug"]]
-    merged.append({**s, "sci": taxon(p["sci"]) if "×" not in p["sci"] else p["sci"], "common": p["common"], "family": p["family"],
+    pk = peak_months(s)
+    merged.append({**s, **({"pk": pk} if pk else {}), "sci": taxon(p["sci"]) if "×" not in p["sci"] else p["sci"], "common": p["common"], "family": p["family"],
                    "origin": p["origin"], "originText": p["originText"], "ph": 1 if (nat / s["slug"] / "photo.jpg").exists() else 0})
 wt = wfp.read_text()
 wt = re.sub(r"/\*WF\*/.*?/\*END WF\*/", lambda m: "/*WF*/" + json.dumps(merged, ensure_ascii=False, separators=(",", ":")) + "/*END WF*/", wt, flags=re.S)
