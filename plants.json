@@ -18634,7 +18634,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A native vine that sprouts each winter from a huge underground tuber and scrambles over shrubs with ivy-like lobed leaves, coiling tendrils and small cream flowers. Spiny green fruits the size of a golf ball follow in spring.",
-   "inat": 2352
+   "inat": 2352,
+   "wf": true
   },
   {
    "slug": "milkmaids",
@@ -18645,7 +18646,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "One of the first wildflowers of the year, opening four white to pale pink petals in shaded woods from January. The leaves on the stem are divided into three leaflets.",
-   "inat": 1905
+   "inat": 1905,
+   "wf": true
   },
   {
    "slug": "hendersons-shooting-star",
@@ -18656,7 +18658,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "Nodding magenta flowers with swept-back petals and a dark pointed tip, on a bare stalk above a flat rosette of rounded leaves. It blooms in late winter and early spring in oak woodland.",
-   "inat": 1820
+   "inat": 1820,
+   "wf": true
   },
   {
    "slug": "bigberry-manzanita",
@@ -18667,7 +18670,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A tall manzanita of dry chaparral with smooth red-brown bark, pale gray-green leaves and large, sticky berries. It is common on the ridges of the Diablo Range.",
-   "inat": 1783
+   "inat": 1783,
+   "eth": {"page": "manzanita", "label": "berries"}
   },
   {
    "slug": "blue-witch-nightshade",
@@ -18678,7 +18682,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small, soft shrub of oak woodland and chaparral with blue-purple flowers, each with a yellow center ringed by green spots, followed by round green berries. Like other nightshades, it is poisonous.",
-   "inat": 1636
+   "inat": 1636,
+   "wf": true
   },
   {
    "slug": "clay-mariposa-lily",
@@ -18689,7 +18694,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A mariposa lily of heavy clay grassland with white to pale lilac, bowl-shaped flowers, each petal marked inside with a dark red blotch and a yellow band. It blooms in late spring as the grass dries.",
-   "inat": 1584
+   "inat": 1584,
+   "wf": true
   },
   {
    "slug": "golden-yarrow",
@@ -18700,7 +18706,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A low, woolly-stemmed shrublet of dry slopes with tight, flat-topped clusters of small golden-yellow flower heads in late spring and summer. The leaves are small and deeply lobed.",
-   "inat": 1575
+   "inat": 1575,
+   "wf": true
   },
   {
    "slug": "goldback-fern",
@@ -18733,7 +18740,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A broadleaf evergreen tree with smooth, peeling red-orange bark, thick glossy leaves, clusters of white urn-shaped flowers and orange-red berries. It grows on wooded slopes of the Santa Cruz Mountains.",
-   "inat": 1411
+   "inat": 1411,
+   "eth": {"page": "madrone", "label": "berries"}
   },
   {
    "slug": "chaparral-clematis",
@@ -18755,7 +18763,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A common woodland plant with maple-like, toothed leaves and small yellow button flower heads on branching stems in spring. The seeds are small burs that stick to socks.",
-   "inat": 1260
+   "inat": 1260,
+   "wf": true
   },
   {
    "slug": "pink-honeysuckle",
@@ -18810,7 +18819,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small woodland plant with a single whorl of oval leaves at the top of a thin stem and one or more pink, star-shaped flowers on thread-like stalks above it.",
-   "inat": 984
+   "inat": 984,
+   "wf": true
   },
   {
    "slug": "bristly-jewelflower",
@@ -18821,7 +18831,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "An annual of serpentine and rocky slopes with bristly stems and small urn-shaped flowers of purple, lavender or white along one side of the stalk, followed by long narrow pods. Several rare local forms grow only in this region.",
-   "inat": 983
+   "inat": 983,
+   "wf": true
   },
   {
    "slug": "pacific-pea",
@@ -18832,7 +18843,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A native perennial sweet pea that climbs through shrubs by tendrils, with clusters of pink to lavender pea flowers in spring.",
-   "inat": 953
+   "inat": 953,
+   "wf": true
   },
   {
    "slug": "hillside-woodland-star",
@@ -18843,7 +18855,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A slender spring wildflower of shaded banks with white flowers whose five petals are cut into narrow lobes, spaced along a thin, sticky stalk above rounded basal leaves.",
-   "inat": 867
+   "inat": 867,
+   "wf": true
   },
   {
    "slug": "purple-sanicle",
@@ -18854,7 +18867,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A grassland sanicle with tight, dark maroon-purple balls of tiny flowers on branching stalks in spring, above deeply cut leaves that are often purple-tinged.",
-   "inat": 858
+   "inat": 858,
+   "wf": true
   },
   {
    "slug": "yerba-santa",
@@ -18865,7 +18879,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A leathery-leaved shrub of dry chaparral slopes with narrow, toothed, sticky dark leaves and clusters of pale lavender to white funnel flowers in late spring. Older leaves are often blackened by sooty mold.",
-   "inat": 835
+   "inat": 835,
+   "eth": {"page": "yerba-santa", "label": "leaves for tea"}
   },
   {
    "slug": "jeweled-onion",
@@ -18876,7 +18891,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small native onion of serpentine and clay slopes with a dense, rounded head of bright rose-pink flowers on a leafless stalk in spring. The whole plant smells of onion.",
-   "inat": 833
+   "inat": 833,
+   "wf": true
   },
   {
    "slug": "abrams-liveforever",
@@ -18898,7 +18914,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A woodland perennial with arching, unbranched stems lined with broad, pleated leaves and a fluffy plume of tiny white flowers at the tip in spring, followed by red-speckled berries.",
-   "inat": 814
+   "inat": 814,
+   "wf": true
   },
   {
    "slug": "california-gilia",
@@ -18909,7 +18926,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "An annual with finely divided, feathery leaves and blue-violet flowers in fan-shaped clusters or dense heads on slender stems in spring.",
-   "inat": 813
+   "inat": 813,
+   "wf": true
   },
   {
    "slug": "turkey-mullein",
@@ -18931,7 +18949,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A showy annual of rocky Diablo Range slopes with large, satiny golden-yellow flowers, orange-red at the center, and a brush of long stamens. The rough leaves cling to clothing.",
-   "inat": 758
+   "inat": 758,
+   "wf": true
   },
   {
    "slug": "cobweb-thistle",
@@ -18942,7 +18961,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A native thistle with gray, woolly stems and flower heads wrapped in white cobwebby hairs, topped with red to purple-pink florets. Unlike the weedy thistles, it grows as scattered single plants.",
-   "inat": 750
+   "inat": 750,
+   "wf": true
   },
   {
    "slug": "buckbrush",
@@ -18964,7 +18984,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A manzanita of the Santa Cruz Mountains that resprouts from a woody burl at its base, with bristly twigs, red bark and bright green leaves.",
-   "inat": 724
+   "inat": 724,
+   "eth": {"page": "manzanita", "label": "berries"}
   },
   {
    "slug": "red-larkspur",
@@ -18975,7 +18996,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A larkspur of shaded, rocky banks with scarlet to orange-red flowers, each with a long backward-pointing spur, on thin stalks in spring.",
-   "inat": 692
+   "inat": 692,
+   "wf": true
   },
   {
    "slug": "western-hearts-ease",
@@ -18986,7 +19008,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A woodland violet with white flowers whose two upper petals are deep purple on the back and whose side petals carry a purple eye-spot.",
-   "inat": 656
+   "inat": 656,
+   "wf": true
   },
   {
    "slug": "california-plantain",
@@ -19008,7 +19031,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A coarse perennial with big, glossy, upright leaves like a mule's ears and large yellow sunflower-like heads tucked among them in early spring.",
-   "inat": 635
+   "inat": 635,
+   "wf": true
   },
   {
    "slug": "oceanspray",
@@ -19030,7 +19054,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A fleshy, blue-green, mat-forming plant of salty or alkaline ground, with small white flowers in coiled double rows like a scorpion's tail.",
-   "inat": 613
+   "inat": 613,
+   "wf": true
   },
   {
    "slug": "california-everlasting",
@@ -19041,7 +19066,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A biennial with sticky green leaves that smell of maple syrup or citrus when rubbed, topped by clusters of papery, pearly white flower heads in late spring and summer.",
-   "inat": 587
+   "inat": 587,
+   "wf": true
   },
   {
    "slug": "hillside-gooseberry",
@@ -19052,7 +19078,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A spiny, deciduous gooseberry that leafs out and flowers in midwinter, with small hanging flowers whose maroon sepals fold back from white petals. The red berries are covered in bristles.",
-   "inat": 555
+   "inat": 555,
+   "eth": {"page": "wild-currants", "label": "berries"}
   },
   {
    "slug": "spiny-redberry",
@@ -19074,7 +19101,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A succulent of shaded rock faces and canyon walls with a flat rosette of broad, pointed gray-green leaves and red to orange-yellow flowers on reddish stalks in late spring.",
-   "inat": 520
+   "inat": 520,
+   "wf": true
   },
   {
    "slug": "hairy-ceanothus",
@@ -19096,7 +19124,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "One of the first shrubs to leaf out, in midwinter, with soft green leaves that smell like cucumber when crushed and hanging clusters of small white flowers. Small plum-like fruits ripen from orange to blue-black.",
-   "inat": 497
+   "inat": 497,
+   "eth": {"page": "osoberry", "label": "fruit"}
   },
   {
    "slug": "shining-peppergrass",
@@ -19140,7 +19169,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small perennial of mossy, shaded banks with a flat rosette of oval, toothed leaves and a reddish, hairy stalk carrying a loose spray of small white flowers in early spring.",
-   "inat": 455
+   "inat": 455,
+   "wf": true
   },
   {
    "slug": "fountain-thistle",
@@ -19195,7 +19225,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A sprawling, gray-green perennial of roadsides and dry washes with huge white trumpet flowers that open in the evening and spiny, nodding seed pods. Every part of the plant is poisonous.",
-   "inat": 419
+   "inat": 419,
+   "wf": true
   },
   {
    "slug": "california-larkspur",
@@ -19206,7 +19237,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A very tall larkspur of moist, brushy slopes, with a dense spike of small, fuzzy, greenish-white to pale lavender flowers on a stalk that can stand above head height.",
-   "inat": 418
+   "inat": 418,
+   "wf": true
   },
   {
    "slug": "california-nutmeg",
@@ -19217,7 +19249,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "An uncommon conifer of shaded canyons with flat, glossy, dark green needles that end in a sharp point, and olive-like green fruits streaked with purple. Crushed needles have a strong, pungent smell.",
-   "inat": 412
+   "inat": 412,
+   "key": {"g": "Conifers", "sp": "to"}
   },
   {
    "slug": "chaparral-currant",
@@ -19228,7 +19261,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A thornless currant of dry slopes with rough, fuzzy, scented leaves and hanging clusters of pink flowers that open from fall through winter, when little else is in bloom.",
-   "inat": 410
+   "inat": 410,
+   "eth": {"page": "wild-currants", "label": "berries"}
   },
   {
    "slug": "cardinal-catchfly",
@@ -19239,7 +19273,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A woodland wildflower with brilliant scarlet flowers whose five petals are each slashed into four narrow lobes, on weak, sticky stems in late spring.",
-   "inat": 401
+   "inat": 401,
+   "wf": true
   },
   {
    "slug": "woodland-monolopia",
@@ -19250,7 +19285,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A slender annual with woolly gray stems and bright yellow daisies that can color whole slopes of burned or open chaparral and serpentine in spring.",
-   "inat": 391
+   "inat": 391,
+   "wf": true
   },
   {
    "slug": "alkali-heath",
@@ -19272,7 +19308,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A thread-stemmed annual of serpentine grassland with tiny needle-like leaves in whorls and small pink-lavender flowers with a yellow throat.",
-   "inat": 376
+   "inat": 376,
+   "wf": true
   },
   {
    "slug": "western-sword-fern",
@@ -19316,7 +19353,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "One of several small, bristly popcorn flowers of dry slopes, with tiny white flowers along a stem tip that uncoils as they open.",
-   "inat": 363
+   "inat": 363,
+   "wf": true
   },
   {
    "slug": "butterfly-mariposa-lily",
@@ -19327,7 +19365,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A mariposa lily of open, dry slopes with bowl-shaped flowers of white, pink, lilac or deep red. Each petal is marked with a dark blotch and a second, paler one above it.",
-   "inat": 360
+   "inat": 360,
+   "wf": true
   },
   {
    "slug": "western-vervain",
@@ -19338,7 +19377,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A sprawling, hairy perennial of roadsides, creek beds and disturbed ground with coarsely toothed leaves and slender spikes of tiny purple flowers that open a few at a time.",
-   "inat": 334
+   "inat": 334,
+   "wf": true
   },
   {
    "slug": "smooth-lessingia",
@@ -19360,7 +19400,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A bristly perennial of rocky slopes with gray-green leaves, lobed at the base, and dense coils of small white flowers with long, protruding stamens.",
-   "inat": 329
+   "inat": 329,
+   "wf": true
   },
   {
    "slug": "elk-clover",
@@ -19382,7 +19423,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small bulb plant of grassland and alkaline flats with an open cluster of little greenish-white, star-shaped flowers, each petal with a green or brown midvein. It looks like a wild onion but has no onion smell.",
-   "inat": 326
+   "inat": 326,
+   "wf": true
   },
   {
    "slug": "hookers-fairy-bells",
@@ -19393,7 +19435,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A branching woodland perennial whose creamy green bell flowers hang hidden beneath the tips of its broad, pointed leaves, followed by orange-red berries.",
-   "inat": 323
+   "inat": 323,
+   "wf": true
   },
   {
    "slug": "star-solomons-seal",
@@ -19404,7 +19447,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "Smaller and narrower-leaved than false Solomon's seal, with a short, zigzag cluster of a few white, star-shaped flowers at the stem tip and berries striped dark red or black.",
-   "inat": 322
+   "inat": 322,
+   "wf": true
   },
   {
    "slug": "giant-horsetail",
@@ -19426,7 +19470,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A low perennial of dry, rocky slopes with gray, finely dissected, parsley-like leaves and flat-topped clusters of small whitish flowers in early spring, followed by flat, woolly seeds.",
-   "inat": 319
+   "inat": 319,
+   "wf": true
   },
   {
    "slug": "variable-linanthus",
@@ -19437,7 +19482,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small annual with tufts of needle-like leaves and flowers on very long, thread-like tubes, in white, yellow, pink or lavender, often mixed in one patch.",
-   "inat": 316
+   "inat": 316,
+   "wf": true
   },
   {
    "slug": "thimbleberry",
@@ -19448,7 +19494,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A thornless bramble of moist, shaded woods with large, soft, maple-shaped leaves, big white flowers with crinkled petals and flattened red fruits like a raspberry.",
-   "inat": 304
+   "inat": 304,
+   "eth": {"page": "thimbleberry", "label": "berries"}
   },
   {
    "slug": "woodland-tidytips",
@@ -19459,7 +19506,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A sticky, dark-glandular annual daisy with yellow rays, sometimes paler at the tips, on slopes and in woodland openings in spring.",
-   "inat": 293
+   "inat": 293,
+   "wf": true
   },
   {
    "slug": "giant-chain-fern",
@@ -19481,7 +19529,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A creekside perennial with winged stems and odd flower heads: a round yellow-brown ball with only a small skirt of turned-down yellow rays, on long bare stalks.",
-   "inat": 276
+   "inat": 276,
+   "wf": true
   },
   {
    "slug": "salt-marsh-dodder",
@@ -19503,7 +19552,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A sticky, strongly scented annual with small lemon-yellow daisies that open in the evening and close by midday.",
-   "inat": 259
+   "inat": 259,
+   "wf": true
   },
   {
    "slug": "wiry-snapdragon",
@@ -19514,7 +19564,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A thin, clambering annual snapdragon of rocky, often serpentine slopes that hooks itself through other plants with twining branchlets, bearing small lavender, purple-veined flowers.",
-   "inat": 253
+   "inat": 253,
+   "wf": true
   },
   {
    "slug": "large-flowered-agoseris",
@@ -19525,7 +19576,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A native dandelion relative with a single large yellow head on a tall, leafless, milky-sapped stalk, followed by a big, soft seed ball.",
-   "inat": 251
+   "inat": 251,
+   "wf": true
   },
   {
    "slug": "wood-rose",
@@ -19536,7 +19588,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A slender rose of shaded forest with thin, bristly stems, small pink flowers and small, smooth red hips that shed their sepals as they ripen.",
-   "inat": 244
+   "inat": 244,
+   "eth": {"page": "california-rose", "label": "hips"}
   },
   {
    "slug": "sticky-calycadenia",
@@ -19547,7 +19600,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A late-season tarweed of dry grassland and serpentine with narrow leaves tipped by tack-shaped glands and white to pinkish flower heads whose rays are deeply three-lobed.",
-   "inat": 235
+   "inat": 235,
+   "wf": true
   },
   {
    "slug": "striped-coralroot",
@@ -19558,7 +19612,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A leafless orchid of deep forest shade that lives on fungi, sending up a pinkish-brown stalk of nodding flowers striped in dark red.",
-   "inat": 231
+   "inat": 231,
+   "wf": true
   },
   {
    "slug": "kelloggs-yampah",
@@ -19569,7 +19624,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A slender, summer-blooming perennial of grassland with a few grass-like leaf segments and flat-topped clusters of tiny white flowers on tall, bare stems.",
-   "inat": 225
+   "inat": 225,
+   "wf": true
   },
   {
    "slug": "cow-parsnip",
@@ -19580,7 +19636,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "The largest native member of the carrot family here, with huge three-part, maple-like leaves and flat clusters of white flowers the size of a dinner plate on thick, hollow, hairy stems.",
-   "inat": 224
+   "inat": 224,
+   "wf": true
   },
   {
    "slug": "golden-eardrops",
@@ -19591,7 +19648,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A tall, blue-gray perennial with ferny leaves and spikes of golden-yellow, heart-shaped flowers, appearing mostly in the first years after a chaparral fire.",
-   "inat": 224
+   "inat": 224,
+   "wf": true
   },
   {
    "slug": "climbing-bedstraw",
@@ -19624,7 +19682,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A gumplant of grassy hills whose yellow daisy buds are capped with a blob of sticky white resin. The stems are often reddish and hairy.",
-   "inat": 215
+   "inat": 215,
+   "wf": true
   },
   {
    "slug": "five-finger-fern",
@@ -19657,7 +19716,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A single-stemmed biennial of rocky slopes with a rounded head of fragrant, four-petaled flowers in orange to yellow, followed by long, thin, upright pods.",
-   "inat": 201
+   "inat": 201,
+   "wf": true
   },
   {
    "slug": "rough-cocklebur",
@@ -19690,7 +19750,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A very spiny, nearly evergreen gooseberry with glossy leaves and rows of hanging, bright red, fuchsia-like flowers with long stamens in winter and spring.",
-   "inat": 195
+   "inat": 195,
+   "eth": {"page": "wild-currants", "label": "berries"}
   },
   {
    "slug": "bowl-tubed-iris",
@@ -19701,7 +19762,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A low native iris of open woodland and grassy slopes with narrow leaves and flowers from deep violet to cream or yellow, carried on a very long, slender floral tube that stands in for a stem.",
-   "inat": 194
+   "inat": 194,
+   "wf": true
   },
   {
    "slug": "mule-fat",
@@ -19723,7 +19785,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A very small spring annual with opposite lower leaves and tiny, bright pink flowers with a yellow throat, each petal notched at the tip.",
-   "inat": 192
+   "inat": 192,
+   "wf": true
   },
   {
    "slug": "telegraph-weed",
@@ -19734,7 +19797,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A tall, single-stemmed, sticky and strongly scented plant of roadsides and sandy lots, topped with yellow daisies from summer into winter.",
-   "inat": 190
+   "inat": 190,
+   "wf": true
   },
   {
    "slug": "hillside-morning-glory",
@@ -19745,7 +19809,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A low, woolly, gray morning glory of serpentine grassland that barely trails, with wavy-edged, kidney-shaped leaves and white funnel flowers.",
-   "inat": 190
+   "inat": 190,
+   "wf": true
   },
   {
    "slug": "dannys-skullcap",
@@ -19756,7 +19821,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small perennial of woodland and chaparral edges with soft, hairy, opposite leaves and paired, deep blue-violet, two-lipped flowers that all face the same way.",
-   "inat": 188
+   "inat": 188,
+   "wf": true
   },
   {
    "slug": "scarlet-monkeyflower",
@@ -19767,7 +19833,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A streamside monkeyflower with sticky, toothed, bright green leaves and scarlet flowers whose upper petals arch forward and lower ones sweep back.",
-   "inat": 187
+   "inat": 187,
+   "wf": true
   },
   {
    "slug": "california-tea",
@@ -19778,7 +19845,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A woodland perennial with leaves of three pointed, gland-dotted leaflets that smell strongly when crushed, and short, dense clusters of cream to yellowish pea flowers.",
-   "inat": 181
+   "inat": 181,
+   "wf": true
   },
   {
    "slug": "cream-sacs",
@@ -19789,7 +19857,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "An annual owl's clover of grassy slopes whose flowers are rows of inflated cream to pale yellow pouches along the spike.",
-   "inat": 179
+   "inat": 179,
+   "wf": true
   },
   {
    "slug": "sand-fringepod",
@@ -19811,7 +19880,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A prickly, sticky little annual of drying mud and compacted ground with a strong skunk smell and heads of small, deep blue-violet flowers.",
-   "inat": 171
+   "inat": 171,
+   "wf": true
   },
   {
    "slug": "fringed-checkerbloom",
@@ -19822,7 +19892,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "An annual checkerbloom of grassland and clay flats with satiny pink flowers, often darker at the center, and deeply divided upper leaves fringed with bristly hairs.",
-   "inat": 163
+   "inat": 163,
+   "wf": true
   },
   {
    "slug": "western-goldenrod",
@@ -19833,7 +19904,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A tall, leafy perennial of creek banks and marsh edges that spreads into dense stands, with narrow willow-like leaves and flat-topped clusters of small yellow flower heads in late summer and fall.",
-   "inat": 162
+   "inat": 162,
+   "wf": true
   },
   {
    "slug": "gypsum-spring-beauty",
@@ -19844,7 +19916,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small, fleshy relative of miner's lettuce found on serpentine and rocky slopes, with very narrow basal leaves, a pair of stem leaves joined on one side, and pink-striped flowers.",
-   "inat": 161
+   "inat": 161,
+   "wf": true
   },
   {
    "slug": "san-francisco-wallflower",
@@ -19855,7 +19928,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A rare wallflower of serpentine and rocky grassland with cream to pale yellow, four-petaled flowers in rounded clusters.",
-   "inat": 160
+   "inat": 160,
+   "wf": true
   },
   {
    "slug": "oak-mistletoe",
@@ -19899,7 +19973,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A sprawling milkweed of dry, grassy slopes, densely covered in white wool, with drooping clusters of deep maroon-purple flowers in spring. Its stems bleed milky sap.",
-   "inat": 142
+   "inat": 142,
+   "wf": true
   },
   {
    "slug": "ookow",
@@ -19910,7 +19985,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A grassland bulb with a tight, rounded head of blue-violet flowers at the top of a tall, wiry, often twisting stalk in late spring.",
-   "inat": 133
+   "inat": 133,
+   "wf": true
   },
   {
    "slug": "pickleweed",
@@ -19932,7 +20008,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small, strongly scented annual mint of rocky slopes and serpentine talus in the Diablo Range, with spine-edged bracts and white flowers tinged with pink or lavender.",
-   "inat": 126
+   "inat": 126,
+   "wf": true
   },
   {
    "slug": "fairy-fans",
@@ -19943,7 +20020,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A low annual of dry, rocky Diablo Range slopes with large, fragrant pink flowers whose four petals are each cut into three lobes, the middle one long and narrow.",
-   "inat": 125
+   "inat": 125,
+   "wf": true
   },
   {
    "slug": "hollyleaf-redberry",
@@ -19976,7 +20054,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A bulb of seasonally wet meadows with an open, rounded cluster of white, bowl-shaped flowers, each petal with a green midvein, on a bare stalk in late spring.",
-   "inat": 121
+   "inat": 121,
+   "wf": true
   },
   {
    "slug": "fendlers-meadow-rue",
@@ -20009,7 +20088,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A plant of wet, shaded creek banks that sends up thick stalks of pinkish-white flower heads in late winter, before its very large, deeply lobed leaves unfold.",
-   "inat": 115
+   "inat": 115,
+   "wf": true
   },
   {
    "slug": "fetid-adders-tongue",
@@ -20020,7 +20100,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A small lily of redwood forest floors that blooms in midwinter, with two broad, glossy, brown-mottled leaves and thin-stalked, green and maroon striped flowers that smell unpleasant.",
-   "inat": 112
+   "inat": 112,
+   "wf": true
   },
   {
    "slug": "ponderosa-pine",
@@ -20031,7 +20112,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A tall pine with long needles in bundles of three and thick bark that breaks into broad, yellow-orange plates on old trees. In this county it grows in scattered stands in the Santa Cruz Mountains and on high Diablo Range ridges.",
-   "inat": 108
+   "inat": 108,
+   "key": {"g": "Pines", "sp": "po"}
   },
   {
    "slug": "pacific-trillium",
@@ -20042,7 +20124,8 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A wildflower of redwood and mixed forest with three broad leaves in a whorl and a single stalked flower of three white petals that turn pink and then purple as they age.",
-   "inat": 104
+   "inat": 104,
+   "wf": true
   },
   {
    "slug": "horehound",
@@ -20053,7 +20136,9 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A gray, woolly, wrinkled-leaved mint of pastures and dry roadsides with whorls of small white flowers whose dry cups become clinging burs.",
-   "inat": 1476
+   "inat": 1476,
+   "eth": {"page": "horehound", "label": "leaves for tea"},
+   "wf": true
   },
   {
    "slug": "english-plantain",
@@ -20064,7 +20149,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A lawn and roadside weed with a rosette of narrow, strongly ribbed leaves and short, dark flower heads on tall, wiry stalks, ringed with white stamens.",
-   "inat": 1292
+   "inat": 1292,
+   "eth": {"page": "plantains", "label": "leaves"}
   },
   {
    "slug": "whitestem-filaree",
@@ -20075,7 +20161,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A filaree with once-divided leaves of broad, toothed leaflets, small pink flowers and long, beak-like seed pods. It is larger and coarser than redstem filaree.",
-   "inat": 1263
+   "inat": 1263,
+   "wf": true
   },
   {
    "slug": "longbeak-filaree",
@@ -20086,7 +20173,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A grassland filaree with deeply lobed leaves, lavender flowers veined in purple, and very long seed beaks, four inches or more, that coil like a corkscrew as they dry.",
-   "inat": 1164
+   "inat": 1164,
+   "wf": true
   },
   {
    "slug": "stinkwort",
@@ -20097,7 +20185,8 @@
    "origin": "invasive",
    "originText": "Invasive",
    "summary": "A sticky, strong-smelling annual that turns roadsides and vacant lots into green, bushy pyramids in late summer, with many small yellow flower heads in fall. It has spread quickly across the county.",
-   "inat": 1163
+   "inat": 1163,
+   "wf": true
   },
   {
    "slug": "common-vetch",
@@ -20108,7 +20197,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A climbing annual vetch with tendril-tipped leaves and magenta-pink pea flowers, one or two together in the leaf joints.",
-   "inat": 1094
+   "inat": 1094,
+   "wf": true
   },
   {
    "slug": "english-daisy",
@@ -20119,7 +20209,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "The small lawn daisy: a flat rosette of spoon-shaped leaves with white, often pink-tipped daisies on short bare stalks, flowering in moist turf for much of the year.",
-   "inat": 1064
+   "inat": 1064,
+   "wf": true
   },
   {
    "slug": "bristly-oxtongue",
@@ -20130,7 +20221,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A coarse weed whose leaves are covered in pale blisters, each tipped with a stiff bristle, and whose yellow dandelion-like heads sit inside large, spiny, heart-shaped bracts.",
-   "inat": 1062
+   "inat": 1062,
+   "wf": true
   },
   {
    "slug": "fullers-teasel",
@@ -20141,7 +20233,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A tall, prickly biennial of damp roadsides and fields, with paired leaves that join in a cup around the stem and egg-shaped, spiny flower heads that stand dry through winter.",
-   "inat": 875
+   "inat": 875,
+   "wf": true
   },
   {
    "slug": "cutleaf-geranium",
@@ -20152,7 +20245,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A small, hairy annual geranium with round leaves cut almost to the center into narrow lobes, and small magenta-pink flowers with notched petals.",
-   "inat": 855
+   "inat": 855,
+   "wf": true
   },
   {
    "slug": "foxtail-barley",
@@ -20174,7 +20268,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "An upright annual with three-part, toothed leaflets and slender spikes of very small yellow pea flowers. The plant smells sweet as it dries.",
-   "inat": 754
+   "inat": 754,
+   "wf": true
   },
   {
    "slug": "persian-speedwell",
@@ -20185,7 +20280,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A sprawling winter weed of garden beds and lawns with small, sky-blue, four-petaled flowers, striped darker and white at the center, on thread-like stalks.",
-   "inat": 744
+   "inat": 744,
+   "wf": true
   },
   {
    "slug": "purple-salsify",
@@ -20196,7 +20292,9 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A grass-leaved biennial with purple flower heads that open in the morning, framed by longer green bracts, followed by a tan seed ball the size of a fist.",
-   "inat": 729
+   "inat": 729,
+   "eth": {"page": "purple-salsify", "label": "roots and shoots"},
+   "wf": true
   },
   {
    "slug": "petty-spurge",
@@ -20218,7 +20316,9 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A tall annual mallow of roadsides and field edges with rounded, shallowly lobed leaves and pink flowers with darker veins and notched petals.",
-   "inat": 647
+   "inat": 647,
+   "eth": {"page": "cheeseweed-mallow", "label": "greens"},
+   "wf": true
   },
   {
    "slug": "perennial-pepperweed",
@@ -20229,7 +20329,8 @@
    "origin": "invasive",
    "originText": "Invasive",
    "summary": "A tall, invasive perennial of marsh edges, creek banks and wet ditches that spreads by its roots into dense stands, with waxy gray-green leaves and frothy masses of tiny white flowers in early summer.",
-   "inat": 633
+   "inat": 633,
+   "wf": true
   },
   {
    "slug": "white-clover",
@@ -20240,7 +20341,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "The creeping lawn clover, with three leaflets usually marked by a pale chevron and round white flower heads on bare stalks. Its stems root as they spread.",
-   "inat": 563
+   "inat": 563,
+   "wf": true
   },
   {
    "slug": "italian-arum",
@@ -20262,7 +20364,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A soft, hairy lawn and path weed with rounded, shallowly lobed leaves and small pink flowers whose petals are deeply notched.",
-   "inat": 542
+   "inat": 542,
+   "wf": true
   },
   {
    "slug": "french-broom",
@@ -20295,7 +20398,9 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A small winter weed with a rosette of lobed leaves and a thin stalk of tiny white flowers, followed by flat, heart-shaped seed pods.",
-   "inat": 505
+   "inat": 505,
+   "eth": {"page": "shepherds-purse", "label": "greens"},
+   "wf": true
   },
   {
    "slug": "cleavers",
@@ -20317,7 +20422,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A tall roadside weed with milky sap, a row of prickles along the underside of each leaf's midrib, and many small pale yellow flower heads in summer.",
-   "inat": 476
+   "inat": 476,
+   "wf": true
   },
   {
    "slug": "spanish-broom",
@@ -20339,7 +20445,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A small winter annual of garden beds with scalloped upper leaves that clasp the square stem and slender, hooded, pink-purple flowers standing above them.",
-   "inat": 434
+   "inat": 434,
+   "wf": true
   },
   {
    "slug": "little-robin",
@@ -20350,7 +20457,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A shade-loving annual geranium with red-tinged stems, finely divided, strong-smelling leaves and small bright pink flowers with yellow pollen.",
-   "inat": 422
+   "inat": 422,
+   "wf": true
   },
   {
    "slug": "common-groundsel",
@@ -20361,7 +20469,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A small, fleshy-stemmed annual weed of beds and pots whose yellow flower heads never open into daisies and quickly turn to white fluff.",
-   "inat": 411
+   "inat": 411,
+   "wf": true
   },
   {
    "slug": "broadleaf-plantain",
@@ -20372,7 +20481,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A flat rosette of broad, oval, strongly ribbed leaves in lawns, paths and compacted wet soil, with narrow green flower spikes like rat tails.",
-   "inat": 402
+   "inat": 402,
+   "eth": {"page": "plantains", "label": "leaves"}
   },
   {
    "slug": "smilo-grass",
@@ -20394,7 +20504,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A tall, branching biennial of roadsides and creek gravel with three-part leaves and long, slender spikes of small white, sweet-scented pea flowers.",
-   "inat": 325
+   "inat": 325,
+   "wf": true
   },
   {
    "slug": "naked-ladies",
@@ -20405,7 +20516,8 @@
    "origin": "naturalized",
    "originText": "Naturalized (South Africa)",
    "summary": "A bulb from South Africa that persists for decades around old homesites and roadsides. Clusters of large, fragrant pink trumpets rise on bare stalks in late summer, long after the strap leaves have died back.",
-   "inat": 324
+   "inat": 324,
+   "wf": true
   },
   {
    "slug": "tree-tobacco",
@@ -20427,7 +20539,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A small annual of grassy places with ferny leaves and tiny white flowers, named for its seed pods: clusters of straight, needle-like beaks up to three inches long.",
-   "inat": 319
+   "inat": 319,
+   "wf": true
   },
   {
    "slug": "field-hedge-parsley",
@@ -20438,7 +20551,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A wiry annual of shaded trails and woodland edges with ferny leaves and small white flower clusters, followed by small oval burs that coat socks and dog fur in summer.",
-   "inat": 317
+   "inat": 317,
+   "wf": true
   },
   {
    "slug": "broad-leaved-helleborine",
@@ -20449,7 +20563,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A European orchid that has naturalized in shaded gardens and woods, with pleated leaves up the stem and a one-sided spike of small greenish flowers tinged with pink or purple.",
-   "inat": 311
+   "inat": 311,
+   "wf": true
   },
   {
    "slug": "field-madder",
@@ -20460,7 +20575,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A tiny, mat-forming annual of lawns and thin grassland with whorls of small pointed leaves and clusters of minute pink-lavender, four-lobed flowers.",
-   "inat": 303
+   "inat": 303,
+   "wf": true
   },
   {
    "slug": "broadleaf-forget-me-not",
@@ -20471,7 +20587,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A soft, hairy perennial of shaded creek banks and forest trails with clear blue flowers, yellow at the center, on coiled stems that straighten as they bloom.",
-   "inat": 298
+   "inat": 298,
+   "wf": true
   },
   {
    "slug": "shortpod-mustard",
@@ -20482,7 +20599,9 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A gray-green, wiry-branched mustard of roadsides that flowers through summer and fall, long after other mustards have dried, with small pale yellow flowers and short pods pressed against the stem.",
-   "inat": 293
+   "inat": 293,
+   "eth": {"page": "black-mustard", "label": "greens"},
+   "wf": true
   },
   {
    "slug": "field-marigold",
@@ -20493,7 +20612,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A sprawling winter annual with small, yellow to orange daisies and curled, spiny, worm-like seeds.",
-   "inat": 293
+   "inat": 293,
+   "wf": true
   },
   {
    "slug": "pennyroyal",
@@ -20504,7 +20624,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A strongly scented creeping mint of seasonally wet ground, pond edges and swales, with small leaves and dense, ball-shaped whorls of lavender flowers stacked up the stem.",
-   "inat": 285
+   "inat": 285,
+   "wf": true
   },
   {
    "slug": "perennial-sweet-pea",
@@ -20515,7 +20636,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A vigorous, long-lived vine of roadsides and fences with winged stems, paired leaflets and clusters of large magenta, pink or white pea flowers that have no scent.",
-   "inat": 274
+   "inat": 274,
+   "wf": true
   },
   {
    "slug": "mediterranean-lineseed",
@@ -20526,7 +20648,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "An upright, sticky annual of grassland with a four-sided spike of two-lipped flowers, white marked with pink or yellow.",
-   "inat": 234
+   "inat": 234,
+   "wf": true
   },
   {
    "slug": "silver-wattle",
@@ -20548,7 +20671,9 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "Like common sow thistle but with glossy, stiff leaves edged in sharper prickles, whose bases curl into rounded ears around the stem.",
-   "inat": 214
+   "inat": 214,
+   "eth": {"page": "sow-thistle", "label": "greens"},
+   "wf": true
   },
   {
    "slug": "purple-star-thistle",
@@ -20559,7 +20684,8 @@
    "origin": "invasive",
    "originText": "Invasive",
    "summary": "An invasive, mound-forming thistle of pastures and roadsides with purple flower heads armed with long, stiff, straw-colored spines.",
-   "inat": 209
+   "inat": 209,
+   "wf": true
   },
   {
    "slug": "bull-mallow",
@@ -20570,7 +20696,9 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A common mallow of roadsides and gardens, very like cheeseweed but with larger pink to lavender flowers, about half an inch across.",
-   "inat": 209
+   "inat": 209,
+   "eth": {"page": "cheeseweed-mallow", "label": "greens"},
+   "wf": true
   },
   {
    "slug": "patersons-curse",
@@ -20581,7 +20709,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A bristly annual or biennial with a broad rosette of veined leaves and showy, funnel-shaped flowers that open pink and turn blue-purple.",
-   "inat": 201
+   "inat": 201,
+   "wf": true
   },
   {
    "slug": "artichoke-thistle",
@@ -20592,7 +20721,9 @@
    "origin": "invasive",
    "originText": "Invasive",
    "summary": "The wild form of the garden artichoke: a huge, silver-gray, fiercely spiny thistle of grazed hills, with purple flower heads the size of a fist. It is invasive in grassland.",
-   "inat": 199
+   "inat": 199,
+   "eth": {"page": "artichoke-thistle", "label": "stalks and buds"},
+   "wf": true
   },
   {
    "slug": "harding-grass",
@@ -20625,7 +20756,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A small annual nettle of gardens and orchards with deeply toothed leaves. It stings on contact like its larger relative.",
-   "inat": 191
+   "inat": 191,
+   "eth": {"page": "stinging-nettle", "label": "greens"}
   },
   {
    "slug": "watercress",
@@ -20636,7 +20768,9 @@
    "origin": "native",
    "originText": "Native",
    "summary": "A floating or creeping perennial of springs and slow, clear streams with glossy leaves divided into rounded leaflets and small clusters of white, four-petaled flowers.",
-   "inat": 186
+   "inat": 186,
+   "eth": {"page": "watercress", "label": "greens"},
+   "wf": true
   },
   {
    "slug": "slenderleaf-iceplant",
@@ -20658,7 +20792,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A creeping weed of pots, lawns and pavement cracks with small clover-like leaves, often purplish, small yellow flowers and upright pods that shoot out their seeds when touched.",
-   "inat": 182
+   "inat": 182,
+   "wf": true
   },
   {
    "slug": "brass-buttons",
@@ -20669,7 +20804,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A low, fleshy plant of muddy pond edges and salt marsh margins with bright yellow, button-like flower heads that have no rays.",
-   "inat": 175
+   "inat": 175,
+   "wf": true
   },
   {
    "slug": "jimsonweed",
@@ -20680,7 +20816,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A rank-smelling summer annual of disturbed ground with large, jaggedly toothed leaves, upright white to pale violet trumpet flowers and spiny, egg-shaped seed capsules. Every part is poisonous.",
-   "inat": 171
+   "inat": 171,
+   "wf": true
   },
   {
    "slug": "stinking-iris",
@@ -20691,7 +20828,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A shade-tolerant iris escaped from gardens, with glossy evergreen leaves that smell unpleasant when crushed, dull purple-gray flowers, and seed pods that split to show rows of bright orange-red seeds.",
-   "inat": 151
+   "inat": 151,
+   "wf": true
   },
   {
    "slug": "ripgut-brome",
@@ -20713,7 +20851,9 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A biennial with a large rosette of thick, flannel-soft, gray leaves in its first year and a tall, club-like spike of yellow flowers in its second.",
-   "inat": 135
+   "inat": 135,
+   "eth": {"page": "woolly-mullein", "label": "leaves for tea"},
+   "wf": true
   },
   {
    "slug": "tocalote",
@@ -20724,7 +20864,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A close relative of yellow star thistle that flowers earlier, with smaller yellow heads and shorter, purplish-brown spines.",
-   "inat": 122
+   "inat": 122,
+   "wf": true
   },
   {
    "slug": "cape-ivy",
@@ -20735,7 +20876,8 @@
    "origin": "invasive",
    "originText": "Invasive",
    "summary": "An invasive vine that smothers streamside trees and shrubs, with glossy, ivy-shaped leaves and clusters of small, rayless yellow flower heads in winter.",
-   "inat": 106
+   "inat": 106,
+   "wf": true
   },
   {
    "slug": "puncturevine",
@@ -20746,7 +20888,8 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A flat, mat-forming summer annual of gravel lots and road edges with small feathery leaves, yellow five-petaled flowers and hard, spiked burs that puncture bicycle tires and bare feet.",
-   "inat": 106
+   "inat": 106,
+   "wf": true
   },
   {
    "slug": "pampas-grass",
@@ -20768,7 +20911,9 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A spring bulb of moist, shaded gardens and creek banks with three-angled flower stalks and nodding white bells, each petal marked with a green stripe. The whole plant smells of onion.",
-   "inat": 91
+   "inat": 91,
+   "eth": {"page": "three-cornered-leek", "label": "leaves and flowers"},
+   "wf": true
   }
  ]
 }
