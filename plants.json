@@ -3892,6 +3892,8 @@
    "nursery": ["wt"],
    "cultivars": [{"name": "'Blue Springs'"}, {"name": "'Catherine de la Mare'"}, {"name": "'Electric Blue'"}, {"name": "'Margarita BOP'"}]
   },
+  {"slug": "golden-feverfew", "cultivarOf": "feverfew", "cultivar": "'Aureum'", "sci": "Tanacetum parthenium 'Aureum'", "common": "Golden feverfew", "kingdom": "Plants", "family": "Sunflower family (Asteraceae)", "origin": "naturalized", "originText": "Garden selection of a naturalized plant", "summary": "A garden selection of feverfew grown mostly for its ferny, strong-smelling, yellow-green leaves, which form a low mound that brightens part shade. Small white daisies with yellow centers follow. It is short-lived but seeds itself freely, so cut off spent flowers if you don't want more. The leaves can irritate skin, and it is a problem plant for dogs, cats and horses if eaten.", "glance": "Perennial, evergreen · To about 18 in tall, 1 ft wide · Sun to part shade · Moderate water, good drainage · Blooms spring into summer", "nursery": ["sw"]},
+  {"slug": "purple-arctotis", "cultivarOf": "arctotis", "cultivar": "'Purple'", "sci": "Arctotis 'Purple'", "common": "Purple African daisy (Arctotis)", "kingdom": "Plants", "family": "Sunflower family (Asteraceae)", "origin": "planted", "originText": "Planted (South Africa)", "summary": "An African daisy with large magenta-purple flowers, reddish at the base of the petals, around a dark center ringed with orange. The flowers stand singly on stout stems above a mound of felted, gray-green, toothed leaves with pale undersides. The one pictured was in bloom in late December.", "glance": "Perennial, evergreen · About 1 ft tall and wide · Sun · Medium water · Hardy to 20 to 25°F · Blooms on and off through much of the year", "nursery": ["sw", "wt"]},
   {"slug": "catherine-de-la-mare-penstemon", "cultivarOf": "foothill-penstemon", "cultivar": "'Catherine de la Mare'", "sci": "Penstemon heterophyllus 'Catherine de la Mare'", "common": "Catherine de la Mare penstemon", "kingdom": "Plants", "family": "Plantain family (Plantaginaceae)", "origin": "native", "originText": "Garden selection of a native", "summary": "A garden selection of foothill penstemon with violet-blue flowers on reddish stems. The buds start out pink, and the open flowers often keep a magenta tube behind blue lobes. It makes a low, spreading mound with broader leaves than most foothill penstemons, and bees like it.", "glance": "Perennial · 1 to 2 ft tall, 2 to 3 ft wide · Sun to part shade · Low to moderate water, good drainage · Blooms spring into summer", "nursery": ["wt"]},
   {
    "slug": "chicory",
@@ -9645,9 +9647,13 @@
    "summary": "Spreading, gray-leaved perennials with large daisies in orange, red, pink and purple, at their best in the cool months.",
    "habit": "perennial",
    "nursery": [
+    "sw",
     "wt"
    ],
    "cultivars": [
+    {
+     "name": "'Purple'"
+    },
     {
      "name": "'Pumpkin Pie'"
     },
@@ -22256,6 +22262,14 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "A short-lived, strong-smelling garden herb that seeds into shady beds and cracks, with ferny, yellow-green leaves and clusters of small white daisies with yellow centers.",
+   "nursery": [
+    "sw"
+   ],
+   "cultivars": [
+    {
+     "name": "'Aureum'"
+    }
+   ],
    "inat": 54,
    "wf": true
   },
