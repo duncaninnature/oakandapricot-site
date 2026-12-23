@@ -14,6 +14,9 @@ pages = [p for p in plants if p.get("page", True)]
 by_slug = {p["slug"]: p for p in pages}
 # Cultivar pages ("cultivarOf") hang off their species page and stay out of the Species List itself.
 listed = [p for p in pages if not p.get("cultivarOf")]
+# Cultivar name lists and "sold at local nurseries" lines are workspace-only (Duncan, December 2026).
+# The data stays in plants.json; set SHOW_TRADE to True to print them on species pages again.
+SHOW_TRADE = False
 CVPAGE = {(p["cultivarOf"], p["cultivar"]): p for p in pages if p.get("cultivarOf")}
 E = html.escape
 
@@ -297,7 +300,7 @@ for p in pages:
         body += f"""    <p class="glance"><b>{"Cool" if p["season"] == "cool" else "Warm"}-season annual</b> · {E(p["sun"])} · {E(p["ht"])} · Blooms {E(p["bloom"])}</p>
 """ + ("" if p.get("mg") else f"""    <p><b>When to plant:</b> {E(p["plant"])}</p>
 """)
-    if p.get("cultivars"):
+    if SHOW_TRADE and p.get("cultivars"):
         rows, grp = "", None
         for c in p["cultivars"]:
             if c.get("group") and c["group"] != grp:
@@ -312,7 +315,7 @@ for p in pages:
     <h2>Selections sold locally</h2>
     <ul class="cv">{rows}</ul>
 """
-    if p.get("nursery"):
+    if SHOW_TRADE and p.get("nursery"):
         body += f"""
     <p class="nurs">{nursery_line(p["nursery"])} Stock changes, so call ahead.</p>
 """
@@ -410,7 +413,7 @@ for p in rows:
     ipx = E(inat_photos(p))
     ph = (f'<a class="ph" href="/nature/{slug}/" tabindex="-1" aria-hidden="true"><img src="/nature/{slug}/{th}" alt="" loading="lazy"></a>' if th
           else f'<a class="ph none" href="{ipx}" target="_blank" rel="noopener"><span>No photo here yet</span><u>See photos on iNaturalist ↗</u></a>')
-    hay = E((p["common"] + " " + p["sci"] + " " + " ".join(p.get("syn", [])) + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in p.get("cultivars", []) + p.get("varieties", []))).lower())
+    hay = E((p["common"] + " " + p["sci"] + " " + " ".join(p.get("syn", [])) + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in (p.get("cultivars", []) if SHOW_TRADE else []) + p.get("varieties", []))).lower())
     tell = re.split(r"(?<=[.!?]) ", p["summary"])[0]
     links = ((f'<a href="{ipx}" target="_blank" rel="noopener">More photos ↗</a>' if th else "")
              + (f'<a href="{keyurl(p["key"])}">Identify a Tree →</a>' if p.get("key") else "")
@@ -859,7 +862,7 @@ for s, v in PAL.items():
     if not p.get("page", True):  # workspace-only entries (cultivars) stay out of the public Plan a Garden
         continue
     pal_rows.append({"s": s, "n": p["common"], "i": p["sci"], "o": {"native": "n", "naturalized": "z"}.get(p["origin"], "p"), "t": v["t"], "u": v["sun"], "w": v["w"],
-                     "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": len(p.get("cultivars", [])) + len(p.get("varieties", [])),
+                     "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": (len(p.get("cultivars", [])) if SHOW_TRADE else 0) + len(p.get("varieties", [])),
                      "g": v.get("g", ""), "col": WTP.get(s, {}).get("col", "").replace("g", ""), "fc": WTP.get(s, {}).get("fc", "").replace("g", ""),
                      "ev": WTP.get(s, {}).get("ev", ""), "x": ("C" if "C" in WTP.get(s, {}).get("ft", "") else "") + ("F" if set("FA") & set(WTP.get(s, {}).get("ft", "")) else ""),
                      "ph": thumb_for(nat / s) or "", "iq": photo_name(p), **({"wn": p["warn"]} if p.get("warn") else {})})
