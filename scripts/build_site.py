@@ -856,6 +856,8 @@ palp = root / "palette" / "index.html"
 pal_rows = []
 for s, v in PAL.items():
     p = allp[s]
+    if not p.get("page", True):  # workspace-only entries (cultivars) stay out of the public Plan a Garden
+        continue
     pal_rows.append({"s": s, "n": p["common"], "i": p["sci"], "o": {"native": "n", "naturalized": "z"}.get(p["origin"], "p"), "t": v["t"], "u": v["sun"], "w": v["w"],
                      "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": len(p.get("cultivars", [])) + len(p.get("varieties", [])),
                      "g": v.get("g", ""), "col": WTP.get(s, {}).get("col", "").replace("g", ""), "fc": WTP.get(s, {}).get("fc", "").replace("g", ""),
