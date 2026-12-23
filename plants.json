@@ -2111,7 +2111,9 @@
   },
   {
    "slug": "blue-elderberry",
-   "sci": "Sambucus nigra subsp. caerulea",
+   "sci": "Sambucus mexicana",
+   "syn": ["Sambucus nigra subsp. caerulea", "Sambucus cerulea"],
+   "inatName": "Sambucus cerulea",
    "common": "Blue elderberry",
    "kingdom": "Plants",
    "family": "Muskroot family (Adoxaceae)",
@@ -2125,7 +2127,7 @@
    "seen": true,
    "sjTrees": 85,
    "nursery": ["wt"],
-   "cultivars": [{"name": "Black Lace®"}]
+   "cultivars": [{"name": "Black Lace®", "note": "a selection of the European black elder, Sambucus nigra"}]
   },
   {
    "slug": "fig",

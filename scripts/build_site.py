@@ -147,7 +147,7 @@ def photo_name(p):
 
 
 def inat_photos(p):
-    return "https://www.inaturalist.org/taxa/search?q=" + urllib.parse.quote(photo_name(p))
+    return "https://www.inaturalist.org/taxa/search?q=" + urllib.parse.quote(p.get("inatName") or photo_name(p))  # "inatName": where iNaturalist files it under another name
 
 
 def keyurl(k):
