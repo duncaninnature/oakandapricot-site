@@ -19957,6 +19957,19 @@
    "wf": true
   },
   {
+   "slug": "broadleaf-mistletoe",
+   "sci": "Phoradendron leucarpum subsp. macrophyllum",
+   "common": "Broadleaf mistletoe",
+   "kingdom": "Plants",
+   "family": "Sandalwood family (Santalaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A parasitic evergreen that hangs in large, rounded, yellow-green clumps from the branches and trunks of sycamores, plane trees, cottonwoods, willows, ash and walnut, easiest to spot in winter when the host is bare. Its leaves are broad, thick and smooth, and it bears small, white, sticky berries that birds spread. Unlike oak mistletoe, it does not grow on oaks.",
+   "syn": [
+    "Phoradendron macrophyllum"
+   ]
+  },
+  {
    "slug": "oak-mistletoe",
    "sci": "Phoradendron villosum",
    "common": "Oak mistletoe",
