@@ -1901,6 +1901,11 @@
    "file": "photo.jpg",
    "source": "IMG_6404",
    "note": "sent in chat Dec 23 2026 as golden yarrow"
+  },
+  {
+   "file": "photo-2.jpg",
+   "source": "IMG_6289",
+   "note": "sent in chat Dec 23 2026 as golden yarrow"
   }
  ],
  "narrowleaf-milkweed": [
@@ -1974,6 +1979,13 @@
    "file": "photo.jpg",
    "source": "IMG_3007",
    "note": "sent in chat Dec 23 2026 as miniature lupine"
+  }
+ ],
+ "mustard-greens": [
+  {
+   "file": "photo.jpg",
+   "source": "IMG_3272",
+   "note": "sent in chat Dec 23 2026 as Kodiak mustard (Brassica juncea cover crop); shown on the species page without the variety name"
   }
  ]
 }
