@@ -12521,7 +12521,7 @@
    "family": "Iris family (Iridaceae)",
    "origin": "native",
    "originText": "Native",
-   "summary": "The native iris of coastal grassland and forest edges, with evergreen leaves and purple, lavender or cream flowers in spring.",
+   "wf": true, "summary": "The native iris of coastal grassland and forest edges, with evergreen leaves and purple, lavender or cream flowers in spring.",
    "habit": "perennial",
    "nursery": [
     "wt"
@@ -12535,7 +12535,7 @@
    "family": "Iris family (Iridaceae)",
    "origin": "native",
    "originText": "Native",
-   "summary": "A small native iris of shaded slopes in the Santa Cruz Mountains, with pale yellow to cream flowers veined in a darker shade. Its narrow gray-green leaves are often tinted wine-red at the base, and it blooms in April and May.",
+   "wf": true, "summary": "A small native iris of shaded slopes in the Santa Cruz Mountains, with pale yellow to cream flowers veined in a darker shade. Its narrow gray-green leaves are often tinted wine-red at the base, and it blooms in April and May.",
    "habit": "perennial"
   },
   {
