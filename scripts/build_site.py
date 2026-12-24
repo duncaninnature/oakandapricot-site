@@ -60,6 +60,7 @@ CSS = """
     .facts { margin:0.75rem 0 1rem; }
     .photo { margin:0 0 1rem; border-radius:12px; overflow:hidden; }
     .photo img { display:block; width:100%; height:auto; }
+    .photocap { margin:-0.6rem 0 1rem; color:var(--muted); font-size:0.95rem; }
     .gallery { display:grid; grid-template-columns:repeat(auto-fill,minmax(96px,1fr)); gap:0.5rem; margin:-0.4rem 0 1rem; }
     .gallery a { display:block; border-radius:8px; overflow:hidden; aspect-ratio:1; background:var(--line); }
     .gallery img { display:block; width:100%; height:100%; object-fit:cover; }
@@ -231,6 +232,8 @@ for p in pages:
     d.mkdir(exist_ok=True)
     photo = (f'<div class="photo"><img src="photo.jpg" alt="{E(p["common"])}"></div>' if (d / "photo.jpg").exists()
              else '<div class="photo empty">Photo to come</div>')
+    if p.get("photoCap") and (d / "photo.jpg").exists():  # optional caption under the main photo; *text* becomes italic
+        photo += '\n    <p class="photocap">' + re.sub(r"\*(.+?)\*", r"<i>\1</i>", E(p["photoCap"])) + '</p>'
     extra = sorted(d.glob("photo-*.jpg"), key=lambda f: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", f.name)])
     if extra and (d / "photo.jpg").exists():
         photo += ('\n    <div class="gallery" aria-label="More photos">' + "".join(
