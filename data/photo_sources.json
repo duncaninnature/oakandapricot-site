@@ -1767,5 +1767,22 @@
    "specimen": "OA-S00062",
    "source": "IMG_8796"
   }
+ ],
+ "coyote-brush": [
+  {
+   "file": "photo.jpg",
+   "source": "IMG_9967",
+   "note": "sent in chat Dec 23 2026 as Baccharis pilularis"
+  },
+  {
+   "file": "photo-2.jpg",
+   "source": "IMG_9966",
+   "note": "sent in chat Dec 23 2026 as Baccharis pilularis"
+  },
+  {
+   "file": "photo-3.jpg",
+   "source": "IMG_9936",
+   "note": "sent in chat Dec 23 2026 as Baccharis pilularis"
+  }
  ]
 }
