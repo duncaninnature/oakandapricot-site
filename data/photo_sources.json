@@ -1872,5 +1872,18 @@
    "source": "IMG_0635",
    "note": "sent in chat Dec 23 2026 as Datura wrightii"
   }
+ ],
+ "purple-salsify": [
+  {
+   "file": "photo.jpg",
+   "source": "IMG_9526",
+   "crop": [
+    0,
+    0.01,
+    0.73,
+    0.73
+   ],
+   "note": "sent in chat Dec 23 2026 as purple salsify; boots cropped out"
+  }
  ]
 }
