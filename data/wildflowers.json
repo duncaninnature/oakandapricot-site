@@ -1,5 +1,5 @@
 {
- "about": "Traits for the Seasonal Wildflowers key (/wildflowers/). One entry per species; names, family and origin come from plants.json. obs = iNaturalist research-grade observations in Santa Clara County via GBIF (Dec 2026). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Run scripts/build_site.py after editing. Fernald's iris and Douglas iris added 23 Dec 2026 at Duncan's request; obs from GBIF (iNaturalist research-grade dataset, gadmGid USA.5.43_1). Douglas iris (13) is under the usual cutoff of 20.",
+ "about": "Traits for the Seasonal Wildflowers key (/wildflowers/). One entry per species; names, family and origin come from plants.json. obs = iNaturalist research-grade observations in Santa Clara County via GBIF (Dec 2026). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Run scripts/build_site.py after editing. Fernald's iris and Douglas iris added 23 Dec 2026 at Duncan's request; obs from GBIF (iNaturalist research-grade dataset, gadmGid USA.5.43_1). Douglas iris (13) is under the usual cutoff of 20. Tolmie's star tulip added 23 Dec 2026 (obs 25, GBIF as above).",
  "species": [
   {
    "slug": "california-poppy",
@@ -13779,6 +13779,49 @@
    ],
    "sc": 0,
    "clue": "The iris of coastal grassland and forest edges, forming wide clumps of dark, glossy evergreen leaves broader than those of the other native irises. Its stems branch and carry two or three purple to lavender flowers each. Scarce in this county, and mostly on the coastal side of the mountains.",
+   "life": [
+    "p"
+   ]
+  },
+  {
+   "slug": "tolmies-star-tulip",
+   "obs": 25,
+   "col": [
+    "white",
+    "purple",
+    "pink"
+   ],
+   "tt": "1",
+   "form": [
+    "open"
+   ],
+   "pet": "3 6",
+   "fs": [
+    "m",
+    "l"
+   ],
+   "lt": [
+    "grass"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "low"
+   ],
+   "mo": [
+    3,
+    6
+   ],
+   "hab": [
+    "w",
+    "g"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "clue": "An open, upward-facing cup of three white to pale lavender petals, densely hairy across the whole inner face and fringed at the edge. One long, flat leaf lies beside the short stem. White globe lily nods and stays closed; the mariposa lilies are taller and hairy only near the base.",
    "life": [
     "p"
    ]
