@@ -1164,8 +1164,8 @@
  "callery-pear": [
   {
    "file": "photo.jpg",
-   "specimen": "OA-S00041",
-   "source": "IMG_8522"
+   "source": "IMG_9981",
+   "note": "sent in chat Dec 24 2026, main photo at Duncan's request; real estate sign in background blurred"
   },
   {
    "file": "photo-2.jpg",
@@ -1196,6 +1196,11 @@
    "file": "photo-7.jpg",
    "specimen": "OA-S00041",
    "source": "IMG_8515"
+  },
+  {
+   "file": "photo-8.jpg",
+   "specimen": "OA-S00041",
+   "source": "IMG_8522"
   }
  ],
  "coast-live-oak": [
