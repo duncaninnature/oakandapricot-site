@@ -61,7 +61,7 @@ legend button{margin-inline-start:auto;border:0;background:none;color:var(--mute
 :is(.sp,.stg) li>button[aria-expanded=true]{padding-bottom:18px}
 .st{align-self:flex-start;font-size:13px;font-weight:700;padding:1px 9px;border-radius:999px;margin-top:4px;border:1.5px solid light-dark(#8f5a1c,#d9964a);color:light-dark(#7a4a12,#ecb678)}
 .st.st-peak{background:light-dark(#8f5a1c,#d9964a);color:light-dark(#ffffff,#0f1711)}
-.views{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px;max-width:560px}
+.views{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;max-width:560px}
 .views button{min-height:60px;padding:8px 12px;border-radius:12px;border:1.5px solid var(--fieldink);background:transparent;color:var(--fieldink);cursor:pointer;text-align:start;line-height:1.25}
 .views button b{display:block;font-size:17px}.views button span{font-size:13px;opacity:.85}
 .views button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#18211a}.views button[aria-pressed=true] span{opacity:1}
@@ -83,6 +83,12 @@ details.ruled summary{cursor:pointer;min-height:44px;display:flex;align-items:ce
 details.ruled ul{margin-top:6px}
 .seenbox{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:700}
 .seenbox input{width:20px;height:20px;accent-color:#1f4a2c}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.seek{display:flex;gap:8px;max-width:560px;margin-top:14px}
+.seek input{flex:1;min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid var(--fieldink);background:#fffdf8;color:#18211a;font:inherit;font-size:16px}
+.seek button{min-height:48px;padding:0 14px;border-radius:12px;border:1.5px solid var(--fieldink);background:transparent;color:var(--fieldink);cursor:pointer}
+#seekView{padding-top:18px;padding-bottom:40px}
+@media(min-width:900px){#seekList{grid-template-columns:1fr 1fr!important;align-items:start}}
 .minebar{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;max-width:560px;min-height:48px;margin-top:8px;padding:6px 14px;border-radius:12px;border:1.5px solid var(--fieldink);background:transparent;color:var(--fieldink);cursor:pointer;font-size:16px;text-align:start}
 .minebar span{font-weight:700}.minebar b{font-weight:400;font-size:14px;opacity:.9}
 .minebar[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#18211a}
@@ -118,6 +124,7 @@ footer a{color:inherit}
    <button type="button" data-view="bloom"><b>See what's blooming</b><span>Plan a trip by month</span></button>
    <button type="button" data-view="id"><b>Identify a flower</b><span>Answer what you can see</span></button>
   </div>
+  <div class="seek"><label for="seek" class="vh">Find a wildflower by name</label><input type="search" id="seek" placeholder="Find a flower by name" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" id="seekX" hidden aria-label="Clear the search">Clear</button></div>
   <button type="button" class="minebar" data-view="mine"><span>My field list</span><b id="mineN"></b></button>
   <div class="tally" id="tally" aria-live="polite"><b id="left"></b><span id="leftTxt"></span><a class="jump" href="#spH">See list ↓</a><button id="reset" type="button">Clear answers</button></div>
  </div>
@@ -128,6 +135,7 @@ footer a{color:inherit}
  <p class="hint" id="bloomSum" aria-live="polite" style="margin-bottom:12px"></p>
  <div id="stages"></div>
 </main>
+<main class="wrap" id="seekView" style="display:block" hidden><h2 id="seekH"></h2><p class="hint" id="seekSum" aria-live="polite" style="margin-bottom:12px"></p><ul id="seekList" class="stg" style="border:0;list-style:none;margin:0;padding:0;display:grid;gap:6px"></ul></main>
 <main class="wrap" id="mineView" style="display:block" hidden></main>
 <main class="wrap" id="idView">
  <section aria-label="Questions" id="qs"></section>
@@ -163,7 +171,12 @@ const Q=[
  {k:"life",t:"Annual or perennial, if you know?",hint:"Annuals sprout from seed each year and die by summer. Perennials come back from roots or bulbs: look for last year's dry stalks or a woody base.",o:[["a","Annual"],["p","Perennial"]]},
  {k:"orig",t:"Native or not?",hint:"If you already know.",o:[["native","Native"],["non","Naturalized or invasive"]]}
 ];
-const ans={};let open=null,photoOnly=false,hideFound=false,wipe=false,mm=new Date().getMonth()+1,mmAll=false,restoring=false,flash="";
+const ans={};let seek="";
+const plain=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/['’]/g,"").replace(/[^a-z0-9]+/g," ").trim();
+function sought(){const w=plain(seek).split(" ").filter(Boolean);if(!w.length)return[];
+ const hit=WF.map(s=>{const c=" "+plain(s.common),all=c+" "+plain(s.sci)+" "+plain(s.family),at=(h,x)=>h.includes(" "+x);return w.every(x=>at(all,x))?[s,c.startsWith(" "+w[0])?0:w.every(x=>at(c,x))?1:2]:null}).filter(Boolean);
+ return hit.sort((a,b)=>a[1]-b[1]||b[0].obs-a[0].obs).map(h=>h[0])}
+let open=null,photoOnly=false,hideFound=false,wipe=false,mm=new Date().getMonth()+1,mmAll=false,restoring=false,flash="";
 // The field list. What is stored is a list of outings: for each day, the flowers ticked that day.
 // The life list (found: slug -> the first day it was ticked) is worked out from the outings.
 // It all lives only in this browser (localStorage). Nothing is sent anywhere.
@@ -275,7 +288,14 @@ function renderMine(){const f=mine(),n=f.length,pct=WF.length?n/WF.length*100:0,
  <h3>Sets to complete</h3><p class="hint" style="margin:0 0 6px">Groups of close relatives. Tap one to see which you still need.</p>${sets.map(([g,a])=>{const k=a.filter(s=>found[s.slug]).length;return `<details class="set"><summary><span>${k===a.length?"✓ ":""}<i>${esc(g)}</i></span><small>${k} of ${a.length}</small></summary><ul>${a.map(s=>`<li><a href="?view=id&sp=${s.slug}">${found[s.slug]?`<span class="got" aria-label="Found">✓</span>`:`<span class="got" style="background:var(--line);color:transparent" aria-label="Not yet">✓</span>`}<span>${esc(s.common)} <i>${esc(s.sci)}</i></span></a></li>`).join("")}</ul></details>`}).join("")}`;
  $("mineView").innerHTML=h+(n?`<div class="mineacts"><button type="button" id="mineLink">Copy my list link</button><button type="button" id="mineCopy">Copy as text</button><button type="button" id="mineWipe">${wipe?`Tap again to clear all ${days.length} outing${days.length===1?"":"s"}`:"Clear my list"}</button></div>`:"")
  +`<div class="mineacts"><button type="button" id="mineBack" aria-expanded="${restoring}">Put back a saved list</button></div>${restoring?`<div style="margin-top:8px"><label for="mineIn" class="hint">Paste your list link, or the list you copied as text.</label><textarea id="mineIn" rows="3" style="width:100%;margin-top:4px;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:inherit;font:inherit"></textarea><div class="mineacts" style="margin-top:6px"><button type="button" id="mineDo">Put these back</button></div></div>`:""}<p class="hint" id="mineMsg" aria-live="polite"></p>`;flash=""}
-function render(){const B=view==="bloom",M=view==="mine";$("bloomView").hidden=!B;$("idView").hidden=view!=="id";$("mineView").hidden=!M;$("tally").hidden=view!=="id";
+function render(){const S=!!plain(seek);$("seekView").hidden=!S;$("seekX").hidden=!seek;
+ if(S){for(const v of["bloomView","idView","mineView","tally"])$(v).hidden=true;$("fit").innerHTML=$("ruled").innerHTML=$("stages").innerHTML=$("mineView").innerHTML="";
+  document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed","false"));{const n=mine().length,k=outing(today()).length;$("mineN").textContent=n?`${k} today · ${n} in all →`:"How many can you find today? →"}
+  const L=sought();$("seekH").textContent="Flowers matching “"+seek.trim()+"”";$("seekSum").textContent=L.length?`${L.length} wildflower${L.length===1?"":"s"}. Common name, scientific name and family are all searched.`:"Nothing on the list matches. Check the spelling, or try part of the name. Shrubs, trees and garden plants are on the Species List instead.";
+  $("seekList").innerHTML=L.slice(0,60).map(s=>card(s,false)).join("")+(L.length>60?`<li class="hint">Showing the first 60. Type more of the name to narrow it.</li>`:"");
+  const p=new URLSearchParams({q:seek.trim()});if(open)p.set("sp",open);history.replaceState(null,"","?"+p);return}
+ $("seekList").innerHTML="";
+ const B=view==="bloom",M=view==="mine";$("bloomView").hidden=!B;$("idView").hidden=view!=="id";$("mineView").hidden=!M;$("tally").hidden=view!=="id";
  {const n=mine().length,k=outing(today()).length;$("mineN").textContent=n?`${k} today · ${n} in all →`:"How many can you find today? →"}
  if(M){$("fit").innerHTML=$("ruled").innerHTML=$("stages").innerHTML="";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===view)));renderMine();const p=new URLSearchParams({view:"mine"});if(open)p.set("sp",open);history.replaceState(null,"","?"+p);return}
  $("mineView").innerHTML="";
@@ -291,7 +311,8 @@ function render(){const B=view==="bloom",M=view==="mine";$("bloomView").hidden=!
  const p=new URLSearchParams({view:"id"});for(const k in ans)p.set(k,ans[k]);if(open)p.set("sp",open);history.replaceState(null,"",p.toString()?"?"+p:location.pathname)}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
  if(b.id!=="mineWipe"&&wipe)wipe=false;
- if(b.dataset.view){view=b.dataset.view;open=null;render()}
+ if(b.id==="seekX"){seek="";$("seek").value="";open=null;render();$("seek").focus()}
+ else if(b.dataset.view){view=b.dataset.view;open=null;seek="";$("seek").value="";render()}
  else if(b.dataset.find){const s=b.dataset.find,d=today();if(onToday(s))outs[d]=outs[d].filter(x=>x!==s);else(outs[d]??=[]).push(s);keepFound();render()}
  else if(b.dataset.rm){const[d,s]=b.dataset.rm.split("|");if(outs[d]){outs[d]=outs[d].filter(x=>x!==s);keepFound()}render()}
  else if(b.id==="mineCopy"){const txt=`My Santa Clara County wildflowers: ${mine().length} of ${WF.length}\n`+Object.keys(outs).sort().flatMap(d=>outing(d).map(s=>`${d}  ${s.common} (${s.sci})`)).join("\n")+"\noakandapricot.com/wildflowers";(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>$("mineMsg").textContent="Copied. Paste it into a note or a message to keep it.",()=>$("mineMsg").textContent="Copying isn't available in this browser.")}
@@ -308,6 +329,8 @@ document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)r
  else if(b.dataset.sp){open=open===b.dataset.sp?null:b.dataset.sp;render()}
  else if(b.id==="reset"){for(const k in ans)delete ans[k];open=null;render()}});
 document.addEventListener("change",e=>{if(e.target.id==="photo"){photoOnly=e.target.checked;render()}if(e.target.id==="unfound"){hideFound=e.target.checked;render()}});
+$("seek").addEventListener("input",e=>{seek=e.target.value;open=null;render()});
+$("seek").addEventListener("keydown",e=>{if(e.key==="Enter")e.target.blur()});
 document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.stg;if(k)e.target.open?shut.delete(k):shut.add(k)},true);
 WF.sort((a,b)=>b.obs-a.obs);index();buildQs();buildPlan();
 const P=new URLSearchParams(location.search);for(const q of Q){const v=P.get(q.k);if(v&&v.split(",").every(x=>q.o.some(o=>o[0]===x))&&(q.k==="col"||!v.includes(",")))ans[q.k]=v.split(",").slice(0,2).join(",")}
@@ -316,6 +339,7 @@ const fromLink=()=>{const l=unpack(location.hash);if(!l.length)return false;cons
 fromLink();addEventListener("hashchange",()=>{if(fromLink()){view="mine";open=null;render()}});
 view=P.get("view")==="mine"?"mine":P.get("view")==="bloom"?"bloom":P.get("view")==="id"||P.get("sp")||Object.keys(ans).length?"id":"bloom";
 {const m=+P.get("month");if(m>=1&&m<=12)bm=Math.floor(m);if(Q.find(q=>q.k==="hab").o.some(o=>o[0]===P.get("place")))plan.hab=P.get("place");if(P.get("natives"))plan.orig="native"}
+if(P.get("q")){seek=P.get("q").slice(0,80);$("seek").value=seek}
 if(P.get("sp")&&WF.some(s=>s.slug===P.get("sp")))open=P.get("sp");
 render();if(open){const el=$("sp-"+open);if(el){if(el.classList.contains("out"))$("ruledBox").open=true;el.scrollIntoView({block:"center"})}}
 </script>
