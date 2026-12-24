@@ -2178,6 +2178,16 @@
 "wd":1.0,
 "wdc":1
 },
+"rogers-red-grape":{
+"t":"v",
+"sun":"fap",
+"w":2,
+"h":30.0,
+"b":"",
+"c":"",
+"e":1,
+"wd":15.0
+},
 "ebony-conebush":{
 "t":"s",
 "sun":"fap",
