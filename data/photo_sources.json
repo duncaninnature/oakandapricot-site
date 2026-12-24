@@ -2091,7 +2091,7 @@
   {
    "file": "photo.jpg",
    "source": "IMG_2461",
-   "note": "sent in chat Dec 23 2026; Duncan's ID: Queensland bottle tree; street tree"
+   "note": "sent in chat Dec 23 2026; Duncan's ID: Queensland bottle tree; street tree; cropped tighter to the plant"
   }
  ],
  "tolmies-star-tulip": [
@@ -2105,7 +2105,19 @@
   {
    "file": "photo.jpg",
    "source": "IMG_8394",
-   "note": "sent in chat Dec 23 2026; Duncan's ID: gray-leaved euryops"
+   "note": "sent in chat Dec 23 2026; Duncan's ID: gray-leaved euryops; cropped tighter to the plant"
+  }
+ ],
+ "blue-witch-nightshade": [
+  {
+   "file": "photo.jpg",
+   "source": "IMG_1888",
+   "note": "sent in chat Dec 23 2026; flowers and leaves"
+  },
+  {
+   "file": "photo-2.jpg",
+   "source": "IMG_0987",
+   "note": "sent in chat Dec 23 2026; flower with green fruit"
   }
  ]
 }
