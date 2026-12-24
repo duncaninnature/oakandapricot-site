@@ -99,6 +99,13 @@
       border:2px solid var(--oak); background:var(--card); color:var(--oak); cursor:pointer; }
     .filter button[aria-pressed="true"] { background:var(--oak); color:#fff; }
     details.plant.hide { display:none; }
+    .vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
+    .seek { display:flex; gap:8px; margin:0 0 0.75rem; }
+    .seek input { flex:1; min-width:0; min-height:48px; padding:0 14px; border-radius:12px; border:1.5px solid var(--muted); background:#fff; color:inherit; font:inherit; font-size:16px; }
+    .seek button { min-height:48px; padding:0 14px; border-radius:12px; border:1.5px solid var(--muted); background:transparent; color:inherit; font:inherit; cursor:pointer; }
+    .seek input::-webkit-search-cancel-button { display:none; }
+    #seekSum { margin:0 0 0.75rem; color:var(--muted); }
+    section.nohit, nav[hidden] { display:none; }
     .none { color:var(--muted); font-style:italic; margin:0.5rem 0; }
   .homebtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border-radius:10px;background:#fffdf8;border:1px solid #ddd4c4;color:#1f3f2a;font:600 16px/1 Arial,Helvetica,sans-serif;text-decoration:none;box-sizing:border-box}
 </style>
@@ -111,6 +118,8 @@
       <h1>Wild Edibles</h1>
     </header>
     <p class="lede">The native, naturalized and invasive edible and tea plants of Santa Clara County, from the valley floor to the hills: what grows here on its own. Each section lists what is in season now first, then what comes next. Tap a plant to see its origin, habitat, uses and safe preparation.</p>
+    <div class="seek"><label for="seek" class="vh">Find an edible plant by name</label><input type="search" id="seek" placeholder="Find a plant by name" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" id="seekX" hidden aria-label="Clear the search">Clear</button></div>
+    <p id="seekSum" aria-live="polite" hidden></p>
     <div class="filter" role="group" aria-label="Filter by origin">
       <span class="flabel">Show:</span>
       <button type="button" data-o="all" aria-pressed="true">All</button>
@@ -894,7 +903,7 @@
       if (!id) return;
       if (PROFILES[id]) { location.replace("/ethnobotany/" + PROFILES[id] + "/"); return; }
       const el = document.getElementById(id);
-      if (el && el.tagName === "DETAILS") { if (el.classList.contains("hide")) { picked.clear(); applyFilter(); } el.open = true; el.scrollIntoView({ block: "start" }); }
+      if (el && el.tagName === "DETAILS") { if (el.classList.contains("hide")) { picked.clear(); seek = seekEl.value = ""; applyFilter(); } el.open = true; el.scrollIntoView({ block: "start" }); }
     }
     // Order each section by season: in season now first, then the soonest to come.
     (function sortBySeason() {
@@ -917,7 +926,15 @@
     const ORIGINS = ["native","naturalized","invasive","planted"];
     let picked = new Set((new URLSearchParams(location.search).get("origin") || "").split(",").filter(o => ORIGINS.includes(o)));
     function originOf(d) { const t = d.querySelector(".meta .tag"); return t ? ORIGINS.find(o => t.classList.contains(o)) : ""; }
+    // Search within this page: every typed word must start a word in the plant's common or scientific name.
+    const plain = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+    const seekEl = document.getElementById("seek");
+    let seek = (new URLSearchParams(location.search).get("q") || "").slice(0, 80);
+    seekEl.value = seek;
+    function nameOf(d) { if (!d._n) { const l = d.querySelector(".latin"); d._n = " " + plain(d.querySelector(".name").textContent) + " " + plain(l ? l.textContent : ""); } return d._n; }
     function applyFilter() {
+      const words = plain(seek).split(" ").filter(Boolean), S = words.length > 0;
+      let total = 0;
       document.querySelectorAll(".filter button").forEach(b => {
         b.setAttribute("aria-pressed", b.dataset.o === "all" ? String(!picked.size) : String(picked.has(b.dataset.o)));
       });
@@ -925,20 +942,31 @@
         const rows = [...sec.querySelectorAll(":scope > details.plant")];
         if (!rows.length) return;
         let shown = 0;
-        rows.forEach(d => { const ok = !picked.size || picked.has(originOf(d)); d.classList.toggle("hide", !ok); if (ok) shown++; });
+        rows.forEach(d => { const ok = (!picked.size || picked.has(originOf(d))) && words.every(w => nameOf(d).includes(" " + w)); d.classList.toggle("hide", !ok); if (ok) shown++; });
+        total += shown;
+        sec.classList.toggle("nohit", S && !shown);
         const c = sec.querySelector("h2 .count");
-        c.textContent = picked.size ? shown + " of " + rows.length : rows.length;
+        c.textContent = picked.size || S ? shown + " of " + rows.length : rows.length;
         let none = sec.querySelector(":scope > .none");
         if (!shown) { if (!none) { none = document.createElement("p"); none.className = "none"; none.textContent = "None in this category."; sec.insertBefore(none, sec.querySelector(":scope > a.top")); } }
         else if (none) none.remove();
       });
-      history.replaceState(null, "", location.pathname + (picked.size ? "?origin=" + [...picked].join(",") : "") + location.hash);
+      const sum = document.getElementById("seekSum");
+      sum.hidden = !S; document.getElementById("seekX").hidden = !seek;
+      document.querySelector("nav[aria-label=Sections]").hidden = S;
+      if (S) sum.textContent = total ? total + (total === 1 ? " entry matches" : " entries match") + " “" + seek.trim() + "”" + (picked.size ? " with the origin you picked." : ".") + " A plant can be listed under more than one part."
+        : "Nothing here matches “" + seek.trim() + "”" + (picked.size ? " with the origin you picked. Try All." : ". Check the spelling, or try part of the name. Only wild edible and tea plants are on this page.");
+      const p = new URLSearchParams(); if (picked.size) p.set("origin", [...picked].join(",")); if (S) p.set("q", seek.trim());
+      history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p.toString().replace(/%2C/g, ",") : "") + location.hash);
     }
     document.querySelectorAll(".filter button").forEach(b => b.addEventListener("click", () => {
       const o = b.dataset.o;
       if (o === "all") picked.clear(); else if (picked.has(o)) picked.delete(o); else picked.add(o);
       applyFilter();
     }));
+    seekEl.addEventListener("input", () => { seek = seekEl.value; applyFilter(); });
+    seekEl.addEventListener("keydown", e => { if (e.key === "Enter") seekEl.blur(); });
+    document.getElementById("seekX").addEventListener("click", () => { seek = seekEl.value = ""; applyFilter(); seekEl.focus(); });
     applyFilter();
     openPlant();
     window.addEventListener("hashchange", openPlant);
