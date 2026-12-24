@@ -4850,6 +4850,7 @@
    "sjTrees": 91,
    "nursery": ["ocf", "wt"]
   },
+  {"slug": "queensland-bottle-tree", "sci": "Brachychiton rupestris", "common": "Queensland bottle tree", "kingdom": "Plants", "family": "Mallow family (Malvaceae)", "origin": "planted", "originText": "Planted (Australia)", "summary": "A slow-growing tree with a smooth trunk that swells into a great bottle shape as it ages, storing water for dry spells. Its narrow leaves make a dense, rounded crown, and it takes heat and drought once established."},
   {
    "slug": "english-elm",
    "sci": "Ulmus procera",

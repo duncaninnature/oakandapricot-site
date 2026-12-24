@@ -2827,6 +2827,16 @@
 "g":"MR",
 "wd":30.0
 },
+"queensland-bottle-tree":{
+"t":"t",
+"sun":"fa",
+"w":1,
+"h":35.0,
+"b":"",
+"c":"",
+"g":"MR",
+"wd":25.0
+},
 "english-elm":{
 "t":"t",
 "sun":"fa",
