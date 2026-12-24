@@ -23097,6 +23097,7 @@
    "originText": "Planted",
    "summary": "A climbing cactus with three-winged, jointed green stems, huge white flowers that open for one night, and pink, scaly fruit. Grown on posts in warm, frost-free spots.",
    "inatCult": 31
-  }
+  },
+    {"slug": "golden-oregano", "cultivarOf": "oregano", "page": false, "cultivar": "'Aureum'", "sci": "Origanum vulgare 'Aureum'", "common": "Golden oregano", "kingdom": "Plants", "family": "Mint family (Lamiaceae)", "origin": "planted", "originText": "Planted (Mediterranean)", "summary": "A yellow-leaved form of oregano, brightest in good light and greener in shade. It makes a low, spreading, aromatic mound with small pink flowers in summer. The leaves can be used in cooking. Give it good drainage, and some shade from hot afternoon sun to keep the leaves from scorching.", "glance": "Perennial herb · To about 1 ft tall, 2 ft wide · Sun, with afternoon shade in hot spots · Moderate to low water, good drainage · Blooms in summer"}
  ]
 }
