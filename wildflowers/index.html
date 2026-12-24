@@ -83,6 +83,27 @@ details.ruled summary{cursor:pointer;min-height:44px;display:flex;align-items:ce
 details.ruled ul{margin-top:6px}
 .seenbox{display:flex;align-items:center;gap:8px;min-height:44px;font-weight:700}
 .seenbox input{width:20px;height:20px;accent-color:#1f4a2c}
+.minebar{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;max-width:560px;min-height:48px;margin-top:8px;padding:6px 14px;border-radius:12px;border:1.5px solid var(--fieldink);background:transparent;color:var(--fieldink);cursor:pointer;font-size:16px;text-align:start}
+.minebar span{font-weight:700}.minebar b{font-weight:400;font-size:14px;opacity:.9}
+.minebar[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#18211a}
+.got{flex:none;width:24px;height:24px;border-radius:50%;background:light-dark(#1f4a2c,#cfe8c9);color:light-dark(#fff,#0f1711);font-size:15px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.find{width:100%;min-height:48px;margin:10px 0 2px;padding:6px 14px;border-radius:10px;border:1.5px solid var(--pick);background:transparent;color:var(--ink);font-weight:700;cursor:pointer}
+.got.now{background:light-dark(#8f5a1c,#f2c94c);color:light-dark(#fff,#18211a)}
+.today{border:1.5px solid light-dark(#8f5a1c,#d9964a);border-radius:14px;padding:10px 14px 14px;margin-top:10px;background:light-dark(#fffaf0,#1c1a12)}
+.set li .x{flex:none;min-height:36px;padding:0 10px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;font-size:14px}
+.find[aria-pressed=true]{background:var(--pick);color:var(--pickink)}.find small{display:block;font-weight:400;font-size:13px;opacity:.85}
+#mineView{padding-top:18px;padding-bottom:40px}#mineView h3{font-size:19px;margin:22px 0 8px}
+.score{font-size:18px;margin:0 0 8px}.score b{font-size:clamp(40px,9vw,60px);line-height:1;color:light-dark(#8f5a1c,#f2c94c);margin-inline-end:6px}
+.meter{height:10px;border-radius:5px;background:var(--line);overflow:hidden}.meter span{display:block;height:100%;background:light-dark(#8f5a1c,#f2c94c);border-radius:5px}
+.miles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.mile{border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;background:var(--card)}.mile b{display:block}.mile small{display:block;color:var(--mute);font-size:13px;margin:2px 0 6px}
+.mile.done{border-color:light-dark(#8f5a1c,#d9964a);background:light-dark(#fbf3e2,#2a2114)}.mile .n{font-size:13px;font-weight:700}
+.kinds{display:flex;flex-wrap:wrap;gap:6px}.kind{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 12px;border-radius:18px;border:1.5px solid var(--line);background:var(--card);font-size:15px}
+.kind.all{border-color:light-dark(#8f5a1c,#d9964a)}.kind .sw{width:14px;height:14px;border-radius:50%;border:1px solid rgba(0,0,0,.25)}.kind small{color:var(--mute)}
+.set{border-top:1px solid var(--line)}.set>summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:10px}.set>summary small{color:var(--mute);margin-inline-start:auto}
+.set ul{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:4px}.set li a{color:inherit;display:flex;gap:8px;min-height:36px;align-items:center}.set li i{color:var(--mute)}
+.chips.months button.mo{flex-direction:column;gap:0;min-height:52px;line-height:1.15}.chips.months button.mo.full{border-color:light-dark(#8f5a1c,#d9964a)}
+.mineacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.mineacts button{min-height:44px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);cursor:pointer}
 footer{border-top:1px solid var(--line);color:var(--mute);font-size:14px;padding:16px 0 30px}
 footer a{color:inherit}
 </style>
@@ -97,6 +118,7 @@ footer a{color:inherit}
    <button type="button" data-view="bloom"><b>See what's blooming</b><span>Plan a trip by month</span></button>
    <button type="button" data-view="id"><b>Identify a flower</b><span>Answer what you can see</span></button>
   </div>
+  <button type="button" class="minebar" data-view="mine"><span>My field list</span><b id="mineN"></b></button>
   <div class="tally" id="tally" aria-live="polite"><b id="left"></b><span id="leftTxt"></span><a class="jump" href="#spH">See list ↓</a><button id="reset" type="button">Clear answers</button></div>
  </div>
 </header>
@@ -106,6 +128,7 @@ footer a{color:inherit}
  <p class="hint" id="bloomSum" aria-live="polite" style="margin-bottom:12px"></p>
  <div id="stages"></div>
 </main>
+<main class="wrap" id="mineView" style="display:block" hidden></main>
 <main class="wrap" id="idView">
  <section aria-label="Questions" id="qs"></section>
  <section class="sp" aria-label="Species">
@@ -140,7 +163,26 @@ const Q=[
  {k:"life",t:"Annual or perennial, if you know?",hint:"Annuals sprout from seed each year and die by summer. Perennials come back from roots or bulbs: look for last year's dry stalks or a woody base.",o:[["a","Annual"],["p","Perennial"]]},
  {k:"orig",t:"Native or not?",hint:"If you already know.",o:[["native","Native"],["non","Naturalized or invasive"]]}
 ];
-const ans={};let open=null,photoOnly=false;
+const ans={};let open=null,photoOnly=false,hideFound=false,wipe=false,mm=new Date().getMonth()+1,mmAll=false,restoring=false,flash="";
+// The field list. What is stored is a list of outings: for each day, the flowers ticked that day.
+// The life list (found: slug -> the first day it was ticked) is worked out from the outings.
+// It all lives only in this browser (localStorage). Nothing is sent anywhere.
+let outs={},found={};try{const f=JSON.parse(localStorage.getItem("oa-wf-outings"));if(f&&typeof f==="object"&&!Array.isArray(f))for(const d in f)if(/^\d{4}-\d{2}-\d{2}$/.test(d)&&Array.isArray(f[d]))outs[d]=f[d].filter(s=>typeof s==="string")}catch{}
+function index(){found={};for(const d of Object.keys(outs).sort()){outs[d]=[...new Set(outs[d])].filter(s=>WF.some(x=>x.slug===s));if(!outs[d].length){delete outs[d];continue}for(const s of outs[d])if(!found[s])found[s]=d}}
+const keepFound=()=>{index();try{localStorage.setItem("oa-wf-outings",JSON.stringify(outs))}catch{}};
+const mine=()=>WF.filter(s=>found[s.slug]);
+const outing=d=>(outs[d]||[]).map(s=>WF.find(x=>x.slug===s)).filter(Boolean);
+const onToday=s=>(outs[today()]||[]).includes(s);
+// A list can be carried as a link (…/wildflowers/?view=mine#f=YYMMDD~slug.slug_YYMMDD~slug) or as the copied text.
+// The part after # never leaves the browser. Putting a saved list back only ever adds finds.
+const packFound=()=>Object.keys(outs).sort().map(d=>d.replace(/-/g,"").slice(2)+"~"+outs[d].join(".")).join("_");
+function unpack(text){const out=[],m=/[#?&]f=([^\s&#]+)/.exec(text)||/^(\d{6}~[a-z0-9.-]+(?:_\d{6}~[a-z0-9.-]+)*)$/.exec(text.trim());
+ if(m)for(const p of decodeURIComponent(m[1]).split("_")){const[d,l]=p.split("~");if(/^\d{6}$/.test(d)&&l)for(const s of l.split("."))out.push([s,`20${d.slice(0,2)}-${d.slice(2,4)}-${d.slice(4)}`])}
+ else for(const l of text.split("\n")){const x=/(\d{4}-\d{2}-\d{2})\s+.*\(([^)]+)\)\s*$/.exec(l);if(x){const s=WF.find(s=>s.sci===x[2].trim());if(s)out.push([s.slug,x[1]])}}
+ return out}
+function putBack(list){let n=0;for(const[s,d]of list)if(WF.some(x=>x.slug===s)&&!(outs[d]||[]).includes(s)){if(!found[s]){n++;found[s]=d}(outs[d]??=[]).push(s)}if(list.length)keepFound();return n}
+const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`};
+const nice=d=>{const[y,m,x]=String(d).split("-").map(Number);return y&&m&&x?`${MON[m-1]} ${x}, ${y}`:""};
 function val(s,k){if(k==="tt")return s.tt==="b"?["1","0"]:[s.tt];if(k==="sc")return[String(s.sc)];if(k==="pet")return s.pet?s.pet.split(" "):["3","4","5","6"];
  if(k==="orig")return[s.origin==="native"?"native":"non"];if(k==="mo")return months(s).map(String);return s[k]}
 const months=s=>{const a=[];let m=s.mo[0];for(let i=0;i<12;i++){a.push(m);if(m===s.mo[1])break;m=m%12+1}return a};
@@ -151,23 +193,25 @@ let view="bloom",bm=new Date().getMonth()+1;const plan={hab:"",orig:""};let shut
 const FULL=["January","February","March","April","May","June","July","August","September","October","November","December"];
 const fits=(s,k,v)=>v.split(",").some(x=>val(s,k).includes(x));
 const sel=(k,v)=>!!ans[k]&&ans[k].split(",").includes(v);
-function why(s){for(const q of Q){const v=ans[q.k];if(v&&!fits(s,q.k,v)){const o=v.split(",").map(x=>q.o.find(y=>y[0]===x)[1].split(":")[0].toLowerCase());return q.k==="mo"?"Not in bloom in "+o[0][0].toUpperCase()+o[0].slice(1):"Not "+o.join(" or ")}}return photoOnly&&!s.ph?"No photo yet":""}
-const ok=(s,skip)=>Q.every(q=>q.k===skip||!ans[q.k]||fits(s,q.k,ans[q.k]))&&(!photoOnly||s.ph);
+function why(s){for(const q of Q){const v=ans[q.k];if(v&&!fits(s,q.k,v)){const o=v.split(",").map(x=>q.o.find(y=>y[0]===x)[1].split(":")[0].toLowerCase());return q.k==="mo"?"Not in bloom in "+o[0][0].toUpperCase()+o[0].slice(1):"Not "+o.join(" or ")}}return photoOnly&&!s.ph?"No photo yet":hideFound&&found[s.slug]?"Already on your list":""}
+const ok=(s,skip)=>Q.every(q=>q.k===skip||!ans[q.k]||fits(s,q.k,ans[q.k]))&&(!photoOnly||s.ph)&&(!hideFound||!found[s.slug]);
 function esc(t){return String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 function buildQs(){let h="";for(const q of Q){h+=`<fieldset data-k="${q.k}"><legend>${q.t}<button type="button" data-clear="${q.k}" hidden>clear</button></legend><div class="chips${q.months?" months":""}">`;
  if(q.months)h+=`<button type="button" data-now="1">This month</button>`;
  for(const[v,l]of q.o)h+=`<button type="button" data-k="${q.k}" data-v="${v}" aria-pressed="false">${q.sw?`<span class="sw" style="background:${COLORS[v]}"></span>`:""}${esc(l)} <small></small></button>`;
  h+=`</div>${q.hint?`<p class="hint">${q.hint}</p>`:""}</fieldset>`}
  if(WF.some(s=>s.ph))h+=`<fieldset><label class="seenbox"><input type="checkbox" id="photo"> Only plants with photos</label></fieldset>`;
+ h+=`<fieldset><label class="seenbox"><input type="checkbox" id="unfound"> Hide the ones I've found</label></fieldset>`;
  $("qs").innerHTML=h}
 function card(s,out){const col=s.col.map(c=>`<span style="background:${COLORS[c]}" title="${c}"></span>`).join("");
  const isOpen=open===s.slug,w=out?why(s):"";
- let h=`<li class="${out?"out":""}" id="sp-${s.slug}"><button type="button" aria-expanded="${isOpen}" data-sp="${s.slug}">${s.ph?`<img class="th" src="/nature/${s.slug}/thumb.jpg" alt="" width="56" height="56" loading="lazy">`:""}<span class="nm"><b>${esc(s.common)}</b><i>${esc(s.sci)}</i>${w?`<em class="why">${esc(w)}</em>`:""}</span><span class="dots">${col}</span></button>`;
+ let h=`<li class="${out?"out":""}" id="sp-${s.slug}"><button type="button" aria-expanded="${isOpen}" data-sp="${s.slug}">${s.ph?`<img class="th" src="/nature/${s.slug}/thumb.jpg" alt="" width="56" height="56" loading="lazy">`:""}<span class="nm"><b>${esc(s.common)}</b><i>${esc(s.sci)}</i>${w?`<em class="why">${esc(w)}</em>`:""}</span>${found[s.slug]?`<span class="got${onToday(s.slug)?" now":""}" title="${onToday(s.slug)?"Found today":"On your field list"}" aria-label="${onToday(s.slug)?"Found today":"Found before"}">✓</span>`:""}<span class="dots">${col}</span></button>`;
  if(isOpen){let b="";const mm=months(s);for(let m=1;m<=12;m++)b+=`<span class="${mm.includes(m)?"on":""}${s.pk&&s.pk.includes(m)?" pk":""}">${MON[m-1][0]}</span>`;
   h+=`<div class="det">${s.ph?`<a class="big" href="/nature/${s.slug}/"><img src="/nature/${s.slug}/photo.jpg" alt="${esc(s.common)}"></a>`:""}<div class="tags"><span class="tag ${s.origin}">${esc(s.originText)}</span></div>
   <p>${esc(s.clue)}</p><div class="bloom" aria-label="Blooms ${MON[s.mo[0]-1]} to ${MON[s.mo[1]-1]}${s.pk?", peak "+s.pk.map(m=>MON[m-1]).join(", "):""}" role="img">${b}</div>
   <p class="hint">${s.pk?"Darker months are the typical peak in this county.":"County records don't show a clear peak."}</p>
   <p class="hint">${esc(s.family)} · ${s.obs.toLocaleString()} iNaturalist records in the county</p>
+  <button type="button" class="find" data-find="${s.slug}" aria-pressed="${onToday(s.slug)}">${onToday(s.slug)?`✓ Found today<small>${found[s.slug]<today()?`First found ${nice(found[s.slug])}. `:""}Tap to undo</small>`:found[s.slug]?`Found it again today?<small>First found ${nice(found[s.slug])}. Tap to count it for today's outing.</small>`:"I found this one"}</button>
   <div class="links"><a href="/nature/${s.slug}/">Species page →</a><a class="alt" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(s.sci.split(" ×")[0])}" target="_blank" rel="noopener">${s.ph?"More photos":"See photos"} on iNaturalist ↗</a></div></div>`}
  return h+"</li>"}
 function buildPlan(){const chip=(k,v,l)=>`<button type="button" data-plan="${k}" data-pv="${v}">${esc(l)}</button>`;
@@ -177,10 +221,64 @@ function buildPlan(){const chip=(k,v,l)=>`<button type="button" data-plan="${k}"
 function renderBloom(){const L=WF.filter(s=>stage(s,bm)&&(!plan.hab||s.hab.includes(plan.hab))&&(!plan.orig||s.origin==="native"));
  document.querySelectorAll("[data-plan]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.plan==="mo"?+b.dataset.pv===bm:plan[b.dataset.plan]===b.dataset.pv)));
  $("bloomH").textContent="Blooming in "+FULL[bm-1];
- $("bloomSum").textContent=L.length?`${L.length} ${L.length===1?"wildflower":"wildflowers"}, by typical timing. Rain and heat shift it from year to year.`:"Nothing on the list typically blooms then. Try another month or kind of place.";
+ $("bloomSum").textContent=L.length?`${L.length} ${L.length===1?"wildflower":"wildflowers"}, by typical timing. Rain and heat shift it from year to year.${L.some(s=>found[s.slug])?` You've found ${L.filter(s=>found[s.slug]).length} of them.`:""}`:"Nothing on the list typically blooms then. Try another month or kind of place.";
  const G=["peak","early","late","bloom"].map(k=>[k,L.filter(s=>stage(s,bm)===k)]).filter(g=>g[1].length);
  $("stages").innerHTML=G.map(([k,a],i)=>`<details class="stg" data-stg="${k}"${!shut.has(k)||i===0||L.length<=25||a.some(s=>s.slug===open)?" open":""}><summary><span class="st st-${k}">${STAGE[k]}</span><b>${a.length}</b><small>${NOTE[k]}</small></summary><ul>${a.map(s=>card(s,false)).join("")}</ul></details>`).join("")}
-function render(){const B=view==="bloom";$("bloomView").hidden=!B;$("idView").hidden=B;$("tally").hidden=B;
+// ---- the field list view: today's outing first, then past outings, then the all-time list
+const HABS=Q.find(q=>q.k==="hab").o;
+const ncol=f=>Object.keys(COLORS).filter(c=>f.some(s=>s.col.includes(c))).length,nhab=f=>HABS.filter(([h])=>f.some(s=>s.hab.includes(h))).length;
+// goals for one outing: [name, what it takes, how far a day's finds get, target]
+const DAY=[
+ ["Five in a day","Five different wildflowers on one outing.",f=>f.length,5],
+ ["Ten in a day","Ten on one outing.",f=>f.length,10],
+ ["Twenty in a day","Twenty on one outing.",f=>f.length,20],
+ ["Five colors","Flowers of five different colors on one outing.",ncol,5],
+ ["Three kinds of place","Finds from three kinds of place on one outing.",nhab,3]
+];
+const MILES=[
+ ["First find","Tick your first wildflower.",f=>[f.length,1]],
+ ["A dozen","Twelve different wildflowers.",f=>[f.length,12]],
+ ["Twenty-five","Twenty-five different wildflowers.",f=>[f.length,25]],
+ ["Fifty","Fifty different wildflowers.",f=>[f.length,50]],
+ ["One hundred","A hundred different wildflowers.",f=>[f.length,100]],
+ ["Every color","One flower of each color.",f=>[ncol(f),Object.keys(COLORS).length]],
+ ["All six places","A find from each kind of place.",f=>[nhab(f),HABS.length]],
+ ["Native dozen","Twelve California natives.",f=>[f.filter(s=>s.origin==="native").length,12]],
+ ["Knows the weeds","Twelve that arrived from elsewhere.",f=>[f.filter(s=>s.origin!=="native").length,12]],
+ ["Round the year","An outing in every month of the year.",()=>[new Set(Object.keys(outs).map(d=>d.slice(5,7))).size,12]]
+];
+function renderMine(){const f=mine(),n=f.length,pct=WF.length?n/WF.length*100:0,td=today(),T=outing(td),days=Object.keys(outs).sort().reverse(),past=days.filter(d=>d!==td);
+ const best=days.reduce((m,d)=>outs[d].length>(m?outs[m].length:0)?d:m,""),now=new Date().getMonth()+1,inBloom=WF.filter(s=>stage(s,now)).length;
+ const genus=s=>s.sci.split(" ")[0],G={};for(const s of WF)(G[genus(s)]??=[]).push(s);
+ const sets=Object.entries(G).filter(([,a])=>a.length>2).sort((a,b)=>b[1].filter(s=>found[s.slug]).length-a[1].filter(s=>found[s.slug]).length||b[1].length-a[1].length||a[0].localeCompare(b[0]));
+ const kind=(label,got,all,sw)=>`<span class="kind${got===all&&all?" all":""}">${sw?`<span class="sw" style="background:${sw}"></span>`:""}${esc(label)} <small>${got} of ${all}</small></span>`;
+ const count=(test)=>[f.filter(test).length,WF.filter(test).length];
+ const tile=(t,d,a,b,ok,note)=>`<div class="mile${ok?" done":""}"><b>${ok?"✓ ":""}${t}</b><small>${d}</small><div class="meter"><span style="width:${Math.min(100,a/b*100)}%"></span></div><span class="n">${Math.min(a,b)} of ${b}${note?` · ${note}`:""}</span></div>`;
+ const cards=a=>`<ul class="stg" style="border:0;list-style:none;margin:0;padding:0;display:grid;gap:6px">${a.map(s=>card(s,false)).join("")}</ul>`;
+ let h=`<h2>My field list</h2>
+ <section class="today"><h3 style="margin-top:6px">Today's outing</h3><p class="score"><b>${T.length}</b> found today <span class="hint">${nice(td)}</span></p>
+ <p class="hint" style="margin:0 0 10px">${T.length?`${ncol(T)} flower color${ncol(T)===1?"":"s"} and ${nhab(T)} kind${nhab(T)===1?"":"s"} of place so far.${best&&best!==td?` Your best outing is ${outs[best].length}, on ${nice(best)}.`:""}`:`How many can you find on one outing? Open any flower under See what's blooming or Identify a flower and tap “I found this one.” About ${inBloom} are in bloom in ${FULL[now-1]}.${best?` Your best outing so far is ${outs[best].length}, on ${nice(best)}.`:""}`}</p>
+ <div class="miles">${DAY.map(([t,d,fn,b])=>{const a=fn(T),hit=days.filter(x=>fn(outing(x))>=b).pop();return tile(t,d,a,b,!!hit,hit&&hit!==td?`done ${nice(hit)}`:"")}).join("")}</div>
+ ${T.length?`<h3>Found today</h3>${cards(T)}`:""}</section>
+ ${flash?`<p class="hint" role="status" style="font-weight:700;color:var(--ink)">${esc(flash)}</p>`:""}
+ <p class="hint" style="margin-top:14px">Your list is kept only on this device, in this browser. Nothing is sent anywhere. Look and photograph. Please don't pick.</p>
+ <details class="set" style="border-bottom:1px solid var(--line)"><summary><span>Keeping your list for next time</span></summary><p class="hint" style="margin:0 0 12px">A browser can clear what a site has saved. Safari on iPhone and Mac may clear it after a week of browsing without a visit here. After an outing, tap “Copy my list link” at the bottom of this page and keep the link in a note or bookmark. Opening that link on any device puts your finds back.</p></details>
+ ${past.length?`<h3>Past outings</h3>${past.map(d=>{const a=outing(d);return `<details class="set"><summary><span>${nice(d)}</span><small>${a.length} flower${a.length===1?"":"s"}${d===best?" · best":""}</small></summary><ul>${a.map(s=>`<li style="display:flex;align-items:center;gap:8px"><a href="?view=id&sp=${s.slug}" style="flex:1"><span>${esc(s.common)} <i>${esc(s.sci)}</i></span></a><button type="button" class="x" data-rm="${d}|${s.slug}" aria-label="Take ${esc(s.common)} off ${nice(d)}">Remove</button></li>`).join("")}</ul></details>`}).join("")}`:""}
+ <h3>Still to find</h3><div class="chips months">${MON.map((m,i)=>{const a=WF.filter(s=>stage(s,i+1)),k=a.filter(s=>found[s.slug]).length;return `<button type="button" class="mo${k===a.length&&a.length?" full":""}" data-mm="${i+1}" aria-pressed="${mm===i+1}" aria-label="${FULL[i]}: ${k} of ${a.length} found">${m}<small>${k}/${a.length}</small></button>`}).join("")}</div>
+ ${(()=>{const R={peak:0,early:1,late:2,bloom:3},left=WF.filter(s=>stage(s,mm)&&!found[s.slug]).sort((a,b)=>R[stage(a,mm)]-R[stage(b,mm)]||b.obs-a.obs),show=mmAll?left:left.slice(0,8);
+  return `<p class="hint" style="margin:8px 0">${left.length?`${left.length} in bloom in ${FULL[mm-1]} that you haven't found yet. Those at their peak come first, then the most often seen.`:`You've found everything that blooms in ${FULL[mm-1]}.`}</p>${cards(show)}${left.length>show.length?`<div class="mineacts" style="margin-top:8px"><button type="button" id="mmMore">Show all ${left.length}</button></div>`:""}`})()}
+ <h3>All time</h3><p class="score"><b>${n}</b> of ${WF.length} wildflowers found${days.length?` <span class="hint">on ${days.length} outing${days.length===1?"":"s"}</span>`:""}</p><div class="meter" role="img" aria-label="${n} of ${WF.length} found"><span style="width:${Math.max(n?1.5:0,pct)}%"></span></div>
+ <div class="miles" style="margin-top:12px">${MILES.map(([t,d,fn])=>{const[a,b]=fn(f);return tile(t,d,a,b,a>=b)}).join("")}</div>
+ <h3>By flower color</h3><div class="kinds">${Object.keys(COLORS).map(c=>kind(c==="brown"?"Brown, maroon or green":c[0].toUpperCase()+c.slice(1),...count(s=>s.col.includes(c)),COLORS[c])).join("")}</div>
+ <h3>By kind of place</h3><div class="kinds">${HABS.map(([k,l])=>kind(l,...count(s=>s.hab.includes(k)))).join("")}</div>
+ <h3>Native or not</h3><div class="kinds">${kind("Native",...count(s=>s.origin==="native"))}${kind("Naturalized or invasive",...count(s=>s.origin!=="native"))}</div>
+ <h3>Sets to complete</h3><p class="hint" style="margin:0 0 6px">Groups of close relatives. Tap one to see which you still need.</p>${sets.map(([g,a])=>{const k=a.filter(s=>found[s.slug]).length;return `<details class="set"><summary><span>${k===a.length?"✓ ":""}<i>${esc(g)}</i></span><small>${k} of ${a.length}</small></summary><ul>${a.map(s=>`<li><a href="?view=id&sp=${s.slug}">${found[s.slug]?`<span class="got" aria-label="Found">✓</span>`:`<span class="got" style="background:var(--line);color:transparent" aria-label="Not yet">✓</span>`}<span>${esc(s.common)} <i>${esc(s.sci)}</i></span></a></li>`).join("")}</ul></details>`}).join("")}`;
+ $("mineView").innerHTML=h+(n?`<div class="mineacts"><button type="button" id="mineLink">Copy my list link</button><button type="button" id="mineCopy">Copy as text</button><button type="button" id="mineWipe">${wipe?`Tap again to clear all ${days.length} outing${days.length===1?"":"s"}`:"Clear my list"}</button></div>`:"")
+ +`<div class="mineacts"><button type="button" id="mineBack" aria-expanded="${restoring}">Put back a saved list</button></div>${restoring?`<div style="margin-top:8px"><label for="mineIn" class="hint">Paste your list link, or the list you copied as text.</label><textarea id="mineIn" rows="3" style="width:100%;margin-top:4px;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);color:inherit;font:inherit"></textarea><div class="mineacts" style="margin-top:6px"><button type="button" id="mineDo">Put these back</button></div></div>`:""}<p class="hint" id="mineMsg" aria-live="polite"></p>`;flash=""}
+function render(){const B=view==="bloom",M=view==="mine";$("bloomView").hidden=!B;$("idView").hidden=view!=="id";$("mineView").hidden=!M;$("tally").hidden=view!=="id";
+ {const n=mine().length,k=outing(today()).length;$("mineN").textContent=n?`${k} today · ${n} in all →`:"How many can you find today? →"}
+ if(M){$("fit").innerHTML=$("ruled").innerHTML=$("stages").innerHTML="";document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===view)));renderMine();const p=new URLSearchParams({view:"mine"});if(open)p.set("sp",open);history.replaceState(null,"","?"+p);return}
+ $("mineView").innerHTML="";
  document.querySelectorAll("[data-view]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.view===view)));
  if(B){$("fit").innerHTML=$("ruled").innerHTML="";renderBloom();const p=new URLSearchParams({view:"bloom",month:bm});if(plan.hab)p.set("place",plan.hab);if(plan.orig)p.set("natives","1");if(open)p.set("sp",open);history.replaceState(null,"","?"+p);return}
  $("stages").innerHTML="";const fit=WF.filter(s=>ok(s)),out=WF.filter(s=>!ok(s));
@@ -192,19 +290,31 @@ function render(){const B=view==="bloom";$("bloomView").hidden=!B;$("idView").hi
  document.querySelectorAll("[data-clear]").forEach(b=>b.hidden=!ans[b.dataset.clear]);
  const p=new URLSearchParams({view:"id"});for(const k in ans)p.set(k,ans[k]);if(open)p.set("sp",open);history.replaceState(null,"",p.toString()?"?"+p:location.pathname)}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.id!=="mineWipe"&&wipe)wipe=false;
  if(b.dataset.view){view=b.dataset.view;open=null;render()}
+ else if(b.dataset.find){const s=b.dataset.find,d=today();if(onToday(s))outs[d]=outs[d].filter(x=>x!==s);else(outs[d]??=[]).push(s);keepFound();render()}
+ else if(b.dataset.rm){const[d,s]=b.dataset.rm.split("|");if(outs[d]){outs[d]=outs[d].filter(x=>x!==s);keepFound()}render()}
+ else if(b.id==="mineCopy"){const txt=`My Santa Clara County wildflowers: ${mine().length} of ${WF.length}\n`+Object.keys(outs).sort().flatMap(d=>outing(d).map(s=>`${d}  ${s.common} (${s.sci})`)).join("\n")+"\noakandapricot.com/wildflowers";(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>$("mineMsg").textContent="Copied. Paste it into a note or a message to keep it.",()=>$("mineMsg").textContent="Copying isn't available in this browser.")}
+ else if(b.dataset.mm){mm=+b.dataset.mm;mmAll=false;open=null;render()}
+ else if(b.id==="mmMore"){mmAll=true;render()}
+ else if(b.id==="mineLink"){const u=location.origin+location.pathname+"?view=mine#f="+packFound();(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>$("mineMsg").textContent="Link copied. Keep it in a note or bookmark. Opening it puts these finds back, on this device or another.",()=>$("mineMsg").textContent="Copying isn't available in this browser.")}
+ else if(b.id==="mineBack"){restoring=!restoring;render();if(restoring)$("mineIn").focus()}
+ else if(b.id==="mineDo"){const l=unpack($("mineIn").value),n=putBack(l);restoring=!l.length;flash=l.length?(n?`${n} find${n===1?"":"s"} put back.`:"Those were already on your list."):"";render();if(!l.length)$("mineMsg").textContent="That doesn't look like a saved list. Paste the whole link or the copied text."}
+ else if(b.id==="mineWipe"){if(wipe){outs={};keepFound();wipe=false}else wipe=true;render()}
  else if(b.dataset.plan){const k=b.dataset.plan,v=b.dataset.pv;if(k==="mo")bm=+v;else plan[k]=v;open=null;shut=new Set(["early","late","bloom"]);render()}
  else if(b.dataset.v){const k=b.dataset.k,v=b.dataset.v;if(k==="col"){let a=ans.col?ans.col.split(","):[];a=a.includes(v)?a.filter(x=>x!==v):[...a,v].slice(-2);ans.col=a.join(",")}else ans[k]=ans[k]===v?"":v;if(!ans[k])delete ans[k];render()}
  else if(b.dataset.now){ans.mo=String(new Date().getMonth()+1);render()}
  else if(b.dataset.clear){delete ans[b.dataset.clear];render()}
  else if(b.dataset.sp){open=open===b.dataset.sp?null:b.dataset.sp;render()}
  else if(b.id==="reset"){for(const k in ans)delete ans[k];open=null;render()}});
-document.addEventListener("change",e=>{if(e.target.id==="photo"){photoOnly=e.target.checked;render()}});
+document.addEventListener("change",e=>{if(e.target.id==="photo"){photoOnly=e.target.checked;render()}if(e.target.id==="unfound"){hideFound=e.target.checked;render()}});
 document.addEventListener("toggle",e=>{const k=e.target.dataset&&e.target.dataset.stg;if(k)e.target.open?shut.delete(k):shut.add(k)},true);
-WF.sort((a,b)=>b.obs-a.obs);buildQs();buildPlan();
+WF.sort((a,b)=>b.obs-a.obs);index();buildQs();buildPlan();
 const P=new URLSearchParams(location.search);for(const q of Q){const v=P.get(q.k);if(v&&v.split(",").every(x=>q.o.some(o=>o[0]===x))&&(q.k==="col"||!v.includes(",")))ans[q.k]=v.split(",").slice(0,2).join(",")}
 // Links that carry key answers or a plant open the key; a plain visit opens the bloom guide.
-view=P.get("view")==="bloom"?"bloom":P.get("view")==="id"||P.get("sp")||Object.keys(ans).length?"id":"bloom";
+const fromLink=()=>{const l=unpack(location.hash);if(!l.length)return false;const n=putBack(l);flash=n?`${n} find${n===1?"":"s"} put back from your saved link.`:"Your saved link matches the list already here.";return true};
+fromLink();addEventListener("hashchange",()=>{if(fromLink()){view="mine";open=null;render()}});
+view=P.get("view")==="mine"?"mine":P.get("view")==="bloom"?"bloom":P.get("view")==="id"||P.get("sp")||Object.keys(ans).length?"id":"bloom";
 {const m=+P.get("month");if(m>=1&&m<=12)bm=Math.floor(m);if(Q.find(q=>q.k==="hab").o.some(o=>o[0]===P.get("place")))plan.hab=P.get("place");if(P.get("natives"))plan.orig="native"}
 if(P.get("sp")&&WF.some(s=>s.slug===P.get("sp")))open=P.get("sp");
 render();if(open){const el=$("sp-"+open);if(el){if(el.classList.contains("out"))$("ruledBox").open=true;el.scrollIntoView({block:"center"})}}
