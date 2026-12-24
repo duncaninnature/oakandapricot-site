@@ -45,6 +45,8 @@ legend button{margin-inline-start:auto;border:0;background:none;color:var(--mute
 :is(.sp,.stg) li>button .nm i{color:var(--mute);font-size:14px}
 :is(.sp,.stg) li>button .dots{margin-inline-start:auto;display:flex;gap:3px;flex:none}
 :is(.sp,.stg) li>button .dots span{width:11px;height:11px;border-radius:50%;border:1px solid rgba(0,0,0,.25)}
+:is(.sp,.stg) li>button .th{width:56px;height:56px;object-fit:cover;border-radius:8px;flex:none}
+.det .big img{display:block;width:100%;max-height:420px;object-fit:cover;border-radius:10px;margin:4px 0 10px}
 .sp li.out>button{opacity:.5}
 .sp li.out>button .why{display:block;font-size:13px;color:var(--mute);font-style:normal}
 .det{padding:10px 12px 14px;border:1px solid var(--line);border-top:0;border-radius:0 0 12px 12px;margin-top:-8px;background:var(--bg)}
@@ -160,13 +162,13 @@ function buildQs(){let h="";for(const q of Q){h+=`<fieldset data-k="${q.k}"><leg
  $("qs").innerHTML=h}
 function card(s,out){const col=s.col.map(c=>`<span style="background:${COLORS[c]}" title="${c}"></span>`).join("");
  const isOpen=open===s.slug,w=out?why(s):"";
- let h=`<li class="${out?"out":""}" id="sp-${s.slug}"><button type="button" aria-expanded="${isOpen}" data-sp="${s.slug}"><span class="nm"><b>${esc(s.common)}</b><i>${esc(s.sci)}</i>${w?`<em class="why">${esc(w)}</em>`:""}</span><span class="dots">${col}</span></button>`;
+ let h=`<li class="${out?"out":""}" id="sp-${s.slug}"><button type="button" aria-expanded="${isOpen}" data-sp="${s.slug}">${s.ph?`<img class="th" src="/nature/${s.slug}/thumb.jpg" alt="" width="56" height="56" loading="lazy">`:""}<span class="nm"><b>${esc(s.common)}</b><i>${esc(s.sci)}</i>${w?`<em class="why">${esc(w)}</em>`:""}</span><span class="dots">${col}</span></button>`;
  if(isOpen){let b="";const mm=months(s);for(let m=1;m<=12;m++)b+=`<span class="${mm.includes(m)?"on":""}${s.pk&&s.pk.includes(m)?" pk":""}">${MON[m-1][0]}</span>`;
-  h+=`<div class="det"><div class="tags"><span class="tag ${s.origin}">${esc(s.originText)}</span></div>
+  h+=`<div class="det">${s.ph?`<a class="big" href="/nature/${s.slug}/"><img src="/nature/${s.slug}/photo.jpg" alt="${esc(s.common)}"></a>`:""}<div class="tags"><span class="tag ${s.origin}">${esc(s.originText)}</span></div>
   <p>${esc(s.clue)}</p><div class="bloom" aria-label="Blooms ${MON[s.mo[0]-1]} to ${MON[s.mo[1]-1]}${s.pk?", peak "+s.pk.map(m=>MON[m-1]).join(", "):""}" role="img">${b}</div>
   <p class="hint">${s.pk?"Darker months are the typical peak in this county.":"County records don't show a clear peak."}</p>
   <p class="hint">${esc(s.family)} · ${s.obs.toLocaleString()} iNaturalist records in the county</p>
-  <div class="links"><a href="/nature/${s.slug}/">Species page →</a><a class="alt" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(s.sci.split(" ×")[0])}" target="_blank" rel="noopener">iNaturalist</a></div></div>`}
+  <div class="links"><a href="/nature/${s.slug}/">Species page →</a><a class="alt" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(s.sci.split(" ×")[0])}" target="_blank" rel="noopener">${s.ph?"More photos":"See photos"} on iNaturalist ↗</a></div></div>`}
  return h+"</li>"}
 function buildPlan(){const chip=(k,v,l)=>`<button type="button" data-plan="${k}" data-pv="${v}">${esc(l)}</button>`;
  $("plan").innerHTML=`<fieldset><legend>When are you going?</legend><div class="chips months">${MON.map((m,i)=>chip("mo",i+1,m)).join("")}</div></fieldset>
