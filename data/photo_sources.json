@@ -2077,7 +2077,13 @@
   {
    "file": "photo.jpg",
    "source": "IMG_7854",
-   "note": "sent in chat Dec 23 2026; Duncan's ID: angel's trumpet"
+   "note": "sent in chat Dec 23 2026; Duncan's ID: angel's trumpet; cropped and background blurred Dec 24 2026 at Duncan's request",
+   "crop": [
+    0.069,
+    0,
+    0.9,
+    1
+   ]
   }
  ],
  "coyote-mint": [
@@ -2199,6 +2205,13 @@
    "file": "photo.jpg",
    "source": "4B08C964",
    "note": "sent in chat Dec 24 2026 as yerba santa; in flower"
+  }
+ ],
+ "sunflower": [
+  {
+   "file": "photo.jpg",
+   "source": "IMG_7756",
+   "note": "sent in chat Dec 24 2026 as sunflower"
   }
  ]
 }
