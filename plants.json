@@ -3553,7 +3553,8 @@
   },
   {
    "slug": "blue-dicks",
-   "sci": "Dichelostemma capitatum",
+   "sci": "Dipterostemon capitatus",
+   "syn": ["Dichelostemma capitatum"],
    "common": "Blue dicks",
    "kingdom": "Plants",
    "family": "Brodiaea family (Themidaceae)",
