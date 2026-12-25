@@ -149,3 +149,5 @@ Visitors can tick flowers they find and see how many they get on one outing. It 
 - **Rare plants** count like any other and have no milestone of their own, so nothing rewards seeking them out. The page says to look and photograph, not pick. No locations are recorded.
 
 Hybrids that exist only as a named plant get a public page of their own, under the hybrid name with the parentage in the summary; they are not filed under either parent. A named selection of a species that has a page stays workspace-only, or its photo goes on the species page without the variety name. First one: African blue basil (Duncan, December 24, 2026).
+
+When a species page has no photo of the plain species, Duncan's photo of a named selection can stand in as its main photo, with a `"photoCap"` naming the selection by name and nothing more ("Pictured: golden oregano ('Aureum')"). When a photo of the plain species arrives it becomes `photo.jpg` and the selection's photo moves to the gallery. First one: golden oregano on the Oregano page (Duncan, December 24, 2026).
