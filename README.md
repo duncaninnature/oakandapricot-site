@@ -161,3 +161,7 @@ Standing rule from here on (Duncan, December 24, 2026): a variety, subspecies or
 ## Boxwood split (December 24, 2026)
 
 The genus-level boxwood entry was split at Duncan's request: English boxwood (`english-boxwood`, *Buxus sempervirens*; "English" is the name used locally, not "common") and Japanese boxwood (`japanese-boxwood`, *B. microphylla*, grown here as var. *japonica*) have their own pages, each carrying its own selections in `"cultivars"`. `boxwood` stays at its old address as "Boxwood hybrids and others" for the English × Korean hybrids and *B. harlandii*. 'Winter Gem' is filed under Japanese boxwood, where the trade lists it; some references place it in Korean boxwood (*B. sinica* var. *insularis*). Traits for the two new pages are unchecked first drafts. English boxwood is planned at 4 × 4 ft in `data/palette.json` (Duncan: it takes forever to reach full size); the key in `data/whatsthat.json` keeps 10 ft as what an old plant can reach. Other genus-level entries ("spp.") have not been split.
+
+## Mealycup sage (December 24, 2026)
+
+Duncan sent a photo as mealycup sage, so *Salvia farinacea* has its own page (`mealycup-sage`) and is no longer lumped under "Bedding salvias". That entry keeps its address (`bedding-salvia`) and is now scarlet sage (*S. splendens*) alone.
