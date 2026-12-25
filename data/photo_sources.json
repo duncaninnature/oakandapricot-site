@@ -2147,7 +2147,7 @@
   {
    "file": "photo-2.jpg",
    "source": "IMG_2462",
-   "note": "sent in chat Dec 24 2026 as another Queensland bottle tree shot; the whole street tree, with the street, houses and a parked car in frame (plate not legible); not cropped; date taken not known; not retouched"
+   "note": "sent in chat Dec 24 2026 as another Queensland bottle tree shot; the whole street tree; at Duncan's request (Dec 24 2026) cropped to the tree (box 100,380 to 1420,1640 of the upright 1512 x 2016 photo) and the houses and parked car behind it softened out of focus; the tree itself is untouched; date taken not known"
   }
  ],
  "tolmies-star-tulip": [
@@ -2363,5 +2363,6 @@
  "jerusalem-artichoke": [{"file": "photo.jpg", "source": "IMG_7563", "note": "sent in chat Dec 24 2026 as Jerusalem artichoke; flowers against the sky; date taken not known; not retouched"}],
  "bog-sage": [{"file": "photo.jpg", "source": "IMG_9733", "note": "sent in chat Dec 24 2026 as Salvia uliginosa; a flower spike with a butterfly on it; date taken not known; not retouched"}],
  "sweet-alyssum": [{"file": "photo.jpg", "note": "the main photo, added before Dec 24 2026; its source was not recorded"}, {"file": "photo-2.jpg", "source": "IMG_4932", "note": "sent in chat Dec 24 2026 as sweet alyssum; in flower beside a pot, with a butterfly; date taken not known; not retouched"}],
- "chinese-fringe-flower": [{"file": "photo.jpg", "source": "IMG_5441", "note": "sent in chat Dec 24 2026 as Chinese fringe flower; a pink-flowered, red-leaved plant in a mulched bed, no selection named; date taken not known; not retouched"}]
+ "chinese-fringe-flower": [{"file": "photo.jpg", "source": "IMG_5441", "note": "sent in chat Dec 24 2026 as Chinese fringe flower; a pink-flowered, red-leaved plant in a mulched bed, no selection named; date taken not known; not retouched"}],
+ "brush-cherry": [{"file": "photo.jpg", "source": "IMG_9136", "note": "sent in chat Dec 24 2026 as another brush cherry; fruit clusters hanging over a fence; date taken not known; not retouched"}]
 }
