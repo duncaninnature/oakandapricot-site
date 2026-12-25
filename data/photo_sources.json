@@ -2235,6 +2235,11 @@
    "file": "photo.jpg",
    "source": "4B08C964",
    "note": "sent in chat Dec 24 2026 as yerba santa; in flower"
+  },
+  {
+   "file": "photo-2.jpg",
+   "source": "IMG_1904",
+   "note": "sent in chat Dec 24 2026 as another yerba santa; flower clusters close up; date taken not known; not retouched"
   }
  ],
  "sunflower": [
@@ -2342,5 +2347,7 @@
  "abrams-liveforever": [{"file": "photo.jpg", "source": "IMG_4478", "note": "sent in chat Dec 24 2026; a rosette seen from above, not in flower; Duncan chose it as the main photo; location deliberately not recorded (rare plant); date taken not known; not retouched"}, {"file": "photo-2.jpg", "note": "the main photo from Dec 21 2026 until Dec 24 2026, moved to the gallery; its source was not recorded"}],
  "canyon-liveforever": [{"file": "photo.jpg", "source": "IMG_0056", "note": "sent in chat Dec 24 2026; a broad-leaved rosette on a mossy rock face with young flower stalks; Duncan and Claude agreed on canyon liveforever from the leaves, flowers not yet seen; location not recorded; date taken not known; not retouched"}, {"file": "photo-2.jpg", "source": "IMG_1931", "note": "sent in chat Dec 24 2026 asking which dudleya it was; a sun-stressed rosette with young flower stalks, taken in mid May above 1,500 ft; named canyon liveforever from leaf shape, elevation and range, flowers not yet seen; location not recorded; not retouched"}],
  "large-leather-root": [{"file": "photo.jpg", "source": "IMG_0403", "note": "sent in chat Dec 24 2026 as large leather root; a flower spike held against the sky; date taken not known; not retouched"}],
- "mexican-evening-primrose": [{"file": "photo.jpg", "source": "IMG_5857", "note": "sent in chat Dec 24 2026 as Mexican evening primrose; a drift in flower from above, with a bee; date taken not known; not retouched"}]
+ "mexican-evening-primrose": [{"file": "photo.jpg", "source": "IMG_5857", "note": "sent in chat Dec 24 2026 as Mexican evening primrose; a drift in flower from above, with a bee; date taken not known; not retouched"}],
+ "douglas-fir": [{"file": "photo.jpg", "source": "DSC05427", "note": "sent in chat Dec 24 2026 as Douglas fir; close-up of a cone showing the three-pointed bracts; taken with his camera; date taken not known; not retouched"}],
+ "gazania": [{"file": "photo.jpg", "source": "IMG_6005", "note": "sent in chat Dec 24 2026 as gazania; a pink-flowered plant in a garden bed, no selection named; date taken not known; not retouched"}]
 }
