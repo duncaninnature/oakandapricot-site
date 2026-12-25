@@ -9897,6 +9897,17 @@
    "varieties": [{"name": "Violetto Precoce"}, {"name": "Green Globe"}, {"name": "Imperial Star"}]
   },
   {
+   "slug": "jerusalem-artichoke",
+   "sci": "Helianthus tuberosus",
+   "common": "Jerusalem artichoke",
+   "kingdom": "Plants",
+   "family": "Sunflower family (Asteraceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern and central North America)",
+   "summary": "A tall perennial sunflower grown for its knobby, edible tubers, also sold as sunchokes. Its stems reach well overhead and carry many small yellow sunflowers in late summer and fall. Tubers go in from late winter to spring and are dug from fall through winter; any left in the ground resprout, so it is best given a bed of its own.",
+   "habit": "perennial"
+  },
+  {
    "slug": "wild-ginger",
    "sci": "Asarum caudatum",
    "common": "Wild ginger",
@@ -14419,10 +14430,21 @@
     },
     {
      "name": "S. sinaloensis"
-    },
-    {
-     "name": "S. uliginosa"
     }
+   ]
+  },
+  {
+   "slug": "bog-sage",
+   "sci": "Salvia uliginosa",
+   "common": "Bog sage",
+   "kingdom": "Plants",
+   "family": "Mint family (Lamiaceae)",
+   "origin": "planted",
+   "originText": "Planted (South America)",
+   "summary": "A tall, airy sage with sky-blue, white-marked flowers on thin, wand-like stems from summer into fall. It spreads by underground runners, fastest in moist soil, and dies back in winter.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
    ]
   },
   {

@@ -169,3 +169,7 @@ Duncan sent a photo as mealycup sage, so *Salvia farinacea* has its own page (`m
 ## Mexican evening primrose (December 24, 2026)
 
 Duncan sent a photo as Mexican evening primrose, so *Oenothera speciosa* has its own page (`mexican-evening-primrose`) with its two selections. The old group entry keeps its address (`evening-primroses`) and is now the yellow-flowered kinds only (*O. fruticosa* and *O. macrocarpa*).
+
+## Bog sage and Jerusalem artichoke (December 24, 2026)
+
+Both added when Duncan sent photos. Bog sage (*Salvia uliginosa*) moved out of the Garden sages selections onto a page of its own (`bog-sage`). Jerusalem artichoke (*Helianthus tuberosus*) is new (`jerusalem-artichoke`); it has no UC Master Gardeners page behind it, so its planting note sits in the summary and it is filed as a perennial, not under the vegetables.

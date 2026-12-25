@@ -29,6 +29,11 @@
    "file": "photo-7.jpg",
    "specimen": "OA-S00032",
    "source": "IMG_8290"
+  },
+  {
+   "file": "photo-8.jpg",
+   "source": "IMG_0982",
+   "note": "sent in chat Dec 24 2026 as California buckeye; a flower spike close up; date taken not known; not retouched"
   }
  ],
  "silk-tree": [
@@ -2349,5 +2354,7 @@
  "large-leather-root": [{"file": "photo.jpg", "source": "IMG_0403", "note": "sent in chat Dec 24 2026 as large leather root; a flower spike held against the sky; date taken not known; not retouched"}],
  "mexican-evening-primrose": [{"file": "photo.jpg", "source": "IMG_5857", "note": "sent in chat Dec 24 2026 as Mexican evening primrose; a drift in flower from above, with a bee; date taken not known; not retouched"}],
  "douglas-fir": [{"file": "photo.jpg", "source": "DSC05427", "note": "sent in chat Dec 24 2026 as Douglas fir; close-up of a cone showing the three-pointed bracts; taken with his camera; date taken not known; not retouched"}],
- "gazania": [{"file": "photo.jpg", "source": "IMG_6005", "note": "sent in chat Dec 24 2026 as gazania; a pink-flowered plant in a garden bed, no selection named; date taken not known; not retouched"}]
+ "gazania": [{"file": "photo.jpg", "source": "IMG_6005", "note": "sent in chat Dec 24 2026 as gazania; a pink-flowered plant in a garden bed, no selection named; date taken not known; not retouched"}],
+ "jerusalem-artichoke": [{"file": "photo.jpg", "source": "IMG_7563", "note": "sent in chat Dec 24 2026 as Jerusalem artichoke; flowers against the sky; date taken not known; not retouched"}],
+ "bog-sage": [{"file": "photo.jpg", "source": "IMG_9733", "note": "sent in chat Dec 24 2026 as Salvia uliginosa; a flower spike with a butterfly on it; date taken not known; not retouched"}]
 }

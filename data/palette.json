@@ -9695,5 +9695,7 @@
  "african-blue-basil": {"t": "h", "sun": "fa", "w": 3, "h": 3.0, "b": "suf", "c": "", "e": 1, "g": "BCPX", "wd": 3.0},
  "frostproof-gardenia": {"t": "s", "sun": "fp", "w": 4, "h": 5.0, "b": "su", "c": "", "g": "NPRST", "wd": 4.0, "wdc": 1},
  "mealycup-sage": {"t": "p", "sun": "fa", "w": 2, "h": 2.5, "b": "uf", "c": "", "g": "BPU", "wd": 1.5},
- "mexican-evening-primrose": {"t": "c", "sun": "fa", "w": 1, "h": 1.5, "b": "su", "c": "", "wd": 2.5}
+ "mexican-evening-primrose": {"t": "c", "sun": "fa", "w": 1, "h": 1.5, "b": "su", "c": "", "wd": 2.5},
+ "jerusalem-artichoke": {"t": "p", "sun": "fa", "w": 3, "h": 8.0, "b": "uf", "c": "", "e": 1, "wd": 3.0},
+ "bog-sage": {"t": "p", "sun": "fa", "w": 3, "h": 5.0, "b": "uf", "c": "", "g": "BU", "wd": 3.0}
 }
