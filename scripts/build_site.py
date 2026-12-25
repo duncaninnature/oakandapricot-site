@@ -202,6 +202,8 @@ def cv_sci(p):
     return f"<i>{E(p['sci'].split()[0])} {E(m[1])}</i> {E(m[2])}" if m else cv_base(p) + " " + E(p["cultivar"])
 
 PAL = json.loads((root / "data" / "palette.json").read_text())
+# Plants Duncan does not recommend (industry-informed no-nos): kept on the site, never offered in Plan a Garden.
+NOREC = set(json.loads((root / "data" / "do_not_recommend.json").read_text())["plants"])
 WTP = json.loads((root / "data" / "whatsthat.json").read_text())
 MG_VEG_EXIST = {"artichoke", "fennel", "rosemary", "thyme", "sweet-bay", "lavender", "lemon-verbena", "spearmint"}
 SJ_TAG = ' <span class="tag sj">{n:,} San José street trees</span>'
@@ -245,7 +247,7 @@ for p in pages:
         cards.append('<a class="card" href="/sjtrees/"><b>San José Street Tree Project →</b><span>Street tree survival and replacement in San José District 10</span></a>')
     if p.get("wf"):
         cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Seasonal Wildflowers key</span></a>')
-    if p["slug"] in PAL:
+    if p["slug"] in PAL and p["slug"] not in NOREC:
         cards.append(f'<a class="card" href="/palette/?add={p["slug"]}"><b>Plan a garden with it →</b><span>See plants that share its sun and water in Plan a Garden</span></a>')
     if p.get("eth"):
         e = p["eth"]
@@ -863,6 +865,8 @@ pal_rows = []
 for s, v in PAL.items():
     p = allp[s]
     if not p.get("page", True):  # workspace-only entries (cultivars) stay out of the public Plan a Garden
+        continue
+    if s in NOREC:  # on the do-not-recommend list
         continue
     pal_rows.append({"s": s, "n": p["common"], "i": p["sci"], "o": {"native": "n", "naturalized": "z"}.get(p["origin"], "p"), "t": v["t"], "u": v["sun"], "w": v["w"],
                      "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": (len(p.get("cultivars", [])) if SHOW_TRADE else 0) + len(p.get("varieties", [])),

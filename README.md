@@ -153,3 +153,7 @@ Hybrids that exist only as a named plant get a public page of their own, under t
 When a species page has no photo of the plain species, Duncan's photo of a named selection can stand in as its main photo, with a `"photoCap"` naming the selection by name and nothing more ("Pictured: golden oregano ('Aureum')"). When a photo of the plain species arrives it becomes `photo.jpg` and the selection's photo moves to the gallery. First one: golden oregano on the Oregano page (Duncan, December 24, 2026).
 
 Standing rule from here on (Duncan, December 24, 2026): a variety, subspecies or cultivar may appear on its species page with its photo and a caption giving its name, and nothing more. The fuller profile of each one (traits, care, notes) belongs to the private workspace, not the public site. This is meant for species with many kinds, such as tomatoes and roses. `SHOW_TRADE = False` still applies: no cultivar lists and no nursery names.
+
+## Do-not-recommend list
+
+`data/do_not_recommend.json` is Duncan's blacklist of industry-informed no-nos: plants he does not want recommended (started December 24, 2026, with red ironbark). A plant on it keeps its species page, photos and keys, but the build leaves it out of Plan a Garden and drops the "Plan a garden with it" card from its page. Its traits stay in `data/palette.json`. The private workspace mirrors the list with `"avoid": true` on the plant's database record. Add a slug with the date and Duncan's reason; don't add plants on your own judgment.
