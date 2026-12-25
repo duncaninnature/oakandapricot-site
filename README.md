@@ -173,3 +173,7 @@ Duncan sent a photo as Mexican evening primrose, so *Oenothera speciosa* has its
 ## Bog sage and Jerusalem artichoke (December 24, 2026)
 
 Both added when Duncan sent photos. Bog sage (*Salvia uliginosa*) moved out of the Garden sages selections onto a page of its own (`bog-sage`). Jerusalem artichoke (*Helianthus tuberosus*) is new (`jerusalem-artichoke`); it has no UC Master Gardeners page behind it, so its planting note sits in the summary and it is filed as a perennial, not under the vegetables.
+
+## Warrior's plume (December 24, 2026)
+
+*Pedicularis densiflora* is now shown as "Warrior's plume", the name Duncan uses; the summary notes the older name, Indian warrior. Its address and data keys keep the old slug (`indian-warrior`) so links and saved wildflower lists still work.
