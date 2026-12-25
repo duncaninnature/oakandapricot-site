@@ -2143,6 +2143,11 @@
    "file": "photo.jpg",
    "source": "IMG_2461",
    "note": "sent in chat Dec 23 2026; Duncan's ID: Queensland bottle tree; street tree; cropped tighter to the plant"
+  },
+  {
+   "file": "photo-2.jpg",
+   "source": "IMG_2462",
+   "note": "sent in chat Dec 24 2026 as another Queensland bottle tree shot; the whole street tree, with the street, houses and a parked car in frame (plate not legible); not cropped; date taken not known; not retouched"
   }
  ],
  "tolmies-star-tulip": [
@@ -2356,5 +2361,7 @@
  "douglas-fir": [{"file": "photo.jpg", "source": "DSC05427", "note": "sent in chat Dec 24 2026 as Douglas fir; close-up of a cone showing the three-pointed bracts; taken with his camera; date taken not known; not retouched"}],
  "gazania": [{"file": "photo.jpg", "source": "IMG_6005", "note": "sent in chat Dec 24 2026 as gazania; a pink-flowered plant in a garden bed, no selection named; date taken not known; not retouched"}],
  "jerusalem-artichoke": [{"file": "photo.jpg", "source": "IMG_7563", "note": "sent in chat Dec 24 2026 as Jerusalem artichoke; flowers against the sky; date taken not known; not retouched"}],
- "bog-sage": [{"file": "photo.jpg", "source": "IMG_9733", "note": "sent in chat Dec 24 2026 as Salvia uliginosa; a flower spike with a butterfly on it; date taken not known; not retouched"}]
+ "bog-sage": [{"file": "photo.jpg", "source": "IMG_9733", "note": "sent in chat Dec 24 2026 as Salvia uliginosa; a flower spike with a butterfly on it; date taken not known; not retouched"}],
+ "sweet-alyssum": [{"file": "photo.jpg", "note": "the main photo, added before Dec 24 2026; its source was not recorded"}, {"file": "photo-2.jpg", "source": "IMG_4932", "note": "sent in chat Dec 24 2026 as sweet alyssum; in flower beside a pot, with a butterfly; date taken not known; not retouched"}],
+ "chinese-fringe-flower": [{"file": "photo.jpg", "source": "IMG_5441", "note": "sent in chat Dec 24 2026 as Chinese fringe flower; a pink-flowered, red-leaved plant in a mulched bed, no selection named; date taken not known; not retouched"}]
 }
