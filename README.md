@@ -157,3 +157,7 @@ Standing rule from here on (Duncan, December 24, 2026): a variety, subspecies or
 ## Do-not-recommend list
 
 `data/do_not_recommend.json` is Duncan's blacklist of industry-informed no-nos: plants he does not want recommended (started December 24, 2026, with red ironbark). A plant on it keeps its species page, photos and keys, but the build leaves it out of Plan a Garden and drops the "Plan a garden with it" card from its page. Its traits stay in `data/palette.json`. The private workspace mirrors the list with `"avoid": true` on the plant's database record. Add a slug with the date and Duncan's reason; don't add plants on your own judgment.
+
+## Boxwood split (December 24, 2026)
+
+The genus-level boxwood entry was split at Duncan's request: English boxwood (`english-boxwood`, *Buxus sempervirens*; "English" is the name used locally, not "common") and Japanese boxwood (`japanese-boxwood`, *B. microphylla*, grown here as var. *japonica*) have their own pages, each carrying its own selections in `"cultivars"`. `boxwood` stays at its old address as "Boxwood hybrids and others" for the English × Korean hybrids and *B. harlandii*. 'Winter Gem' is filed under Japanese boxwood, where the trade lists it; some references place it in Korean boxwood (*B. sinica* var. *insularis*). Traits for the two new pages are unchecked first drafts. Other genus-level entries ("spp.") have not been split.

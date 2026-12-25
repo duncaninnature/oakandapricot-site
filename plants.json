@@ -6853,13 +6853,77 @@
   },
   {
    "slug": "boxwood",
-   "sci": "Buxus spp.",
-   "common": "Boxwood",
+   "sci": "Buxus spp. and hybrids",
+   "common": "Boxwood hybrids and others",
    "kingdom": "Plants",
    "family": "Boxwood family (Buxaceae)",
    "origin": "planted",
-   "originText": "Planted (Europe and Asia)",
-   "summary": "The classic small-leaved evergreen for clipped hedges, balls and edging. Japanese and hybrid boxwoods take valley heat better than English boxwood.",
+   "originText": "Planted (garden hybrids and Asian species)",
+   "summary": "Boxwoods that are neither English nor Japanese. Most are compact, rounded hybrids between English and Korean boxwood, bred in Ontario for cold hardiness. Harland boxwood (B. harlandii) has longer, narrower leaves that are notched at the tip.",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Green Gem'",
+     "note": "English × Korean boxwood hybrid"
+    },
+    {
+     "name": "'Green Mountain'",
+     "note": "English × Korean boxwood hybrid, upright"
+    },
+    {
+     "name": "'Green Velvet'",
+     "note": "English × Korean boxwood hybrid"
+    },
+    {
+     "name": "B. harlandii"
+    },
+    {
+     "name": "B. harlandii 'Richard'"
+    }
+   ]
+  },
+  {
+   "slug": "english-boxwood",
+   "sci": "Buxus sempervirens",
+   "common": "English boxwood",
+   "kingdom": "Plants",
+   "family": "Boxwood family (Buxaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe, North Africa and western Asia)",
+   "summary": "The boxwood of old European gardens: a dense, slow evergreen with small, dark green leaves that are widest at or below the middle, and a musky smell some people dislike. Unclipped it becomes a large shrub or small tree, but it is usually kept as a hedge or edging. Here it does best with regular water and some afternoon shade, and it takes heat and alkaline soil less well than Japanese boxwood.",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Suffruticosa'",
+     "note": "dwarf edging boxwood"
+    },
+    {
+     "name": "'Variegata'",
+     "note": "variegated leaves"
+    },
+    {
+     "name": "Green Tower®",
+     "note": "'Monrue', a narrow column"
+    },
+    {
+     "name": "North Star®",
+     "note": "'Katerberg', a dense globe"
+    }
+   ]
+  },
+  {
+   "slug": "japanese-boxwood",
+   "sci": "Buxus microphylla",
+   "common": "Japanese boxwood",
+   "kingdom": "Plants",
+   "family": "Boxwood family (Buxaceae)",
+   "origin": "planted",
+   "originText": "Planted (Japan)",
+   "summary": "The usual boxwood of California hedges, grown here as the variety japonica. Its leaves are rounder and a lighter, brighter green than English boxwood's, widest above the middle, with a rounded or notched tip. It takes sun, heat and alkaline soil better than English boxwood, though the leaves can bronze in winter cold.",
    "nursery": [
     "wt"
    ],
@@ -6868,46 +6932,16 @@
      "name": "'Green Beauty'"
     },
     {
-     "name": "'Green Gem'"
+     "name": "'Winter Gem'",
+     "note": "also listed as Korean boxwood, B. sinica var. insularis"
     },
     {
-     "name": "'Green Mountain'"
+     "name": "Baby Gem™",
+     "note": "'Gregem'"
     },
     {
-     "name": "'Green Velvet'"
-    },
-    {
-     "name": "'Suffruticosa'"
-    },
-    {
-     "name": "'Winter Gem'"
-    },
-    {
-     "name": "Baby Gem™"
-    },
-    {
-     "name": "Baby Jade™"
-    },
-    {
-     "name": "Green Tower®"
-    },
-    {
-     "name": "North Star®"
-    },
-    {
-     "name": "B. harlandii"
-    },
-    {
-     "name": "B. harlandii 'Richard'"
-    },
-    {
-     "name": "B. microphylla japonica"
-    },
-    {
-     "name": "B. sempervirens"
-    },
-    {
-     "name": "B. sempervirens 'Variegata'"
+     "name": "Baby Jade™",
+     "note": "'Grejade'"
     }
    ]
   },
