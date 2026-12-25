@@ -165,3 +165,7 @@ The genus-level boxwood entry was split at Duncan's request: English boxwood (`e
 ## Mealycup sage (December 24, 2026)
 
 Duncan sent a photo as mealycup sage, so *Salvia farinacea* has its own page (`mealycup-sage`) and is no longer lumped under "Bedding salvias". That entry keeps its address (`bedding-salvia`) and is now scarlet sage (*S. splendens*) alone.
+
+## Mexican evening primrose (December 24, 2026)
+
+Duncan sent a photo as Mexican evening primrose, so *Oenothera speciosa* has its own page (`mexican-evening-primrose`) with its two selections. The old group entry keeps its address (`evening-primroses`) and is now the yellow-flowered kinds only (*O. fruticosa* and *O. macrocarpa*).

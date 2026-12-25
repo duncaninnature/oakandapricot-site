@@ -13434,13 +13434,13 @@
   },
   {
    "slug": "evening-primroses",
-   "sci": "Oenothera speciosa and relatives",
-   "common": "Evening primroses",
+   "sci": "Oenothera fruticosa and O. macrocarpa",
+   "common": "Yellow evening primroses",
    "kingdom": "Plants",
    "family": "Evening primrose family (Onagraceae)",
    "origin": "planted",
-   "originText": "Planted (central North America)",
-   "summary": "Mexican evening primrose spreads into wide drifts of pink, cup-shaped flowers and is hard to contain. The yellow-flowered kinds stay in clumps.",
+   "originText": "Planted (central and eastern North America)",
+   "summary": "Clump-forming evening primroses with yellow flowers that stay where they are planted: sundrops, which open by day, and Missouri evening primrose, a low plant with very large lemon-yellow flowers.",
    "habit": "perennial",
    "nursery": [
     "wt"
@@ -13451,13 +13451,28 @@
     },
     {
      "name": "O. missouriensis"
+    }
+   ]
+  },
+  {
+   "slug": "mexican-evening-primrose",
+   "sci": "Oenothera speciosa",
+   "common": "Mexican evening primrose",
+   "kingdom": "Plants",
+   "family": "Evening primrose family (Onagraceae)",
+   "origin": "planted",
+   "originText": "Planted (south-central United States and Mexico)",
+   "summary": "A low perennial that spreads by underground runners into wide drifts of pink, cup-shaped flowers with pale, yellow-throated centers, open by day from spring into summer. It thrives on heat and little water and is hard to contain, so it suits a spot bounded by paving.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Rosea'"
     },
     {
-     "name": "O. speciosa 'Rosea'",
-     "note": "Mexican evening primrose"
-    },
-    {
-     "name": "O. speciosa 'Siskiyou'"
+     "name": "'Siskiyou'"
     }
    ]
   },
