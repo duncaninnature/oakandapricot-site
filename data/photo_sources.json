@@ -2142,7 +2142,7 @@
   {
    "file": "photo.jpg",
    "source": "IMG_2461",
-   "note": "sent in chat Dec 23 2026; Duncan's ID: Queensland bottle tree; street tree; cropped tighter to the plant"
+   "note": "sent in chat Dec 23 2026; Duncan's ID: Queensland bottle tree; street tree; cropped tighter to the plant; on Dec 24 2026, at Duncan's request, the pickup, cars and houses behind the tree were softened out of focus (the tree itself untouched)"
   },
   {
    "file": "photo-2.jpg",
@@ -2364,5 +2364,6 @@
  "bog-sage": [{"file": "photo.jpg", "source": "IMG_9733", "note": "sent in chat Dec 24 2026 as Salvia uliginosa; a flower spike with a butterfly on it; date taken not known; not retouched"}],
  "sweet-alyssum": [{"file": "photo.jpg", "note": "the main photo, added before Dec 24 2026; its source was not recorded"}, {"file": "photo-2.jpg", "source": "IMG_4932", "note": "sent in chat Dec 24 2026 as sweet alyssum; in flower beside a pot, with a butterfly; date taken not known; not retouched"}],
  "chinese-fringe-flower": [{"file": "photo.jpg", "source": "IMG_5441", "note": "sent in chat Dec 24 2026 as Chinese fringe flower; a pink-flowered, red-leaved plant in a mulched bed, no selection named; date taken not known; not retouched"}],
- "brush-cherry": [{"file": "photo.jpg", "source": "IMG_9136", "note": "sent in chat Dec 24 2026 as another brush cherry; fruit clusters hanging over a fence; date taken not known; not retouched"}]
+ "brush-cherry": [{"file": "photo.jpg", "source": "IMG_9136", "note": "sent in chat Dec 24 2026 as another brush cherry; fruit clusters hanging over a fence; date taken not known; not retouched"}],
+ "california-plantain": [{"file": "photo.jpg", "source": "IMG_5367", "note": "sent in chat Dec 24 2026 as California plantain; flower heads close up in a dense stand; date taken not known; not retouched"}]
 }
