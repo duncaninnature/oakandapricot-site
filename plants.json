@@ -19288,6 +19288,18 @@
    "wf": true
   },
   {
+   "slug": "large-leather-root",
+   "sci": "Hoita macrostachya",
+   "common": "Large leather root",
+   "kingdom": "Plants",
+   "family": "Pea family (Fabaceae)",
+   "origin": "native",
+   "originText": "Native",
+   "summary": "A tall perennial of creek edges and other moist ground, with leaves of three large leaflets and club-shaped spikes of purple pea flowers on long stalks. By summer it can stand above head height, and in fall it dies back to a woody base. California peoples made cordage from its tough root fibers and a yellow dye from the roots.",
+   "inat": 123,
+   "wf": true
+  },
+  {
    "slug": "sacred-datura",
    "sci": "Datura wrightii",
    "common": "Sacred datura",

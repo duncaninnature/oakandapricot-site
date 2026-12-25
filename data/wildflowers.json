@@ -1,5 +1,5 @@
 {
- "about": "Traits for the Seasonal Wildflowers key (/wildflowers/). One entry per species; names, family and origin come from plants.json. obs = iNaturalist research-grade observations in Santa Clara County via GBIF (Dec 2026). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Run scripts/build_site.py after editing. Fernald's iris and Douglas iris added 23 Dec 2026 at Duncan's request; obs from GBIF (iNaturalist research-grade dataset, gadmGid USA.5.43_1). Douglas iris (13) is under the usual cutoff of 20. Tolmie's star tulip added 23 Dec 2026 (obs 25, GBIF as above).",
+ "about": "Traits for the Seasonal Wildflowers key (/wildflowers/). One entry per species; names, family and origin come from plants.json. obs = iNaturalist research-grade observations in Santa Clara County via GBIF (Dec 2026). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Entries added 21 Dec 2026 take obs from the iNaturalist API (the \"inat\" count in plants.json). Run scripts/build_site.py after editing. Fernald's iris and Douglas iris added 23 Dec 2026 at Duncan's request; obs from GBIF (iNaturalist research-grade dataset, gadmGid USA.5.43_1). Douglas iris (13) is under the usual cutoff of 20. Tolmie's star tulip added 23 Dec 2026 (obs 25, GBIF as above). Large leather root added 24 Dec 2026 when Duncan sent a photo; obs from the iNaturalist API (place 1250, research grade).",
  "species": [
   {
    "slug": "california-poppy",
@@ -13822,6 +13822,46 @@
    ],
    "sc": 0,
    "clue": "An open, upward-facing cup of three white to pale lavender petals, densely hairy across the whole inner face and fringed at the edge. One long, flat leaf lies beside the short stem. White globe lily nods and stays closed; the mariposa lilies are taller and hairy only near the base.",
+   "life": [
+    "p"
+   ]
+  },
+  {
+   "slug": "large-leather-root",
+   "obs": 123,
+   "col": [
+    "purple"
+   ],
+   "tt": "0",
+   "form": [
+    "pea",
+    "spike"
+   ],
+   "pet": null,
+   "fs": [
+    "s"
+   ],
+   "lt": [
+    "three"
+   ],
+   "ls": [
+    "l"
+   ],
+   "ht": [
+    "tall"
+   ],
+   "mo": [
+    6,
+    9
+   ],
+   "hab": [
+    "m"
+   ],
+   "tex": [
+    "hairy"
+   ],
+   "sc": 0,
+   "clue": "A tall, branching perennial, often head-high by summer, with leaves of three large leaflets and club-shaped spikes of purple pea flowers on long stalks. Look for it along creeks and on other wet ground.",
    "life": [
     "p"
    ]
