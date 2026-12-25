@@ -1976,13 +1976,6 @@
    "note": "sent in chat Dec 23 2026 as Pacific false bindweed (Calystegia purpurata)"
   }
  ],
- "arctotis": [
-  {
-   "file": "photo.jpg",
-   "source": "IMG_9878",
-   "note": "sent in chat Dec 23 2026; the plant is the 'Purple' selection, used for the hybrid group; captioned with the selection name from Dec 24 2026"
-  }
- ],
  "chickweed": [
   {
    "file": "photo.jpg",
@@ -2334,11 +2327,7 @@
  "african-blue-basil": [{"file": "photo.jpg", "source": "IMG_2503", "note": "sent in chat Dec 24 2026 as African blue basil; hybrid with its own page; not retouched"}],
  "evergreen-pear": [{"file": "photo.jpg", "source": "IMG_4581", "note": "sent in chat Dec 24 2026 as Pyrus kawakamii; date taken not known; right edge cropped at Duncan's request to take a parked car out; not otherwise retouched"}],
  "oregano": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/golden-oregano.jpg", "note": "Duncan's photo of golden oregano from his yard, standing in on the species page with a caption naming the variety (Duncan, Dec 24 2026); not retouched"}],
- "feverfew": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/golden-feverfew.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
- "conebush": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/ebony-conebush.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
  "california-wild-grape": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/rogers-red-grape.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
- "edging-lobelia": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/crystal-palace-lobelia.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
- "grevillea": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/coastal-gem-grevillea.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
  "crooked-stonecrop": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/angelina-stonecrop.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
  "foothill-penstemon": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/catherine-de-la-mare-penstemon.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
  "fullers-teasel": [{"file": "photo.jpg", "source": "IMG_6269", "note": "sent in chat Dec 24 2026; growing wild; Duncan settled on Fuller's teasel (head spines curve down and do not exceed the flowers; far the commoner teasel locally); date taken not known; not retouched"}],
@@ -2357,7 +2346,7 @@
  "gazania": [{"file": "photo.jpg", "source": "IMG_6005", "note": "sent in chat Dec 24 2026 as gazania; a pink-flowered plant in a garden bed, no selection named; date taken not known; not retouched"}],
  "jerusalem-artichoke": [{"file": "photo.jpg", "source": "IMG_7563", "note": "sent in chat Dec 24 2026 as Jerusalem artichoke; flowers against the sky; date taken not known; not retouched"}],
  "bog-sage": [{"file": "photo.jpg", "source": "IMG_9733", "note": "sent in chat Dec 24 2026 as Salvia uliginosa; a flower spike with a butterfly on it; date taken not known; not retouched"}],
- "sweet-alyssum": [{"file": "photo.jpg", "note": "the main photo, added before Dec 24 2026; its source was not recorded"}, {"file": "photo-2.jpg", "source": "IMG_4932", "note": "sent in chat Dec 24 2026 as sweet alyssum; in flower beside a pot, with a butterfly; date taken not known; not retouched"}],
+ "sweet-alyssum": [{"file": "photo.jpg", "source": "IMG_4932", "note": "sent in chat Dec 24 2026 as sweet alyssum; in flower beside a pot, with a butterfly; date taken not known; not retouched; became the main photo Dec 24 2026 when the earlier nursery-flat photo was removed"}],
  "chinese-fringe-flower": [{"file": "photo.jpg", "source": "IMG_5441", "note": "sent in chat Dec 24 2026 as Chinese fringe flower; a pink-flowered, red-leaved plant in a mulched bed, no selection named; date taken not known; not retouched"}],
  "brush-cherry": [{"file": "photo.jpg", "source": "IMG_9136", "note": "sent in chat Dec 24 2026 as another brush cherry; fruit clusters hanging over a fence; date taken not known; not retouched"}],
  "california-plantain": [{"file": "photo.jpg", "source": "IMG_5367", "note": "sent in chat Dec 24 2026 as California plantain; flower heads close up in a dense stand; date taken not known; not retouched"}],

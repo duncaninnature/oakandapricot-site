@@ -177,3 +177,7 @@ Both added when Duncan sent photos. Bog sage (*Salvia uliginosa*) moved out of t
 ## Warrior's plume (December 24, 2026)
 
 *Pedicularis densiflora* is now shown as "Warrior's plume", the name Duncan uses; the summary notes the older name, Indian warrior. Its address and data keys keep the old slug (`indian-warrior`) so links and saved wildflower lists still work.
+
+## No nursery-pot photos (December 24, 2026)
+
+Duncan decided photos of plants in nursery pots, packs or flats are not right for the site. Removed: feverfew, African daisy (Arctotis), conebush, grevillea, calendula (2), edging lobelia, stock, pansies (2) and the sweet alyssum flat; those pages show "Photo to come" again, except sweet alyssum, whose in-ground photo is now its main photo. Their `"photoCap"` lines came out with them. Don't add a photo of a plant in a nursery container to a public page; a plant growing in the ground or a garden bed is what he wants. The copies in `_workspace/cultivars/` were not touched.

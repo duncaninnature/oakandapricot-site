@@ -6238,7 +6238,7 @@
    "cultivars": [{"name": "'Wynyabbie Gem'"}, {"name": "'Wynyabbie Highlight'"}, {"name": "Low Horizon"}, {"name": "'Morning Light'"}, {"name": "'Smokey'"}, {"name": "Blue Gem"}, {"name": "Grey Box"}, {"name": "Mundi"}]
   },
   {
-   "slug": "grevillea", "photoCap": "Pictured: 'Coastal Gem' grevillea (*Grevillea lanigera*)",
+   "slug": "grevillea",
    "sci": "Grevillea spp. and hybrids",
    "common": "Grevillea",
    "kingdom": "Plants",
@@ -6262,7 +6262,7 @@
    "cultivars": [{"name": "'Brandi Dela Cruz'"}, {"name": "'Goldie'"}, {"name": "'High Gold'"}, {"name": "'Rainbow'"}, {"name": "'Spider'"}, {"name": "'Sunrise'"}, {"name": "'Tango'"}, {"name": "'Veldfire'"}, {"name": "L. cordifolium 'Flame Giant'"}, {"name": "L. cuneiforme"}]
   },
   {
-   "slug": "conebush", "photoCap": "Pictured: 'Ebony' conebush",
+   "slug": "conebush",
    "sci": "Leucadendron spp. and hybrids",
    "common": "Conebush",
    "kingdom": "Plants",
@@ -9685,7 +9685,7 @@
    ]
   },
   {
-   "slug": "arctotis", "photoCap": "Pictured: 'Purple' African daisy",
+   "slug": "arctotis",
    "sci": "Arctotis hybrids",
    "common": "African daisy (Arctotis)",
    "kingdom": "Plants",
@@ -18624,7 +18624,7 @@
    "plant": "Plant in spring, once nights have warmed."
   },
   {
-   "slug": "edging-lobelia", "photoCap": "Pictured: 'Crystal Palace' lobelia", "cultivars": [{"name": "'Crystal Palace'"}],
+   "slug": "edging-lobelia", "cultivars": [{"name": "'Crystal Palace'"}],
    "sci": "Lobelia erinus",
    "common": "Edging lobelia",
    "kingdom": "Plants",
@@ -22376,7 +22376,7 @@
    "inat": 54
   },
   {
-   "slug": "feverfew", "photoCap": "Pictured: golden feverfew ('Aureum')",
+   "slug": "feverfew",
    "sci": "Tanacetum parthenium",
    "common": "Feverfew",
    "kingdom": "Plants",
