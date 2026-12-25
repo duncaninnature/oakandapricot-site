@@ -1975,7 +1975,7 @@
   {
    "file": "photo.jpg",
    "source": "IMG_9878",
-   "note": "sent in chat Dec 23 2026; the plant is the 'Purple' selection, used for the hybrid group without naming the cultivar publicly"
+   "note": "sent in chat Dec 23 2026; the plant is the 'Purple' selection, used for the hybrid group; captioned with the selection name from Dec 24 2026"
   }
  ],
  "chickweed": [
@@ -2015,7 +2015,7 @@
   {
    "file": "photo.jpg",
    "source": "IMG_3272",
-   "note": "sent in chat Dec 23 2026 as Kodiak mustard (Brassica juncea cover crop); shown on the species page without the variety name"
+   "note": "sent in chat Dec 23 2026 as Kodiak mustard (Brassica juncea cover crop); shown on the species page; captioned with the variety name from Dec 24 2026"
   }
  ],
  "clay-mariposa-lily": [
@@ -2318,5 +2318,12 @@
  "california-fuchsia": [{"file": "photo.jpg", "source": "IMG_0866", "note": "sent in chat Dec 24 2026 as California fuchsia; date taken not known; not retouched"}],
  "african-blue-basil": [{"file": "photo.jpg", "source": "IMG_2503", "note": "sent in chat Dec 24 2026 as African blue basil; hybrid with its own page; not retouched"}],
  "evergreen-pear": [{"file": "photo.jpg", "source": "IMG_4581", "note": "sent in chat Dec 24 2026 as Pyrus kawakamii; date taken not known; right edge cropped at Duncan's request to take a parked car out; not otherwise retouched"}],
- "oregano": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/golden-oregano.jpg", "note": "Duncan's photo of golden oregano from his yard, standing in on the species page with a caption naming the variety (Duncan, Dec 24 2026); not retouched"}]
+ "oregano": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/golden-oregano.jpg", "note": "Duncan's photo of golden oregano from his yard, standing in on the species page with a caption naming the variety (Duncan, Dec 24 2026); not retouched"}],
+ "feverfew": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/golden-feverfew.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
+ "conebush": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/ebony-conebush.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
+ "california-wild-grape": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/rogers-red-grape.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
+ "edging-lobelia": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/crystal-palace-lobelia.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
+ "grevillea": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/coastal-gem-grevillea.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
+ "crooked-stonecrop": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/angelina-stonecrop.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}],
+ "foothill-penstemon": [{"file": "photo.jpg", "source": "copy of _workspace/cultivars/catherine-de-la-mare-penstemon.jpg", "note": "Duncan's photo of a named selection standing in on the species page, captioned by name only (Duncan, Dec 24 2026); not retouched"}]
 }

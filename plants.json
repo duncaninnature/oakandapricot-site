@@ -3883,7 +3883,7 @@
    "eth": {"page": "coyote-mint", "label": "leaves for tea"}
   },
   {
-   "slug": "foothill-penstemon",
+   "slug": "foothill-penstemon", "photoCap": "Pictured: 'Catherine de la Mare' penstemon",
    "sci": "Penstemon heterophyllus",
    "common": "Foothill penstemon",
    "kingdom": "Plants",
@@ -3903,7 +3903,7 @@
   {"slug": "rogers-red-grape", "cultivarOf": "california-wild-grape", "page": false, "cultivar": "'Roger's Red'", "sci": "Vitis 'Roger's Red'", "common": "Roger's Red grape", "kingdom": "Plants", "family": "Grape family (Vitaceae)", "origin": "planted", "originText": "Garden selection (wild grape crossed with a wine grape)", "summary": "A vigorous deciduous vine grown for its fall color: the large, rounded, toothed leaves turn deep wine-red and scarlet before they drop. It was found growing wild in Sonoma County and long sold as a form of California wild grape; genetic testing later showed it to be a cross with a red-juiced wine grape. It bears small, seedy purple grapes. The one pictured was in full color in late December.", "glance": "Deciduous vine · Climbs 30 ft or more · Sun to part shade · Low to moderate water · Red fall color", "nursery": ["wt"]},
   {"slug": "crystal-palace-lobelia", "cultivarOf": "edging-lobelia", "page": false, "cultivar": "'Crystal Palace'", "sci": "Lobelia erinus 'Crystal Palace'", "common": "Crystal Palace lobelia", "kingdom": "Plants", "family": "Bellflower family (Campanulaceae)", "origin": "planted", "originText": "Planted (South Africa)", "summary": "A compact edging lobelia with small, deep violet-blue flowers over dark leaves that run from green to bronze and burgundy on reddish stems. Good along the front of a bed and in pots, where it spills a little over the rim. All parts are poisonous if eaten in quantity.", "glance": "Annual · About 5 in tall · Part shade, or sun with steady water · Moderate water, good drainage · Blooms spring into fall, best before the summer heat"},
   {"slug": "coastal-gem-grevillea", "cultivarOf": "grevillea", "page": false, "cultivar": "G. lanigera 'Coastal Gem'", "sci": "Grevillea lanigera 'Coastal Gem'", "common": "Coastal Gem grevillea", "kingdom": "Plants", "family": "Protea family (Proteaceae)", "origin": "planted", "originText": "Planted (Australia)", "summary": "A low, spreading form of woolly grevillea with small, soft, gray-green leaves packed along arching stems. Clusters of rosy red buds open to curled, spidery flowers in pink and cream that hummingbirds visit. It works as a groundcover on a sunny bank or spilling over a wall. It needs fast drainage, and phosphorus fertilizer harms it.", "glance": "Evergreen groundcover shrub · 1 to 2 ft tall, 4 to 5 ft wide · Sun, or light shade · Low water, good drainage · Blooms winter through spring", "nursery": ["sw"]},
-  {"slug": "crooked-stonecrop", "sci": "Sedum rupestre", "common": "Crooked stonecrop", "kingdom": "Plants", "family": "Stonecrop family (Crassulaceae)", "origin": "planted", "originText": "Planted (Europe)", "syn": ["Sedum reflexum"], "summary": "A fast, mat-forming succulent whose trailing stems are packed with short, needle-like leaves, like tiny spruce branches. The leaves are blue-gray in the plain species and gold in the popular 'Angelina'. Small, starry yellow flowers stand above the mat in summer. Some references now call it Petrosedum rupestre.", "habit": "perennial", "cultivars": [{"name": "'Angelina'"}]},
+  {"slug": "crooked-stonecrop", "photoCap": "Pictured: 'Angelina' stonecrop", "sci": "Sedum rupestre", "common": "Crooked stonecrop", "kingdom": "Plants", "family": "Stonecrop family (Crassulaceae)", "origin": "planted", "originText": "Planted (Europe)", "syn": ["Sedum reflexum"], "summary": "A fast, mat-forming succulent whose trailing stems are packed with short, needle-like leaves, like tiny spruce branches. The leaves are blue-gray in the plain species and gold in the popular 'Angelina'. Small, starry yellow flowers stand above the mat in summer. Some references now call it Petrosedum rupestre.", "habit": "perennial", "cultivars": [{"name": "'Angelina'"}]},
   {"slug": "angelina-stonecrop", "cultivarOf": "crooked-stonecrop", "page": false, "cultivar": "'Angelina'", "sci": "Sedum rupestre 'Angelina'", "common": "Angelina stonecrop", "kingdom": "Plants", "family": "Stonecrop family (Crassulaceae)", "origin": "planted", "originText": "Planted (Europe)", "summary": "A golden form of crooked stonecrop, grown for its needle-like, succulent leaves. New tips are bright yellow over greener growth below, and they can take on orange tints in cold weather. It spreads quickly into a low mat that spills over rocks, walls and the rims of pots, with small yellow flowers in summer. It doesn't stand up to foot traffic.", "glance": "Evergreen succulent groundcover · 4 to 6 in tall, 1 to 3 ft wide · Sun, or part shade · Low water, good drainage · Blooms in summer"},
   {"slug": "catherine-de-la-mare-penstemon", "cultivarOf": "foothill-penstemon", "page": false, "cultivar": "'Catherine de la Mare'", "sci": "Penstemon heterophyllus 'Catherine de la Mare'", "common": "Catherine de la Mare penstemon", "kingdom": "Plants", "family": "Plantain family (Plantaginaceae)", "origin": "native", "originText": "Garden selection of a native", "summary": "A garden selection of foothill penstemon with violet-blue flowers on reddish stems. The buds start out pink, and the open flowers often keep a magenta tube behind blue lobes. It makes a low, spreading mound with broader leaves than most foothill penstemons, and bees like it.", "glance": "Perennial · 1 to 2 ft tall, 2 to 3 ft wide · Sun to part shade · Low to moderate water, good drainage · Blooms spring into summer", "nursery": ["wt"]},
   {
@@ -6238,7 +6238,7 @@
    "cultivars": [{"name": "'Wynyabbie Gem'"}, {"name": "'Wynyabbie Highlight'"}, {"name": "Low Horizon"}, {"name": "'Morning Light'"}, {"name": "'Smokey'"}, {"name": "Blue Gem"}, {"name": "Grey Box"}, {"name": "Mundi"}]
   },
   {
-   "slug": "grevillea",
+   "slug": "grevillea", "photoCap": "Pictured: 'Coastal Gem' grevillea (*Grevillea lanigera*)",
    "sci": "Grevillea spp. and hybrids",
    "common": "Grevillea",
    "kingdom": "Plants",
@@ -6262,7 +6262,7 @@
    "cultivars": [{"name": "'Brandi Dela Cruz'"}, {"name": "'Goldie'"}, {"name": "'High Gold'"}, {"name": "'Rainbow'"}, {"name": "'Spider'"}, {"name": "'Sunrise'"}, {"name": "'Tango'"}, {"name": "'Veldfire'"}, {"name": "L. cordifolium 'Flame Giant'"}, {"name": "L. cuneiforme"}]
   },
   {
-   "slug": "conebush",
+   "slug": "conebush", "photoCap": "Pictured: 'Ebony' conebush",
    "sci": "Leucadendron spp. and hybrids",
    "common": "Conebush",
    "kingdom": "Plants",
@@ -9650,7 +9650,7 @@
    ]
   },
   {
-   "slug": "arctotis",
+   "slug": "arctotis", "photoCap": "Pictured: 'Purple' African daisy",
    "sci": "Arctotis hybrids",
    "common": "African daisy (Arctotis)",
    "kingdom": "Plants",
@@ -11981,7 +11981,7 @@
    ]
   },
   {
-   "slug": "california-wild-grape",
+   "slug": "california-wild-grape", "photoCap": "Pictured: 'Roger's Red' grape",
    "sci": "Vitis californica",
    "common": "California wild grape",
    "kingdom": "Plants",
@@ -16878,7 +16878,7 @@
    ]
   },
   {
-   "slug": "mustard-greens",
+   "slug": "mustard-greens", "photoCap": "Pictured: 'Kodiak' mustard",
    "sci": "Brassica juncea and B. rapa",
    "common": "Mustard greens",
    "kingdom": "Plants",
@@ -18552,7 +18552,7 @@
    "plant": "Plant in spring, once nights have warmed."
   },
   {
-   "slug": "edging-lobelia", "cultivars": [{"name": "'Crystal Palace'"}],
+   "slug": "edging-lobelia", "photoCap": "Pictured: 'Crystal Palace' lobelia", "cultivars": [{"name": "'Crystal Palace'"}],
    "sci": "Lobelia erinus",
    "common": "Edging lobelia",
    "kingdom": "Plants",
@@ -22281,7 +22281,7 @@
    "inat": 54
   },
   {
-   "slug": "feverfew",
+   "slug": "feverfew", "photoCap": "Pictured: golden feverfew ('Aureum')",
    "sci": "Tanacetum parthenium",
    "common": "Feverfew",
    "kingdom": "Plants",
