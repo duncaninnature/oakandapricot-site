@@ -1437,8 +1437,8 @@
  "peruvian-pepper-tree": [
   {
    "file": "photo.jpg",
-   "specimen": "OA-S00049",
-   "source": "IMG_8666"
+   "source": "IMG_9988",
+   "note": "sent in chat Dec 24 2026 as Schinus molle; row of trees with berries along a fence; made the main photo Dec 25 2026 at Duncan's request (swapped with IMG_8666)"
   },
   {
    "file": "photo-2.jpg",
@@ -1472,8 +1472,8 @@
   },
   {
    "file": "photo-8.jpg",
-   "source": "IMG_9988",
-   "note": "sent in chat Dec 24 2026 as Schinus molle; row of trees with berries along a fence"
+   "specimen": "OA-S00049",
+   "source": "IMG_8666"
   },
   {"file": "photo-9.jpg", "source": "IMG_0070", "note": "sent in chat Dec 25 2026 as Schinus molle; one broad, weeping tree standing alone in an open field; date taken not known; not retouched"}
  ],
