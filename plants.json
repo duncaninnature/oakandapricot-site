@@ -6433,6 +6433,9 @@
   },
   {
    "slug": "winter-daphne",
+   "thumbPos": [0.62, 0.5],
+   "photoCredit": {"by": "Chris Light", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Winter_daphne_1455.jpg"},
+   "photoCap": "A variegated form, with cream-edged leaves",
    "sci": "Daphne odora",
    "common": "Winter daphne",
    "kingdom": "Plants",
