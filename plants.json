@@ -9165,6 +9165,9 @@
   },
   {
    "slug": "bird-of-paradise",
+   "thumbPos": [0.5, 0.0],
+   "photoCredit": {"by": "Agnieszka Kwiecień, Nova", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Strelitzia_reginae_Strelicja_kr%C3%B3lewska_2023-10-31_02.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
+   "photoCap": "*Strelitzia reginae*, the orange-flowered bird of paradise",
    "sci": "Strelitzia reginae and S. nicolai",
    "common": "Bird of paradise",
    "kingdom": "Plants",
