@@ -12935,6 +12935,8 @@
   },
   {
    "slug": "douglas-iris",
+   "thumbPos": [0.55, 0.6],
+   "photoCredit": {"by": "Eric Hunt", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Iris_douglasiana_Salt_Point.jpg"},
    "sci": "Iris douglasiana",
    "common": "Douglas iris",
    "kingdom": "Plants",
