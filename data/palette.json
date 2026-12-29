@@ -4946,6 +4946,16 @@
 "wd":4.0,
 "wdc":1
 },
+"compact-heavenly-bamboo":{
+"t":"s",
+"sun":"fap",
+"w":2,
+"h":3.0,
+"b":"",
+"c":"",
+"g":"JPR",
+"wd":3.0
+},
 "tanoak":{
 "t":"t",
 "sun":"fap",

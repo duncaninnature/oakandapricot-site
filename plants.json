@@ -8457,19 +8457,84 @@
   },
   {
    "slug": "heavenly-bamboo",
-   "contain": "The plain species spreads by underground runners, sending up new canes away from the original plant, and they are hard to dig out once established. This is easy to miss at the nursery. Give it a bed with a hard edge, or choose a compact selection such as 'Gulf Stream' or Obsession, which do not pose the same problem.",
-   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Nandina_domestica_kz06.jpg"},
+   "contain": "The plain species spreads by underground runners, sending up new canes away from the original plant, and they are hard to dig out once established. This is easy to miss at the nursery. Give it a bed with a hard edge. The compact selections, such as 'Gulf Stream' and Obsession, do not pose the same problem and have their own page.",
+   "photoCredit": {
+    "by": "Krzysztof Ziarnek, Kenraiz",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "via": "Wikimedia Commons",
+    "source": "https://commons.wikimedia.org/wiki/File:Nandina_domestica_kz06.jpg"
+   },
    "sci": "Nandina domestica",
-   "common": "Heavenly bamboo",
+   "common": "Heavenly bamboo (species type)",
    "kingdom": "Plants",
    "family": "Barberry family (Berberidaceae)",
    "origin": "planted",
    "originText": "Planted (East Asia)",
-   "summary": "Not a bamboo but a cane-stemmed shrub with lacy leaves that turn red in winter and sprays of red berries. The berries are toxic to birds such as cedar waxwings, so many gardeners cut them off.",
+   "summary": "The plain, tall form of heavenly bamboo: not a bamboo but a cane-stemmed shrub 6 to 8 feet tall, with lacy leaves that turn red in winter and sprays of red berries. The berries are toxic to birds such as cedar waxwings, so many gardeners cut them off.",
    "nursery": [
     "wt"
    ],
-   "cultivars": [{"name": "Species type", "note": "the plain, tall form with upright canes; 6–8 ft tall; spreads by underground runners (see the note on this page)"}, {"name": "'Compacta'", "note": "semi-compact, with red foliage and berries in fall and winter; 4–5 ft tall, 3 ft wide"}, {"name": "'Firepower'", "note": "dwarf that makes no flowers or berries; lime-green new leaves, red in winter; 1–2 ft tall and wide"}, {"name": "'Gulf Stream'", "note": "compact and bushy; bronze-orange new growth and red winter color; 3–4 ft tall"}, {"name": "'Harbour Dwarf'", "note": "dense, low mound about 2 ft tall and 3 ft wide; widens slowly by underground stems"}, {"name": "'Lemon Lime'", "note": "lime-green new growth; 3–4 ft tall and wide"}, {"name": "'Moon Bay'"}, {"name": "'Nana Purpurea'", "note": "dwarf, with coarser leaves that turn red in fall and winter; about 2 ft tall and wide"}, {"name": "Obsession™", "note": "deep red new growth; 3–4 ft tall and wide"}]
+   "cultivars": [
+    {
+     "name": "Species type",
+     "note": "the plain, tall form with upright canes; 6–8 ft tall; spreads by underground runners (see the note on this page)"
+    }
+   ],
+   "compare": {
+    "slug": "compact-heavenly-bamboo",
+    "text": "The species type is tall, 6 to 8 feet, with bare upright canes and leaves held near the top, and it spreads by underground runners. The compact selections are bushy and leafy to the ground, mostly 2 to 4 feet tall, and stay in a clump."
+   }
+  },
+  {
+   "slug": "compact-heavenly-bamboo",
+   "sci": "Nandina domestica, compact selections",
+   "common": "Compact heavenly bamboo",
+   "kingdom": "Plants",
+   "family": "Barberry family (Berberidaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Compact, bushy selections of heavenly bamboo, such as 'Gulf Stream', Obsession and 'Firepower', grown for colorful new growth and red winter leaves. They stay in a clump and do not send out the underground runners that make the plain species hard to contain. Several, such as 'Firepower', make few or no berries; where berries do form they are toxic to birds such as cedar waxwings.",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Compacta'",
+     "note": "semi-compact, with red foliage and berries in fall and winter; 4–5 ft tall, 3 ft wide"
+    },
+    {
+     "name": "'Firepower'",
+     "note": "dwarf that makes no flowers or berries; lime-green new leaves, red in winter; 1–2 ft tall and wide"
+    },
+    {
+     "name": "'Gulf Stream'",
+     "note": "compact and bushy; bronze-orange new growth and red winter color; 3–4 ft tall"
+    },
+    {
+     "name": "'Harbour Dwarf'",
+     "note": "dense, low mound about 2 ft tall and 3 ft wide; widens slowly by underground stems"
+    },
+    {
+     "name": "'Lemon Lime'",
+     "note": "lime-green new growth; 3–4 ft tall and wide"
+    },
+    {
+     "name": "'Moon Bay'"
+    },
+    {
+     "name": "'Nana Purpurea'",
+     "note": "dwarf, with coarser leaves that turn red in fall and winter; about 2 ft tall and wide"
+    },
+    {
+     "name": "Obsession™",
+     "note": "deep red new growth; 3–4 ft tall and wide"
+    }
+   ],
+   "compare": {
+    "slug": "heavenly-bamboo",
+    "text": "The compact selections are bushy and leafy to the ground, mostly 2 to 4 feet tall, and stay in a clump. The species type is tall, 6 to 8 feet, with bare upright canes, and it spreads by underground runners that are hard to contain."
+   }
   },
   {
    "slug": "tanoak",
