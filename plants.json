@@ -2183,6 +2183,8 @@
   },
   {
    "slug": "garden-roses",
+   "photoCredit": {"by": "Noumenon", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Singin_floribunda_rose.jpg"},
+   "photoCap": "'Singin' in the Rain', a floribunda rose",
    "sci": "Rosa spp.",
    "common": "Garden roses",
    "kingdom": "Plants",
