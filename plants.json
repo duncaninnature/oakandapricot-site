@@ -12682,6 +12682,9 @@
   },
   {
    "slug": "coral-bells",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "Dominicus Johannes Bergsma", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Heuchera_%27Caramel%27_02.JPG"},
+   "photoCap": "'Caramel', a selection with amber-gold leaves",
    "sci": "Heuchera hybrids",
    "common": "Coral bells",
    "kingdom": "Plants",
