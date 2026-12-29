@@ -4734,6 +4734,8 @@
   },
   {
    "slug": "weeping-bottlebrush",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Consultaplantas", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Callistemon_viminalis_1c.JPG", "changes": "Cropped in from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Callistemon viminalis",
    "common": "Weeping bottlebrush",
    "kingdom": "Plants",
