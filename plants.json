@@ -2172,6 +2172,9 @@
   },
   {
    "slug": "fuchsia",
+   "thumbPos": [0.55, 0.9],
+   "photoCredit": {"by": "Agnieszka Kwiecień, Nova", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Fuchsia_%27Santa_Cruz%27_2020-07-18_01.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
+   "photoCap": "'Santa Cruz', with pink sepals and a magenta skirt",
    "sci": "Fuchsia spp.",
    "common": "Fuchsia",
    "kingdom": "Plants",
