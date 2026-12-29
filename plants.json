@@ -6021,9 +6021,10 @@
   },
   {
    "slug": "autumn-sage",
-   "thumbPos": [0.5, 0.5],
-   "photoCredit": {"by": "David J. Stang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Salvia_greggii_Furmans_Red_1zz.jpg"},
-   "photoCap": "'Furman's Red', a red-flowered selection",
+   "thumbPos": [0.42, 0.5],
+   "photoCredit": {"by": "SAplants", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Salvia_microphylla_%27Hot_Lips%27_5Dsr_1-1541-01.jpg"},
+   "photoCredits": {"photo-2.jpg": {"by": "David J. Stang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Salvia_greggii_Furmans_Red_1zz.jpg"}},
+   "photoCap": "*Salvia microphylla* 'Hot Lips', with two-toned red and white flowers. Photo 2: *Salvia greggii* 'Furman's Red'.",
    "sci": "Salvia greggii and S. microphylla",
    "common": "Autumn sage",
    "kingdom": "Plants",
