@@ -15380,6 +15380,8 @@
   },
   {
    "slug": "dwarf-periwinkle",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Agnieszka Kwiecień, Nova", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Vinca_minor_Barwinek_pospolity_2015-04-19_Las_So%C5%82tysowicki_01.jpg", "title": "Vinca minor Barwinek pospolity 2015-04-19 Las Sołtysowicki 01"},
    "compare": {"slug": "big-periwinkle", "text": "Dwarf periwinkle has narrow, smooth-edged leaves about an inch long and flowers about an inch across, and lies flat in a mat a few inches high. Big periwinkle, the invasive one, is larger and coarser: broad leaves 1 to 3 inches long with a fringe of fine hairs along the edge, bigger flowers, and arching stems that mound a foot or more high."},
    "sci": "Vinca minor",
    "common": "Dwarf periwinkle",
