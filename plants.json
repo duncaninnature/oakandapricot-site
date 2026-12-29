@@ -11547,6 +11547,8 @@
   },
   {
    "slug": "santa-barbara-daisy",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "Robert Flogaus-Faust", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Erigeron_karvinskianus_RF.jpg"},
    "sci": "Erigeron karvinskianus",
    "common": "Santa Barbara daisy",
    "kingdom": "Plants",
