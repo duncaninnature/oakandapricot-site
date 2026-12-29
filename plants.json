@@ -13203,6 +13203,9 @@
   },
   {
    "slug": "mat-rush",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "Daderot", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Lomandra_longifolia_%27Breeze%27_-_Huntington_Botanical_Gardens_-_San_Marino,_CA_-_DSC01181.jpg"},
+   "photoCap": "'Breeze', a dwarf mat rush",
    "sci": "Lomandra longifolia and relatives",
    "common": "Mat rushes",
    "kingdom": "Plants",
