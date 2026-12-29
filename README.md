@@ -62,7 +62,7 @@ Cards show `nature/<slug>/thumb.jpg`, which the build makes from `photo.jpg` whe
 
 ## Page names (December 2026)
 
-Homepage buttons, in order: Species List (`/nature/`), Wild Edibles (`/ethnobotany/`, formerly the South Bay Ethnobotany Guide), Plan a Garden (`/palette/`), Identify a Tree (`/treeid/`, formerly the Tree ID Field Guide), Seasonal Wildflowers (`/wildflowers/`) and Research (`/research/`). Addresses did not change. Research is a hub page listing research projects; the San José Street Tree Project (`/sjtrees/`) is the first. Older sections of this README still use the former names.
+Homepage buttons, in order: Species List (`/nature/`), Wild Edibles (`/ethnobotany/`, formerly the South Bay Ethnobotany Guide), Garden Ideas (`/palette/`, called Plan a Garden until December 28, 2026), Identify a Tree (`/treeid/`, formerly the Tree ID Field Guide), Seasonal Wildflowers (`/wildflowers/`) and Research (`/research/`). Addresses did not change. Research is a hub page listing research projects; the San José Street Tree Project (`/sjtrees/`) is the first. Older sections of this README still use the former names.
 
 Wild Edibles profiles no longer carry recipes (removed December 2026; they remain in the git history before that change). Each profile keeps identification, look-alikes, safety notes, history and uses, harvest and sources.
 
@@ -191,3 +191,7 @@ Many trees look alike from far away, so Duncan is changing card photos (`photo.j
 Duncan went through every tree with two or more photos on a private tick-box sheet and chose, per tree, which photos come off its page and which one is the card photo. Applied the same day: 132 photos removed from 37 trees (mostly defect photos he took for his own purposes at the time) and 15 card photos changed. The remaining photos were renumbered with the card photo first, and `data/photo_sources.json` follows the new file names. `data/photo_removed.json` lists what came off, by specimen and camera file name. Those photos stay in his Drive archive: don't add them back in a later pass over the "Established" folders.
 
 He also asked for eleven card photos to be cropped closer on the tree: coast redwood, Chinese flame tree, Catalina ironwood, deodar cedar, London plane, European hackberry, holm oak, honey locust, Italian stone pine, Japanese zelkova and Monterey pine, then California sycamore broadleaf mistletoe and olive (Australian willow earlier the same day). The crops were cut from the site's 1600 px copies, so those files are smaller; each crop is in `photo_sources.json` as fractions of the upright original.
+
+## Garden Ideas (December 28, 2026)
+
+Duncan renamed Plan a Garden to Garden Ideas. The address is still `/palette/`. The homepage button, the page's title and heading, and the card on species pages ("Garden ideas with it") use the new name. Other sections of this README still say Plan a Garden; they mean this page. The private workspace keeps its own "Plan a Garden" tab name.
