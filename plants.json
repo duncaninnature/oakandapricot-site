@@ -10471,6 +10471,8 @@
   },
   {
    "slug": "bergenia",
+   "thumbPos": [0.6, 0.55],
+   "photoCredit": {"by": "Tess Mattew", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:2026.05.16_Bergenia_crassifolia_in_Braslav_Lakes_National_Park_04.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged.", "title": "Bergenia crassifolia in Braslav Lakes National Park 04"},
    "sci": "Bergenia cordifolia and hybrids",
    "common": "Bergenia",
    "kingdom": "Plants",
