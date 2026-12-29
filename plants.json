@@ -9025,6 +9025,7 @@
    "origin": "planted",
    "originText": "Planted (Southern California native)",
    "summary": "A tall, gray-leaved plant with the largest flowers of any California native: white, crinkled, crepe-paper petals around a yellow center, like fried eggs. It spreads widely by roots.",
+   "contain": "Spreads by underground roots well beyond where it was planted, coming up in neighboring beds and through gaps in paving, and is hard to remove once established. Give it room, away from small beds and property lines.",
    "nursery": [
     "wt"
    ]
@@ -10063,7 +10064,8 @@
    "family": "Sunflower family (Asteraceae)",
    "origin": "planted",
    "originText": "Planted (eastern and central North America)",
-   "summary": "A tall perennial sunflower grown for its knobby, edible tubers, also sold as sunchokes. Its stems reach well overhead and carry many small yellow sunflowers in late summer and fall. Tubers go in from late winter to spring and are dug from fall through winter; any left in the ground resprout, so it is best given a bed of its own.",
+   "summary": "A tall perennial sunflower grown for its knobby, edible tubers, also sold as sunchokes. Its stems reach well overhead and carry many small yellow sunflowers in late summer and fall. Tubers go in from late winter to spring and are dug from fall through winter.",
+   "contain": "Spreads by tubers, and any piece left in the soil resprouts, so a patch is hard to get rid of once planted. Give it a bed of its own or a large container.",
    "habit": "perennial"
   },
   {

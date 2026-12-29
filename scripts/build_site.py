@@ -296,7 +296,7 @@ for p in pages:
     <p class="sci">{cv_sci(p) if p.get("cultivarOf") else fmt_sci(p["sci"])} · {E(p["family"])}{"<br>Formerly " + ", ".join(fmt_sci(x) for x in p["syn"]) if p.get("syn") else ""}</p>
     <p class="facts"><span class="tag {p["origin"]}">{E(p["originText"])}</span>{SJ_TAG.format(n=p["sjTrees"]) if p.get("sjTrees") else ""}{INAT_TAG.format(n=p["inat"]) if p.get("inat") else ""}{INATC_TAG.format(n=p["inatCult"]) if p.get("inatCult") else ""}</p>
     {photo}
-    <p class="summary">{E(p["summary"])}</p>{f'<p style="background:#f3d3cc;color:#7a2316;border-radius:10px;padding:0.6rem 0.8rem"><b>⚠ Warning.</b> {E(p["warn"])}</p>' if p.get("warn") else ""}
+    <p class="summary">{E(p["summary"])}</p>{f'<p style="background:#f3d3cc;color:#7a2316;border-radius:10px;padding:0.6rem 0.8rem"><b>⚠ Warning.</b> {E(p["warn"])}</p>' if p.get("warn") else ""}{f'<p style="background:#f6e3c2;color:#5e3a00;border-radius:10px;padding:0.6rem 0.8rem"><b>Hard to contain.</b> {E(p["contain"])}</p>' if p.get("contain") else ""}
 """
     if p.get("glance"):
         body += f"""    <p class="glance">{E(p["glance"])}</p>
@@ -872,7 +872,7 @@ for s, v in PAL.items():
                      "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": (len(p.get("cultivars", [])) if SHOW_TRADE else 0) + len(p.get("varieties", [])),
                      "g": v.get("g", ""), "col": WTP.get(s, {}).get("col", "").replace("g", ""), "fc": WTP.get(s, {}).get("fc", "").replace("g", ""),
                      "ev": WTP.get(s, {}).get("ev", ""), "x": ("C" if "C" in WTP.get(s, {}).get("ft", "") else "") + ("F" if set("FA") & set(WTP.get(s, {}).get("ft", "")) else ""),
-                     "ph": thumb_for(nat / s) or "", "iq": photo_name(p), **({"wn": p["warn"]} if p.get("warn") else {})})
+                     "ph": thumb_for(nat / s) or "", "iq": photo_name(p), **({"wn": p["warn"]} if p.get("warn") else {}), **({"ct": p["contain"]} if p.get("contain") else {})})
 pt = palp.read_text()
 pt = re.sub(r"/\*PAL\*/.*?/\*END PAL\*/", lambda m: "/*PAL*/" + json.dumps(pal_rows, ensure_ascii=False, separators=(",", ":")) + "/*END PAL*/", pt, flags=re.S)
 palp.write_text(pt)

@@ -125,6 +125,10 @@ Later the same day the eight starters became 54 ideas in seven groups (Styles, C
 
 `"warn"` in `plants.json` is an optional safety sentence. The build shows it as a red box on the species page and passes it to Plan a Garden, where it appears on the plant's row, in the palette and in the copied list. The Seasonal Wildflowers warning is written into that plant's `clue` in `data/wildflowers.json`. Fremont's star lily (deathcamas) is the first plant with one; other poisonous plants have not been reviewed, so a missing warning does not mean a plant is safe.
 
+## Hard-to-contain notes
+
+`"contain"` in `plants.json` is an optional sentence for garden plants that spread past where they are planted and are hard to remove (Duncan, December 28, 2026). The build shows it as an amber "Hard to contain" box on the species page and passes it to Build a Plant Palette as `ct`, where it appears on the plant's row, in the palette, in the plant finder and in the copied or emailed list. It is a caution, not a reason to leave the plant out. Jerusalem artichoke and Matilija poppy are the first two; other spreaders have not been reviewed.
+
 ## Cultivar pages
 
 A cultivar gets its own page once Duncan photographs it (one at a time; no blank pages ahead of photos). Add an entry to `plants.json` with `"cultivarOf"` (the species slug), `"cultivar"` (the name exactly as it appears in the species' `"cultivars"` list) and an optional `"glance"` line, and save the photo as `nature/<slug>/photo.jpg`. The species page then links the name in "Selections sold locally" to the cultivar page. Cultivar pages stay out of the Species List and its counts, where searching the cultivar name finds the species. Give the cultivar its own entries in `data/palette.json` and `data/whatsthat.json` and it appears in Plan a Garden as its own plant. First one: Catherine de la Mare penstemon. Then golden feverfew, purple Arctotis and Ebony conebush. Then Crystal Palace lobelia, Coastal Gem grevillea and Angelina stonecrop.
