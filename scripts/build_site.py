@@ -236,8 +236,11 @@ for p in pages:
              else '<div class="photo empty">Photo to come</div>')
     pc = p.get("photoCredit")  # borrowed (Creative Commons) main photo: credit line under it
     if pc and (d / "photo.jpg").exists():
-        photo += (f'\n    <p class="photocap">Photo: {E(pc["by"])}, <a href="{E(pc["licenseUrl"])}" target="_blank" rel="noopener">{E(pc["license"])}</a>, '
-                  f'via <a href="{E(pc["source"])}" target="_blank" rel="noopener">{E(pc["via"])}</a></p>')
+        from urllib.parse import unquote as _unq
+        ttl = pc.get("title") or re.sub(r"\.[A-Za-z]+$", "", _unq(pc["source"].rsplit("File:", 1)[-1]).replace("_", " "))  # the work's title: its Commons file name
+        photo += (f'\n    <p class="photocap">Photo: <a href="{E(pc["source"])}" target="_blank" rel="noopener">“{E(ttl)}”</a> by {E(pc["by"])}, '
+                  f'<a href="{E(pc["licenseUrl"])}" target="_blank" rel="noopener">{E(pc["license"])}</a>, via {E(pc["via"])}. '
+                  f'{E(pc.get("changes", "Cropped square where it appears as a small card image; otherwise unchanged."))}</p>')
     if p.get("photoCap") and (d / "photo.jpg").exists():  # optional caption under the main photo; *text* becomes italic
         photo += '\n    <p class="photocap">' + re.sub(r"\*(.+?)\*", r"<i>\1</i>", E(p["photoCap"])) + '</p>'
     extra = sorted(d.glob("photo-*.jpg"), key=lambda f: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", f.name)])

@@ -15005,7 +15005,7 @@
   },
   {
    "slug": "star-jasmine",
-   "photoCredit": {"by": "Javier martin", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Trachelospermum_jasminoides_ParquePoblado_Puertollano.jpg"},
+   "photoCredit": {"by": "Javier martin", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Trachelospermum_jasminoides_ParquePoblado_Puertollano.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Trachelospermum jasminoides and T. asiaticum",
    "common": "Star jasmine",
    "kingdom": "Plants",
