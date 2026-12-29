@@ -4306,7 +4306,7 @@
    },
    "sjTrees": 814,
    "nursery": ["wt"],
-   "cultivars": [{"name": "'Old Gold'"}]
+   "cultivars": [{"name": "'Old Gold'"}, {"name": "'Torulosa'", "note": "Hollywood juniper; also sold as 'Kaizuka'"}]
   },
   {
    "slug": "goldenrain-tree",
