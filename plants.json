@@ -4118,6 +4118,7 @@
   },
   {
    "slug": "big-periwinkle",
+   "compare": {"slug": "dwarf-periwinkle", "text": "Big periwinkle is the larger, coarser plant: leaves 1 to 3 inches long, broad and often heart-shaped at the base, with a fringe of fine hairs along the edge, flowers 1 to 2 inches across, and arching stems that mound a foot or more high. Dwarf periwinkle has narrow, smooth-edged leaves about an inch long, flowers about an inch across, and lies flat in a low mat."},
    "sci": "Vinca major",
    "common": "Big periwinkle",
    "kingdom": "Plants",
@@ -15378,6 +15379,7 @@
   },
   {
    "slug": "dwarf-periwinkle",
+   "compare": {"slug": "big-periwinkle", "text": "Dwarf periwinkle has narrow, smooth-edged leaves about an inch long and flowers about an inch across, and lies flat in a mat a few inches high. Big periwinkle, the invasive one, is larger and coarser: broad leaves 1 to 3 inches long with a fringe of fine hairs along the edge, bigger flowers, and arching stems that mound a foot or more high."},
    "sci": "Vinca minor",
    "common": "Dwarf periwinkle",
    "kingdom": "Plants",
