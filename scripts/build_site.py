@@ -173,7 +173,7 @@ def page(title, desc, body, extra_css=""):
 <body>
   <div class="wrap">
 {body}
-    <footer><a href="/">Oak &amp; Apricot</a> · A local botanical resource for Santa Clara County</footer>
+    <footer><a href="/">Oak &amp; Apricot</a> · A local botanical resource for Santa Clara County · <a href="/credits/">Photo credits</a></footer>
   </div>
 </body>
 </html>
@@ -227,6 +227,12 @@ def gallery_thumb(f):
     return dst.name if dst.exists() else f.name
 
 
+def credit_title(pc):
+    """The title of a borrowed photo: its Commons file name unless "title" is given."""
+    from urllib.parse import unquote
+    return pc.get("title") or re.sub(r"\.[A-Za-z]+$", "", unquote(pc["source"].rsplit("File:", 1)[-1]).replace("_", " "))
+
+
 nat = root / "nature"
 nat.mkdir(exist_ok=True)
 for p in pages:
@@ -236,8 +242,7 @@ for p in pages:
              else '<div class="photo empty">Photo to come</div>')
     pc = p.get("photoCredit")  # borrowed (Creative Commons) main photo: credit line under it
     if pc and (d / "photo.jpg").exists():
-        from urllib.parse import unquote as _unq
-        ttl = pc.get("title") or re.sub(r"\.[A-Za-z]+$", "", _unq(pc["source"].rsplit("File:", 1)[-1]).replace("_", " "))  # the work's title: its Commons file name
+        ttl = credit_title(pc)
         photo += (f'\n    <p class="photocap">Photo: <a href="{E(pc["source"])}" target="_blank" rel="noopener">“{E(ttl)}”</a> by {E(pc["by"])}, '
                   f'<a href="{E(pc["licenseUrl"])}" target="_blank" rel="noopener">{E(pc["license"])}</a>, via {E(pc["via"])}. '
                   f'{E(pc.get("changes", "Cropped square where it appears as a small card image; otherwise unchanged."))}</p>')
@@ -880,6 +885,31 @@ for s, v in PAL.items():
                      "g": v.get("g", ""), "col": WTP.get(s, {}).get("col", "").replace("g", ""), "fc": WTP.get(s, {}).get("fc", "").replace("g", ""),
                      "ev": WTP.get(s, {}).get("ev", ""), "x": ("C" if "C" in WTP.get(s, {}).get("ft", "") else "") + ("F" if set("FA") & set(WTP.get(s, {}).get("ft", "")) else ""),
                      "ph": thumb_for(nat / s) or "", "iq": photo_name(p), **({"wn": p["warn"]} if p.get("warn") else {}), **({"ct": p["contain"]} if p.get("contain") else {})})
+# ---- Photo credits: every borrowed (Creative Commons) photo in one list, linked from the footers
+CHG = "Cropped square where it appears as a small card image; otherwise unchanged."
+crows = "".join(
+    f'      <li><a class="cth" href="/nature/{p["slug"]}/"><img src="/nature/{p["slug"]}/{thumb_for(nat / p["slug"])}" alt="" loading="lazy"></a>'
+    f'<div><a class="cpl" href="/nature/{p["slug"]}/">{E(p["common"])}</a><br>'
+    f'<a href="{E(p["photoCredit"]["source"])}" target="_blank" rel="noopener">“{E(credit_title(p["photoCredit"]))}”</a> by {E(p["photoCredit"]["by"])}, '
+    f'<a href="{E(p["photoCredit"]["licenseUrl"])}" target="_blank" rel="noopener">{E(p["photoCredit"]["license"])}</a>, via {E(p["photoCredit"]["via"])}. '
+    f'<span class="cch">{E(p["photoCredit"].get("changes", CHG))}</span></div></li>\n'
+    for p in sorted(pages, key=lambda p: p["common"].lower()) if p.get("photoCredit") and (nat / p["slug"] / "photo.jpg").exists())
+(root / "credits").mkdir(exist_ok=True)
+(root / "credits" / "index.html").write_text(page("Photo credits | Oak & Apricot",
+    "Credits for the photos on Oak & Apricot that were taken by other photographers and are used under Creative Commons licenses.",
+    f"""    <p class="crumb"><a href="/">Oak &amp; Apricot</a> › <a href="/nature/">Species List</a></p>
+    <h1>Photo credits</h1>
+    <p>Most photos on this site were taken by Duncan Keller. The ones listed here were taken by other photographers, who shared them under Creative Commons licenses. Thank you to each of them. Each photo keeps its own license, linked beside it.</p>
+    <ul class="credits">
+{crows}    </ul>
+""", """
+    .credits { list-style:none; margin:1rem 0; padding:0; }
+    .credits li { display:flex; gap:0.9rem; align-items:flex-start; padding:0.8rem 0; border-top:1px solid var(--line); }
+    .credits .cth img { display:block; width:88px; height:88px; object-fit:cover; border-radius:8px; }
+    .credits .cpl { font-weight:700; }
+    .credits .cch { color:var(--muted); font-size:0.92rem; }
+    .crumb { font-size:0.95rem; }
+"""))
 pt = palp.read_text()
 pt = re.sub(r"/\*PAL\*/.*?/\*END PAL\*/", lambda m: "/*PAL*/" + json.dumps(pal_rows, ensure_ascii=False, separators=(",", ":")) + "/*END PAL*/", pt, flags=re.S)
 palp.write_text(pt)
