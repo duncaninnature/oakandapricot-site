@@ -611,7 +611,8 @@
   {
    "file": "photo.jpg",
    "specimen": "OA-S00067",
-   "source": "IMG_8841"
+   "source": "IMG_8841",
+   "crop": [0.083, 0.225, 0.842, 0.7]
   },
   {
    "file": "photo-2.jpg",
