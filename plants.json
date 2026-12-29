@@ -23123,6 +23123,8 @@
   },
   {
    "slug": "foxtail-agave",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "MrPanyGoff", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Agave_attenuata_-_Sundial_House.jpg"},
    "sci": "Agave attenuata",
    "common": "Foxtail agave",
    "kingdom": "Plants",
