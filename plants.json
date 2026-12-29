@@ -15410,6 +15410,9 @@
   },
   {
    "slug": "calla-lily",
+   "contain": "Calla lily spreads by thick underground rhizomes and by seed, so a clump creeps outward and new plants turn up nearby, fastest in moist soil. Pieces of rhizome left in the ground resprout, which makes it hard to dig out once established. Give it a bed with a hard edge or drier soil around it, and keep it away from creeks and wet ground, where it has escaped along the coast.",
+   "thumbPos": [0.5, 0.3],
+   "photoCredit": {"by": "Franco Folini", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Calla_lily_(Zantedeschia_aethiopica)_in_the_wild_(6847462778).jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Zantedeschia aethiopica",
    "common": "Calla lily",
    "kingdom": "Plants",
