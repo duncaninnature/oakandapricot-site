@@ -113,8 +113,15 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
 .pbtn button{min-height:40px;padding:0 .8rem;border-radius:999px;border:1.5px solid var(--oak);background:var(--card);color:var(--oak);font:inherit;font-size:.9rem;font-weight:700;cursor:pointer}
 .pbtn button[aria-pressed=true]{background:var(--oak);color:#fff}
 .pbtn button.rm{border-color:var(--line);color:var(--muted);font-weight:400}
+#send{margin-top:1.1rem;padding:.9rem;border-radius:12px;background:var(--pick);border:1px solid #b9d3b4}
+#send h3{margin:0 0 .3rem;font-size:1.15rem}
+#send p{margin:.3rem 0}
+#send .row{margin-top:.6rem}
+#send a.act{display:inline-flex;align-items:center;text-decoration:none}
+#send .who{color:var(--text);font-size:.9rem;margin-top:.6rem}
+.printfoot{display:none}
 [hidden]{display:none!important}
-@media print{#bar,.setup,#results,.row,.homebtn,.note,.pbtn{display:none!important}#panel{border:0}body{background:#fff}}
+@media print{#bar,.setup,#results,.row,.homebtn,.note,.pbtn,#send,#browse,#panel .hint{display:none!important}#panel{border:0}body{background:#fff}.printfoot{display:block;margin-top:1.2rem;padding-top:.6rem;border-top:1px solid #999;font-size:.9rem}}
 </style>
 </head>
 <body>
@@ -230,6 +237,17 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
       <button type="button" class="act" id="clear">Clear</button>
     </div>
     <p class="hint" id="msg" aria-live="polite"></p>
+    <div id="send">
+      <h3>Want a design from this palette?</h3>
+      <p>Send it to me and we start from your list. I visit, we walk the yard and settle the plants together, and I draw up a planting design with a care plan written for your garden.</p>
+      <div class="row">
+        <a class="act solid" id="mail" href="mailto:duncan@oakandapricot.com">Email my palette to Duncan</a>
+        <button type="button" class="act" id="copymsg">Copy the message instead</button>
+      </div>
+      <p class="hint" id="sendmsg" aria-live="polite"></p>
+      <p class="who">Duncan Keller, Oak and Apricot Landscape Solutions. Email: duncan@oakandapricot.com.</p>
+    </div>
+    <p class="printfoot">A plant list from oakandapricot.com. For a planting design and care plan built from it: Duncan Keller, Oak and Apricot Landscape Solutions, duncan@oakandapricot.com.</p>
   </div>
 
   <details class="sec" id="browse"><summary><span class="lab">Browse all that fit<small>Every plant that suits the spot. Tap + to add one yourself.</small></span></summary>
@@ -480,7 +498,7 @@ function render(){
   });
   $("n-look").hidden=!few;$("n-look").textContent="⚠ Few plants with this look suit the spot you described, so other plants that fit will fill in.";
   $("build").textContent=st.picks.some(s=>!st.lock.has(s))?"Build again":"Build my palette";
-  panel(list); url();
+  panel(list); url(); $("mail").href=mailHref();
 }
 function panel(list){
   const P=st.picks.map(s=>BY[s]).filter(Boolean);
@@ -501,6 +519,7 @@ function panel(list){
     return `<p class="gapnote">Nothing in your palette blooms in ${n.toLowerCase()}.${ideas.length?" Ideas for this spot: "+ideas.map(p=>`<a href="/nature/${p.s}/">${esc(p.n)}</a>`).join(", ")+".":""}</p>`}).join("");
 }
 const SETS=["site","comm",...WG], QK={site:"site",comm:"c",sty:"sty",fl:"fl",fo:"fo",ft:"ft"};
+let LQ="";
 function url(){
   const q=new URLSearchParams();
   if(st.sun)q.set("sun",st.sun);if(st.water)q.set("w",st.water);if(st.place)q.set("pl",st.place);if(st.maxh)q.set("h",st.maxh);
@@ -510,6 +529,7 @@ function url(){
   const lk=st.picks.filter(x=>st.lock.has(x));if(lk.length)q.set("k",lk.join("."));
   if(st.idea>=0)q.set("i",STARTS[st.idea][1].toLowerCase().replace(/[^a-z]+/g,"-"));
   const cn=LAYERS.map(([k])=>st.cnt[k]!==CNT0[k]?k+st.cnt[k]:"").join("");if(cn)q.set("n",cn);
+  LQ=q.toString();
   history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:""));
 }
 const ONE=["sun","water","place","maxh","ev","food"];
@@ -535,11 +555,28 @@ document.addEventListener("click",e=>{
 });
 document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("layer"))d.open?open.add(d.dataset.k):open.delete(d.dataset.k)},true);
 $("build").onclick=$("shuffle").onclick=$("rebuild").onclick=build;
+// Other names people type for a plant that is listed under a broader name. Each one must be covered by that plant's own page.
+const ALSO={lemon:"meyer lemon",lime:"key lime, persian lime, makrut",mandarin:"clementine, satsuma",orange:"navel orange, blood orange, valencia",grapefruit:"pomelo",
+  citrus:"tangelo, calamondin, yuzu, citron, buddha's hand, finger lime",pluot:"aprium","sour-cherry":"pie cherry, tart cherry","asian-pear":"nashi, apple pear",kiwi:"kiwifruit",
+  peach:"nectarine","pineapple-guava":"feijoa",persimmon:"fuyu, hachiya",hazels:"hazelnut, filbert","passion-vine":"passion fruit, passionfruit","sweet-bay":"bay laurel, bay leaf"};
+const NOISE=new Set(["tree","trees","plant","plants","bush","bushes","shrub","shrubs","vine","vines"]);
+// Every word typed must be in the plant's name or one of its other names. "lemon tree" finds Lemon; "olive tree" finds Olive.
+function findPlants(q){
+  let W=q.split(/\s+/).filter(w=>!NOISE.has(w));if(!W.length)W=q.split(/\s+/);
+  const out=[];
+  for(const p of PLANTS){
+    const own=(p.n+" "+p.i).toLowerCase(), A=ALSO[p.s]?ALSO[p.s].split(", "):[];let via="",ok=true;
+    for(const w of W){if(own.includes(w))continue;const a=A.find(a=>a.includes(w));if(a)via=via||a;else{ok=false;break}}
+    // order: the name starts with what was typed, or another name is exactly it; then names with a word that starts with it, food plants first; then the rest
+    if(ok)out.push([p,via,p.n.toLowerCase().startsWith(W[0])||A.includes(W.join(" "))?0:(" "+p.n.toLowerCase()).includes(" "+W[0])?(p.food?1:2):3]);
+  }
+  return out.sort((a,b)=>a[2]-b[2]||a[0].n.localeCompare(b[0].n)).slice(0,10);
+}
 $("find").addEventListener("input",()=>{
   const q=$("find").value.trim().toLowerCase();
   if(q.length<2){$("hits").innerHTML="";return}
-  const L=PLANTS.filter(p=>(p.n+" "+p.i).toLowerCase().includes(q)).sort((a,b)=>(a.n.toLowerCase().startsWith(q)?0:1)-(b.n.toLowerCase().startsWith(q)?0:1)||a.n.localeCompare(b.n)).slice(0,8);
-  $("hits").innerHTML=L.length?L.map(p=>`<button type="button" data-hit="${p.s}">${st.picks.includes(p.s)?"✓ ":""}<b>${esc(p.n)}</b> <i>${esc(p.i)}</i> <small>· ${LNAME[p.t].toLowerCase()}</small></button>`).join(""):'<span class="hint">No garden plant by that name. Plants that are invasive here are left out.</span>';
+  const L=findPlants(q);
+  $("hits").innerHTML=L.length?L.map(([p,via])=>`<button type="button" data-hit="${p.s}">${st.picks.includes(p.s)?"✓ ":""}<b>${esc(p.n)}</b> <i>${esc(p.i)}</i> <small>· ${LNAME[p.t].toLowerCase()}${via?" · includes "+esc(via):""}</small></button>`).join(""):'<span class="hint">No garden plant by that name. Plants that are invasive here are left out.</span>';
 });
 // One-tap starting points: [group, name, note, answers]. Each fills in the answers, then builds.
 // m is the idea's own test: plants that pass are chosen first, and others fill a slot only when none pass. tag is the reason shown.
@@ -623,12 +660,26 @@ const clearPal=()=>{if(st.picks.length>3&&!confirm("Remove all "+st.picks.length
 $("clear").onclick=$("clear2").onclick=clearPal;
 $("reset").onclick=$("barreset").onclick=()=>{if(st.picks.length>3&&!confirm("Clear your answers and all "+st.picks.length+" plants?"))return;wipe();press();render();press();jumped=true;scrollTo(0,0)};
 $("print").onclick=()=>window.print();
-function say(t){$("msg").textContent=t}
-function copy(t,ok){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>say(ok),()=>say("Copying isn't available here. Select the text and copy it by hand."))}
-$("copy").onclick=()=>{const P=st.picks.map(s=>BY[s]);copy(LAYERS.map(([k,n])=>{const L=P.filter(p=>p.t===k);return L.length?n+"\n"+L.map(p=>"- "+p.n+" ("+p.i+")"+(p.wn?" - WARNING: "+p.wn:"")).join("\n"):""}).filter(Boolean).join("\n\n"),"List copied.")};
-$("share").onclick=()=>copy(location.href,"Link copied.");
-(function init(){
-  const q=new URLSearchParams(location.search), one=(k,ok)=>ok.includes(q.get(k)||"?")?q.get(k):null;
+function say(t,id){$(id||"msg").textContent=t}
+function copy(t,ok,id){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>say(ok,id),()=>say("Copying isn't available here. Select the text and copy it by hand.",id))}
+// The palette as plain text, by layer. sci adds the scientific name and any safety warning.
+function plist(sci){const P=st.picks.map(s=>BY[s]).filter(Boolean);return LAYERS.map(([k,n])=>{const L=P.filter(p=>p.t===k);return L.length?n+"\n"+L.map(p=>"- "+p.n+(sci?" ("+p.i+")"+(p.wn?" - WARNING: "+p.wn:""):"")).join("\n"):""}).filter(Boolean).join("\n\n")}
+// The link that reopens this palette on the public site, wherever the page is being viewed.
+const SITE="https://oakandapricot.com/palette/", plink=()=>SITE+(LQ?"?"+LQ:"");
+$("copy").onclick=()=>copy(plist(true),"List copied.");
+$("share").onclick=()=>copy(plink(),"Link copied.");
+// Sending the palette to Duncan: an email the visitor sends from their own mail app. Nothing is sent or stored by the page.
+// lv 0 lists plants with scientific names, 1 common names only, 2 leaves the list to the link (mail links break when very long).
+const MAILTO="duncan@oakandapricot.com", WATN={d:"little or no summer water",m:"occasional summer water",r:"regular summer water"};
+function msgText(lv){
+  const spot=[st.sun&&SUNW[st.sun],st.water&&WATN[st.water]].filter(Boolean).join(", ");
+  return "Hi Duncan,\n\nI built this plant palette on oakandapricot.com and would like to talk about a planting design.\n\nMy palette: "+plink()+"\n"+(spot?"The spot: "+spot+"\n":"")
+    +(lv<2?"\n"+plist(lv===0)+"\n":"\nThe full list opens at the link above.\n")+"\nAbout my yard (city, front or back, rough size):\n\n";
+}
+function mailHref(){let b="";for(let lv=0;lv<3;lv++){b=encodeURIComponent(msgText(lv));if(b.length<=1700)break}return "mailto:"+MAILTO+"?subject="+encodeURIComponent("My plant palette")+"&body="+b}
+$("copymsg").onclick=()=>copy(msgText(0),"Message copied. Paste it into an email to "+MAILTO+".","sendmsg");
+function init(qs){
+  const q=new URLSearchParams(qs), one=(k,ok)=>ok.includes(q.get(k)||"?")?q.get(k):null;
   st.sun=one("sun","faps");st.water=one("w","dmr");st.place=one("pl","grc");st.ev=one("ev","ed")||"";st.food=one("food","fo")||(q.has("noed")?"o":"");
   st.maxh=+q.get("h")||0;st.nat=q.has("nat");
   for(const k of SETS){const ok=new Set([...$(k).querySelectorAll("button")].map(b=>b.dataset.v));[...(q.get(QK[k])||"")].forEach(c=>ok.has(c)&&st[k].add(c))}
@@ -644,7 +695,10 @@ $("share").onclick=()=>copy(location.href,"Link copied.");
   }
   $("spot").open=!!(st.place||st.maxh||st.site.size||st.ev||st.food||st.nat||st.comm.size);
   render();press();
-})();
+}
+let booted=false;const boot=d=>{if(booted)return;booted=true;init(d&&d.q||location.search)};
+const hot=window.claude&&window.claude.hot;
+if(hot&&hot.ready){if(hot.snapshot)hot.snapshot(()=>({q:LQ}));hot.ready(boot);setTimeout(boot,1500)}else boot();
 </script>
 </body>
 </html>

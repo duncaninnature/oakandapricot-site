@@ -227,3 +227,15 @@ Duncan tried "lemon tree" in Build a Plant Palette and found nothing: lemon sat 
 Eleven fruiting plants that were missing were added the same day (Duncan approved the list): Asian pear (`asian-pear`, taking the two Asian varieties that had been filed under Pear), pluot and plumcot (`pluot`), quince (`quince`, the fruiting *Cydonia*; flowering quince is separate), sour cherry (`sour-cherry`, which was already in the Identify a Tree key as `cs` and now links to its page), kiwi (`kiwi`), banana (`banana`, typed as a perennial like canna), macadamia, cherimoya, white sapote (`white-sapote`), chestnut (`chestnut`, European chestnut and its hybrids) and pistachio. Pluot is not in the Prunus key: it is a hybrid group, not a species.
 
 All 17 have entries in `data/palette.json` (with `"wd"` estimates, none checked against a published size) and `data/whatsthat.json`. Summaries are Oak & Apricot's own, and the traits are unchecked first drafts like the rest. None has a photo. The private workspace has the same 17 plants and the trimmed Citrus and Pear records.
+
+## Send to Duncan, and a smarter plant finder (December 28, 2026)
+
+Build a Plant Palette now ends with "Want a design from this palette?". **Email my palette to Duncan** is a `mailto:` link to duncan@oakandapricot.com with the message already written: the palette's link, the sun and water answers, the plant list by layer, and a prompt for city, front or back yard and rough size. **Copy the message instead** copies the same text. The visitor sends it from their own mail app; the page sends and stores nothing. Very long palettes drop the scientific names, then the list, so the link stays under about 1,700 characters (`mailHref()`). The client questionnaire is not linked here on purpose: it is anonymous and keyed to a project code, so Duncan sends it after the first email. The printout ends with a contact line (`.printfoot`). "Copy link to this palette" always gives the oakandapricot.com address (`plink()`).
+
+Wording (Duncan): nothing that suggests he will override a visitor's choices. The offer says "we walk the yard and settle the plants together". This is the first place his name and email appear on the public site; he approved it.
+
+The plant finder (`findPlants()`) ignores words such as "tree" and "bush", so "lemon tree" finds Lemon, and matches other names kept in `ALSO` (nectarine finds Peach and nectarine, feijoa finds Pineapple guava, clementine finds Mandarin). Add a name to `ALSO` only when that plant's page covers it. Results list names that start with what was typed first, then food plants.
+
+The page also hands its answers back after a reload when it runs as a Claude draft (`window.claude.hot`); on the site that code does nothing.
+
+The homepage has one line under the tagline, linking to `/palette/`: "Planning a garden? Build a plant palette, then send it to Duncan for a design." The business cards' QR code points at the homepage, so this line is what routes a nursery referral to the palette. Private working copies: "Build a Plant Palette draft" and "Oak & Apricot homepage draft".
