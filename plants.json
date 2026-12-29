@@ -22997,6 +22997,8 @@
   },
   {
    "slug": "babys-tears",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Soleirolia_soleirolii_kz06.jpg"},
    "sci": "Soleirolia soleirolii",
    "common": "Baby's tears",
    "kingdom": "Plants",
