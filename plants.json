@@ -6219,6 +6219,9 @@
   },
   {
    "slug": "japanese-camellia",
+   "thumbPos": [0.48, 0.5],
+   "photoCredit": {"by": "Chihiro H", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Camellia_Japonica_%E3%82%AA%E3%83%88%E3%83%A1%E3%83%84%E3%83%90%E3%82%AD_(150077415).jpeg"},
+   "photoCap": "A pink formal double flower",
    "sci": "Camellia japonica and hybrids",
    "common": "Japanese camellia",
    "kingdom": "Plants",
