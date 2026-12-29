@@ -4871,6 +4871,7 @@
   },
   {
    "slug": "japanese-privet",
+   "photoCredit": {"by": "Sun Jiao (Interaccoonale)", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Ligustrum_japonicum--PHOTO_20170512_131121.jpg"},
    "sci": "Ligustrum japonicum",
    "common": "Japanese privet",
    "kingdom": "Plants",
@@ -4881,7 +4882,7 @@
    "sjTrees": 115,
    "seen": true,
    "nursery": ["wt"],
-   "cultivars": [{"name": "'Sunshine'"}, {"name": "'Texanum'"}]
+   "cultivars": [{"name": "'Texanum'", "note": "waxleaf privet, the usual hedge form: dense, with thick, glossy leaves; 6–10 ft tall, 4–6 ft wide, taller if left unpruned"}, {"name": "L. sinense 'Sunshine'", "note": "a golden-leaved Chinese privet, a different species sold alongside this one; 3–6 ft tall, 3–4 ft wide"}]
   },
   {
    "slug": "hedge-maple",
