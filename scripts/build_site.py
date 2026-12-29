@@ -390,9 +390,13 @@ def thumb_for(d):
         return None
     if Image and (not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime):
         im = ImageOps.exif_transpose(Image.open(src)).convert("RGB")
-        s = 400 / min(im.size)
-        if s < 1:
-            im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
+        pos = by_slug.get(d.name, {}).get("thumbPos")  # optional [x, y] from 0 to 1: where the square card crop is centered, so the subject is not cut off
+        if pos:
+            im = ImageOps.fit(im, (400, 400), Image.LANCZOS, centering=(pos[0], pos[1]))
+        else:
+            s = 400 / min(im.size)
+            if s < 1:
+                im = im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS)
         im.save(dst, "JPEG", quality=75, optimize=True, progressive=True)
     return "thumb.jpg" if dst.exists() else "photo.jpg"
 

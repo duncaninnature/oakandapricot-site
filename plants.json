@@ -4247,6 +4247,7 @@
   },
   {
    "slug": "oleander",
+   "thumbPos": [0.3, 0.5],
    "photoCredit": {"by": "Challiyan at Malayalam Wikipedia", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_pink.jpg"},
    "sci": "Nerium oleander",
    "common": "Oleander",
