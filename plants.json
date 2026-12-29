@@ -6033,6 +6033,8 @@
   },
   {
    "slug": "mexican-bush-sage",
+   "thumbPos": [0.2, 0.5],
+   "photoCredit": {"by": "小石川人晃", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Salvia_leucantha_(at_Mito_Botanical_Garden,_Ibaraki,_Japan)_02.jpg"},
    "sci": "Salvia leucantha",
    "common": "Mexican bush sage",
    "kingdom": "Plants",
