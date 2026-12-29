@@ -234,6 +234,10 @@ for p in pages:
     d.mkdir(exist_ok=True)
     photo = (f'<div class="photo"><img src="photo.jpg" alt="{E(p["common"])}"></div>' if (d / "photo.jpg").exists()
              else '<div class="photo empty">Photo to come</div>')
+    pc = p.get("photoCredit")  # borrowed (Creative Commons) main photo: credit line under it; kept out of the "Only plants with photos" filter
+    if pc and (d / "photo.jpg").exists():
+        photo += (f'\n    <p class="photocap">Photo: {E(pc["by"])}, <a href="{E(pc["licenseUrl"])}" target="_blank" rel="noopener">{E(pc["license"])}</a>, '
+                  f'via <a href="{E(pc["source"])}" target="_blank" rel="noopener">{E(pc["via"])}</a></p>')
     if p.get("photoCap") and (d / "photo.jpg").exists():  # optional caption under the main photo; *text* becomes italic
         photo += '\n    <p class="photocap">' + re.sub(r"\*(.+?)\*", r"<i>\1</i>", E(p["photoCap"])) + '</p>'
     extra = sorted(d.glob("photo-*.jpg"), key=lambda f: [int(x) if x.isdigit() else x for x in re.split(r"(\d+)", f.name)])
@@ -423,7 +427,7 @@ for p in rows:
     links = ((f'<a href="{ipx}" target="_blank" rel="noopener">More photos ↗</a>' if th else "")
              + (f'<a href="{keyurl(p["key"])}">Identify a Tree →</a>' if p.get("key") else "")
              + (f'<a href="/wildflowers/?sp={slug}">Wildflower key →</a>' if p.get("wf") else ""))
-    lis += (f'      <li class="pc" data-k="{slug}" data-o="{p["origin"]}" data-ph="{1 if th else 0}" data-n="{1 if p.get("nursery") else 0}" '
+    lis += (f'      <li class="pc" data-k="{slug}" data-o="{p["origin"]}" data-ph="{1 if th and not p.get("photoCredit") else 0}" data-n="{1 if p.get("nursery") else 0}" '
             f'data-e="{1 if p.get("habit") in ("vegetable", "herb") or slug in MG_VEG_EXIST else 0}" data-a="{1 if p.get("habit") == "annual" else 0}" '
             f'data-w="{where(p)}" data-s="{hay}">'
             f'{ph}<a class="pm" href="/nature/{slug}/"><b>{E(p["common"])}</b><span class="az-sci">{fmt_sci(p["sci"])}</span></a>'
@@ -504,7 +508,7 @@ idx_css = """
     [hidden] { display:none !important; }
 """
 n = len(listed)
-nph = sum(1 for p in listed if (nat / p["slug"] / "photo.jpg").exists())
+nph = sum(1 for p in listed if (nat / p["slug"] / "photo.jpg").exists() and not p.get("photoCredit"))
 nnurs = sum(1 for p in listed if p.get("nursery"))
 nveg = sum(1 for p in listed if p.get("habit") in ("vegetable", "herb") or p["slug"] in MG_VEG_EXIST)
 nann = sum(1 for p in listed if p.get("habit") == "annual")
