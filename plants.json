@@ -10155,6 +10155,8 @@
   },
   {
    "slug": "asparagus-fern",
+   "thumbPos": [0.55, 0.45],
+   "photoCredit": {"by": "Forest & Kim Starr", "license": "CC BY 3.0 US", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Starr-110307-2248-Asparagus_densiflorus-habit-Kula_Botanical_Garden-Maui_(24447207704).jpg", "title": "Asparagus densiflorus, habit, Kula Botanical Garden, Maui"},
    "sci": "Asparagus densiflorus 'Sprengeri' and relatives",
    "common": "Asparagus fern",
    "kingdom": "Plants",
