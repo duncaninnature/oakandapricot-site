@@ -6193,6 +6193,9 @@
   },
   {
    "slug": "azalea",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "Drew Avery", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Rhododendron_Autumn_Amethyst_(3455741445).jpg"},
+   "photoCap": "Autumn Amethyst, an Encore azalea",
    "sci": "Rhododendron hybrids (azaleas)",
    "common": "Azalea",
    "kingdom": "Plants",
