@@ -6422,6 +6422,8 @@
   },
   {
    "slug": "coast-rosemary",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Westringia_fruticosa_kz03.jpg"},
    "sci": "Westringia fruticosa",
    "common": "Coast rosemary",
    "kingdom": "Plants",
