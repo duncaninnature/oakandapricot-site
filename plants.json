@@ -7658,6 +7658,8 @@
   },
   {
    "slug": "escallonia",
+   "thumbPos": [0.0, 0.5],
+   "photoCredit": {"by": "Lazaregagnidze", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Escallonia_rubra_Escallonia_%E1%83%94%E1%83%A1%E1%83%99%E1%83%90%E1%83%9A%E1%83%9D%E1%83%9C%E1%83%98%E1%83%90.JPG"},
    "sci": "Escallonia spp. and hybrids",
    "common": "Escallonia",
    "kingdom": "Plants",
