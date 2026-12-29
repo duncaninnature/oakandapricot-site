@@ -13721,6 +13721,8 @@
   },
   {
    "slug": "african-daisy",
+   "thumbPos": [0.63, 0.5],
+   "photoCredit": {"by": "Ввласенко", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:African_Daisys._Sintra,_Portugal.jpg"},
    "sci": "Osteospermum hybrids",
    "common": "African daisy",
    "kingdom": "Plants",
