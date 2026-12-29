@@ -19137,6 +19137,10 @@
   },
   {
    "slug": "goldback-fern",
+   "thumbPos": [
+    0.5,
+    0.3
+   ],
    "sci": "Pentagramma triangularis",
    "common": "Goldback fern",
    "kingdom": "Plants",
