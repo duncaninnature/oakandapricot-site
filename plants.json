@@ -7092,8 +7092,9 @@
   },
   {
    "slug": "japanese-boxwood",
-   "thumbPos": [0.42, 0.45],
-   "photoCredit": {"by": "Draceane", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:M%C4%9Bstsk%C3%BD_h%C5%99bitov_Su%C5%A1ice,_2014_(05).jpg"},
+   "thumbPos": [0.6, 0.7],
+   "photoCredit": {"by": "David J. Stang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Buxus_microphylla_Green_Pillow_2zz.jpg"},
+   "photoCap": "'Green Pillow', a low, mounding selection",
    "sci": "Buxus microphylla",
    "common": "Japanese boxwood",
    "kingdom": "Plants",
