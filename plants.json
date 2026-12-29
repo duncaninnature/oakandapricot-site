@@ -13532,6 +13532,9 @@
   },
   {
    "slug": "muhly-grasses",
+   "thumbPos": [0.5, 0.4],
+   "photoCredit": {"by": "Famartin", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:2026-10-15_16_47_52_Pink_Muhly_Grass_along_Tina_Drive_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg", "changes": "Cropped in from the original, and cropped square where it appears as a small card image; otherwise unchanged.", "title": "Pink Muhly Grass along Tina Drive, Ewing Township, New Jersey"},
+   "photoCap": "Pink muhly in bloom",
    "sci": "Muhlenbergia capillaris and relatives",
    "common": "Muhly grasses",
    "kingdom": "Plants",
