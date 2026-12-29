@@ -79,10 +79,21 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
 .gapnote{background:var(--warn);border-radius:10px;padding:.5rem .7rem;margin:.5rem 0 0;font-size:.95rem}
 .row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem;align-items:center}
 .note{color:var(--muted);font-size:.9rem;margin-top:2rem}
-#starters h3{margin:.7rem 0 .35rem;font-size:1rem;color:var(--oak)}
-#starters .opts{margin-bottom:.4rem}
-#starters{padding-bottom:.8rem}
-#ideaon button{margin-left:.5rem;min-height:36px;padding:0 .7rem;border-radius:999px;border:1.5px solid var(--oak);background:var(--card);color:var(--oak);font:inherit;font-weight:700;cursor:pointer}
+.num{display:inline-flex;align-items:center;justify-content:center;width:1.55em;height:1.55em;border-radius:50%;background:var(--oak);color:#fff;font-size:.85em;font-weight:700;margin-right:.45em;flex:none}
+.qh{margin:0 0 .5rem;font-size:.95rem}
+#look h4{margin:.5rem 0 .35rem;font-size:.95rem;color:var(--muted);font-weight:700}
+#look .opts{margin-bottom:.5rem}
+.fl{display:block;font-size:.82rem;font-weight:700;margin-top:.15rem}
+.fl.bad{color:#8a4b00}.fl.ok{color:#1f6a2c}
+.opts button.flag{border-color:#c98a3a;background:#fdf3e1}
+.opts button[aria-pressed=true] .fl.bad{color:#ffd28a}.opts button[aria-pressed=true] .fl.ok{color:#bfe8c4}
+.opts button.flag[aria-pressed=true]{background:var(--oak);border-color:#c98a3a;box-shadow:0 0 0 2px #c98a3a}
+.wishes .opts button.flag[aria-pressed=true]{background:var(--wish)}.wishes .opts button[aria-pressed=true] .fl.bad{color:#8a4b00}
+.why.warnwhy{color:#7a3d00;background:var(--warn);border-radius:8px;padding:.25rem .5rem;font-weight:700}
+.pbtn button small{font-weight:400;margin-left:.25rem}
+.pbtn button:disabled{opacity:.55;cursor:default;border-color:var(--line);color:var(--muted)}
+#browse #results{padding-bottom:.6rem}
+#stale button{margin-left:.5rem;min-height:36px;padding:0 .7rem;border-radius:999px;border:1.5px solid var(--oak);background:var(--card);color:var(--oak);font:inherit;font-weight:700;cursor:pointer}
 #find{width:100%;min-height:48px;padding:.5rem .8rem;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--text);font:inherit}
 #hits{display:flex;flex-direction:column;gap:.3rem;margin:.4rem 0}
 #hits button{min-height:44px;text-align:left;padding:.35rem .8rem;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--text);font:inherit;cursor:pointer}
@@ -110,33 +121,32 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
 <div class="wrap">
   <a class="homebtn" href="/"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
   <h1>Garden Ideas</h1>
-  <p class="lede">Name a plant or two you already want, say what you'd like, and get a starter palette of plants that grow well together. Swap any pick you don't like. Every question is optional. It suggests plants, not a layout.</p>
+  <p class="lede">Answer what you like, skip the rest, then build a plant list.</p>
 
   <div class="setup">
-    <details class="sec" id="ideas" open><summary><span class="lab">Start from an idea<small>One tap fills in the answers below and builds a palette you can change</small></span><span class="n" id="idean"></span></summary>
-      <div id="starters"></div>
-    </details>
-    <p class="gapnote" id="ideaon" hidden></p>
-    <fieldset><legend>Plants you already want <small>(the palette is built around them)</small></legend>
+    <fieldset><legend><span class="num">1</span>Plants you already want <small>(optional)</small></legend>
+      <p class="hint qh">Later answers that don't suit them get a warning.</p>
       <input type="search" id="find" placeholder="Type a name: olive, lomandra, sage" autocomplete="off" aria-label="Find a plant to build around">
       <div id="hits" aria-live="polite"></div>
       <div class="chips" id="anch"></div>
       <p class="gapnote" id="conf" hidden></p></fieldset>
-    <fieldset><legend>How much sun does the spot get? <small id="sunby"></small></legend>
+    <fieldset><legend><span class="num">2</span>How much sun does the spot get? <small id="sunby"></small></legend>
       <div class="opts" id="sun">
         <button type="button" data-v="f">Full sun<small>6 or more hours of direct sun</small></button>
         <button type="button" data-v="a">Afternoon sun<small>3 to 6 hours, mostly after noon: west-facing spots</small></button>
         <button type="button" data-v="p">Morning sun or dappled light<small>sun before noon, or filtered through trees</small></button>
         <button type="button" data-v="s">Shade<small>little or no direct sun</small></button>
-      </div></fieldset>
-    <fieldset><legend>How much summer water will it get? <small id="watby"></small></legend>
+      </div>
+      <p class="gapnote" id="n-sun" hidden></p></fieldset>
+    <fieldset><legend><span class="num">3</span>How much summer water will it get? <small id="watby"></small></legend>
       <div class="opts" id="water">
         <button type="button" data-v="d">Little or none<small>once plants are established</small></button>
         <button type="button" data-v="m">Occasional<small>a deep soak every 2 to 4 weeks</small></button>
         <button type="button" data-v="r">Regular<small>weekly or more</small></button>
-      </div></fieldset>
+      </div>
+      <p class="gapnote" id="n-water" hidden></p></fieldset>
 
-    <details class="sec" id="spot"><summary><span class="lab">More about the spot<small>Each answer here rules plants out</small></span><span class="n" id="spotn" hidden></span></summary>
+    <details class="sec" id="spot"><summary><span class="lab"><span class="num">4</span>More about the spot<small>Optional. Each answer here rules plants out</small></span><span class="n" id="spotn" hidden></span></summary>
       <fieldset><legend>Where will it grow?</legend>
         <div class="opts" id="place">
           <button type="button" data-v="g">In the ground</button>
@@ -184,24 +194,28 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
           <button type="button" data-v="k">Coastal scrub</button>
           <button type="button" data-v="m">Marsh edge</button>
         </div></fieldset>
+      <p class="gapnote" id="n-spot" hidden style="margin-bottom:.9rem"></p>
     </details>
 
-    <details class="sec wishes" id="wish"><summary><span class="lab">What you'd like<small>Flower color, style and features. These steer the palette and never rule a plant out</small></span><span class="n" id="wishn" hidden></span></summary>
-      <fieldset><legend>Garden style</legend><div class="opts" id="sty"></div></fieldset>
+    <details class="sec wishes" id="wish" open><summary><span class="lab"><span class="num">5</span>Style, color and features<small>Optional. These steer the palette and never rule a plant out</small></span><span class="n" id="wishn" hidden></span></summary>
+      <fieldset><legend>Garden style <small>(pick one, or none)</small></legend><div id="look"></div>
+      <p class="gapnote" id="n-look" hidden></p></fieldset>
+      <div class="opts" id="sty" hidden></div>
       <fieldset><legend>Flower color</legend><div class="opts" id="fl"></div></fieldset>
       <fieldset><legend>Foliage color</legend><div class="opts" id="fo"></div></fieldset>
       <fieldset><legend>Features</legend><div class="opts" id="ft"></div></fieldset>
     </details>
-    <details class="sec" id="howmany"><summary><span class="lab">How many of each<small>Trees, shrubs, perennials and so on in the starter palette</small></span><span class="n" id="cntn"></span></summary>
+    <details class="sec" id="howmany"><summary><span class="lab"><span class="num">6</span>How many of each<small>Trees, shrubs, perennials and so on in the starter palette</small></span><span class="n" id="cntn"></span></summary>
       <div id="cnt"></div>
     </details>
-    <div class="row"><button type="button" class="act solid" id="build">Build my palette</button><span class="hint" id="buildhint">Keeps the plants you chose and fills in the rest.</span></div>
+    <div class="row"><button type="button" class="act solid" id="build">Build my palette</button><span class="hint" id="buildhint">Your palette appears right below.</span></div>
     <p class="gapnote" id="bnote" hidden aria-live="polite"></p>
   </div>
 
   <div id="panel" hidden>
     <div style="display:flex;align-items:center;gap:.6rem;border-bottom:2px solid var(--oak);padding-bottom:.3rem;margin-bottom:.4rem"><h2 style="margin:0;border:0;padding:0;flex:1" id="mine">My palette</h2><button type="button" class="act" id="clear2">Clear palette</button></div>
-    <p class="hint" style="margin:.2rem 0 .4rem">Swap trades a plant for another that fits the same slot. Keep holds it when you shuffle.</p>
+    <p class="gapnote" id="stale" hidden>Your answers changed since this palette was built. <button type="button" id="rebuild">Build again</button></p>
+    <p class="hint" style="margin:.2rem 0 .4rem">Don't like a plant? Tap <b>Swap</b> to trade it for another that fits the same slot. The number on the button is how many others fit. <b>Keep</b> holds a plant when you shuffle.</p>
     <div id="picked"></div>
     <div class="row"><button type="button" class="act solid" id="shuffle">Shuffle the rest</button><span class="hint">Redraws every plant not marked Keep.</span></div>
     <h3>Layers</h3>
@@ -218,12 +232,13 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
     <p class="hint" id="msg" aria-live="polite"></p>
   </div>
 
+  <details class="sec" id="browse"><summary><span class="lab">Browse all that fit<small>Every plant that suits the spot. Tap + to add one yourself.</small></span></summary>
   <div id="results">
-    <h2>Browse all that fit</h2>
     <p class="tally" id="tally" aria-live="polite"></p>
     <div class="row" id="resetrow" hidden><button type="button" class="act" id="reset">Reset</button><span class="hint">Clears your answers and your picks.</span></div>
     <div id="layers"></div>
   </div>
+  </details>
 
   <p class="note">Everything here is a general guide written for Santa Clara County: sun, water, height, bloom, and the style, soil, frost, heat, wildlife and use notes. These are first drafts and have not been checked plant by plant, so open a plant's page before you buy. A plant with nothing recorded for evergreen or deciduous stays in the list. Plants known to be invasive here are left out. Vegetables are listed under regular water and full sun.</p>
 </div>
@@ -300,28 +315,64 @@ function why(p){
   if(p.b)a.push(bloom(p.b));
   a.push(...WISH.filter(w=>w[0]!=="fl"&&st[w[0]].has(w[1])&&w[3](p)).slice(0,3).map(w=>(w[2]+WLAB[w[0]]).toLowerCase()));
   const T=theme();if(T&&T(p)&&STARTS[st.idea][3].tag)a.unshift(STARTS[st.idea][3].tag);
-  if(!fits(p))return "Outside the sun, water or spot you chose. It stays because you picked it.";
+  const I=issues(p);if(I.length)return "⚠ Not ideal here: it "+list2(I.map(x=>x[1]))+"."+(st.lock.has(p.s)?" Kept because you chose it.":" Swap it, or build again.");
   return (st.lock.has(p.s)?"Your pick":"Fits the spot")+(a.length?": "+a.join(" · "):"");
 }
+const alts=p=>PLANTS.filter(q=>q.t===p.t&&fits(q)&&!st.picks.includes(q.s)).length;
 function prow(p){
   const k=st.lock.has(p.s);
-  return `<li>${p.ph?`<span class="th has"><img src="/nature/${p.s}/${p.ph}" alt="" loading="lazy"></span>`:`<a class="th" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(p.iq)}" target="_blank" rel="noopener" aria-label="Photos of ${esc(p.n)} on iNaturalist">Photos on iNat ↗</a>`}<span class="tx"><a href="/nature/${p.s}/">${esc(p.n)}</a> <i>${esc(p.i)}</i><span class="meta">${p.o==="n"?'<span class="tag">Native</span>':""}to ${ht(p.h)}${p.e?" · edible":""}</span>${warn(p)}<span class="why">${esc(why(p))}</span><span class="pbtn">${k?"":`<button type="button" data-swap="${p.s}" aria-label="Swap ${esc(p.n)} for another plant">Swap</button>`}<button type="button" data-keep="${p.s}" aria-pressed="${k}" aria-label="Keep ${esc(p.n)}">${k?"✓ Keep":"Keep"}</button><button type="button" class="rm" data-rm="${p.s}" aria-label="Remove ${esc(p.n)}">Remove</button></span></span></li>`;
+  return `<li>${p.ph?`<span class="th has"><img src="/nature/${p.s}/${p.ph}" alt="" loading="lazy"></span>`:`<a class="th" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(p.iq)}" target="_blank" rel="noopener" aria-label="Photos of ${esc(p.n)} on iNaturalist">Photos on iNat ↗</a>`}<span class="tx"><a href="/nature/${p.s}/">${esc(p.n)}</a> <i>${esc(p.i)}</i><span class="meta">${p.o==="n"?'<span class="tag">Native</span>':""}to ${ht(p.h)}${p.e?" · edible":""}</span>${warn(p)}<span class="why${fits(p)?"":" warnwhy"}">${esc(why(p))}</span><span class="pbtn">${k?"":(n=>n?`<button type="button" data-swap="${p.s}" aria-label="Swap ${esc(p.n)} for another plant, ${n} more fit">Swap <small>${n} more fit</small></button>`:`<button type="button" disabled>No other ${ONE1[p.t]} fits</button>`)(alts(p))}<button type="button" data-keep="${p.s}" aria-pressed="${k}" aria-label="Keep ${esc(p.n)}">${k?"✓ Keep":"Keep"}</button><button type="button" class="rm" data-rm="${p.s}" aria-label="Remove ${esc(p.n)}">Remove</button></span></span></li>`;
 }
-// Sun and water follow the plants you chose until you answer those questions yourself.
+// Each answer is checked against the plants the visitor already wants. A mismatch is flagged, never blocked.
+const QT={sun:(p,v)=>p.u.includes(v),water:(p,v)=>WFIT[v].includes(p.w),place:(p,v)=>v==="g"||(v==="r"?p.raised:p.pot),maxh:(p,v)=>!+v||p.h<=+v,
+  site:(p,v)=>v==="c"?!p.g.includes("Z"):v==="f"?!p.g.includes("X"):v==="h"?!(p.g.includes("N")||!/[fa]/.test(p.u)):p.oak,
+  ev:(p,v)=>!v||!p.ev||p.ev==="m"||p.ev===v,food:(p,v)=>v==="f"?p.food:v==="o"?!(p.t==="e"||p.t==="h"):true};
+const QWHY={sun:p=>"wants "+[...p.u].map(c=>SUNW[c]).join(" or "),water:p=>"wants "+WATW[p.w],place:(p,v)=>v==="r"?"is too big for a raised bed":"isn't suited to a pot",maxh:p=>"grows to "+ht(p.h),
+  site:(p,v)=>({c:"needs fast drainage",f:"is frost tender",h:"doesn't like a hot spot",o:"doesn't suit dry ground under oaks"})[v],
+  ev:(p,v)=>v==="e"?"loses its leaves in winter":"is evergreen",food:(p,v)=>v==="f"?"isn't a food plant":"is a vegetable or herb"};
+const WATSAY={d:"little or no summer water",m:"occasional summer water",r:"regular water"};
+const musts=()=>st.picks.filter(s=>st.lock.has(s)).map(s=>BY[s]).filter(Boolean);
+const names=L=>list2(L.slice(0,2).map(p=>p.n).concat(L.length>2?[(L.length-2)+" more"]:[]));
+// Everything about the spot that a plant doesn't suit: [question, reason]. Empty exactly when fits(p) is true.
+function issues(p){
+  const a=[];
+  if(st.sun&&!QT.sun(p,st.sun))a.push(["sun",QWHY.sun(p)]);
+  if(st.water&&!QT.water(p,st.water))a.push(["water",QWHY.water(p)]);
+  if(st.place&&!QT.place(p,st.place))a.push(["spot",QWHY.place(p,st.place)]);
+  if(st.maxh&&p.h>st.maxh)a.push(["spot",QWHY.maxh(p)]);
+  for(const c of st.site)if(!QT.site(p,c))a.push(["spot",QWHY.site(p,c)]);
+  if(!QT.ev(p,st.ev))a.push(["spot",QWHY.ev(p,st.ev)]);
+  if(!QT.food(p,st.food))a.push(["spot",QWHY.food(p,st.food)]);
+  if(st.nat&&p.o!=="n")a.push(["spot","isn't a California native"]);
+  if(st.comm.size&&![...st.comm].some(c=>p.c.includes(c)))a.push(["spot","doesn't grow wild in the community you chose"]);
+  return a;
+}
+function flags(){
+  const A=musts();
+  for(const id of ["sun","water","place","maxh","site","ev","food"])$(id).querySelectorAll("button").forEach(b=>{
+    const old=b.querySelector(".fl");if(old)old.remove();b.classList.remove("flag");
+    const v=b.dataset.v;if(!A.length||v===""||v==="0"||v==="g")return;
+    const bad=A.filter(p=>!QT[id](p,v));
+    if(bad.length){b.classList.add("flag");b.insertAdjacentHTML("beforeend",`<span class="fl bad">⚠ Not ideal for ${esc(names(bad))}</span>`)}
+    else if(id==="sun"||id==="water")b.insertAdjacentHTML("beforeend",`<span class="fl ok">✓ Suits ${esc(A.length>1?"your plants":A[0].n)}</span>`);
+  });
+  const note=(el,k,rest)=>{const L=A.map(p=>[p,issues(p).filter(x=>x[0]===k).map(x=>x[1])]).filter(x=>x[1].length);
+    $(el).hidden=!L.length;
+    if(L.length)$(el).innerHTML="⚠ "+L.map(([p,r])=>`<b>${esc(p.n)}</b> ${esc(list2(r))}`).join("; ")+". "+(L.length>1?"They stay":"It stays")+" in your palette because you asked for "+(L.length>1?"them":"it")+"; "+rest};
+  note("n-sun","sun","the other plants are chosen for "+(SUNW[st.sun]||"")+".");
+  note("n-water","water","the other plants are chosen for "+(WATSAY[st.water]||"")+".");
+  note("n-spot","spot","the other plants are chosen to suit the spot.");
+}
 function derive(){
-  const A=st.picks.filter(s=>st.lock.has(s)).map(s=>BY[s]), bad=[];
-  const sun=A.length?[..."faps"].find(c=>A.every(p=>p.u.includes(c)))||null:null;
-  const wat=A.length?["d","m","r"].find(b=>A.every(p=>WFIT[b].includes(p.w)))||null:null;
-  for(const [k,v] of [["sun",sun],["water",wat]]){
-    if(st[k]==null||st.auto[k]==="a"||(st.auto[k]==="d"&&v!=null)){st[k]=v;st.auto[k]=v!=null?"a":false}
-    if(A.length>1&&v==null)bad.push(k);
+  const A=musts(), bad=[];
+  if(A.length>1){
+    if(![..."faps"].some(c=>A.every(p=>p.u.includes(c))))bad.push("sun");
+    if(!["d","m","r"].some(b=>A.every(p=>WFIT[b].includes(p.w))))bad.push("water");
   }
-  $("sunby").textContent=st.auto.sun==="a"?"(set from your plants)":st.auto.sun==="d"?"(assumed)":"";
-  $("watby").textContent=st.auto.water==="a"?"(set from your plants)":st.auto.water==="d"?"(assumed)":"";
-  const out=A.filter(p=>!fits(p));
-  $("conf").hidden=!bad.length&&!out.length;
-  $("conf").innerHTML=bad.length?"Your plants don't all want the same "+bad.map(k=>k==="sun"?"sun":"water").join(" or ")+": "+A.map(p=>`<b>${esc(p.n)}</b> (${[...p.u].map(c=>SUNW[c]).join(" or ")}; ${WATW[p.w]})`).join("; ")+". Choose the sun and water for the spot below and the palette will follow that."
-    :out.length?list2(out.map(p=>`<b>${esc(p.n)}</b>`))+(out.length>1?" are":" is")+" outside the sun, water or spot you chose. "+(out.length>1?"They stay":"It stays")+" in your palette; the rest is matched to the spot.":"";
+  $("sunby").textContent=st.auto.sun==="d"?"(assumed)":"";
+  $("watby").textContent=st.auto.water==="d"?"(assumed)":"";
+  $("conf").hidden=!bad.length;
+  $("conf").innerHTML=bad.length?"⚠ Your plants don't all want the same "+bad.join(" or ")+": "+A.map(p=>`<b>${esc(p.n)}</b> (${[...p.u].map(c=>SUNW[c]).join(" or ")}; ${WATW[p.w]})`).join("; ")+". Whatever you choose below, one of them will be a compromise.":"";
 }
 function score(p,C,A){
   let s=0;const cov=new Set(C.flatMap(x=>[...x.b]));
@@ -339,10 +390,13 @@ function score(p,C,A){
   if(p.ph)s+=.4;
   return s+Math.random()*2.5;
 }
+let built=null;
+const sig=()=>JSON.stringify([st.sun,st.water,st.place,st.maxh,st.ev,st.food,st.nat,[...st.site],[...st.comm],st.idea,WG.map(k=>[...st[k]]),st.cnt]);
 function build(){
   let assumed="";
-  if(!st.sun){st.sun="f";st.auto.sun="d";assumed="full sun"}
-  if(!st.water){st.water="d";st.auto.water="d";assumed+=(assumed?" and ":"")+"little summer water"}
+  const M=musts(), LK=st.idea>=0?STARTS[st.idea][3]:{}, miss=[];
+  if(!st.sun){st.sun=(M.length&&[..."faps"].find(c=>M.every(p=>p.u.includes(c))))||LK.sun||"f";st.auto.sun="d";miss.push("sun");assumed=SUNW[st.sun]}
+  if(!st.water){st.water=(M.length&&["d","m","r"].find(b=>M.every(p=>WFIT[b].includes(p.w))))||LK.water||"d";st.auto.water="d";miss.push("water");assumed+=(assumed?" and ":"")+WATSAY[st.water]}
   const A=st.picks.filter(s=>st.lock.has(s)).map(s=>BY[s]), C=[...A], pool=PLANTS.filter(p=>fits(p)&&!st.lock.has(p.s)), short=[];
   for(const [k,name] of LAYERS){
     let need=(st.cnt[k]||0)-A.filter(p=>p.t===k).length;
@@ -354,9 +408,9 @@ function build(){
       C.push(best);
     }
   }
-  st.picks=C.map(p=>p.s);passed.clear();
+  st.picks=C.map(p=>p.s);passed.clear();built=sig();
   const n=[];
-  if(assumed)n.push("No "+(assumed.includes(" and ")?"sun or water":assumed.startsWith("full")?"sun":"water")+" was chosen, so this palette assumes "+assumed+". Change that above and build again.");
+  if(assumed)n.push("You didn't choose "+miss.join(" or ")+", so this palette assumes "+assumed+(M.length?", which suits the plants you already want":LK.sun?", the usual for that style":"")+". Change that above and build again.");
   if(short.length)n.push("Not enough plants fit to add "+list2(short)+". Loosen the spot or lower that number.");
   if(!C.length)n.push("Nothing to build yet. Raise a number under How many of each.");
   $("bnote").hidden=!n.length;$("bnote").textContent=n.join(" ");
@@ -374,7 +428,7 @@ function swap(s){
   let best=null,bs=-1e9;for(const p of L){const v=score(p,C,A);if(v>bs){bs=v;best=p}}
   passed.add(s);st.picks[i]=best.s;say(old.n+" swapped for "+best.n+".");render();
 }
-// The page never moves under a tap: the thing you tapped stays where it was. Only Build, an idea, My palette and Reset move the page on purpose.
+// The page never moves under a tap: the thing you tapped stays where it was. Only Build, My palette and Reset move the page on purpose.
 let jumped=false, hold=null;
 function toPanel(){jumped=true;const y=$("panel").getBoundingClientRect().top+scrollY-8;scrollTo(0,Math.max(0,y))}
 function locate(el){
@@ -383,7 +437,6 @@ function locate(el){
   if(el.matches("#layers .add")){const k=el.dataset.s;return()=>document.querySelector(`#layers .add[data-s="${k}"]`)}
   if(el.dataset.c){const c=el.dataset.c,d=el.dataset.d;return()=>document.querySelector(`[data-c="${c}"][data-d="${d}"]`)}
   if(el.closest("#hits,#anch"))return()=>$("find");
-  if(el.id==="dropidea")return()=>$("find");
   return()=>el.isConnected?el:null;
 }
 document.addEventListener("click",e=>{const el=e.target.closest&&e.target.closest("button,summary,a");jumped=false;hold=null;if(!el)return;const f=locate(el),a=f();if(a)hold=[f,a.getBoundingClientRect().top]},true);
@@ -397,8 +450,7 @@ function anchors(){
 }
 function render(){
   derive();press();anchors();steppers();
-  $("ideaon").hidden=st.idea<0;
-  if(st.idea>=0)$("ideaon").innerHTML="Building on the idea <b>"+esc(STARTS[st.idea][1])+"</b>. Change any answer and build again."+'<button type="button" id="dropidea">Drop the idea</button>';
+  flags();
   const W=wants(), list=PLANTS.filter(fits);
   for(const p of PLANTS)p._w=W.length?wishes(p,W):[];
   const hit=list.filter(p=>p._w.length).length, any=list.length<PLANTS.length;
@@ -416,7 +468,18 @@ function render(){
   $("layers").innerHTML=h;
   const sn=(st.place?1:0)+(st.maxh?1:0)+st.site.size+(st.ev?1:0)+(st.food?1:0)+(st.nat?1:0)+st.comm.size;
   $("spotn").hidden=!sn;$("spotn").textContent=sn+" set";
-  $("wishn").hidden=!W.length;$("wishn").textContent=W.length+" picked";
+  const wn=WISH.filter(w=>w[0]!=="sty"&&st[w[0]].has(w[1])).length+(st.idea>=0?1:0);
+  $("wishn").hidden=!wn;$("wishn").textContent=wn+" picked";
+  let few=false;
+  document.querySelectorAll("#look [data-look]").forEach(b=>{
+    const i=+b.dataset.look, on=i===st.idea;b.setAttribute("aria-pressed",on);
+    const old=b.querySelector(".fl");if(old)old.remove();b.classList.remove("flag");
+    if(!any)return;
+    const n=list.filter(STARTS[i][3].m).length;
+    if(n<6){b.classList.add("flag");b.insertAdjacentHTML("beforeend",`<span class="fl bad">⚠ ${n>1?"Only "+n+" such plants fit":n?"Only 1 such plant fits":"No such plants fit"} your spot</span>`);if(on)few=true}
+  });
+  $("n-look").hidden=!few;$("n-look").textContent="⚠ Few plants with this look suit the spot you described, so other plants that fit will fill in.";
+  $("build").textContent=st.picks.some(s=>!st.lock.has(s))?"Build again":"Build my palette";
   panel(list); url();
 }
 function panel(list){
@@ -424,6 +487,7 @@ function panel(list){
   $("panel").hidden=!P.length;
   $("barbtn").hidden=!P.length;$("barbtn").textContent="My palette ("+P.length+")";
   $("mine").textContent="My palette ("+P.length+")";
+  $("stale").hidden=!(P.length&&built&&built!==sig());
   let h="";
   for(const [k,name] of LAYERS){const L=P.filter(p=>p.t===k);if(L.length)h+=`<h3>${name}</h3><ul class="pl" style="padding:0">${L.map(prow).join("")}</ul>`}
   $("shuffle").parentElement.hidden=!P.some(p=>!st.lock.has(p.s));
@@ -466,12 +530,11 @@ document.addEventListener("click",e=>{
   const w=e.target.closest("[data-swap]");if(w){swap(w.dataset.swap);return}
   const c=e.target.closest("[data-c]");if(c){st.cnt[c.dataset.c]=Math.max(0,Math.min(8,st.cnt[c.dataset.c]+ +c.dataset.d));render();return}
   const h=e.target.closest("[data-hit]");if(h){const s=h.dataset.hit;if(!st.picks.includes(s))st.picks.push(s);st.lock.add(s);$("find").value="";$("hits").innerHTML="";open.add(BY[s].t);render();press();return}
-  const sb=e.target.closest("[data-start]");if(sb){start(+sb.dataset.start);return}
-  if(e.target.id==="dropidea"){st.idea=-1;render();return}
+  const lk=e.target.closest("[data-look]");if(lk){setLook(+lk.dataset.look);return}
   const m=e.target.closest("[data-more]");if(m){full.add(m.dataset.more);render()}
 });
 document.addEventListener("toggle",e=>{const d=e.target;if(d.classList&&d.classList.contains("layer"))d.open?open.add(d.dataset.k):open.delete(d.dataset.k)},true);
-$("build").onclick=$("shuffle").onclick=build;
+$("build").onclick=$("shuffle").onclick=$("rebuild").onclick=build;
 $("find").addEventListener("input",()=>{
   const q=$("find").value.trim().toLowerCase();
   if(q.length<2){$("hits").innerHTML="";return}
@@ -540,21 +603,21 @@ const STARTS=[
  ["Food and flowers to pick","Rose garden","roses with companions",{sun:"f",water:"r",sty:"C",pick:["garden-roses"],cnt:{t:0,s:3,p:4,g:0,c:1}}],
  ["Food and flowers to pick","Spring bulbs and annuals","a burst from February to May",{sun:"f",water:"m",m:p=>p.b.includes("s"),cnt:{t:0,s:1,p:2,g:0,c:0,b:4,a:4}}]
 ];
-{const G=[...new Set(STARTS.map(x=>x[0]))];
-$("starters").innerHTML=G.map(g=>`<h3>${g}</h3><div class="opts">${STARTS.map((x,i)=>x[0]===g?`<button type="button" data-start="${i}">${x[1]}<small>${x[2]}</small></button>`:"").join("")}</div>`).join("");
-$("idean").textContent=STARTS.length+" ideas";}
-function wipe(){Object.assign(st,{idea:-1,sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,picks:[],cnt:{...CNT0},auto:{sun:false,water:false}});st.lock.clear();passed.clear();for(const k of SETS)st[k].clear();full.clear();$("bnote").hidden=true}
-function start(i){
-  if(st.picks.length>3&&!confirm("Replace your palette of "+st.picks.length+" plants?"))return;
-  const o=STARTS[i][3];wipe();st.idea=i;
-  for(const k of ["sun","water","place","food","ev"])if(o[k])st[k]=o[k];
-  st.maxh=o.maxh||0;
-  st.nat=!!o.nat;Object.assign(st.cnt,o.cnt||{});
-  for(const k of SETS)[...(o[k]||"")].forEach(c=>st[k].add(c));
-  for(const s of o.pick||[])if(BY[s]){st.picks.push(s);st.lock.add(s)}
-  $("spot").open=!!(st.place||st.maxh||st.ev||st.site.size||st.food||st.nat||st.comm.size);$("wish").open=WG.some(k=>st[k].size);$("ideas").open=false;
-  build();
+// Garden styles (the first two groups of STARTS) are the one "look" a visitor can pick. A style steers which plants are chosen first and the mix of layers;
+// it never changes the sun, water or spot answers. The other groups of STARTS are no longer offered as one-tap ideas: their questions cover them.
+const LOOKG=["Styles","California wild"], LOOKS=STARTS.map((x,i)=>i).filter(i=>LOOKG.includes(STARTS[i][0]));
+for(const i of LOOKS){const o=STARTS[i][3];
+  if(!o.m)o.m=o.comm?(p=>p.o==="n"&&p.c.includes(o.comm)):o.food?(p=>p.o==="n"&&p.food):STARTS[i][1]==="Grass garden"?(p=>p.t==="g"):(p=>p.u.includes("s"));
+  if(!o.tag&&o.comm)o.tag=STARTS[i][1].toLowerCase()+" native"}
+$("look").innerHTML=LOOKG.map(g=>`<h4>${g}</h4><div class="opts">${LOOKS.filter(i=>STARTS[i][0]===g).map(i=>`<button type="button" data-look="${i}" aria-pressed="false">${STARTS[i][1]}<small>${STARTS[i][2]}</small></button>`).join("")}</div>`).join("");
+function setLook(i){
+  const prev=st.idea>=0?STARTS[st.idea][3]:null;
+  if(prev)for(const k of WG)[...(prev[k]||"")].forEach(c=>st[k].delete(c));
+  if(st.idea===i){st.idea=-1;st.cnt={...CNT0}}
+  else{st.idea=i;const o=STARTS[i][3];for(const k of WG)[...(o[k]||"")].forEach(c=>st[k].add(c));st.cnt={...CNT0,...(o.cnt||{})}}
+  full.clear();press();render();
 }
+function wipe(){Object.assign(st,{idea:-1,sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,picks:[],cnt:{...CNT0},auto:{sun:false,water:false}});st.lock.clear();passed.clear();for(const k of SETS)st[k].clear();full.clear();built=null;$("bnote").hidden=true}
 $("barbtn").onclick=toPanel;
 const clearPal=()=>{if(st.picks.length>3&&!confirm("Remove all "+st.picks.length+" plants from your palette?"))return;st.picks=[];st.lock.clear();passed.clear();$("bnote").hidden=true;render();press()};
 $("clear").onclick=$("clear2").onclick=clearPal;
@@ -573,14 +636,13 @@ $("share").onclick=()=>copy(location.href,"Link copied.");
   (q.get("k")||"").split(".").forEach(s=>st.picks.includes(s)&&st.lock.add(s));
   for(const m of (q.get("n")||"").matchAll(/([a-z])(\d)/g))if(m[1] in st.cnt)st.cnt[m[1]]=Math.min(8,+m[2]);
   st.idea=STARTS.findIndex(x=>x[1].toLowerCase().replace(/[^a-z]+/g,"-")===q.get("i"));
-  if(st.picks.length||st.idea>=0)$("ideas").open=false;
+  if(!LOOKS.includes(st.idea))st.idea=-1;
   const add=BY[q.get("add")];
   if(add){
     if(!st.picks.includes(add.s))st.picks.push(add.s);
     st.lock.add(add.s);open.add(add.t);
   }
   $("spot").open=!!(st.place||st.maxh||st.site.size||st.ev||st.food||st.nat||st.comm.size);
-  $("wish").open=WG.some(k=>st[k].size);
   render();press();
 })();
 </script>

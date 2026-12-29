@@ -195,3 +195,21 @@ He also asked for eleven card photos to be cropped closer on the tree: coast red
 ## Garden Ideas (December 28, 2026)
 
 Duncan renamed Plan a Garden to Garden Ideas. The address is still `/palette/`. The homepage button, the page's title and heading, and the card on species pages ("Garden ideas with it") use the new name. Other sections of this README still say Plan a Garden; they mean this page. The private workspace keeps its own "Plan a Garden" tab name.
+
+## Garden Ideas: top-to-bottom flow (December 28, 2026)
+
+Duncan found the page frustrating: it looked like a form, but tapping an idea built a palette and threw the visitor far down the page. It now runs in one direction, and nothing builds until the Build button:
+
+1. Plants you already want (the must-haves)
+2. Sun
+3. Summer water
+4. More about the spot (folded)
+5. Style, color and features
+6. How many of each (folded)
+7. Build my palette; the palette appears right under the button, and "Browse all that fit" is folded below it.
+
+**Warnings, not blocks.** Must-have plants no longer fill in sun and water. Each answer is checked against them (`QT` and `QWHY` in `palette/index.html`): an option that doesn't suit a must-have carries "Not ideal for Olive", options that do suit carry a tick (sun and water only), and choosing a flagged option adds a note under the question. Nothing is off-limits; the must-have stays and the rest of the palette is matched to the spot as answered. `issues(p)` lists every mismatch for a plant and is empty exactly when `fits(p)` is true; the palette row shows it. Warnings name the mismatch ("wants little or no summer water") and don't predict what will happen to the plant. They are only as good as the trait data, which is still unchecked first drafts.
+
+**Ideas folded into style.** The 54 one-tap ideas are gone as a step. The 18 entries in the "Styles" and "California wild" groups of `STARTS` are now the Garden style question (pick one or none, `LOOKS` and `setLook()`). A style sets which plants are chosen first (its `m` test), the style wish and the mix of layers; it never changes sun, water or spot answers and no longer adds plants. A style with fewer than six matching plants for the spot is flagged. The other 36 `STARTS` entries are still in the file but not offered; their questions cover them. The old `sty` buttons are hidden and kept only so old links parse.
+
+**Other changes.** When sun or water is skipped, Build assumes what suits the must-haves, then the style's usual, then full sun and little water, and says so. Each Swap button shows how many other plants fit that slot. Changing an answer after building shows a "Build again" prompt in the palette. The intro is one line. A private working copy ("Garden Ideas draft" artifact) is where changes are tried first.
