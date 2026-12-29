@@ -7921,6 +7921,8 @@
   },
   {
    "slug": "tropical-hibiscus",
+   "thumbPos": [0.5, 0.29],
+   "photoCredit": {"by": "Jiafei Slay Queen", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Pink_hibiscus_on_Paradise_Park,_Thailand.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Hibiscus rosa-sinensis",
    "common": "Tropical hibiscus",
    "kingdom": "Plants",
