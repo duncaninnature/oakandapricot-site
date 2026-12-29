@@ -6303,13 +6303,16 @@
   },
   {
    "slug": "bigleaf-hydrangea",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "Raul654", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Hydrangea_macrophylla_-_Hortensia_hydrangea.jpg"},
+   "photoCap": "Blue mophead flowers like these come from acid soil. In most valley soils the same plant flowers pink.",
    "sci": "Hydrangea macrophylla",
    "common": "Bigleaf hydrangea",
    "kingdom": "Plants",
    "family": "Hydrangea family (Hydrangeaceae)",
    "origin": "planted",
    "originText": "Planted (Japan)",
-   "summary": "The mophead and lacecap hydrangea of shady gardens. Flowers turn blue in acid soil and pink in alkaline soil; white ones stay white.",
+   "summary": "The mophead and lacecap hydrangea of shady gardens. Flower color follows the soil: blue in acid soil and pink in neutral to alkaline soil, while white ones stay white. Most Santa Clara Valley soils are neutral to alkaline, so a hydrangea bought blue usually turns pink here within a season or two. Keeping one blue takes acid soil that is kept that way, with an acidifier such as aluminum sulfate, and it is easier in a pot than in the ground.",
    "cultivars": [{"name": "'Bailmer'", "trade": "Endless Summer", "note": "reblooms on new wood"}, {"name": "Blue Enchantress", "note": "dark stems"}, {"name": "Seaside Serenade Cape Cod", "note": "compact rebloomer"}, {"name": "Double Delights Wedding Gown", "note": "double white lacecap"}, {"name": "Endless Summer® Pop Star®"}, {"name": "'Ami Pasquier'"}, {"name": "'Ayesha'"}, {"name": "'Cardinal Red'"}, {"name": "'Frenchie'"}, {"name": "'Glowing Embers'"}, {"name": "'Lacecap Blue'"}, {"name": "'Mathilda Gutges'"}, {"name": "'Merritt's Supreme'"}, {"name": "'Nikko Blue'"}, {"name": "'Penny Mac'"}, {"name": "'Rosa Supreme'"}, {"name": "'Royal Purple'"}, {"name": "'Sister Theresa'"}, {"name": "'Teller Red'"}, {"name": "'Teller White'"}, {"name": "'Topaz Blue'"}, {"name": "'Variegata'"}, {"name": "Buttons 'N Bows"}, {"name": "Eclipse"}, {"name": "Endless Summer® BloomStruck®"}, {"name": "Endless Summer® Blushing Bride"}, {"name": "Endless Summer® The Original"}, {"name": "Endless Summer® Summer Crush®"}, {"name": "Pistachio™"}, {"name": "Selina"}, {"name": "Wedding Gown™"}, {"name": "Wee Bit Grumpy®"}],
    "nursery": ["sw", "wt"],
    "cultivars": [{"name": "'Bailmer'", "trade": "Endless Summer", "note": "reblooms on new wood"}, {"name": "Blue Enchantress", "note": "dark stems"}, {"name": "Seaside Serenade Cape Cod", "note": "compact rebloomer"}, {"name": "Double Delights Wedding Gown", "note": "double white lacecap"}, {"name": "Endless Summer® Pop Star®"}, {"name": "'Ami Pasquier'"}, {"name": "'Ayesha'"}, {"name": "'Cardinal Red'"}, {"name": "'Frenchie'"}, {"name": "'Glowing Embers'"}, {"name": "'Lacecap Blue'"}, {"name": "'Mathilda Gutges'"}, {"name": "'Merritt's Supreme''"}, {"name": "'Nikko Blue'"}, {"name": "'Penny Mac'"}, {"name": "'Rosa Supreme'"}, {"name": "'Royal Purple'"}, {"name": "'Sister Theresa'"}, {"name": "'Teller Red'"}, {"name": "'Teller White'"}, {"name": "'Topaz Blue'"}, {"name": "'Variegata'"}, {"name": "Buttons 'N Bows'"}, {"name": "Eclipse"}, {"name": "Endless Summer® BloomStruck®"}, {"name": "Endless Summer® Blushing Bride"}, {"name": "Endless Summer® The Original"}, {"name": "Endless Summer® Summer Crush®"}, {"name": "Pistachio™"}, {"name": "Selina"}, {"name": "Wedding Gown™"}, {"name": "Wee Bit Grumpy®"}]
