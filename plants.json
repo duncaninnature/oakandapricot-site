@@ -9624,6 +9624,8 @@
   },
   {
    "slug": "carpet-bugle",
+   "thumbPos": [0.85, 0.5],
+   "photoCredit": {"by": "Morinimnas", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:SHA5949.jpg", "title": "SHA5949 (Ajuga as a ground-covering plant in the garden)"},
    "sci": "Ajuga reptans",
    "common": "Carpet bugle",
    "kingdom": "Plants",
