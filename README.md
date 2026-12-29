@@ -62,7 +62,7 @@ Cards show `nature/<slug>/thumb.jpg`, which the build makes from `photo.jpg` whe
 
 ## Page names (December 2026)
 
-Homepage buttons, in order: Species List (`/nature/`), Wild Edibles (`/ethnobotany/`, formerly the South Bay Ethnobotany Guide), Garden Ideas (`/palette/`, called Plan a Garden until December 28, 2026), Identify a Tree (`/treeid/`, formerly the Tree ID Field Guide), Seasonal Wildflowers (`/wildflowers/`) and Research (`/research/`). Addresses did not change. Research is a hub page listing research projects; the San José Street Tree Project (`/sjtrees/`) is the first. Older sections of this README still use the former names.
+Homepage buttons, in order: Species List (`/nature/`), Wild Edibles (`/ethnobotany/`, formerly the South Bay Ethnobotany Guide), Build a Plant Palette (`/palette/`; called Plan a Garden until December 28, 2026, then Garden Ideas for a few hours), Identify a Tree (`/treeid/`, formerly the Tree ID Field Guide), Seasonal Wildflowers (`/wildflowers/`) and Research (`/research/`). Addresses did not change. Research is a hub page listing research projects; the San José Street Tree Project (`/sjtrees/`) is the first. Older sections of this README still use the former names.
 
 Wild Edibles profiles no longer carry recipes (removed December 2026; they remain in the git history before that change). Each profile keeps identification, look-alikes, safety notes, history and uses, harvest and sources.
 
@@ -213,3 +213,7 @@ Duncan found the page frustrating: it looked like a form, but tapping an idea bu
 **Ideas folded into style.** The 54 one-tap ideas are gone as a step. The 18 entries in the "Styles" and "California wild" groups of `STARTS` are now the Garden style question (pick one or none, `LOOKS` and `setLook()`). A style sets which plants are chosen first (its `m` test), the style wish and the mix of layers; it never changes sun, water or spot answers and no longer adds plants. A style with fewer than six matching plants for the spot is flagged. The other 36 `STARTS` entries are still in the file but not offered; their questions cover them. The old `sty` buttons are hidden and kept only so old links parse.
 
 **Other changes.** When sun or water is skipped, Build assumes what suits the must-haves, then the style's usual, then full sun and little water, and says so. Each Swap button shows how many other plants fit that slot. Changing an answer after building shows a "Build again" prompt in the palette. The intro is one line. A private working copy ("Garden Ideas draft" artifact) is where changes are tried first.
+
+## Build a Plant Palette (December 28, 2026)
+
+Later the same evening Duncan renamed Garden Ideas to Build a Plant Palette. The address is still `/palette/`. The homepage button, the page's title and heading, and the species-page card ("Build a palette with it") use the new name. Sections above that say Plan a Garden or Garden Ideas mean this page.

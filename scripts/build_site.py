@@ -202,7 +202,7 @@ def cv_sci(p):
     return f"<i>{E(p['sci'].split()[0])} {E(m[1])}</i> {E(m[2])}" if m else cv_base(p) + " " + E(p["cultivar"])
 
 PAL = json.loads((root / "data" / "palette.json").read_text())
-# Plants Duncan does not recommend (industry-informed no-nos): kept on the site, never offered in Garden Ideas.
+# Plants Duncan does not recommend (industry-informed no-nos): kept on the site, never offered in Build a Plant Palette.
 NOREC = set(json.loads((root / "data" / "do_not_recommend.json").read_text())["plants"])
 WTP = json.loads((root / "data" / "whatsthat.json").read_text())
 MG_VEG_EXIST = {"artichoke", "fennel", "rosemary", "thyme", "sweet-bay", "lavender", "lemon-verbena", "spearmint"}
@@ -248,7 +248,7 @@ for p in pages:
     if p.get("wf"):
         cards.append(f'<a class="card" href="/wildflowers/?sp={p["slug"]}"><b>Key it out →</b><span>Confirm it in the Seasonal Wildflowers key</span></a>')
     if p["slug"] in PAL and p["slug"] not in NOREC:
-        cards.append(f'<a class="card" href="/palette/?add={p["slug"]}"><b>Garden ideas with it →</b><span>See plants that share its sun and water in Garden Ideas</span></a>')
+        cards.append(f'<a class="card" href="/palette/?add={p["slug"]}"><b>Build a palette with it →</b><span>Start a plant palette around it and see what grows well alongside</span></a>')
     if p.get("eth"):
         e = p["eth"]
         cards.append(f'<a class="card" href="/ethnobotany/{e["page"]}/"><b>Edible {E(e["label"])} →</b><span>History and harvest in Wild Edibles</span></a>')
@@ -859,12 +859,12 @@ for key, v in PHEN["fruit"].items():
     nfruit += 1
 wep.write_text(we)
 print(nfruit, "fruiting strips")
-# ---- Garden Ideas (formerly Plan a Garden, and before that Plant Palette Builder): inject traits merged with names from plants.json
+# ---- Build a Plant Palette (formerly Garden Ideas, Plan a Garden and Plant Palette Builder): inject traits merged with names from plants.json
 palp = root / "palette" / "index.html"
 pal_rows = []
 for s, v in PAL.items():
     p = allp[s]
-    if not p.get("page", True):  # workspace-only entries (cultivars) stay out of the public Garden Ideas
+    if not p.get("page", True):  # workspace-only entries (cultivars) stay out of the public Build a Plant Palette page
         continue
     if s in NOREC:  # on the do-not-recommend list
         continue
