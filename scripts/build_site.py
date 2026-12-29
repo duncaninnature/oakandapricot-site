@@ -318,6 +318,11 @@ for p in pages:
     {photo}
     <p class="summary">{E(p["summary"])}</p>{f'<p style="background:#f3d3cc;color:#7a2316;border-radius:10px;padding:0.6rem 0.8rem"><b>⚠ Warning.</b> {E(p["warn"])}</p>' if p.get("warn") else ""}{f'<p style="background:#f6e3c2;color:#5e3a00;border-radius:10px;padding:0.6rem 0.8rem"><b>Hard to contain.</b> {E(p["contain"])}</p>' if p.get("contain") else ""}
 """
+    if p.get("compare"):  # "compare": {"slug": other page, "text": how to tell the two apart}
+        o = by_slug.get(p["compare"]["slug"])
+        if o:
+            body += f"""    <p class="glance"><b>Telling it from {E(o["common"][0].lower() + o["common"][1:])}.</b> {E(p["compare"]["text"])} <a href="/nature/{o["slug"]}/">See {E(o["common"][0].lower() + o["common"][1:])} →</a></p>
+"""
     if p.get("glance"):
         body += f"""    <p class="glance">{E(p["glance"])}</p>
 """
