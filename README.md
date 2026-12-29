@@ -13,7 +13,7 @@ This work does not include exact tree locations, homeowner-specific findings, or
 
 ## Photo credits and licenses
 
-`/credits/` is built by `scripts/build_site.py` from every species with `"photoCredit"`; the shared page footer and a line on the palette page link to it. Borrowed photos are not Duncan's and are not covered by this repository's license: each stays under the Creative Commons license named in its credit (December 29, 2026).
+`/credits/` is built by `scripts/build_site.py` from every species with `"photoCredit"` (main photo) or `"photoCredits"` (borrowed gallery photos, keyed by file name such as `photo-2.jpg`, credited under the gallery as "Photo 2"); the shared page footer and a line on the palette page link to it. Borrowed photos are not Duncan's and are not covered by this repository's license: each stays under the Creative Commons license named in its credit (December 29, 2026).
 
 ## County records check
 

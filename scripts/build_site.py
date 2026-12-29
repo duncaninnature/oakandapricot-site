@@ -254,6 +254,12 @@ for p in pages:
     if extra and (d / "photo.jpg").exists():
         photo += ('\n    <div class="gallery" aria-label="More photos">' + "".join(
             f'<a href="{f.name}"><img src="{gallery_thumb(f)}" alt="{E(p["common"])}, photo {i}" loading="lazy"></a>' for i, f in enumerate(extra, 2)) + '</div>')
+        for i, f in enumerate(extra, 2):  # credit lines for borrowed gallery photos ("photoCredits": {"photo-2.jpg": {...}})
+            xc = p.get("photoCredits", {}).get(f.name)
+            if xc:
+                photo += (f'\n    <p class="photocap">Photo {i}: <a href="{E(xc["source"])}" target="_blank" rel="noopener">“{E(credit_title(xc))}”</a> by {E(xc["by"])}, '
+                          f'<a href="{E(xc["licenseUrl"])}" target="_blank" rel="noopener">{E(xc["license"])}</a>, via {E(xc["via"])}. '
+                          f'{E(xc.get("changes", "Cropped square where it appears as a small image; otherwise unchanged."))}</p>')
     cards = []
     if p.get("key"):
         cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in Identify a Tree</span></a>')
@@ -893,13 +899,19 @@ for s, v in PAL.items():
                      "ph": thumb_for(nat / s) or "", "iq": photo_name(p), **({"wn": p["warn"]} if p.get("warn") else {}), **({"ct": p["contain"]} if p.get("contain") else {})})
 # ---- Photo credits: every borrowed (Creative Commons) photo in one list, linked from the footers
 CHG = "Cropped square where it appears as a small card image; otherwise unchanged."
-crows = "".join(
-    f'      <li><a class="cth" href="/nature/{p["slug"]}/"><img src="/nature/{p["slug"]}/{thumb_for(nat / p["slug"])}" alt="" loading="lazy"></a>'
-    f'<div><a class="cpl" href="/nature/{p["slug"]}/">{E(p["common"])}</a><br>'
-    f'<a href="{E(p["photoCredit"]["source"])}" target="_blank" rel="noopener">“{E(credit_title(p["photoCredit"]))}”</a> by {E(p["photoCredit"]["by"])}, '
-    f'<a href="{E(p["photoCredit"]["licenseUrl"])}" target="_blank" rel="noopener">{E(p["photoCredit"]["license"])}</a>, via {E(p["photoCredit"]["via"])}. '
-    f'<span class="cch">{E(p["photoCredit"].get("changes", CHG))}</span></div></li>\n'
-    for p in sorted(pages, key=lambda p: p["common"].lower()) if p.get("photoCredit") and (nat / p["slug"] / "photo.jpg").exists())
+def _crow(p, c, img):
+    return (f'      <li><a class="cth" href="/nature/{p["slug"]}/"><img src="/nature/{p["slug"]}/{img}" alt="" loading="lazy"></a>'
+            f'<div><a class="cpl" href="/nature/{p["slug"]}/">{E(p["common"])}</a><br>'
+            f'<a href="{E(c["source"])}" target="_blank" rel="noopener">“{E(credit_title(c))}”</a> by {E(c["by"])}, '
+            f'<a href="{E(c["licenseUrl"])}" target="_blank" rel="noopener">{E(c["license"])}</a>, via {E(c["via"])}. '
+            f'<span class="cch">{E(c.get("changes", CHG))}</span></div></li>\n')
+crows = ""
+for p in sorted(pages, key=lambda p: p["common"].lower()):
+    if p.get("photoCredit") and (nat / p["slug"] / "photo.jpg").exists():
+        crows += _crow(p, p["photoCredit"], thumb_for(nat / p["slug"]))
+    for fn, c in sorted(p.get("photoCredits", {}).items()):
+        if (nat / p["slug"] / fn).exists():
+            crows += _crow(p, c, gallery_thumb(nat / p["slug"] / fn))
 (root / "credits").mkdir(exist_ok=True)
 (root / "credits" / "index.html").write_text(page("Photo credits | Oak & Apricot",
     "Credits for the photos on Oak & Apricot that were taken by other photographers and are used under Creative Commons licenses.",
