@@ -22966,6 +22966,8 @@
   },
   {
    "slug": "jade-plant",
+   "thumbPos": [1.0, 0.5],
+   "photoCredit": {"by": "Agnieszka Kwiecień, Nova", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Crassula_ovata_Grubosz_jajowaty_2023-10-31_01.jpg"},
    "sci": "Crassula ovata",
    "common": "Jade plant",
    "kingdom": "Plants",
