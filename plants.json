@@ -8291,6 +8291,8 @@
   },
   {
    "slug": "oregon-grape",
+   "thumbPos": [0.15, 0.5],
+   "photoCredit": {"by": "Meggar", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Mahonia_aquifolium.jpg"},
    "sci": "Berberis aquifolium and relatives (Mahonia)",
    "common": "Oregon grape",
    "kingdom": "Plants",
