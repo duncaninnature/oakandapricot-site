@@ -1169,6 +1169,16 @@
    "cultivars": [{"name": "Pluerry Sweet Treat™"}, {"name": "'Burgundy'"}, {"name": "'Elephant Heart'"}, {"name": "'Mariposa'"}, {"name": "'Santa Rosa'"}, {"name": "'Satsuma'"}, {"name": "Pluot DownHome Harvest® 'Flavor King'"}]
   },
   {
+   "slug": "pluot",
+   "sci": "Prunus salicina × P. armeniaca",
+   "common": "Pluot and plumcot",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (garden hybrid)",
+   "summary": "Crosses of plum and apricot that grow like a Japanese plum and bear very sweet fruit. Luther Burbank bred the first plumcots, and most of today's varieties came from Floyd Zaiger's breeding in Modesto. Most need another plum or pluot nearby for pollination."
+  },
+  {
    "slug": "sweet-cherry",
    "sci": "Prunus avium",
    "common": "Sweet cherry",
@@ -1185,6 +1195,17 @@
    "sjTrees": 89,
    "nursery": ["wt"],
    "cultivars": [{"name": "Sour 'English Morello'"}, {"name": "'Bing'"}, {"name": "'Black Tartarian'"}, {"name": "'Lapins'"}, {"name": "'Rainier'"}, {"name": "'Royal Rainier'"}, {"name": "'Stella'"}]
+  },
+  {
+   "slug": "sour-cherry",
+   "sci": "Prunus cerasus",
+   "common": "Sour cherry",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted",
+   "summary": "The pie cherry: a small, rounded tree that sets fruit without a second variety and bears bright red, tart cherries in early summer. It is smaller and bushier than sweet cherry and often suckers from the roots.",
+   "key": {"g": "Prunus", "sp": "cs"}
   },
   {
    "slug": "apricot",
@@ -2651,16 +2672,83 @@
   },
   {
    "slug": "citrus",
-   "sci": "Citrus spp.",
-   "common": "Citrus",
+   "sci": "Citrus spp. and hybrids",
+   "common": "Other citrus",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia and Australia)",
+   "summary": "Citrus beyond the main kinds: tangelos, calamondin, yuzu, Buddha's hand citron, Australian finger lime and other oddities, all grown here thanks to the Valley's mild winters. Lemon, lime, mandarin, orange, grapefruit and kumquat have their own pages.",
+   "seen": true,
+   "nursery": ["sw", "wt"],
+   "cultivars": [{"name": "'Minneola' tangelo"}, {"name": "Calamondin"}, {"name": "Yuzu"}, {"name": "Buddha's hand citron"}, {"name": "Australian finger lime"}, {"name": "New Zealand lemonade"}]
+  },
+  {
+   "slug": "lemon",
+   "sci": "Citrus ×limon",
+   "common": "Lemon",
    "kingdom": "Plants",
    "family": "Rue family (Rutaceae)",
    "origin": "planted",
    "originText": "Planted (Asia)",
-   "summary": "Lemons, oranges, mandarins and limes grow in yards across the Valley thanks to its mild winters.",
-   "seen": true,
-   "nursery": ["sw", "wt"],
-   "cultivars": [{"group": "Lemons", "name": "'Eureka'"}, {"name": "'Lisbon'"}, {"name": "'Improved Meyer'"}, {"name": "'Variegated Pink'"}, {"name": "'Santa Teresa'"}, {"group": "Limes", "name": "'Bearss' seedless"}, {"name": "Mexican (Key)"}, {"name": "'Rangpur'"}, {"name": "'Palestine Sweet'"}, {"name": "Makrut (Thai)"}, {"group": "Mandarins", "name": "'Owari' satsuma"}, {"name": "'Clementine'"}, {"name": "'Dancy'"}, {"name": "'Kinnow'"}, {"name": "'Pixie'"}, {"name": "'Gold Nugget'"}, {"name": "'Shasta Gold'"}, {"name": "'W. Murcott'"}, {"group": "Oranges", "name": "'Washington' navel"}, {"name": "'Cara Cara' navel"}, {"name": "'Lane Late' navel"}, {"name": "'Robertson' navel"}, {"name": "'Trovita'"}, {"name": "'Valencia'"}, {"name": "'Midknight' Valencia"}, {"name": "'Moro' blood"}, {"name": "'Sanguinelli' blood"}, {"name": "'Seville' sour"}, {"group": "Grapefruit", "name": "'Oroblanco'"}, {"name": "'Rio Red'"}, {"group": "Kumquats", "name": "'Nagami'"}, {"name": "'Nordmann Seedless'"}, {"name": "'Meiwa'"}, {"name": "'Fukushu'"}, {"group": "Others", "name": "'Minneola' tangelo"}, {"name": "Calamondin"}, {"name": "Yuzu"}, {"name": "Buddha's hand citron"}, {"name": "Australian finger lime"}, {"name": "New Zealand lemonade"}, {"name": "Grapefruit 'Star Ruby'"}, {"name": "Mandarin 'Daisy SL'"}, {"name": "Mandarin 'Miho Wase'"}, {"name": "Mandarin 'Page'"}, {"name": "Mandarin 'Tango'"}, {"name": "Mandarin Shiranui Sumo Citrus"}, {"name": "Orange 'Fisher' Navel"}, {"name": "Orange 'Fukumoto'"}, {"name": "Orange 'Tarocco'"}, {"name": "Pummelo 'Tahitian'"}]
+   "summary": "A fixture of Valley backyards. 'Eureka' and 'Lisbon' give sour lemons nearly all year, and 'Improved Meyer', a hybrid lemon, makes a smaller, hardier tree with thin-skinned, sweeter fruit.",
+   "cultivars": [{"name": "'Eureka'"}, {"name": "'Lisbon'"}, {"name": "'Improved Meyer'"}, {"name": "'Variegated Pink'"}, {"name": "'Santa Teresa'"}]
+  },
+  {
+   "slug": "lime",
+   "sci": "Citrus ×latifolia, C. ×aurantiifolia and relatives",
+   "common": "Lime",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "'Bearss', the seedless Persian lime, is the lime that crops best here, and its fruit turns yellow when fully ripe. Mexican (Key) lime is smaller, thornier and more tender to frost. Makrut lime is grown for its doubled, aromatic leaves.",
+   "cultivars": [{"name": "'Bearss' seedless"}, {"name": "Mexican (Key)"}, {"name": "'Rangpur'"}, {"name": "'Palestine Sweet'"}, {"name": "Makrut (Thai)"}]
+  },
+  {
+   "slug": "mandarin",
+   "sci": "Citrus reticulata",
+   "common": "Mandarin and tangerine",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "Small, easy-to-peel citrus on a compact tree. Satsumas ripen first, from late fall, and are among the most cold-hardy citrus. Clementines and the later varieties follow through winter and spring.",
+   "cultivars": [{"name": "'Owari' satsuma"}, {"name": "'Miho Wase' satsuma"}, {"name": "'Clementine'"}, {"name": "'Dancy'"}, {"name": "'Kinnow'"}, {"name": "'Pixie'"}, {"name": "'Gold Nugget'"}, {"name": "'Shasta Gold'"}, {"name": "'W. Murcott'"}, {"name": "'Daisy SL'"}, {"name": "'Page'"}, {"name": "'Tango'"}, {"name": "Shiranui Sumo Citrus"}]
+  },
+  {
+   "slug": "orange",
+   "sci": "Citrus ×sinensis",
+   "common": "Orange",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia)",
+   "summary": "Navel oranges ripen in winter and Valencias from spring into summer, so the two together give fruit most of the year. Blood oranges color best where nights are cold. 'Seville' is a sour orange, a different species grown for marmalade.",
+   "cultivars": [{"name": "'Washington' navel"}, {"name": "'Cara Cara' navel"}, {"name": "'Lane Late' navel"}, {"name": "'Robertson' navel"}, {"name": "'Fisher' navel"}, {"name": "'Fukumoto' navel"}, {"name": "'Trovita'"}, {"name": "'Valencia'"}, {"name": "'Midknight' Valencia"}, {"name": "'Moro' blood"}, {"name": "'Sanguinelli' blood"}, {"name": "'Tarocco' blood"}, {"name": "'Seville' sour", "note": "sour orange, Citrus ×aurantium"}]
+  },
+  {
+   "slug": "grapefruit",
+   "sci": "Citrus ×paradisi and C. maxima",
+   "common": "Grapefruit and pummelo",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (Asia and the Caribbean)",
+   "summary": "Big, glossy-leaved citrus trees that need more heat than most citrus to sweeten their fruit. Where summers are cool the fruit hangs for a year or more and stays tart. 'Oroblanco', a grapefruit and pummelo cross, sweetens with less heat.",
+   "cultivars": [{"name": "'Oroblanco'"}, {"name": "'Rio Red'"}, {"name": "'Star Ruby'"}, {"name": "Pummelo 'Tahitian'"}]
+  },
+  {
+   "slug": "kumquat",
+   "sci": "Citrus japonica",
+   "common": "Kumquat",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A small, dense, fine-leaved citrus with bite-size orange fruit that is eaten whole, sweet rind and all. It is among the most cold-hardy citrus, blooms in summer, later than the rest, and does well in a large pot.",
+   "syn": ["Fortunella japonica", "Fortunella margarita"],
+   "cultivars": [{"name": "'Nagami'"}, {"name": "'Nordmann Seedless'"}, {"name": "'Meiwa'"}, {"name": "'Fukushu'"}]
   },
   {
    "slug": "yerba-buena",
@@ -2899,6 +2987,16 @@
    "sjTrees": 23503,
    "nursery": ["sw", "wt"],
    "cultivars": [{"name": "'Keith Davey'"}, {"name": "'Red Push'"}]
+  },
+  {
+   "slug": "pistachio",
+   "sci": "Pistacia vera",
+   "common": "Pistachio",
+   "kingdom": "Plants",
+   "family": "Cashew family (Anacardiaceae)",
+   "origin": "planted",
+   "originText": "Planted (Central Asia and Iran)",
+   "summary": "A small, spreading tree with leathery leaves of three to five rounded leaflets. Male and female flowers are on separate trees and the wind carries the pollen, so nuts take one of each. It wants long, hot, dry summers and some winter chill, which is why California's orchards are in the Central Valley."
   },
   {
    "slug": "silk-tree",
@@ -4445,6 +4543,36 @@
    "cultivars": [{"name": "'Hass'", "note": "the standard black-skinned avocado"}, {"name": "'Lamb Hass'", "note": "larger, later Hass type"}, {"name": "'Reed'", "note": "large, round, green, summer"}, {"name": "'Sir Prize'", "note": "early, cold-tolerant Hass type"}, {"name": "'Carmen'", "note": "Hass type that can crop twice a year"}, {"name": "'Fuerte'"}, {"name": "'Gem'"}, {"name": "'Holiday'"}, {"name": "'Mexicola Grande'"}, {"name": "'Mexicola'"}, {"name": "'Nabal'"}, {"name": "'Pinkerton'"}, {"name": "'Stewart'"}, {"name": "'Zutano'"}]
   },
   {
+   "slug": "macadamia",
+   "sci": "Macadamia integrifolia and M. tetraphylla",
+   "common": "Macadamia",
+   "kingdom": "Plants",
+   "family": "Protea family (Proteaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern Australia)",
+   "summary": "A handsome evergreen with stiff, glossy leaves in rings of three or four, some spiny-edged like holly. Long, hanging clusters of small cream to pink flowers come in late winter and spring, and the round, hard-shelled nuts drop from fall into spring. Young trees are frost-tender."
+  },
+  {
+   "slug": "cherimoya",
+   "sci": "Annona cherimola",
+   "common": "Cherimoya",
+   "kingdom": "Plants",
+   "family": "Custard apple family (Annonaceae)",
+   "origin": "planted",
+   "originText": "Planted (Andes of Ecuador and Peru)",
+   "summary": "A spreading tree with velvety leaves that drop briefly in late spring, just as its fleshy, fragrant flowers open. The heart-shaped green fruit, with creamy, custard-like flesh, ripens from late fall into spring. It is frost-tender, and the flowers usually need hand pollination to set a good crop here."
+  },
+  {
+   "slug": "white-sapote",
+   "sci": "Casimiroa edulis",
+   "common": "White sapote",
+   "kingdom": "Plants",
+   "family": "Rue family (Rutaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico and Central America)",
+   "summary": "A big evergreen tree with glossy leaves made of three to five leaflets and bronze new growth. In fall it bears heavy crops of apple-size, green to yellow fruit with soft, sweet, custard-like flesh. Fallen fruit makes a mess, so it is best kept away from paving."
+  },
+  {
    "slug": "brazilian-pepper-tree",
    "sci": "Schinus terebinthifolia",
    "common": "Brazilian pepper tree",
@@ -4971,6 +5099,16 @@
    "sjTrees": 63
   },
   {
+   "slug": "chestnut",
+   "sci": "Castanea sativa and hybrids",
+   "common": "Chestnut",
+   "kingdom": "Plants",
+   "family": "Beech family (Fagaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe and East Asia)",
+   "summary": "A large, spreading tree with long, coarsely toothed leaves and showy cream catkins in early summer. The nuts ripen in fall inside spiny burs, and two varieties are needed for a crop. The kinds grown in California are mostly European chestnut and its crosses with Japanese chestnut."
+  },
+  {
    "slug": "victorian-box",
    "sci": "Pittosporum undulatum",
    "common": "Victorian box",
@@ -5183,7 +5321,28 @@
    "sjTrees": 36,
    "seen": true,
    "nursery": ["ocf", "wt"],
-   "cultivars": [{"name": "'Bartlett'", "note": "the standard summer pear"}, {"name": "'Bosc'"}, {"name": "'D'Anjou'"}, {"name": "'Warren'"}, {"name": "Asian '20th Century'"}, {"name": "Asian 'Hosui'"}]
+   "cultivars": [{"name": "'Bartlett'", "note": "the standard summer pear"}, {"name": "'Bosc'"}, {"name": "'D'Anjou'"}, {"name": "'Warren'"}]
+  },
+  {
+   "slug": "asian-pear",
+   "sci": "Pyrus pyrifolia",
+   "common": "Asian pear",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "Round, crisp, juicy pears that ripen on the tree and are eaten firm, like an apple. The tree is smaller than a European pear, with white spring bloom and orange-red fall color, and most varieties crop better with a second variety nearby.",
+   "cultivars": [{"name": "'20th Century'"}, {"name": "'Hosui'"}]
+  },
+  {
+   "slug": "quince",
+   "sci": "Cydonia oblonga",
+   "common": "Quince",
+   "kingdom": "Plants",
+   "family": "Rose family (Rosaceae)",
+   "origin": "planted",
+   "originText": "Planted (western Asia)",
+   "summary": "A small, crooked tree with soft leaves that are woolly underneath and single, pale pink flowers that open after the leaves in spring. The hard, fragrant, golden fruit ripens in fall and is cooked into jelly, paste and preserves. Flowering quince is a different plant."
   },
   {
    "slug": "western-redcedar",
@@ -10495,6 +10654,17 @@
    ]
   },
   {
+   "slug": "banana",
+   "sci": "Musa spp. and hybrids",
+   "common": "Banana",
+   "kingdom": "Plants",
+   "family": "Banana family (Musaceae)",
+   "origin": "planted",
+   "originText": "Planted (Southeast Asia)",
+   "summary": "A giant herb, not a tree: each stalk is a roll of leaf bases that fruits once and is replaced by offsets from the base. It is grown here mostly for its huge leaves, which wind tatters and frost browns. Fruit ripens only in warm, sheltered gardens.",
+   "habit": "perennial"
+  },
+  {
    "slug": "native-sedges",
    "sci": "Carex barbarae, C. praegracilis, C. tumulicola and relatives",
    "common": "Native sedges",
@@ -12025,6 +12195,17 @@
      "group": "Wine grapes"
     }
    ]
+  },
+  {
+   "slug": "kiwi",
+   "sci": "Actinidia deliciosa",
+   "common": "Kiwi",
+   "kingdom": "Plants",
+   "family": "Kiwifruit family (Actinidiaceae)",
+   "origin": "planted",
+   "originText": "Planted (China)",
+   "summary": "A vigorous, twining vine with big, round leaves and new shoots covered in red bristles. It needs a strong arbor, regular water, and both a male and a female plant to set its brown, fuzzy fruit, which ripens in late fall.",
+   "habit": "vine"
   },
   {
    "slug": "california-wild-grape", "photoCap": "Pictured: 'Roger's Red' grape",
