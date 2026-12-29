@@ -6865,6 +6865,9 @@
   },
   {
    "slug": "japanese-aucuba",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Jean Tosti (Jeantosti)", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Aucuba1.jpg"},
+   "photoCap": "A gold-spotted form, with red berries",
    "sci": "Aucuba japonica",
    "common": "Japanese aucuba",
    "kingdom": "Plants",
