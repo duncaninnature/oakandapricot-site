@@ -10186,6 +10186,8 @@
   },
   {
    "slug": "foxtail-fern",
+   "thumbPos": [0.2, 0.5],
+   "photoCredit": {"by": "Forest & Kim Starr", "license": "CC BY 3.0 US", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Starr-030418-0146-Asparagus_densiflorus-Myers_in_pot-Makawao-Maui_(24548496131).jpg", "title": "Asparagus densiflorus Myers in pot, Makawao, Maui"},
    "sci": "Asparagus densiflorus 'Myers'",
    "common": "Foxtail fern",
    "kingdom": "Plants",
