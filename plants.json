@@ -13167,6 +13167,8 @@
   },
   {
    "slug": "lilyturf",
+   "thumbPos": [0.5, 0.19],
+   "photoCredit": {"by": "Qwert1234", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Liriope_muscari_4.JPG"},
    "sci": "Liriope muscari, L. spicata and relatives",
    "common": "Lilyturf",
    "kingdom": "Plants",
