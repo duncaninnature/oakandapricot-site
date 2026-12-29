@@ -4293,6 +4293,8 @@
   },
   {
    "slug": "chinese-juniper",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Kim9seul", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:%ED%96%A5%EB%82%98%EB%AC%B4.jpg"},
    "sci": "Juniperus chinensis",
    "common": "Chinese juniper",
    "kingdom": "Plants",
