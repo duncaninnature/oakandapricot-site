@@ -6118,6 +6118,9 @@
   },
   {
    "slug": "lily-of-the-valley-shrub",
+   "thumbPos": [0.42, 0.5],
+   "photoCredit": {"by": "David J. Stang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Pieris_japonica_Variegata_3zz.jpg"},
+   "photoCap": "'Variegata', with white-edged leaves, in bud",
    "sci": "Pieris japonica",
    "common": "Lily-of-the-valley shrub",
    "kingdom": "Plants",
