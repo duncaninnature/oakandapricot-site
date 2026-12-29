@@ -1,0 +1,680 @@
+{
+ "about": "Photos Duncan took off the public species pages on December 28, 2026 (mostly defect photos he took for his own purposes). They stay in his Drive archive. Don't add them back in a later pass.",
+ "removed": {
+  "african-sumac": [
+   {
+    "specimen": "OA-S00039",
+    "source": "IMG_8499"
+   },
+   {
+    "specimen": "OA-S00039",
+    "source": "IMG_8493"
+   },
+   {
+    "specimen": "OA-S00039",
+    "source": "IMG_8490"
+   },
+   {
+    "specimen": "OA-S00039",
+    "source": "IMG_8495"
+   },
+   {
+    "specimen": "OA-S00039",
+    "source": "IMG_8497"
+   },
+   {
+    "specimen": "OA-S00039",
+    "source": "IMG_8489",
+    "crop": [
+     0,
+     0,
+     1,
+     0.9
+    ]
+   }
+  ],
+  "american-sweetgum": [
+   {
+    "specimen": "OA-S00050",
+    "source": "IMG_8681"
+   },
+   {
+    "specimen": "OA-S00050",
+    "source": "IMG_8677",
+    "crop": [
+     0.104,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "specimen": "OA-S00050",
+    "source": "IMG_8680"
+   },
+   {
+    "specimen": "OA-S00031",
+    "source": "IMG_8278"
+   },
+   {
+    "specimen": "OA-S00050",
+    "source": "IMG_8682"
+   }
+  ],
+  "australian-willow": [
+   {
+    "specimen": "OA-S00067",
+    "source": "IMG_8843"
+   },
+   {
+    "specimen": "OA-S00067",
+    "source": "IMG_8846"
+   },
+   {
+    "specimen": "OA-S00067",
+    "source": "IMG_8845"
+   },
+   {
+    "specimen": "OA-S00067",
+    "source": "IMG_8844"
+   }
+  ],
+  "california-buckeye": [
+   {
+    "specimen": "OA-S00032",
+    "source": "IMG_8287"
+   },
+   {
+    "specimen": "OA-S00032",
+    "source": "IMG_8289"
+   }
+  ],
+  "california-sycamore": [
+   {
+    "source": "IMG_9923",
+    "note": "sent in chat Dec 23 2026 as California sycamore; was photo-2.jpg until Dec 25 2026"
+   }
+  ],
+  "callery-pear": [
+   {
+    "specimen": "OA-S00041",
+    "source": "IMG_8520"
+   },
+   {
+    "specimen": "OA-S00041",
+    "source": "IMG_8516"
+   },
+   {
+    "specimen": "OA-S00041",
+    "source": "IMG_8521"
+   },
+   {
+    "specimen": "OA-S00041",
+    "source": "IMG_8515"
+   },
+   {
+    "specimen": "OA-S00041",
+    "source": "IMG_8522"
+   }
+  ],
+  "camphor-tree": [
+   {
+    "specimen": "OA-S00052",
+    "source": "IMG_8695"
+   }
+  ],
+  "chinese-elm": [
+   {
+    "specimen": "OA-S00033",
+    "source": "IMG_8293"
+   }
+  ],
+  "chinese-flame-tree": [
+   {
+    "specimen": "OA-S00004",
+    "source": "IMG_8165"
+   }
+  ],
+  "chinese-pistache": [
+   {
+    "specimen": "OA-S00068",
+    "source": "IMG_8847"
+   },
+   {
+    "specimen": "OA-S00044",
+    "source": "IMG_8599"
+   },
+   {
+    "specimen": "OA-S00044",
+    "source": "IMG_8601"
+   },
+   {
+    "specimen": "OA-S00044",
+    "source": "IMG_8606"
+   },
+   {
+    "specimen": "OA-S00044",
+    "source": "IMG_8600",
+    "crop": [
+     0,
+     0.3,
+     1,
+     1
+    ]
+   },
+   {
+    "specimen": "OA-S00068",
+    "source": "IMG_8849"
+   },
+   {
+    "specimen": "OA-S00044",
+    "source": "IMG_8603"
+   },
+   {
+    "specimen": "OA-S00044",
+    "source": "IMG_8602"
+   }
+  ],
+  "chinese-tallow": [
+   {
+    "specimen": "OA-S00037",
+    "source": "IMG_8477"
+   },
+   {
+    "specimen": "OA-S00037",
+    "source": "IMG_8479"
+   },
+   {
+    "specimen": "OA-S00038",
+    "source": "IMG_8481",
+    "crop": [
+     0.21,
+     0,
+     1,
+     1
+    ]
+   },
+   {
+    "specimen": "OA-S00038",
+    "source": "IMG_8480"
+   },
+   {
+    "specimen": "OA-S00037",
+    "source": "IMG_8476"
+   },
+   {
+    "specimen": "OA-S00038",
+    "source": "IMG_8485"
+   },
+   {
+    "specimen": "OA-S00038",
+    "source": "IMG_8483"
+   },
+   {
+    "specimen": "OA-S00037",
+    "source": "IMG_8474"
+   },
+   {
+    "specimen": "OA-S00038",
+    "source": "IMG_8484"
+   }
+  ],
+  "coast-live-oak": [
+   {
+    "specimen": "OA-S00012",
+    "source": "IMG_8253",
+    "crop": [
+     0,
+     0,
+     1,
+     0.89
+    ]
+   },
+   {
+    "specimen": "OA-S00012",
+    "source": "IMG_8263"
+   },
+   {
+    "specimen": "OA-S00012",
+    "source": "IMG_8254"
+   },
+   {
+    "specimen": "OA-S00012",
+    "source": "IMG_8252"
+   },
+   {
+    "specimen": "OA-S00012",
+    "source": "IMG_8261"
+   },
+   {
+    "specimen": "OA-S00012",
+    "source": "IMG_8267"
+   }
+  ],
+  "coast-redwood": [
+   {
+    "specimen": "OA-S00053",
+    "source": "IMG_8704",
+    "crop": [
+     0,
+     0,
+     0.946,
+     1
+    ]
+   },
+   {
+    "specimen": "OA-S00064",
+    "source": "IMG_8812"
+   },
+   {
+    "specimen": "OA-S00053",
+    "source": "IMG_8710"
+   }
+  ],
+  "crape-myrtle": [
+   {
+    "specimen": "OA-S00030",
+    "source": "IMG_8270"
+   },
+   {
+    "specimen": "OA-S00030",
+    "source": "IMG_8269"
+   },
+   {
+    "specimen": "OA-S00051",
+    "source": "IMG_8687",
+    "crop": [
+     0,
+     0.085,
+     1,
+     0.69
+    ]
+   },
+   {
+    "specimen": "OA-S00051",
+    "source": "IMG_8685"
+   },
+   {
+    "specimen": "OA-S00051",
+    "source": "IMG_8688"
+   },
+   {
+    "specimen": "OA-S00051",
+    "source": "IMG_8689"
+   }
+  ],
+  "deodar-cedar": [
+   {
+    "specimen": "OA-S00006",
+    "source": "IMG_8189"
+   },
+   {
+    "specimen": "OA-S00006",
+    "source": "IMG_8185"
+   }
+  ],
+  "european-hackberry": [
+   {
+    "specimen": "OA-S00069",
+    "source": "IMG_8862"
+   },
+   {
+    "specimen": "OA-S00069",
+    "source": "IMG_8854"
+   },
+   {
+    "specimen": "OA-S00069",
+    "source": "IMG_8858"
+   },
+   {
+    "specimen": "OA-S00069",
+    "source": "IMG_8860"
+   },
+   {
+    "specimen": "OA-S00069",
+    "source": "IMG_8857"
+   }
+  ],
+  "holm-oak": [
+   {
+    "specimen": "OA-S00011",
+    "source": "IMG_8242"
+   },
+   {
+    "specimen": "OA-S00011",
+    "source": "IMG_8249"
+   }
+  ],
+  "indian-hawthorn": [
+   {
+    "specimen": "OA-S00043",
+    "source": "IMG_8534"
+   },
+   {
+    "specimen": "OA-S00043",
+    "source": "IMG_8538"
+   },
+   {
+    "specimen": "OA-S00043",
+    "source": "IMG_8536"
+   },
+   {
+    "specimen": "OA-S00043",
+    "source": "IMG_8535"
+   }
+  ],
+  "italian-stone-pine": [
+   {
+    "specimen": "OA-S00047",
+    "source": "IMG_8644"
+   },
+   {
+    "specimen": "OA-S00047",
+    "source": "IMG_8647"
+   },
+   {
+    "specimen": "OA-S00047",
+    "source": "IMG_8648"
+   }
+  ],
+  "jacaranda": [
+   {
+    "specimen": "OA-S00045",
+    "source": "IMG_8620"
+   },
+   {
+    "specimen": "OA-S00045",
+    "source": "IMG_8618",
+    "crop": [
+     0,
+     0.098,
+     1,
+     0.7
+    ]
+   },
+   {
+    "specimen": "OA-S00045",
+    "source": "IMG_8624"
+   }
+  ],
+  "japanese-zelkova": [
+   {
+    "specimen": "OA-S00062",
+    "source": "IMG_8797",
+    "crop": [
+     0,
+     0.182,
+     1,
+     1
+    ]
+   },
+   {
+    "specimen": "OA-S00062",
+    "source": "IMG_8796"
+   }
+  ],
+  "london-plane": [
+   {
+    "specimen": "OA-S00040",
+    "source": "IMG_8506"
+   },
+   {
+    "specimen": "OA-S00040",
+    "source": "IMG_8508"
+   },
+   {
+    "specimen": "OA-S00040",
+    "source": "IMG_8513"
+   }
+  ],
+  "monterey-pine": [
+   {
+    "specimen": "OA-S00066",
+    "source": "IMG_8837"
+   },
+   {
+    "specimen": "OA-S00066",
+    "source": "IMG_8834"
+   }
+  ],
+  "mulberry": [
+   {
+    "specimen": "OA-S00042",
+    "source": "IMG_8525"
+   }
+  ],
+  "peruvian-pepper-tree": [
+   {
+    "specimen": "OA-S00049",
+    "source": "IMG_8665"
+   },
+   {
+    "specimen": "OA-S00049",
+    "source": "IMG_8675"
+   },
+   {
+    "specimen": "OA-S00049",
+    "source": "IMG_8670"
+   }
+  ],
+  "raywood-ash": [
+   {
+    "specimen": "OA-S00002",
+    "source": "IMG_8145"
+   },
+   {
+    "specimen": "OA-S00002",
+    "source": "IMG_8144"
+   }
+  ],
+  "red-ironbark": [
+   {
+    "specimen": "OA-S00055",
+    "source": "IMG_8732"
+   },
+   {
+    "specimen": "OA-S00055",
+    "source": "IMG_8730"
+   },
+   {
+    "specimen": "OA-S00055",
+    "source": "IMG_8731"
+   },
+   {
+    "specimen": "OA-S00007",
+    "source": "IMG_8195"
+   }
+  ],
+  "river-red-gum": [
+   {
+    "source": "IMG_9597",
+    "note": "sent in chat Dec 22 2026 as river red gum"
+   },
+   {
+    "specimen": "OA-S00008",
+    "source": "IMG_8208",
+    "note": "Drive folder says Corymbia citriodora; Duncan re-identified as Eucalyptus camaldulensis, Dec 22 2026"
+   }
+  ],
+  "river-she-oak": [
+   {
+    "specimen": "OA-S00003",
+    "source": "IMG_8154"
+   }
+  ],
+  "shamel-ash": [
+   {
+    "specimen": "OA-S00065",
+    "source": "IMG_8830"
+   },
+   {
+    "specimen": "OA-S00065",
+    "source": "IMG_8827"
+   },
+   {
+    "specimen": "OA-S00065",
+    "source": "IMG_8833"
+   },
+   {
+    "specimen": "OA-S00065",
+    "source": "IMG_8825"
+   },
+   {
+    "specimen": "OA-S00065",
+    "source": "IMG_8828",
+    "crop": [
+     0,
+     0.39,
+     1,
+     1
+    ]
+   }
+  ],
+  "shumard-oak": [],
+  "silk-tree": [
+   {
+    "specimen": "OA-S00046",
+    "source": "IMG_8628"
+   },
+   {
+    "specimen": "OA-S00046",
+    "source": "IMG_8640"
+   },
+   {
+    "specimen": "OA-S00046",
+    "source": "IMG_8634"
+   },
+   {
+    "specimen": "OA-S00046",
+    "source": "IMG_8636"
+   },
+   {
+    "specimen": "OA-S00046",
+    "source": "IMG_8637"
+   },
+   {
+    "specimen": "OA-S00046",
+    "source": "IMG_8641"
+   }
+  ],
+  "silver-dollar-gum": [
+   {
+    "specimen": "OA-S00048",
+    "source": "IMG_8663"
+   },
+   {
+    "specimen": "OA-S00048",
+    "source": "IMG_8649"
+   },
+   {
+    "specimen": "OA-S00048",
+    "source": "IMG_8653"
+   },
+   {
+    "specimen": "OA-S00063",
+    "source": "IMG_8802"
+   },
+   {
+    "specimen": "OA-S00063",
+    "source": "IMG_8807"
+   },
+   {
+    "specimen": "OA-S00063",
+    "source": "IMG_8809"
+   },
+   {
+    "specimen": "OA-S00063",
+    "source": "IMG_8803"
+   }
+  ],
+  "southern-live-oak": [
+   {
+    "specimen": "OA-S00036",
+    "source": "IMG_8470",
+    "crop": [
+     0,
+     0,
+     1,
+     0.8
+    ]
+   },
+   {
+    "specimen": "OA-S00036",
+    "source": "IMG_8467"
+   },
+   {
+    "specimen": "OA-S00036",
+    "source": "IMG_8466"
+   }
+  ],
+  "southern-magnolia": [
+   {
+    "specimen": "OA-S00054",
+    "source": "IMG_8714"
+   },
+   {
+    "specimen": "OA-S00054",
+    "source": "IMG_8720"
+   },
+   {
+    "specimen": "OA-S00054",
+    "source": "IMG_8719"
+   }
+  ],
+  "strawberry-tree": [
+   {
+    "note": "source not recorded"
+   },
+   {
+    "specimen": "OA-S00034",
+    "source": "IMG_8302"
+   },
+   {
+    "specimen": "OA-S00034",
+    "source": "IMG_8303"
+   },
+   {
+    "specimen": "OA-S00034",
+    "source": "IMG_8301"
+   }
+  ],
+  "water-gum": [
+   {
+    "specimen": "OA-S00001",
+    "source": "IMG_8125"
+   },
+   {
+    "specimen": "OA-S00001",
+    "source": "IMG_8123"
+   },
+   {
+    "specimen": "OA-S00001",
+    "source": "IMG_8127",
+    "crop": [
+     0,
+     0,
+     0.83,
+     1
+    ]
+   }
+  ],
+  "western-redbud": [
+   {
+    "specimen": "OA-S00060",
+    "source": "IMG_8775"
+   },
+   {
+    "specimen": "OA-S00060",
+    "source": "IMG_8778"
+   },
+   {
+    "specimen": "OA-S00060",
+    "source": "IMG_8779"
+   },
+   {
+    "specimen": "OA-S00060",
+    "source": "IMG_8777"
+   }
+  ]
+ }
+}

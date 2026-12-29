@@ -185,3 +185,9 @@ Duncan decided photos of plants in nursery pots, packs or flats are not right fo
 ## Card photos: close-ups over distant trees (December 28, 2026)
 
 Many trees look alike from far away, so Duncan is changing card photos (`photo.jpg`) to ones that show what sets the species apart, such as leaves, fruit or bark. The whole-tree view moves to the gallery. This replaces the December 22 rule that the card is the clearest whole-tree view. First one: American sweetgum. He picks which photo; don't change others without asking.
+
+## Tree photo review (December 28, 2026)
+
+Duncan went through every tree with two or more photos on a private tick-box sheet and chose, per tree, which photos come off its page and which one is the card photo. Applied the same day: 132 photos removed from 37 trees (mostly defect photos he took for his own purposes at the time) and 15 card photos changed. The remaining photos were renumbered with the card photo first, and `data/photo_sources.json` follows the new file names. `data/photo_removed.json` lists what came off, by specimen and camera file name. Those photos stay in his Drive archive: don't add them back in a later pass over the "Established" folders.
+
+He also asked for eleven card photos to be cropped closer on the tree: coast redwood, Chinese flame tree, Catalina ironwood, deodar cedar, London plane, European hackberry, holm oak, honey locust, Italian stone pine, Japanese zelkova and Monterey pine (Australian willow earlier the same day). The crops were cut from the site's 1600 px copies, so those files are smaller; each crop is in `photo_sources.json` as fractions of the upright original.
