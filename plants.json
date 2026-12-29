@@ -2529,6 +2529,7 @@
    "origin": "naturalized",
    "originText": "Naturalized",
    "summary": "The familiar garden mint, escaped and spreading along valley creeks and wet ditches. It makes the best summer tea in the guide and goes into sauces, salads and drinks.",
+   "contain": "Spreads fast by runners at and below the soil surface, and regrows from pieces left behind. Best grown in a pot.",
    "eth": {
     "page": "spearmint",
     "label": "tea and seasoning"
@@ -10279,6 +10280,7 @@
    "origin": "planted",
    "originText": "Planted (Asia and Mexico)",
    "summary": "Woody grasses used for screens. Clumping kinds such as Bambusa stay put; golden bamboo is a runner that crosses property lines unless it is contained.",
+   "contain": "Running kinds such as golden bamboo (Phyllostachys) spread by underground stems that travel many feet, cross property lines and are hard to dig out. Plant a runner only inside a root barrier or a container. Clumping kinds such as Bambusa stay put.",
    "habit": "grass",
    "nursery": [
     "wt"
@@ -11489,6 +11491,7 @@
    "origin": "native",
    "originText": "Native",
    "summary": "Jointed, hollow, dark green stems with no evident leaves, from a lineage older than flowering plants. It is native along streams and sold for modern planters, where it must be contained.",
+   "contain": "Spreads by deep underground stems that travel under edging and resprout from broken pieces. Keep it in a pot or a lined planter, not in open ground.",
    "habit": "perennial",
    "nursery": [
     "wt"
@@ -13657,6 +13660,7 @@
    "origin": "planted",
    "originText": "Planted (south-central United States and Mexico)",
    "summary": "A low perennial that spreads by underground runners into wide drifts of pink, cup-shaped flowers with pale, yellow-throated centers, open by day from spring into summer. It thrives on heat and little water and is hard to contain, so it suits a spot bounded by paving.",
+   "contain": "Spreads by underground runners and by seed into neighboring beds and lawn, and is hard to pull out completely. Use it where paving or a curb holds it in.",
    "habit": "perennial",
    "nursery": [
     "wt"
@@ -14625,6 +14629,7 @@
    "origin": "planted",
    "originText": "Planted (South America)",
    "summary": "A tall, airy sage with sky-blue, white-marked flowers on thin, wand-like stems from summer into fall. It spreads by underground runners, fastest in moist soil, and dies back in winter.",
+   "contain": "Spreads by underground runners into a widening patch, fastest in moist soil, and comes up among its neighbors. Give it room or a bed with a hard edge.",
    "habit": "perennial",
    "nursery": [
     "wt"
@@ -17563,6 +17568,7 @@
    "origin": "planted",
    "originText": "Planted (Europe)",
    "summary": "Peppermint, apple, chocolate and other mints. All spread aggressively by runners and are best kept in pots.",
+   "contain": "Spreads fast by runners at and below the soil surface, and regrows from pieces left behind. Best grown in a pot.",
    "habit": "herb",
    "plant": "Perennial.",
    "mg": "https://ucanr.edu/media/260360",

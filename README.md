@@ -127,7 +127,7 @@ Later the same day the eight starters became 54 ideas in seven groups (Styles, C
 
 ## Hard-to-contain notes
 
-`"contain"` in `plants.json` is an optional sentence for garden plants that spread past where they are planted and are hard to remove (Duncan, December 28, 2026). The build shows it as an amber "Hard to contain" box on the species page and passes it to Build a Plant Palette as `ct`, where it appears on the plant's row, in the palette, in the plant finder and in the copied or emailed list. It is a caution, not a reason to leave the plant out. Jerusalem artichoke and Matilija poppy are the first two; other spreaders have not been reviewed.
+`"contain"` in `plants.json` is an optional sentence for garden plants that spread past where they are planted and are hard to remove (Duncan, December 28, 2026). The build shows it as an amber "Hard to contain" box on the species page and passes it to Build a Plant Palette as `ct`, where it appears on the plant's row, in the palette, in the plant finder and in the copied or emailed list. It is a caution, not a reason to leave the plant out. Jerusalem artichoke and Matilija poppy were the first two, followed by garden mints, spearmint, Mexican evening primrose, scouring rush, bamboos (running kinds) and bog sage; other spreaders have not been reviewed.
 
 ## Cultivar pages
 
