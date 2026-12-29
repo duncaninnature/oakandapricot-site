@@ -13520,6 +13520,8 @@
   },
   {
    "slug": "deer-grass",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Stan Shebs", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Muhlenbergia_rigens_form.jpg"},
    "sci": "Muhlenbergia rigens",
    "common": "Deer grass",
    "kingdom": "Plants",
