@@ -23046,6 +23046,8 @@
   },
   {
    "slug": "candelabra-aloe",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Andrew massyn", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Aloe_arborescens_Compton.JPG"},
    "sci": "Aloe arborescens",
    "common": "Candelabra aloe",
    "kingdom": "Plants",
