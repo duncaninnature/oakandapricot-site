@@ -13955,6 +13955,9 @@
   },
   {
    "slug": "pelargoniums",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Petro Stelte", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Pelargonium-Sitia-Crete-7.jpg"},
+   "photoCap": "A zonal geranium, labeled *Pelargonium zonale* at the source",
    "sci": "Pelargonium species and hybrids",
    "common": "Geraniums (Pelargonium)",
    "kingdom": "Plants",
