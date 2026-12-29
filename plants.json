@@ -6213,6 +6213,8 @@
   },
   {
    "slug": "rhododendron",
+   "thumbPos": [0.72, 0.5],
+   "photoCredit": {"by": "JoachimKohler-HB", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Rhododendron_in_einem_Wald,_Landkreis_Ammerland_(2023).jpg"},
    "sci": "Rhododendron hybrids",
    "common": "Rhododendron",
    "kingdom": "Plants",
