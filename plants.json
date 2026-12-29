@@ -11892,6 +11892,8 @@
   },
   {
    "slug": "garden-fescues",
+   "thumbPos": [0.4, 0.5],
+   "photoCredit": {"by": "Luiyo", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:2011-04-22_Portugal_322_-_Lisboa_(5695749570).jpg", "changes": "Cropped in from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Festuca glauca and relatives",
    "common": "Blue fescue and relatives",
    "kingdom": "Plants",
