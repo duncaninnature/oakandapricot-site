@@ -2119,6 +2119,8 @@
   },
   {
    "slug": "daylily",
+   "thumbPos": [0.25, 0.5],
+   "photoCredit": {"by": "Aplucas0703", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Orange_daylily_June_2020_03.jpg"},
    "sci": "Hemerocallis spp.",
    "common": "Daylily",
    "kingdom": "Plants",
