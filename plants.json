@@ -15274,6 +15274,8 @@
   },
   {
    "slug": "wisteria",
+   "thumbPos": [0.15, 0.5],
+   "photoCredit": {"by": "Kızıl", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Wisteria%E2%80%93IMG_5778~3.jpg"},
    "sci": "Wisteria sinensis, W. floribunda and relatives",
    "common": "Wisteria",
    "kingdom": "Plants",
