@@ -18942,6 +18942,8 @@
   },
   {
    "slug": "wax-begonia",
+   "thumbPos": [0.4, 0.5],
+   "photoCredit": {"by": "小石川人晃", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Begonia_semperflorens_(at_Mito_Botanical_Garden,_Ibaraki,_Japan).jpg"},
    "sci": "Begonia Semperflorens Group",
    "common": "Bedding begonia",
    "kingdom": "Plants",
