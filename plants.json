@@ -9356,6 +9356,8 @@
   },
   {
    "slug": "bears-breeches",
+   "thumbPos": [0.5, 0.56],
+   "photoCredit": {"by": "Michael Gaylard", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Jardim_Bot%C3%A2nico_da_Madeira_DSC_0176_(14513399060).jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged.", "title": "Jardim Botânico da Madeira DSC 0176"},
    "sci": "Acanthus mollis and A. spinosus",
    "common": "Bear's breeches",
    "kingdom": "Plants",
