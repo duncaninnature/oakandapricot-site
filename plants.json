@@ -8403,6 +8403,7 @@
   },
   {
    "slug": "heavenly-bamboo",
+   "contain": "The plain species spreads by underground runners, sending up new canes away from the original plant, and they are hard to dig out once established. This is easy to miss at the nursery. Give it a bed with a hard edge, or choose a compact selection such as 'Gulf Stream' or Obsession, which do not pose the same problem.",
    "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Nandina_domestica_kz06.jpg"},
    "sci": "Nandina domestica",
    "common": "Heavenly bamboo",
@@ -8414,32 +8415,7 @@
    "nursery": [
     "wt"
    ],
-   "cultivars": [
-    {
-     "name": "'Compacta'"
-    },
-    {
-     "name": "'Firepower'"
-    },
-    {
-     "name": "'Gulf Stream'"
-    },
-    {
-     "name": "'Harbour Dwarf'"
-    },
-    {
-     "name": "'Lemon Lime'"
-    },
-    {
-     "name": "'Moon Bay'"
-    },
-    {
-     "name": "'Nana Purpurea'"
-    },
-    {
-     "name": "Obsession™"
-    }
-   ]
+   "cultivars": [{"name": "Species type", "note": "the plain, tall form with upright canes; 6–8 ft tall; spreads by underground runners (see the note on this page)"}, {"name": "'Compacta'", "note": "semi-compact, with red foliage and berries in fall and winter; 4–5 ft tall, 3 ft wide"}, {"name": "'Firepower'", "note": "dwarf that makes no flowers or berries; lime-green new leaves, red in winter; 1–2 ft tall and wide"}, {"name": "'Gulf Stream'", "note": "compact and bushy; bronze-orange new growth and red winter color; 3–4 ft tall"}, {"name": "'Harbour Dwarf'", "note": "dense, low mound about 2 ft tall and 3 ft wide; widens slowly by underground stems"}, {"name": "'Lemon Lime'", "note": "lime-green new growth; 3–4 ft tall and wide"}, {"name": "'Moon Bay'"}, {"name": "'Nana Purpurea'", "note": "dwarf, with coarser leaves that turn red in fall and winter; about 2 ft tall and wide"}, {"name": "Obsession™", "note": "deep red new growth; 3–4 ft tall and wide"}]
   },
   {
    "slug": "tanoak",

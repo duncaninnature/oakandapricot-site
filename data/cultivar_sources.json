@@ -27,5 +27,22 @@
    "'Petite Salmon'": "Southern Nevada Water Authority; Clemson Extension",
    "'Sister Agnes'": "Clemson Extension"
   }
+ },
+ "heavenly-bamboo": {
+  "checked": "2026-12-29",
+  "notes": {
+   "'Compacta'": "Cornell Woody Plants Database",
+   "'Firepower'": "Cornell Woody Plants Database; NC State Extension",
+   "'Gulf Stream'": "Cornell Woody Plants Database; NC State Extension; RHS",
+   "'Harbour Dwarf'": "Clemson Extension; Cornell Woody Plants Database",
+   "'Lemon Lime'": "Southern Living Plant Collection comparison chart",
+   "'Nana Purpurea'": "Cornell Woody Plants Database; University of Florida",
+   "Obsession™": "Southern Living Plant Collection; retailer listings",
+   "Species type": "size from Clemson Extension (6 to 8 ft)"
+  },
+  "no_source_yet": [
+   "'Moon Bay'"
+  ],
+  "contain": "Duncan, December 29, 2026: the species type sends out runners, a real problem even nursery staff often don't know about; Gulf Stream, Obsession and the like don't pose the same problem. Clemson Extension also says the species spreads by rhizomes."
  }
 }
