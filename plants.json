@@ -13214,6 +13214,8 @@
    ],
    "compare": {
     "slug": "mondo-grass",
+    "thumbPos": [0.55, 0.5],
+    "photoCredit": {"by": "Hameltion", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Ophiopogon_japonicus_at_Coker_Arboretum.jpg"},
     "text": "Lilyturf has wider leaves, roughly a quarter to half an inch across, and showy flower spikes held up among the leaf tips. Mondo grass is lower and finer, with narrow, darker leaves about an eighth of an inch across and small flowers tucked down in the foliage; its berries are blue, where lilyturf's are black."
    }
   },
