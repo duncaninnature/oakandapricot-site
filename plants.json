@@ -22979,6 +22979,9 @@
   },
   {
    "slug": "tree-aeonium",
+   "thumbPos": [0.3, 0.5],
+   "photoCredit": {"by": "Michael Gaylard", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Palheiro_Gardens_Aeonium_(53378146148).jpg"},
+   "photoCap": "A dark-leaved form, with rosettes of near-black leaves",
    "sci": "Aeonium arboreum",
    "common": "Tree aeonium",
    "kingdom": "Plants",
