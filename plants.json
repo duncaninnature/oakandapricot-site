@@ -9164,6 +9164,9 @@
   },
   {
    "slug": "sweet-box",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "Ewen Cameron, Auckland Museum", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Sarcococca_ruscifolia_Stapf_(AM_AK331533-1).jpg"},
+   "photoCap": "Fragrant sweet box (*Sarcococca ruscifolia*), with red berries and small white flowers",
    "sci": "Sarcococca spp.",
    "common": "Sweet box",
    "kingdom": "Plants",
