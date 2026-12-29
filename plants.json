@@ -4956,6 +4956,9 @@
   },
   {
    "slug": "hopseed-bush",
+   "thumbPos": [0.38, 0.5],
+   "photoCredit": {"by": "George E. Koronaios", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Purple_Hopseed_Bush_(Dodonaea_Purpurea)_in_Athens_on_May_12,_2023.jpg"},
+   "photoCap": "The purple-leaved form, purple hopseed bush",
    "sci": "Dodonaea viscosa",
    "common": "Hopseed bush",
    "kingdom": "Plants",
