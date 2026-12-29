@@ -4247,6 +4247,7 @@
   },
   {
    "slug": "oleander",
+   "photoCredit": {"by": "Challiyan at Malayalam Wikipedia", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Nerium_oleander_pink.jpg"},
    "sci": "Nerium oleander",
    "common": "Oleander",
    "kingdom": "Plants",
@@ -4257,7 +4258,7 @@
    "sjTrees": 1200,
    "seen": true,
    "nursery": ["wt"],
-   "cultivars": [{"name": "'Cherry Ripe'"}, {"name": "'Hardy Pink'"}, {"name": "'Hardy Red'"}, {"name": "'Little Red'"}, {"name": "'Petite Pink'"}, {"name": "'Petite Salmon'"}, {"name": "'Sister Agnes'"}]
+   "cultivars": [{"name": "'Cherry Ripe'", "note": "dark cherry-red flowers; 6–12 ft tall, about 6 ft wide"}, {"name": "'Hardy Pink'", "note": "single pink to salmon-pink flowers; among the most cold hardy; 6–8 ft tall"}, {"name": "'Hardy Red'", "note": "single, deep red flowers; among the most cold hardy; to about 8 ft tall"}, {"name": "'Little Red'", "note": "dwarf, with deep red flowers; 3–6 ft tall and wide"}, {"name": "'Petite Pink'", "note": "dwarf, with light pink flowers; 3–6 ft tall and wide, held at 3–4 ft with light pruning"}, {"name": "'Petite Salmon'", "note": "dwarf, with salmon-pink flowers; 3–6 ft tall and wide, held at 3–4 ft with light pruning"}, {"name": "'Sister Agnes'", "note": "single white flowers; vigorous, 10–12 ft tall; often sold as white oleander"}]
   },
   {
    "slug": "fern-pine",
