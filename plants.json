@@ -13167,13 +13167,13 @@
   },
   {
    "slug": "lilyturf",
-   "sci": "Liriope and Ophiopogon",
-   "common": "Lilyturf and mondo grass",
+   "sci": "Liriope muscari, L. spicata and relatives",
+   "common": "Lilyturf",
    "kingdom": "Plants",
    "family": "Asparagus family (Asparagaceae)",
    "origin": "planted",
    "originText": "Planted (East Asia)",
-   "summary": "Grass-like evergreen groundcovers for shade. Lilyturf has spikes of violet flowers; mondo grass is finer and darker, down to the nearly black form.",
+   "summary": "Grass-like evergreen groundcovers for shade, with strap-shaped leaves and spikes of violet or white flowers held up among the leaf tips in late summer, followed by black berries. Big blue lilyturf stays in clumps; creeping lilyturf spreads by runners.",
    "habit": "perennial",
    "nursery": [
     "wt"
@@ -13208,7 +13208,27 @@
     },
     {
      "name": "L. spicata 'Silver Dragon'"
-    },
+    }
+   ],
+   "compare": {
+    "slug": "mondo-grass",
+    "text": "Lilyturf has wider leaves, roughly a quarter to half an inch across, and showy flower spikes held up among the leaf tips. Mondo grass is lower and finer, with narrow, darker leaves about an eighth of an inch across and small flowers tucked down in the foliage; its berries are blue, where lilyturf's are black."
+   }
+  },
+  {
+   "slug": "mondo-grass",
+   "sci": "Ophiopogon japonicus and relatives",
+   "common": "Mondo grass",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (East Asia)",
+   "summary": "A fine-leaved, grass-like evergreen groundcover for shade, lower and darker than lilyturf, with small pale flowers mostly hidden in the foliage and blue berries. It includes dwarf mondo grass, used between pavers, and the nearly black form.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
     {
      "name": "O. japonicus",
      "note": "mondo grass"
@@ -13220,7 +13240,11 @@
      "name": "O. planiscapus 'Nigrescens'",
      "note": "black mondo grass"
     }
-   ]
+   ],
+   "compare": {
+    "slug": "lilyturf",
+    "text": "Mondo grass is lower and finer, with narrow, dark leaves about an eighth of an inch across, small flowers tucked down in the foliage and blue berries. Lilyturf has wider leaves, roughly a quarter to half an inch across, showy violet or white flower spikes held up among the leaf tips, and black berries."
+   }
   },
   {
    "slug": "lithodora",
