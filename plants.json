@@ -11274,6 +11274,9 @@
   },
   {
    "slug": "fortnight-lily",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Yercaud-elango", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Dietes_bicolor-3-GRT-yercaud-salem-India.jpg"},
+   "photoCap": "*Dietes bicolor*, the pale yellow kind with dark spots",
    "sci": "Dietes iridioides, D. grandiflora and D. bicolor",
    "common": "Fortnight lilies",
    "kingdom": "Plants",
