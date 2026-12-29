@@ -10216,6 +10216,8 @@
   },
   {
    "slug": "cast-iron-plant",
+   "thumbPos": [0.5, 0.3],
+   "photoCredit": {"by": "Nino Barbieri", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Aspidistra_elatior_-_01_edit.jpg"},
    "sci": "Aspidistra elatior",
    "common": "Cast-iron plant",
    "kingdom": "Plants",
