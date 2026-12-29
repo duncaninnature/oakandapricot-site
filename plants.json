@@ -10351,6 +10351,8 @@
   },
   {
    "slug": "bougainvillea",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Forest & Kim Starr", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Starr_030418-0058_Bougainvillea_spectabilis.jpg"},
    "sci": "Bougainvillea hybrids",
    "common": "Bougainvillea",
    "kingdom": "Plants",
