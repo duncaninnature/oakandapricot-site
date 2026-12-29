@@ -5712,6 +5712,9 @@
   },
   {
    "slug": "ceanothus",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "cultivar413", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:190307_141_SD_Botanic_Gdn_-_California_Plantscapes,_Ceanothus_%27South_Coast_Blue%27_California_Lilac,_a_hybrid_of_Ceanothus_arboreus_%27Trewithen_Blue%27_and_Ceanothus_%27Frosty_Blue%27_(47343404291).jpg", "title": "Ceanothus 'South Coast Blue' California Lilac, SD Botanic Gdn"},
+   "photoCap": "'South Coast Blue', a blue-flowered hybrid",
    "sci": "Ceanothus spp. and hybrids",
    "common": "Ceanothus (California lilac)",
    "kingdom": "Plants",
