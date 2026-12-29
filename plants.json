@@ -14177,6 +14177,9 @@
   },
   {
    "slug": "new-zealand-flax",
+   "thumbPos": [0.5, 0.55],
+   "photoCredit": {"by": "Katherine Wagner-Reiss", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Phormium_%27Pink_Stripe%27.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
+   "photoCap": "'Pink Stripe', a bronze-leaved selection with pink leaf edges",
    "sci": "Phormium tenax, P. cookianum and hybrids",
    "common": "New Zealand flax",
    "kingdom": "Plants",
