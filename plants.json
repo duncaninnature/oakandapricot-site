@@ -10155,21 +10155,18 @@
   },
   {
    "slug": "asparagus-fern",
-   "sci": "Asparagus densiflorus and relatives",
-   "common": "Asparagus ferns",
+   "sci": "Asparagus densiflorus 'Sprengeri' and relatives",
+   "common": "Asparagus fern",
    "kingdom": "Plants",
    "family": "Asparagus family (Asparagaceae)",
    "origin": "planted",
    "originText": "Planted (southern Africa)",
-   "summary": "Feathery, arching evergreens that are lilies' relatives, not ferns, grown in pots and shady beds. The red berries are toxic and spread by birds.",
+   "summary": "The typical asparagus fern: a loose, feathery evergreen with long, arching and trailing stems, grown in pots, hanging baskets and shady beds. It is a relative of lilies, not a fern. The red berries are toxic and spread by birds.",
    "habit": "perennial",
    "nursery": [
     "wt"
    ],
    "cultivars": [
-    {
-     "name": "A. densiflorus 'Myers'"
-    },
     {
      "name": "A. densiflorus 'Sprengeri'"
     },
@@ -10179,7 +10176,34 @@
     {
      "name": "A. setaceus"
     }
-   ]
+   ],
+   "compare": {
+    "slug": "foxtail-fern",
+    "text": "Asparagus fern is loose and feathery, with long stems that arch and trail. Foxtail fern holds its stems upright in dense, tapered plumes like bottle brushes or fox tails, and stays in a tidier clump."
+   }
+  },
+  {
+   "slug": "foxtail-fern",
+   "sci": "Asparagus densiflorus 'Myers'",
+   "common": "Foxtail fern",
+   "kingdom": "Plants",
+   "family": "Asparagus family (Asparagaceae)",
+   "origin": "planted",
+   "originText": "Planted (southern Africa)",
+   "summary": "An evergreen with stiff, upright stems packed with short, soft needles into dense, tapered plumes like fox tails. It forms a tidy clump for pots and beds in sun or part shade. Like asparagus fern it is a relative of lilies, not a fern, and its red berries are toxic.",
+   "habit": "perennial",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "A. densiflorus 'Myers'"
+    }
+   ],
+   "compare": {
+    "slug": "asparagus-fern",
+    "text": "Foxtail fern holds its stems upright in dense, tapered plumes like fox tails and stays in a tidy clump. Asparagus fern is loose and feathery, with long stems that arch and trail, and it spreads more."
+   }
   },
   {
    "slug": "cast-iron-plant",
