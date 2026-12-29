@@ -99,6 +99,15 @@
       border:2px solid var(--oak); background:var(--card); color:var(--oak); cursor:pointer; }
     .filter button[aria-pressed="true"] { background:var(--oak); color:#fff; }
     details.plant.hide { display:none; }
+    details.first { margin:0 0 1rem; border:2px solid #a3261d; border-radius:12px; background:#fdf1ef; color:#5c1510; }
+    details.first summary { list-style:none; cursor:pointer; padding:0.8rem 1rem; display:flex; flex-direction:column; gap:0.2rem; min-height:44px; }
+    details.first summary::-webkit-details-marker { display:none; }
+    details.first .ft { font-weight:800; font-size:1.1rem; color:#a3261d; text-transform:uppercase; letter-spacing:0.03em; }
+    details.first .ft::after { content:" (tap to open)"; font-weight:600; font-size:0.85rem; text-transform:none; letter-spacing:0; }
+    details.first[open] .ft::after { content:" (tap to close)"; }
+    details.first ul { margin:0; padding:0 1rem 1rem 2.1rem; }
+    details.first li { margin:0.5rem 0; }
+    details.first a { color:#a3261d; font-weight:700; }
     .vh { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }
     .seek { display:flex; gap:8px; margin:0 0 0.75rem; }
     .seek input { flex:1; min-width:0; min-height:48px; padding:0 14px; border-radius:12px; border:1.5px solid var(--muted); background:#fff; color:inherit; font:inherit; font-size:16px; }
@@ -118,6 +127,18 @@
       <h1>Wild Edibles</h1>
     </header>
     <p class="lede">The native, naturalized and invasive edible and tea plants of Santa Clara County, from the valley floor to the hills: what grows here on its own. Each section lists what is in season now first, then what comes next. Tap a plant to see its origin, habitat, uses and safe preparation.</p>
+    <details class="first" id="first">
+      <summary><span class="ft">Read this first</span><span class="fs">For education only. Eating wild plants is at your own risk, and picking them is banned on most public land here.</span></summary>
+      <ul>
+        <li><b>For education only.</b> This page describes plants and how people have used them. It is not advice to eat anything. Eating a wild plant is at your own risk, and Oak &amp; Apricot is not responsible for what you pick or eat.</li>
+        <li><b>Know the plant for certain.</b> Several plants here have poisonous lookalikes, and a mistake can kill. Never eat a plant unless you have identified it with certainty, in hand, by more than one feature. A photo, an app or this page is not enough on its own. Learn from someone experienced, and read <a href="#safety">Safety and lookalikes</a>.</li>
+        <li><b>Do not pick on public land.</b> Collecting plants is banned in Santa Clara County Parks, Midpen open space preserves and San José city parks, and it is restricted in state parks and on most other public land. Taking plants from land you do not own without the owner’s permission can also break state law. Forage in your own yard, or on private land with the owner’s permission, and check the rules for the place you are in.</li>
+        <li><b>Harvest responsibly.</b> Wild plants feed birds, pollinators and other wildlife, and they seed next year’s stand. Take only what you will use and only a small share of any native stand, never the whole plant when leaves or fruit will do. Leave rare plants alone. Invasive plants can be taken freely, but bag their seeds so you do not spread them.</li>
+        <li><b>Pick from clean ground.</b> Avoid roadsides, rail lines, sprayed lawns, old orchards and polluted creeks, where herbicides, lead, arsenic and runoff collect. Wash everything.</li>
+        <li><b>Your body may react differently.</b> Anyone can be allergic to a new food, so try a small amount first. Many plants here are safe only when prepared as described. The tea and remedy uses are traditional uses, not medical advice. Children, anyone pregnant or nursing, and anyone with a health condition or taking medication should check with a doctor first.</li>
+        <li><b>If someone may have eaten a poisonous plant,</b> call Poison Control at 1-800-222-1222 right away, or 911 if they collapse or have trouble breathing.</li>
+      </ul>
+    </details>
     <div class="seek"><label for="seek" class="vh">Find an edible plant by name</label><input type="search" id="seek" placeholder="Find a plant by name" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search"><button type="button" id="seekX" hidden aria-label="Clear the search">Clear</button></div>
     <p id="seekSum" aria-live="polite" hidden></p>
     <div class="filter" role="group" aria-label="Filter by origin">
@@ -373,7 +394,7 @@
     </section>
     <section id="fruits">
       <h2>Fruits <span class="count">19</span></h2>
-      <p class="intro">Native berries and fruits that have gone wild. The natives ripen through the dry season; figs, olives, cherry plums and blackberries that escaped from orchards and gardens now fruit along creeks and roadsides. Pick on public strips or with the owner’s permission, away from heavy traffic.</p>
+      <p class="intro">Native berries and fruits that have gone wild. The natives ripen through the dry season; figs, olives, cherry plums and blackberries that escaped from orchards and gardens now fruit along creeks and roadsides. Pick only on your own land or with the owner’s permission, away from heavy traffic.</p>
       <details class="plant" id="california-blackberry" data-months="5,6,7">
         <summary><span class="name">California blackberry</span><span class="season">May–Jul<span class="now">In season</span></span></summary>
         <div class="body">
