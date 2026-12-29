@@ -9739,6 +9739,9 @@
   },
   {
    "slug": "kangaroo-paw",
+   "thumbPos": [0.5, 0.09],
+   "photoCredit": {"by": "Forest & Kim Starr", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Starr-200513-7676-Anigozanthos_flavidus-flowering_habit-Mololo_Farms_Kula-Maui_(50336336492).jpg", "changes": "Cropped in and scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged.", "title": "Anigozanthos flavidus, flowering habit, Mololo Farms, Kula, Maui"},
+   "photoCap": "Tall kangaroo paw (*Anigozanthos flavidus*), a yellow-flowered plant",
    "sci": "Anigozanthos hybrids",
    "common": "Kangaroo paw",
    "kingdom": "Plants",
