@@ -7794,6 +7794,8 @@
   },
   {
    "slug": "japanese-aralia",
+   "thumbPos": [0.5, 0.15],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Fatsia_japonica_kz11.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Fatsia japonica",
    "common": "Japanese aralia",
    "kingdom": "Plants",
