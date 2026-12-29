@@ -5413,6 +5413,7 @@
   },
   {
    "slug": "kohuhu",
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Pittosporum_tenuifolium_kz10.jpg"},
    "sci": "Pittosporum tenuifolium",
    "common": "Kohuhu",
    "kingdom": "Plants",
@@ -5423,7 +5424,7 @@
    "sjTrees": 30,
    "seen": true,
    "nursery": ["sw", "wt"],
-   "cultivars": [{"name": "'Marjorie Channon'", "note": "gray-green leaves edged in cream"}, {"name": "'Elfin'"}, {"name": "'Gold Star'"}, {"name": "'Golf Ball'"}, {"name": "'Harley Botanica'"}, {"name": "'Oliver Twist'"}, {"name": "'Silver Magic'"}, {"name": "'Silver Sheen'"}, {"name": "'Wrinkled Blue'"}, {"name": "Beach Ball™"}, {"name": "Pirouette™"}]
+   "cultivars": [{"name": "'Marjorie Channon'", "note": "olive-green leaves edged in cream on black stems; 8–12 ft tall, 6–8 ft wide"}, {"name": "'Elfin'", "note": "dwarf, with a tight, rounded habit; for low hedges and edging"}, {"name": "'Gold Star'", "note": "compact, with green leaves marked gold at the center; 5–8 ft tall, 3–5 ft wide"}, {"name": "'Golf Ball'", "note": "dense, naturally rounded mound of bright green leaves that rarely needs pruning; 3–4 ft tall and wide"}, {"name": "'Harley Botanica'"}, {"name": "'Oliver Twist'", "note": "upright, with pale silvery-green, twisted leaves on thin black stems"}, {"name": "'Silver Magic'", "note": "variegated leaves; 6–8 ft tall, 4–6 ft wide"}, {"name": "'Silver Sheen'", "note": "fast, airy screen with small silvery leaves on dark stems; 12 ft or more tall"}, {"name": "'Wrinkled Blue'", "note": "upright and tidy, with small silvery-blue, wavy-edged leaves on black stems; shears well as a hedge"}, {"name": "Beach Ball™", "note": "compact, dense and naturally rounded; about 4 ft tall and wide"}, {"name": "Pirouette™"}]
   },
   {
    "slug": "shore-pine",
