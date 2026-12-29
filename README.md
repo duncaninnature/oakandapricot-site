@@ -181,3 +181,7 @@ Both added when Duncan sent photos. Bog sage (*Salvia uliginosa*) moved out of t
 ## No nursery-pot photos (December 24, 2026)
 
 Duncan decided photos of plants in nursery pots, packs or flats are not right for the site. Removed: feverfew, African daisy (Arctotis), conebush, grevillea, calendula (2), edging lobelia, stock, pansies (2) and the sweet alyssum flat; those pages show "Photo to come" again, except sweet alyssum, whose in-ground photo is now its main photo. Their `"photoCap"` lines came out with them. Don't add a photo of a plant in a nursery container to a public page; a plant growing in the ground or a garden bed is what he wants. The same goes for the private workspace, which is kept consistent with the site: the five nursery-pot cultivar photos (golden feverfew, purple Arctotis, Ebony conebush, Coastal Gem grevillea, Crystal Palace lobelia) came out of `_workspace/cultivars/` and the workspace's own photo files, and those records plus calendula, pansies and stock have `photo` off there.
+
+## Card photos: close-ups over distant trees (December 28, 2026)
+
+Many trees look alike from far away, so Duncan is changing card photos (`photo.jpg`) to ones that show what sets the species apart, such as leaves, fruit or bark. The whole-tree view moves to the gallery. This replaces the December 22 rule that the card is the clearest whole-tree view. First one: American sweetgum. He picks which photo; don't change others without asking.
