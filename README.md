@@ -217,3 +217,5 @@ Duncan found the page frustrating: it looked like a form, but tapping an idea bu
 ## Build a Plant Palette (December 28, 2026)
 
 Later the same evening Duncan renamed Garden Ideas to Build a Plant Palette. The address is still `/palette/`. The homepage button, the page's title and heading, and the species-page card ("Build a palette with it") use the new name. Sections above that say Plan a Garden or Garden Ideas mean this page.
+
+Homepage button order from December 28, 2026 (Duncan): Species List, Build a Plant Palette, Seasonal Wildflowers, Wild Edibles, Identify a Tree, Research. He named the first four and Research; Identify a Tree was placed before Research.
