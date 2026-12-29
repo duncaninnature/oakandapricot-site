@@ -6118,9 +6118,10 @@
   },
   {
    "slug": "lily-of-the-valley-shrub",
-   "thumbPos": [0.42, 0.5],
-   "photoCredit": {"by": "David J. Stang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Pieris_japonica_Variegata_3zz.jpg"},
-   "photoCap": "'Variegata', with white-edged leaves, in bud",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Agnieszka Kwiecień, Nova", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Pieris_japonica_%27Katsura%27_Pieris_japo%C5%84ski_2019-04-06_01.jpg", "title": "Pieris japonica 'Katsura' Pieris japoński 2019-04-06 01"},
+   "photoCredits": {"photo-2.jpg": {"by": "David J. Stang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Pieris_japonica_Variegata_3zz.jpg"}},
+   "photoCap": "'Katsura', with hanging clusters of pink and white bells. Photo 2: 'Variegata', with white-edged leaves, in bud.",
    "sci": "Pieris japonica",
    "common": "Lily-of-the-valley shrub",
    "kingdom": "Plants",
