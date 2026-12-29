@@ -5086,6 +5086,8 @@
   },
   {
    "slug": "yew-pine",
+   "thumbPos": [0.5, 0.28],
+   "photoCredit": {"by": "S.G.S.", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Podocarpus_macrophyllus_IMG_1108.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Podocarpus macrophyllus",
    "common": "Yew pine",
    "kingdom": "Plants",
@@ -5096,7 +5098,7 @@
    "sjTrees": 67,
    "seen": true,
    "nursery": ["wt"],
-   "cultivars": [{"name": "'Maki'"}]
+   "cultivars": [{"name": "'Maki'", "note": "shrubby yew pine: slower, denser and more shrub-like, with smaller leaves on upright branches; 8–10 ft tall, 3–5 ft wide, taller with age"}]
   },
   {
    "slug": "pecan",
