@@ -23867,6 +23867,8 @@
   },
   {
    "slug": "cymbidium-orchids",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "Maja Dumat", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Cymbidium_hybrid_-_Botanischer_Garten_TU_Dresden,_April_2009_-_1.jpg"},
    "sci": "Cymbidium hybrids",
    "common": "Cymbidium orchids",
    "kingdom": "Plants",
