@@ -6268,6 +6268,8 @@
   },
   {
    "slug": "sasanqua-camellia",
+   "thumbPos": [0.52, 0.5],
+   "photoCredit": {"by": "geologyistheway (Samuele Papeschi)", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:%E8%8C%B6%E6%A2%85%EF%BC%88Camellia_sasanqua%EF%BC%89.jpg"},
    "sci": "Camellia sasanqua",
    "common": "Sasanqua camellia",
    "kingdom": "Plants",
