@@ -14961,6 +14961,9 @@
   },
   {
    "slug": "lavender-cotton",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Santolina_rosmarinifolia_kz01.jpg"},
+   "photoCap": "Green santolina (*Santolina rosmarinifolia*)",
    "sci": "Santolina chamaecyparissus and S. rosmarinifolia",
    "common": "Lavender cotton",
    "kingdom": "Plants",
