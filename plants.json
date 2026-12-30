@@ -2657,6 +2657,8 @@
   },
   {
    "slug": "pomegranate",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "H. Zell", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Punica_granatum_004.JPG"},
    "sci": "Punica granatum",
    "common": "Pomegranate",
    "kingdom": "Plants",
