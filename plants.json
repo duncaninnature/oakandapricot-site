@@ -6548,6 +6548,9 @@
   },
   {
    "slug": "flowering-maple",
+   "thumbPos": [0.95, 0.5],
+   "photoCredit": {"by": "Rhododendrites", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Abutilon_Biltmore_Ballgown_(80891).jpg"},
+   "photoCap": "'Biltmore Ballgown'",
    "sci": "Abutilon hybrids",
    "common": "Flowering maple",
    "kingdom": "Plants",
