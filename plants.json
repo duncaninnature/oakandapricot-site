@@ -11506,6 +11506,9 @@
   },
   {
    "slug": "dichondra",
+   "thumbPos": [0.47, 0.5],
+   "photoCredit": {"by": "David J. Stang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Dichondra_argentea_Silver_Falls_0zz.jpg"},
+   "photoCap": "Silver dichondra (*Dichondra argentea*) trailing from a hanging basket",
    "sci": "Dichondra argentea and D. sericea",
    "common": "Dichondra",
    "kingdom": "Plants",
