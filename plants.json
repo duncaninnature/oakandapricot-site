@@ -15293,6 +15293,9 @@
   },
   {
    "slug": "thyme",
+   "thumbPos": [0.5, 0.4],
+   "photoCredit": {"by": "Magnus Manske", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Thymus_x_citriodorus_%27Lemon_Thyme%27_(Labiatae)_plant.JPG", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged.", "title": "Thymus x citriodorus 'Lemon Thyme' (Labiatae) plant"},
+   "photoCap": "Lemon thyme (*Thymus* ×*citriodorus*)",
    "sci": "Thymus species and hybrids",
    "common": "Thymes",
    "kingdom": "Plants",
