@@ -14444,6 +14444,8 @@
   },
   {
    "slug": "russian-sage",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "Jennifer Petrie", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Russian_Sage_at_Lauderdale_Gardens_Dunbar_-_geograph.org.uk_-_6933350.jpg", "title": "Russian Sage at Lauderdale Gardens Dunbar"},
    "sci": "Salvia yangii",
    "common": "Russian sage",
    "kingdom": "Plants",
