@@ -7923,6 +7923,8 @@
   },
   {
    "slug": "hebe",
+   "thumbPos": [0.3, 0.5],
+   "photoCredit": {"by": "Akos Kokai", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Hebe_flowers_(6709071369).jpg"},
    "sci": "Veronica spp. and hybrids (Hebe)",
    "common": "Hebe",
    "kingdom": "Plants",
