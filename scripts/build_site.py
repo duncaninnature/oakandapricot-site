@@ -175,7 +175,7 @@ def page(title, desc, body, extra_css=""):
 <body>
   <div class="wrap">
 {body}
-    <footer><a href="/">Oak &amp; Apricot</a> · A local botanical resource for Santa Clara County · <a href="/credits/">Photo credits</a></footer>
+    <footer><a href="/">Oak &amp; Apricot</a> · A local botanical resource for Santa Clara County · <a href="/about/">About</a> · <a href="/credits/">Photo credits</a></footer>
   </div>
 </body>
 </html>
@@ -932,6 +932,49 @@ for p in sorted(pages, key=lambda p: p["common"].lower()):
     .credits .cpl { font-weight:700; }
     .credits .cch { color:var(--muted); font-size:0.92rem; }
     .crumb { font-size:0.95rem; }
+"""))
+
+# ---- About page: who makes the site (Duncan, December 29, 2026). He approved this text in chat; change the wording only with him.
+(root / "about").mkdir(exist_ok=True)
+(root / "about" / "index.html").write_text(page("About | Oak & Apricot",
+    "About Oak & Apricot and Duncan Keller, who makes it: a local plant guide and garden design for the Santa Clara Valley.",
+    """    <p class="crumb"><a href="/">Oak &amp; Apricot</a></p>
+    <h1>About</h1>
+    <h2>The oak and the apricot</h2>
+    <p>Two trees tell the story of the Santa Clara Valley. Before the orchards, the valley floor was oak savanna: grassland dotted with great valley oaks. Then came the Valley of Heart's Delight, when stone fruit orchards covered the valley and the apricot became one of its signature crops. Oak &amp; Apricot is named for both, the valley as it was first and the valley as it was farmed.</p>
+    <h2>Who makes it</h2>
+    <div class="who">
+    <img class="headshot" src="/images/duncan-keller.jpg" alt="Duncan Keller" width="900" height="1200" />
+    <p>Oak &amp; Apricot is made by Duncan Keller. I'm a homegrown Santa Clara County resident, and I've spent my working life around plants in this valley.</p>
+    <p>By day I work as a consulting arborist. Oak &amp; Apricot is my own side venture, separate from that job: a local plant guide, and garden design and planting advice for home gardens. I don't offer arborist services through Oak &amp; Apricot.</p>
+    </div>
+    <h2>Qualifications</h2>
+    <ul>
+      <li>ISA Certified Arborist, WE-15539A</li>
+      <li>ISA Tree Risk Assessment Qualification</li>
+      <li>ISA Certified Urban Forest Professional</li>
+      <li>MS in Environmental Studies, with agricultural research at Martial Cottle Park</li>
+    </ul>
+    <h2>Martial Cottle Park</h2>
+    <p>Martial Cottle Park, a working farm preserved in the middle of San José, is where much of this comes together for me. My graduate research was there, and I've kept coming back as a volunteer:</p>
+    <ul>
+      <li>helping Our City Forest water trees in the arboretum</li>
+      <li>maintaining the crop education signs</li>
+      <li>mapping the park's regulatory signs into an inventory for the ranger</li>
+      <li>inventorying the plants in the pollinator hedgerow and where each one grows</li>
+      <li>leading a pollinator walk at a park event</li>
+    </ul>
+    <h2>Background</h2>
+    <p>From 2020 to 2025 I worked in fine gardening and at a retail nursery, finishing my master's degree during the first half of that time. I also study tree canopy in San José's neighborhoods.</p>
+    <h2>Outside of work</h2>
+    <p>Away from work I like to be outdoors, hiking close to home and studying the local wildlife. When the season is right I sometimes travel up the coast to wander through stands of redwood, tanoak and Douglas fir, foraging for edible wild mushrooms. At home I do some light gardening, lately leaning toward drought-tolerant, low-maintenance natives.</p>
+    <h2>Contact</h2>
+    <p><a href="mailto:duncan@oakandapricot.com">duncan@oakandapricot.com</a></p>
+""", """
+    .crumb { font-size:0.95rem; }
+    .headshot { float:right; width:min(38%, 230px); height:auto; margin:0.2rem 0 0.8rem 1.1rem; border-radius:12px; }
+    .who { display:flow-root; }
+    @media (max-width:480px) { .headshot { float:none; display:block; width:min(70%, 260px); margin:0.4rem 0 1rem; } }
 """))
 pt = palp.read_text()
 pt = re.sub(r"/\*PAL\*/.*?/\*END PAL\*/", lambda m: "/*PAL*/" + json.dumps(pal_rows, ensure_ascii=False, separators=(",", ":")) + "/*END PAL*/", pt, flags=re.S)
