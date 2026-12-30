@@ -19870,6 +19870,8 @@
   },
   {
    "slug": "common-snowberry",
+   "thumbPos": [0.65, 0.5],
+   "photoCredit": {"by": "korina.info", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Korina_2011-10-09_Symphoricarpos_albus.jpg"},
    "sci": "Symphoricarpos albus",
    "common": "Common snowberry",
    "kingdom": "Plants",
