@@ -6503,6 +6503,9 @@
   },
   {
    "slug": "conebush",
+   "thumbPos": [0.5, 0.15],
+   "photoCredit": {"by": "Tortie tude", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Leucadendron_salignum_%C3%97_laureolum_%27rising_sun%27.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
+   "photoCap": "'Rising Sun'",
    "sci": "Leucadendron spp. and hybrids",
    "common": "Conebush",
    "kingdom": "Plants",
