@@ -23520,6 +23520,8 @@
   },
   {
    "slug": "spider-plant",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Stephanie cheks", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Chlorophytum_comosum_(_spider_grass).jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Chlorophytum comosum",
    "common": "Spider plant",
    "kingdom": "Plants",
