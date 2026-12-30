@@ -4279,6 +4279,8 @@
   },
   {
    "slug": "fern-pine",
+   "thumbPos": [0.5, 0.6],
+   "photoCredit": {"by": "Forest & Kim Starr", "license": "CC BY 3.0 US", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Starr-110330-3705-Afrocarpus_falcatus-habit-Garden_of_Eden_Keanae-Maui_(24712991679).jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Afrocarpus falcatus",
    "common": "Fern pine",
    "kingdom": "Plants",
