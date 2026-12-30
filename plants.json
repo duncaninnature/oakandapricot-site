@@ -11937,6 +11937,8 @@
   },
   {
    "slug": "leopard-plant",
+   "thumbPos": [0.15, 0.5],
+   "photoCredit": {"by": "Pequod76", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Farfugium_japonicum_in_fiore_a_dicembre.jpg"},
    "sci": "Farfugium japonicum",
    "common": "Leopard plant",
    "kingdom": "Plants",
