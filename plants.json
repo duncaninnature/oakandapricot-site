@@ -12248,6 +12248,9 @@
   },
   {
    "slug": "sweet-woodruff",
+   "thumbPos": [0.45, 0.6],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Galium_odoratum_kz09.jpg"},
+   "photoCap": "Growing wild in a beech forest in Poland",
    "sci": "Galium odoratum",
    "common": "Sweet woodruff",
    "kingdom": "Plants",
