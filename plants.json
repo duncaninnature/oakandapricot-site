@@ -23368,6 +23368,8 @@
   },
   {
    "slug": "blue-passionflower",
+   "thumbPos": [1.0, 0.5],
+   "photoCredit": {"by": "Franz van Duns", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Passiflora_caerulea_-_two_flowers_2019-06-27.jpg"},
    "sci": "Passiflora caerulea",
    "common": "Blue passionflower",
    "kingdom": "Plants",
