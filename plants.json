@@ -23696,6 +23696,9 @@
   },
   {
    "slug": "blue-chalksticks",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "Krzysztof Golik", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Senecio_serpens_04.jpg"},
+   "photoCap": "*Senecio serpens* (also called *Curio repens*)",
    "sci": "Curio talinoides",
    "common": "Blue chalksticks",
    "kingdom": "Plants",
