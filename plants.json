@@ -12851,6 +12851,8 @@
   },
   {
    "slug": "hosta",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "ИринаЯ", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:%D0%A5%D0%BE%D1%81%D1%82%D0%B0_(%D0%A1%D0%B0%D1%80%D0%B0%D1%82%D0%BE%D0%B2)_2026-06-12_15-32-45.jpg"},
    "sci": "Hosta hybrids",
    "common": "Hosta",
    "kingdom": "Plants",
