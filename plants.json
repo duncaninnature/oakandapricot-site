@@ -10059,6 +10059,8 @@
   },
   {
    "slug": "marguerite",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Mickaël Schauli", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:PN_-_Argyranthemum_frutescens_(L.)_Sch.Bip._-_Anthemis_-_3_-_par_Mickael_Schauli.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged.", "title": "Argyranthemum frutescens (L.) Sch.Bip. - Anthemis - 3"},
    "sci": "Argyranthemum frutescens",
    "common": "Marguerite daisy",
    "kingdom": "Plants",
