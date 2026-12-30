@@ -10485,6 +10485,8 @@
   },
   {
    "slug": "astilbe",
+   "thumbPos": [0.5, 0.45],
+   "photoCredit": {"by": "小石川人晃", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Astilbe_%27Washington%27_(at_Tsukuba_botanical_garden).jpg"},
    "sci": "Astilbe hybrids",
    "common": "Astilbe",
    "kingdom": "Plants",
