@@ -7412,6 +7412,9 @@
   },
   {
    "slug": "mirror-plant",
+   "thumbPos": [0.4, 0.5],
+   "photoCredit": {"by": "Meganesia", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Comprosmatequila.jpg"},
+   "photoCap": "'Tequila Sunrise'",
    "sci": "Coprosma spp. and hybrids",
    "common": "Mirror plant",
    "kingdom": "Plants",
