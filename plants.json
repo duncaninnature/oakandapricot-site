@@ -11675,6 +11675,8 @@
   },
   {
    "slug": "pride-of-madeira",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Almerides", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Echium_candicans_Pico_do_Arieiro.jpg"},
    "sci": "Echium candicans",
    "common": "Pride of Madeira",
    "kingdom": "Plants",
