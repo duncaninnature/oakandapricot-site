@@ -15579,6 +15579,8 @@
   },
   {
    "slug": "creeping-fig",
+   "thumbPos": [0.4, 0.5],
+   "photoCredit": {"by": "Primejyothi", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:FicusPumila_7172.JPG"},
    "sci": "Ficus pumila",
    "common": "Creeping fig",
    "kingdom": "Plants",
