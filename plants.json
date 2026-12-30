@@ -9422,6 +9422,9 @@
   },
   {
    "slug": "evergreen-huckleberry",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Awinch1001", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Vaccinium_ovatum_Huckleberry_Preserve_01.jpg"},
+   "photoCap": "Growing wild at Huckleberry Preserve in Oakland",
    "sci": "Vaccinium ovatum",
    "common": "Evergreen huckleberry",
    "kingdom": "Plants",
