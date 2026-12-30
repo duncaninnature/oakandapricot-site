@@ -967,7 +967,7 @@ for p in sorted(pages, key=lambda p: p["common"].lower()):
     <h2>Background</h2>
     <p>From 2020 to 2025 I worked in fine gardening and at a retail nursery, finishing my master's degree during the first half of that time. I also study tree canopy in San José's neighborhoods.</p>
     <h2>Outside of work</h2>
-    <p>Away from work I like to be outdoors, hiking close to home and studying the local wildlife. When the season is right I sometimes travel up the coast to wander through stands of redwood, tanoak and Douglas fir, foraging for edible wild mushrooms. At home I do some light gardening, lately leaning toward drought-tolerant, low-maintenance natives.</p>
+    <p>Away from work I like to be outdoors, hiking close to home and studying the local wildlife. A couple of times a year I take friends and family up the coast on mushroom forays, wandering through stands of redwood, tanoak and Douglas fir. At home I do some light gardening, lately leaning toward drought-tolerant, low-maintenance natives.</p>
     <h2>Contact</h2>
     <p><a href="mailto:duncan@oakandapricot.com">duncan@oakandapricot.com</a></p>
 """, """
