@@ -10881,6 +10881,9 @@
   },
   {
    "slug": "garden-sedges",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "David J. Stang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Carex_hachijoensis_Evergold_0zz.jpg"},
+   "photoCap": "'Evergold'",
    "sci": "Carex testacea, C. oshimensis and relatives",
    "common": "Garden sedges",
    "kingdom": "Plants",
