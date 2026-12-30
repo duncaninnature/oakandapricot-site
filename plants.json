@@ -6353,6 +6353,9 @@
   },
   {
    "slug": "oakleaf-hydrangea",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "Qwertygiy", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Oakleaf_hydrangea,_Piedmont_Park.jpg"},
+   "photoCap": "Midsummer, with the flower heads fading to pink and tan",
    "sci": "Hydrangea quercifolia",
    "common": "Oakleaf hydrangea",
    "kingdom": "Plants",
