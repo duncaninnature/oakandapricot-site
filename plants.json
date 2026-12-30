@@ -5235,6 +5235,9 @@
   },
   {
    "slug": "sago-palm",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "Paul Harrison", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Sago_Palm_Cycas_revoluta_female_seeding_center.jpg"},
+   "photoCap": "A female plant, with the seed-bearing cone at the center of the crown",
    "sci": "Cycas revoluta",
    "common": "Sago palm",
    "kingdom": "Plants",
