@@ -14336,6 +14336,8 @@
   },
   {
    "slug": "garden-penstemons",
+   "thumbPos": [0.45, 0.1],
+   "photoCredit": {"by": "peganum", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Penstemon_Woodpecker_-_Flickr_-_peganum.jpg", "title": "Penstemon Woodpecker"},
    "sci": "Penstemon hybrids and species",
    "common": "Garden penstemons",
    "kingdom": "Plants",
