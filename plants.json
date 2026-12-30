@@ -11765,6 +11765,7 @@
   },
   {
    "slug": "horsetail",
+   "photoCredit": {"by": "Diego Delso, delso.photo", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Equiseto_de_invierno_(Equisetum_hyemale),_jard%C3%ADn_bot%C3%A1nico_alpino-%C3%A1rtico,_Troms%C3%B8,_Noruega,_2019-09-04,_DD_81.jpg", "changes": "Shown unchanged. The small card image is a reduced copy, of which the card shows the middle square."},
    "sci": "Equisetum hyemale",
    "common": "Scouring rush",
    "kingdom": "Plants",
@@ -11772,7 +11773,7 @@
    "origin": "native",
    "originText": "Native",
    "summary": "Jointed, hollow, dark green stems with no evident leaves, from a lineage older than flowering plants. It is native along streams and sold for modern planters, where it must be contained.",
-   "contain": "Spreads by deep underground stems that travel under edging and resprout from broken pieces. Keep it in a pot or a lined planter, not in open ground.",
+   "contain": "Spreads by deep underground stems that travel under edging and resprout from broken pieces. Keep it in a pot or a lined planter, not in open ground. It can also escape a planting, coming up in neighboring beds and yards and moving along drains and creek edges, so keep it away from open land and never dump trimmings or roots.",
    "habit": "perennial",
    "nursery": [
     "wt"
