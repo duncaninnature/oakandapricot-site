@@ -15638,6 +15638,8 @@
   },
   {
    "slug": "potato-vine",
+   "thumbPos": [0.25, 0.5],
+   "photoCredit": {"by": "Agnieszka Kwiecień, Nova", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Solanum_laxum_Psianka_ja%C5%9Bminowa_2020-07-31_01.jpg"},
    "sci": "Solanum laxum",
    "common": "Potato vine",
    "kingdom": "Plants",
