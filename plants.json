@@ -5552,6 +5552,8 @@
   },
   {
    "slug": "giant-yucca",
+   "thumbPos": [0.5, 0.05],
+   "photoCredit": {"by": "Forest & Kim Starr", "license": "CC BY 3.0 US", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Starr-120522-6196-Yucca_elephantipes-habit-Iao_Tropical_Gardens_of_Maui-Maui_(25143308375).jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged.", "title": "Yucca elephantipes habit, Iao Tropical Gardens of Maui, Maui"},
    "sci": "Yucca gigantea",
    "common": "Giant yucca",
    "kingdom": "Plants",
