@@ -11906,6 +11906,9 @@
   },
   {
    "slug": "garden-euphorbias",
+   "thumbPos": [0.3, 0.5],
+   "photoCredit": {"by": "Flocci Nivis", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:20260411_Euphorbia_characias_01.jpg", "title": "Euphorbia characias 01"},
+   "photoCap": "Mediterranean spurge (*Euphorbia characias*)",
    "sci": "Euphorbia characias and relatives",
    "common": "Garden spurges",
    "kingdom": "Plants",
