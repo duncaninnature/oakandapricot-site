@@ -14218,6 +14218,9 @@
   },
   {
    "slug": "boston-ivy",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Cbaile19", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Boston_ivy_on_a_stone_wall,_South_Side,_2022-10-29,_01.jpg"},
+   "photoCap": "Fall color",
    "sci": "Parthenocissus tricuspidata",
    "common": "Boston ivy",
    "kingdom": "Plants",
