@@ -7098,6 +7098,8 @@
   },
   {
    "slug": "yesterday-today-and-tomorrow",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Yercaud-elango", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Brunfelsia_pauciflora-2-bsi-yercaud-salem-India.jpg"},
    "sci": "Brunfelsia pauciflora",
    "common": "Yesterday-today-and-tomorrow",
    "kingdom": "Plants",
