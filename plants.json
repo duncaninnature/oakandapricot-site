@@ -8605,6 +8605,9 @@
   },
   {
    "slug": "osmanthus",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "A16898", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Osmanthus_fragrans_Db100016.JPG"},
+   "photoCap": "Sweet olive (*Osmanthus fragrans*)",
    "sci": "Osmanthus spp.",
    "common": "Osmanthus",
    "kingdom": "Plants",
