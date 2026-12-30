@@ -6533,6 +6533,8 @@
   },
   {
    "slug": "butterfly-bush",
+   "thumbPos": [0.55, 0.4],
+   "photoCredit": {"by": "IKAl", "license": "CC BY-SA 2.5", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:BuddlejaDavidiiStrauch.jpg"},
    "sci": "Buddleja davidii",
    "common": "Butterfly bush",
    "kingdom": "Plants",
