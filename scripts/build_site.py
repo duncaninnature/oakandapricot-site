@@ -955,6 +955,8 @@ for p in sorted(pages, key=lambda p: p["common"].lower()):
       <li>ISA Certified Urban Forest Professional</li>
       <li>MS in Environmental Studies, with agricultural research at Martial Cottle Park</li>
     </ul>
+    <h2>Background</h2>
+    <p>From 2020 to 2025 I worked in fine gardening and at a retail nursery, finishing my master's degree during the first half of that time. In the summer of 2025 I visited more than 1,300 street trees in South San José to study new planting survival and replacement species decisions.</p>
     <h2>Martial Cottle Park</h2>
     <p>Martial Cottle Park, a working farm preserved in the middle of San José, is where much of this comes together for me. My graduate research was there, and I've kept coming back as a volunteer:</p>
     <ul>
@@ -964,8 +966,6 @@ for p in sorted(pages, key=lambda p: p["common"].lower()):
       <li>inventorying the plants in the pollinator hedgerow and where each one grows</li>
       <li>leading a pollinator walk at a park event</li>
     </ul>
-    <h2>Background</h2>
-    <p>From 2020 to 2025 I worked in fine gardening and at a retail nursery, finishing my master's degree during the first half of that time. In the summer of 2025 I visited more than 1,300 street trees in South San José to study new planting survival and replacement species decisions.</p>
     <h2>Outside of work</h2>
     <p>Away from work I like to be outdoors, hiking close to home and studying the local wildlife. A couple of times a year I take friends and family up the coast on mushroom forays, wandering through stands of redwood, tanoak and Douglas fir. At least one trip each year includes someone who has never been out before, and my favorite part is watching the change in the adults, who take on a childlike curiosity and excitement. At home I do some light gardening, lately leaning toward drought-tolerant, low-maintenance natives.</p>
     <h2>Privacy</h2>
