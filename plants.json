@@ -9380,6 +9380,9 @@
   },
   {
    "slug": "viburnums",
+   "thumbPos": [0.42, 0.5],
+   "photoCredit": {"by": "Krzysztof Golik", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Viburnum_tinus_in_Gard_02.jpg"},
+   "photoCap": "Laurustinus (*Viburnum tinus*)",
    "sci": "Viburnum spp.",
    "common": "Viburnums",
    "kingdom": "Plants",
