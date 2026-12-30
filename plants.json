@@ -12024,6 +12024,8 @@
   },
   {
    "slug": "blue-marguerite",
+   "thumbPos": [0.55, 0.7],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Felicia_amelloides_kz03.jpg"},
    "sci": "Felicia amelloides",
    "common": "Blue marguerite",
    "kingdom": "Plants",
