@@ -13320,6 +13320,8 @@
   },
   {
    "slug": "sea-lavender",
+   "thumbPos": [0.25, 0.5],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Limonium_perezii_kz03.jpg"},
    "sci": "Limonium perezii",
    "common": "Sea lavender",
    "kingdom": "Plants",
