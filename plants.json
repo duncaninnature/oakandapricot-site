@@ -22780,6 +22780,8 @@
   },
   {
    "slug": "hottentot-fig-iceplant",
+   "thumbPos": [0.2, 0.5],
+   "photoCredit": {"by": "Christian Ferrer", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Carpobrotus_eduli,_shoreline_of_S%C3%A8te.jpg"},
    "sci": "Carpobrotus edulis",
    "common": "Hottentot fig iceplant",
    "kingdom": "Plants",
@@ -22787,6 +22789,7 @@
    "origin": "invasive",
    "originText": "Invasive",
    "summary": "The freeway iceplant: thick, three-sided, finger-like leaves on trailing stems and large pale yellow flowers that age pink. It smothers native plants on coastal and bayside ground.",
+   "warn": "Invasive on the California coast. It spreads from gardens, slopes and roadsides onto dunes and bluffs, where it roots as it goes, forms heavy mats and smothers native plants. Use it in the landscape only with caution: keep it away from the coast, creeks and open land, never dump trimmings, and consider a non-invasive groundcover instead.",
    "inat": 60,
    "wf": true
   },
