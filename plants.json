@@ -18771,6 +18771,8 @@
   },
   {
    "slug": "florists-cyclamen",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Anna.Massini", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Ciclamini_vari_colori.jpg"},
    "sci": "Cyclamen persicum",
    "common": "Florist's cyclamen",
    "kingdom": "Plants",
