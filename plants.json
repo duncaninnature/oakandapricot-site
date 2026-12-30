@@ -8429,6 +8429,8 @@
   },
   {
    "slug": "creeping-myoporum",
+   "thumbPos": [0.2, 0.5],
+   "photoCredit": {"by": "cultivar413", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:190307_192_SD_Botanic_Gdn_-_Australian_Garden,_Myoporum_parvifolium_Creeping_Myoporum_(40378252173).jpg", "title": "SD Botanic Gdn - Australian Garden, Myoporum parvifolium Creeping Myoporum"},
    "sci": "Myoporum parvifolium",
    "common": "Creeping myoporum",
    "kingdom": "Plants",
