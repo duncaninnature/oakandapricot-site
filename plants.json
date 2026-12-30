@@ -4676,6 +4676,9 @@
   },
   {
    "slug": "cabbage-tree",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "Daderot", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Cordyline_australis_%27Charlie_Boy%27_-_Huntington_Botanical_Gardens_-_San_Marino,_CA_-_DSC01152.jpg"},
+   "photoCap": "'Charlie Boy'",
    "sci": "Cordyline australis",
    "common": "Cabbage tree",
    "kingdom": "Plants",
