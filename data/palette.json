@@ -6851,6 +6851,16 @@
 "wd":4.5,
 "wdc":1
 },
+"mexican-feather-grass":{
+"t":"g",
+"sun":"fa",
+"w":1,
+"h":2.0,
+"b":"u",
+"c":"",
+"g":"DMR",
+"wd":2.0
+},
 "muhly-grasses":{
 "t":"g",
 "sun":"fa",

@@ -13790,6 +13790,20 @@
    ]
   },
   {
+   "slug": "mexican-feather-grass",
+   "thumbPos": [0.5, 0.3],
+   "photoCredit": {"by": "Stan Shebs", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Nassella_tenuissima.jpg"},
+   "sci": "Stipa tenuissima",
+   "common": "Mexican feather grass",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Texas and New Mexico to Mexico, and Argentina); potentially invasive",
+   "summary": "A fine, soft bunchgrass with hair-thin green leaves and silky, blond flower heads that sway and ripple in any breeze. It needs sun and little water and is widely planted in dry gardens, often sold as Nassella tenuissima. It reseeds freely.",
+   "warn": "Potentially invasive. Mexican feather grass seeds heavily, and the seedlings come up in gravel, paving cracks and neighboring beds, and it has escaped into wild land in parts of California. Use it with caution: keep it well away from open space, creeks and grassland, shear off the seed heads before they ripen, pull seedlings, and consider a native bunchgrass instead.",
+   "habit": "grass"
+  },
+  {
    "slug": "muhly-grasses",
    "thumbPos": [0.5, 0.4],
    "photoCredit": {"by": "Famartin", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:2026-10-15_16_47_52_Pink_Muhly_Grass_along_Tina_Drive_in_the_Mountainview_section_of_Ewing_Township,_Mercer_County,_New_Jersey.jpg", "changes": "Cropped in from the original, and cropped square where it appears as a small card image; otherwise unchanged.", "title": "Pink Muhly Grass along Tina Drive, Ewing Township, New Jersey"},
