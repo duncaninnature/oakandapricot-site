@@ -14117,6 +14117,8 @@
   },
   {
    "slug": "redwood-sorrel",
+   "thumbPos": [0.6, 0.5],
+   "photoCredit": {"by": "brewbooks", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Redwood_Sorrel_(Oxalis_oregana)_-_Flickr_-_brewbooks.jpg"},
    "sci": "Oxalis oregana",
    "common": "Redwood sorrel",
    "kingdom": "Plants",
