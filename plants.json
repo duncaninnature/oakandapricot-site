@@ -19215,7 +19215,7 @@
    "plant": "Plant in spring, once nights have warmed."
   },
   {
-   "slug": "edging-lobelia", "cultivars": [{"name": "'Crystal Palace'"}],
+   "slug": "edging-lobelia", "thumbPos": [0.5, 0.5], "photoCredit": {"by": "Patafisik", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Lobelia_erinus_(ptfsk).JPG"}, "cultivars": [{"name": "'Crystal Palace'"}],
    "sci": "Lobelia erinus",
    "common": "Edging lobelia",
    "kingdom": "Plants",
