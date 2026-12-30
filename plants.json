@@ -7414,6 +7414,8 @@
   },
   {
    "slug": "mexican-orange",
+   "thumbPos": [0.3, 0.5],
+   "photoCredit": {"by": "Oregon State University (photo by Neil Bell)", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Choysia_ternata_(30364100174).jpg"},
    "sci": "Choisya ternata and hybrids",
    "common": "Mexican orange",
    "kingdom": "Plants",
