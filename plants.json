@@ -6064,6 +6064,9 @@
   },
   {
    "slug": "glossy-abelia",
+   "thumbPos": [0.68, 0.5],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Abelia_%27Confetti%27_kz1.jpg"},
+   "photoCap": "'Confetti'",
    "sci": "Abelia ×grandiflora",
    "common": "Glossy abelia",
    "kingdom": "Plants",
