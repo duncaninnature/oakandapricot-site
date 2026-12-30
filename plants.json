@@ -11347,6 +11347,9 @@
   },
   {
    "slug": "flax-lily",
+   "thumbPos": [0.5, 0.1],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Dianella_tasmanica_kz05.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
+   "photoCap": "Tasman flax lily (*Dianella tasmanica*)",
    "sci": "Dianella tasmanica, D. revoluta and D. caerulea",
    "common": "Flax lilies",
    "kingdom": "Plants",
