@@ -10008,6 +10008,9 @@
   },
   {
    "slug": "columbines",
+   "thumbPos": [0.42, 0.35],
+   "photoCredit": {"by": "Patrick Alexander", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Aquilegia_coerulea_-_Flickr_-_aspidoscelis.jpg"},
+   "photoCap": "Colorado blue columbine (*Aquilegia caerulea*), growing wild in New Mexico",
    "sci": "Aquilegia caerulea and hybrids",
    "common": "Garden columbines",
    "kingdom": "Plants",
