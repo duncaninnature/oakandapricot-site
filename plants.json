@@ -1006,6 +1006,9 @@
   },
   {
    "slug": "japanese-maple",
+   "thumbPos": [0.57, 0.4],
+   "photoCredit": {"by": "Offworlder", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:B%27ham_Botanical_Gardens_060.JPG"},
+   "photoCap": "A red laceleaf form",
    "sci": "Acer palmatum",
    "common": "Japanese maple",
    "kingdom": "Plants",
