@@ -9807,6 +9807,9 @@
   },
   {
    "slug": "japanese-anemone",
+   "thumbPos": [0.3, 0.5],
+   "photoCredit": {"by": "ChickenFreak", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Japanese_Anemone_Honorine_Jobert.jpg"},
+   "photoCap": "'Honorine Jobert'",
    "sci": "Anemone ×hybrida and relatives",
    "common": "Japanese anemone",
    "kingdom": "Plants",
