@@ -13161,6 +13161,9 @@
   },
   {
    "slug": "dead-nettle",
+   "thumbPos": [0.5, 0.1],
+   "photoCredit": {"by": "Cbaile19", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Lamium_maculatum,_Robin_Hill_Park,_2024-07-18-2.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
+   "photoCap": "Spotted dead nettle (*Lamium maculatum*)",
    "sci": "Lamium maculatum and L. galeobdolon",
    "common": "Dead nettles",
    "kingdom": "Plants",
