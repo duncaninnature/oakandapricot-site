@@ -19112,6 +19112,8 @@
   },
   {
    "slug": "coleus",
+   "thumbPos": [0.5, 0.1],
+   "photoCredit": {"by": "RTANIG SHA OA SMR986EP", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:HK_SSP_%E8%8D%94%E6%9E%9D%E8%A7%92_Lai_Chi_Kok_%E7%BE%8E%E5%AD%9A%E6%96%B0%E9%82%A8_Mei_Foo_Sun_Chuen_estate_park_%E9%9E%98%E8%95%8A%E8%8A%B1%E5%B1%9E_Coleus_flower_n_purple_leaves_April_2024_R12S_05.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged.", "title": "Coleus flower n purple leaves, Mei Foo Sun Chuen estate park, Lai Chi Kok, April 2024"},
    "sci": "Coleus scutellarioides",
    "common": "Coleus",
    "kingdom": "Plants",
