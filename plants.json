@@ -11485,6 +11485,8 @@
   },
   {
    "slug": "bleeding-heart",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Muffet", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Bleeding_heart_flower_shot.jpg"},
    "sci": "Lamprocapnos spectabilis",
    "common": "Bleeding heart",
    "kingdom": "Plants",
