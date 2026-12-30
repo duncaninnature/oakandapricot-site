@@ -13185,6 +13185,8 @@
   },
   {
    "slug": "red-hot-poker",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Varsenik Danielyan", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Kniphofia_1.jpg"},
    "sci": "Kniphofia hybrids",
    "common": "Red-hot poker",
    "kingdom": "Plants",
