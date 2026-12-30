@@ -19883,6 +19883,19 @@
    "inat": 374
   },
   {
+   "slug": "australian-tree-fern",
+   "thumbPos": [0.45, 0.3],
+   "photoCredit": {"by": "P. Hughes", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Furnas_-_Tree_Ferns.jpg"},
+   "sci": "Sphaeropteris cooperi",
+   "common": "Australian tree fern",
+   "kingdom": "Plants",
+   "family": "Tree fern family (Cyatheaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern Australia)",
+   "summary": "A fast-growing tree fern with a slender trunk marked by oval scars where old fronds have dropped, topped by a wide crown of lacy fronds that can reach ten feet or more. It wants regular water, shelter from wind, and shade from hot afternoon sun, and hard frost burns the fronds. The pale scales and hairs on the frond stalks can irritate skin. Often sold under its older name, Cyathea cooperi.",
+   "habit": "tree"
+  },
+  {
    "slug": "silver-bush-lupine",
    "sci": "Lupinus albifrons",
    "common": "Silver bush lupine",
