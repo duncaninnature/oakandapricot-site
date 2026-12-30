@@ -18951,6 +18951,8 @@
   },
   {
    "slug": "petunia",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "Екатерина Борисова", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%82%D1%83%D0%BD%D0%B8%D1%8F_%D0%BD%D0%B0_%D0%A1%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_01.jpg"},
    "sci": "Petunia ×atkinsiana",
    "common": "Petunia",
    "kingdom": "Plants",
