@@ -9258,6 +9258,16 @@
 "g":"DPXZ",
 "wd":3.0
 },
+"echeveria":{
+"t":"p",
+"sun":"fp",
+"w":1,
+"h":0.5,
+"b":"su",
+"c":"",
+"g":"DPXZ",
+"wd":1.0
+},
 "pinwheel-aeonium":{
 "t":"s",
 "sun":"fp",

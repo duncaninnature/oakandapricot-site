@@ -23303,6 +23303,19 @@
    "inatCult": 251
   },
   {
+   "slug": "echeveria",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Michael Gaylard", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Palheiro_Gardens_Echeveria_(53377058562).jpg"},
+   "sci": "Echeveria spp. and hybrids",
+   "common": "Echeveria",
+   "kingdom": "Plants",
+   "family": "Stonecrop family (Crassulaceae)",
+   "origin": "planted",
+   "originText": "Planted (Mexico to South America)",
+   "summary": "Low succulents that form tight, flat rosettes of fleshy leaves, often blue-gray and sometimes edged in pink, with arching stalks of small bell-shaped flowers in orange, pink or yellow. They offset into clumps, which is why they are sold as hen and chicks, and suit pots, borders and rock gardens. They need fast drainage, little summer water, and shelter from hard frost and the hottest afternoon sun.",
+   "habit": "perennial"
+  },
+  {
    "slug": "pinwheel-aeonium",
    "sci": "Aeonium haworthii",
    "common": "Pinwheel aeonium",
