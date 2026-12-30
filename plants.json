@@ -11115,6 +11115,9 @@
   },
   {
    "slug": "clematis",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "Ronincmc", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Clematis_%27Jackmannii%27_2410.jpg"},
+   "photoCap": "A large-flowered hybrid",
    "sci": "Clematis armandii and hybrids",
    "common": "Clematis",
    "kingdom": "Plants",
