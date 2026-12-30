@@ -23477,6 +23477,8 @@
   },
   {
    "slug": "rock-purslane",
+   "thumbPos": [0.4, 0.45],
+   "photoCredit": {"by": "Sarah Stierch", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Calandrinia_spectabilis_-_May_2023_-_Sarah_Stierch.jpg"},
    "sci": "Cistanthe grandiflora",
    "common": "Rock purslane",
    "kingdom": "Plants",
