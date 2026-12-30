@@ -10844,6 +10844,8 @@
   },
   {
    "slug": "canna",
+   "thumbPos": [0.55, 0.22],
+   "photoCredit": {"by": "Lettkow", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Canna_indica_2.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Canna hybrids",
    "common": "Canna",
    "kingdom": "Plants",
