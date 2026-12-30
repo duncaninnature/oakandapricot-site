@@ -1324,6 +1324,8 @@
   },
   {
    "slug": "cherry-laurel",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Wilhelm Zimmerling PAR", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Ruhland,_Goethestr._bei_Lange_Str._8a,_Lorbeerkirschen-Hecke,_Vorwinter,_01.jpg"},
    "sci": "Prunus laurocerasus",
    "common": "Cherry laurel",
    "kingdom": "Plants",
