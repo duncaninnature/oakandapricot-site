@@ -18752,6 +18752,8 @@
   },
   {
    "slug": "english-primrose",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "Krzysztof Golik", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Primula_cultivar_in_Jardins_de_la_Fontaine_in_Nimes_04.jpg"},
    "sci": "Primula ×polyantha and relatives",
    "common": "Primroses",
    "kingdom": "Plants",
