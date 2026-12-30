@@ -6190,6 +6190,9 @@
   },
   {
    "slug": "cape-plumbago",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "Ahodges7", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Cape_Plumbago,_Orlando,_FL.JPG"},
+   "photoCap": "'Imperial Blue'",
    "sci": "Plumbago auriculata",
    "common": "Cape plumbago",
    "kingdom": "Plants",
