@@ -12502,6 +12502,8 @@
   },
   {
    "slug": "lilac-vine",
+   "thumbPos": [0.4, 0.5],
+   "photoCredit": {"by": "KENPEI", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Hardenbergia_violacea2.jpg"},
    "sci": "Hardenbergia violacea",
    "common": "Lilac vine",
    "kingdom": "Plants",
