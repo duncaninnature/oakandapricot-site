@@ -15214,6 +15214,9 @@
   },
   {
    "slug": "germander",
+   "thumbPos": [0.45, 0.4],
+   "photoCredit": {"by": "Santiago Martín-Bravo", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Wall_germander_imported_from_iNaturalist_photo_184562952_on_7_March_2024.jpg", "title": "Wall germander (iNaturalist photo 184562952)"},
+   "photoCap": "Wall germander (*Teucrium chamaedrys*)",
    "sci": "Teucrium chamaedrys, T. fruticans and relatives",
    "common": "Germanders",
    "kingdom": "Plants",
