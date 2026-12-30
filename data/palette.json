@@ -8800,6 +8800,16 @@
 "g":"NPT",
 "wd":12.0
 },
+"tasmanian-tree-fern":{
+"t":"t",
+"sun":"ps",
+"w":4,
+"h":15.0,
+"b":"",
+"c":"",
+"g":"NPT",
+"wd":10.0
+},
 "silver-bush-lupine":{
 "t":"s",
 "sun":"f",

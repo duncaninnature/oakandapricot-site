@@ -19896,7 +19896,28 @@
    "origin": "planted",
    "originText": "Planted (eastern Australia)",
    "summary": "A fast-growing tree fern with a slender trunk marked by oval scars where old fronds have dropped, topped by a wide crown of lacy fronds that can reach ten feet or more. It wants regular water, shelter from wind, and shade from hot afternoon sun, and hard frost burns the fronds. The pale scales and hairs on the frond stalks can irritate skin. Often sold under its older name, Cyathea cooperi.",
-   "habit": "tree"
+   "habit": "tree",
+   "compare": {
+    "slug": "tasmanian-tree-fern",
+    "text": "Australian tree fern has a slender trunk marked with oval scars, pale scales on its frond stalks, and grows fast. Tasmanian tree fern has a thick, brown, fibrous trunk covered in old frond bases and roots, stiffer and darker fronds, and grows slowly."
+   }
+  },
+  {
+   "slug": "tasmanian-tree-fern",
+   "thumbPos": [0.5, 0.2],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Dicksonia_antarctica_kz05.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
+   "sci": "Dicksonia antarctica",
+   "common": "Tasmanian tree fern",
+   "kingdom": "Plants",
+   "family": "Dicksonia family (Dicksoniaceae)",
+   "origin": "planted",
+   "originText": "Planted (southeastern Australia and Tasmania)",
+   "summary": "A slow-growing tree fern with a thick, brown, fibrous trunk built of old frond bases and matted roots, topped by a crown of stiff, dark green, finely cut fronds. It takes more cold than Australian tree fern but wants the same shade, shelter from wind, and steady moisture, and it helps to water the trunk and crown as well as the soil in hot weather.",
+   "habit": "tree",
+   "compare": {
+    "slug": "australian-tree-fern",
+    "text": "Tasmanian tree fern has a thick, brown, fibrous trunk covered in old frond bases and roots, stiffer and darker fronds, and grows slowly. Australian tree fern has a slender trunk marked with oval scars, pale scales on its frond stalks, and grows fast."
+   }
   },
   {
    "slug": "silver-bush-lupine",
