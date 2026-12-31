@@ -4393,6 +4393,8 @@
   },
   {
    "slug": "spanish-dagger",
+   "thumbPos": [0.58, 0.45],
+   "photoCredit": {"by": "W. Bulach", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:00_2558_Kerzen-Palmlilie_-_Yucca_gloriosa.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Yucca gloriosa",
    "common": "Spanish dagger",
    "kingdom": "Plants",
