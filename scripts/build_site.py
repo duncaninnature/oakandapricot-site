@@ -23,6 +23,11 @@ SHOW_CULTIVARS = True
 # in it to have it out there, and no time for QC). It lives on as a private artifact; /treeid/ redirects to the Species List.
 # While this is off, no species page, Species List card or Wild Edibles profile links to it. "key" stays in plants.json.
 SHOW_TREEID = False
+# About page: taken down on December 31, 2026 while Duncan rewrites it in his own words (he keeps a private draft).
+# While this is off, /about/ redirects to the homepage and the shared footer has no About link. The hand-written pages
+# (homepage, palette, wildflowers, research, sjtrees, ethnobotany) had their About links removed by hand: see README.
+SHOW_ABOUT = False
+ABOUT_LINK = '<a href="/about/">About</a> · ' if SHOW_ABOUT else ""
 CVPAGE = {(p["cultivarOf"], p["cultivar"]): p for p in pages if p.get("cultivarOf")}
 E = html.escape
 
@@ -179,7 +184,7 @@ def page(title, desc, body, extra_css=""):
 <body>
   <div class="wrap">
 {body}
-    <footer><a href="/">Oak &amp; Apricot</a> · A local botanical resource for Santa Clara County · <a href="/about/">About</a> · <a href="/credits/">Photo credits</a></footer>
+    <footer><a href="/">Oak &amp; Apricot</a> · A local botanical resource for Santa Clara County · {ABOUT_LINK}<a href="/credits/">Photo credits</a></footer>
   </div>
 </body>
 </html>
@@ -938,9 +943,32 @@ for p in sorted(pages, key=lambda p: p["common"].lower()):
     .crumb { font-size:0.95rem; }
 """))
 
-# ---- About page: who makes the site (Duncan, December 29, 2026). He approved this text in chat; change the wording only with him.
+# ---- About page: who makes the site (Duncan, December 29, 2026). Down since December 31, 2026 (SHOW_ABOUT): Duncan is rewriting it
+# himself. The text below is the version that came down, kept so the page's layout is ready; replace the wording with his.
 (root / "about").mkdir(exist_ok=True)
-(root / "about" / "index.html").write_text(page("About | Oak & Apricot",
+ABOUT_STUB = '''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oak &amp; Apricot</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://oakandapricot.com/">
+<script>
+// The About page is down for a rewrite (December 31, 2026). Old links land on the homepage.
+location.replace("/");
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=/"></noscript>
+</head>
+<body>
+<p>This page is being rewritten. Back to <a href="/">Oak &amp; Apricot</a>.</p>
+</body>
+</html>
+'''
+if not SHOW_ABOUT:
+    (root / "about" / "index.html").write_text(ABOUT_STUB)
+else:
+    (root / "about" / "index.html").write_text(page("About | Oak & Apricot",
     "About Oak & Apricot and Duncan Keller, who makes it: a local plant guide and garden design for the Santa Clara Valley.",
     """    <p class="crumb"><a href="/">Oak &amp; Apricot</a></p>
     <h1>About</h1>
