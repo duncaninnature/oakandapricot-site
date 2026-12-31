@@ -8165,6 +8165,8 @@
   },
   {
    "slug": "english-holly",
+   "thumbPos": [0.5, 0.55],
+   "photoCredit": {"by": "Sdjurovic", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:20230112_132815_Ilex_aquifolium_L.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Ilex aquifolium",
    "common": "English holly",
    "kingdom": "Plants",
