@@ -4485,6 +4485,8 @@
   },
   {
    "slug": "blue-potato-bush",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "peganum", "license": "CC BY-SA 2.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Lycianthes_rantonnettii_(15730854225).jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Lycianthes rantonnetii",
    "common": "Blue potato bush",
    "kingdom": "Plants",
