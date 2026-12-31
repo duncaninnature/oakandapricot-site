@@ -8254,6 +8254,9 @@
   },
   {
    "slug": "tea-tree",
+   "thumbPos": [0.5, 0.5],
+   "photoCap": "*Leptospermum scoparium* 'Gaiety Girl'",
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Leptospermum_scoparium_%27Gaiety_Girl%27_kz01.jpg"},
    "sci": "Leptospermum spp.",
    "common": "Tea tree",
    "kingdom": "Plants",
