@@ -10757,6 +10757,8 @@
   },
   {
    "slug": "bulbine",
+   "thumbPos": [0.5, 0.4],
+   "photoCredit": {"by": "Stan Shebs", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Bulbine_frutescens_2.jpg"},
    "sci": "Bulbine frutescens",
    "common": "Bulbine",
    "kingdom": "Plants",
