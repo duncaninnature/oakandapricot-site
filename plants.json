@@ -2742,6 +2742,8 @@
   },
   {
    "slug": "orange",
+   "thumbPos": [0.4, 0.4],
+   "photoCredit": {"by": "Hans Braxmeier", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Orange-tree-1117420.jpg"},
    "sci": "Citrus ×sinensis",
    "common": "Orange",
    "kingdom": "Plants",
