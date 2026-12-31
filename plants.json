@@ -11277,6 +11277,9 @@
   },
   {
    "slug": "coreopsis",
+   "thumbPos": [0.45, 0.5],
+   "photoCap": "*Coreopsis lanceolata* 'Sterntaler'",
+   "photoCredit": {"by": "Qwertzy2", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Coreopsis_lanceolata_Sterntaler.JPG"},
    "sci": "Coreopsis hybrids and species",
    "common": "Coreopsis",
    "kingdom": "Plants",
