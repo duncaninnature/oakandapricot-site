@@ -8119,12 +8119,12 @@
   {
    "slug": "holly",
    "sci": "Ilex spp. and hybrids",
-   "common": "Holly",
+   "common": "Holly hybrids and others",
    "kingdom": "Plants",
    "family": "Holly family (Aquifoliaceae)",
    "origin": "planted",
-   "originText": "Planted (Europe and Asia)",
-   "summary": "Evergreen shrubs and trees with glossy, often spiny leaves and red berries on female plants. Japanese holly is spineless and looks like boxwood.",
+   "originText": "Planted (garden hybrids)",
+   "summary": "Hollies that are neither English nor Japanese: evergreen hybrids such as Wilson holly and the blue hollies, with glossy, often spiny leaves and red berries on female plants.",
    "nursery": [
     "wt"
    ],
@@ -8136,12 +8136,46 @@
      "name": "I. altaclarensis 'Wilsonii'"
     },
     {
-     "name": "I. crenata 'Sky Pencil'"
-    },
-    {
      "name": "I. meserveae 'Blue Princess'"
     }
    ]
+  },
+  {
+   "slug": "japanese-holly",
+   "sci": "Ilex crenata",
+   "common": "Japanese holly",
+   "kingdom": "Plants",
+   "family": "Holly family (Aquifoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (eastern Asia)",
+   "summary": "A dense evergreen shrub with small, spineless, finely toothed leaves that looks more like boxwood than holly. Its leaves sit singly along the stem, where boxwood's are in pairs, and female plants bear small black berries. 'Sky Pencil' is the narrow, upright form.",
+   "nursery": [
+    "wt"
+   ],
+   "cultivars": [
+    {
+     "name": "'Sky Pencil'",
+     "note": "narrow, upright column"
+    }
+   ],
+   "compare": {
+    "slug": "english-holly",
+    "text": "Japanese holly has small, spineless leaves like boxwood and black berries. English holly has larger, glossy, spiny leaves and red berries, and grows into a tree."
+   }
+  },
+  {
+   "slug": "english-holly",
+   "sci": "Ilex aquifolium",
+   "common": "English holly",
+   "kingdom": "Plants",
+   "family": "Holly family (Aquifoliaceae)",
+   "origin": "planted",
+   "originText": "Planted (Europe, North Africa and western Asia)",
+   "summary": "The Christmas holly: a dense evergreen tree or large shrub with glossy, dark green, spiny leaves, and red berries on female plants. Variegated forms are common. Birds spread the berries, and it has escaped into shady woods around the Bay Area.",
+   "compare": {
+    "slug": "japanese-holly",
+    "text": "English holly has larger, glossy, spiny leaves and red berries, and grows into a tree. Japanese holly is a shrub with small, spineless leaves like boxwood and black berries."
+   }
   },
   {
    "slug": "iochroma",
