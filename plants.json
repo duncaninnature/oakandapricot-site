@@ -15820,6 +15820,9 @@
   },
   {
    "slug": "maiden-grass",
+   "thumbPos": [0.5, 0.5],
+   "photoCap": "Evergreen miscanthus (*Miscanthus transmorrisonensis*)",
+   "photoCredit": {"by": "Daderot", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Miscanthus_sinensis_(Miscanthus_transmorrisonensis)_-_San_Francisco_Botanical_Garden_-_DSC09970.JPG"},
    "sci": "Miscanthus sinensis and M. transmorrisonensis",
    "common": "Maiden grass",
    "kingdom": "Plants",
