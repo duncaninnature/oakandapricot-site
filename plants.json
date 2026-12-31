@@ -19330,6 +19330,8 @@
   },
   {
    "slug": "madagascar-periwinkle",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "James St. John", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Catharanthus_roseus_(Madagascar_periwinkle)_8.jpg"},
    "sci": "Catharanthus roseus",
    "common": "Madagascar periwinkle",
    "kingdom": "Plants",
