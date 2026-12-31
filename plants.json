@@ -4764,6 +4764,8 @@
   },
   {
    "slug": "saucer-magnolia",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "AnRo0002", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:20150413Magnolia_x_soulangeana4.jpg"},
    "sci": "Magnolia ×soulangeana",
    "common": "Saucer magnolia",
    "kingdom": "Plants",
