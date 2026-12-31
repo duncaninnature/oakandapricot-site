@@ -4415,6 +4415,8 @@
   },
   {
    "slug": "tulip-tree",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Agnieszka Kwiecień, Nova", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Liriodendron_tulipifera_Tulipanowiec_ameryka%C5%84ski_2024-05-26_05.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Liriodendron tulipifera",
    "common": "Tulip tree",
    "kingdom": "Plants",
