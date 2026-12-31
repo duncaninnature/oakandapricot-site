@@ -15,6 +15,8 @@ This work does not include exact tree locations, homeowner-specific findings, or
 
 `/credits/` is built by `scripts/build_site.py` from every species with `"photoCredit"` (main photo) or `"photoCredits"` (borrowed gallery photos, keyed by file name such as `photo-2.jpg`, credited under the gallery as "Photo 2"); the shared page footer and a line on the palette page link to it. Borrowed photos are not Duncan's and are not covered by this repository's license: each stays under the Creative Commons license named in its credit (December 29, 2026).
 
+Borrowed photos taken down again, not to be re-used: European white birch, `File:Betula_pendula_Finland.jpg` on Wikimedia Commons (up and down on December 31, 2026). It is labeled *Betula pendula* but was taken at Inari in northern Finland, where the birch stands are mostly downy birch (*B. pubescens*), and the trees look like it; Duncan did not want to risk an inaccurate photo.
+
 ## County records check
 
 `data/county_records.csv` lists every species in the Tree ID Field Guide with its Santa Clara County evidence: iNaturalist observations (wild and cultivated, place 1250) and, where iNaturalist had none, the San José street tree inventory. Species with no record are hidden in the key by default (a "Show them" link brings them back). The list of hidden species lives in `NOREC` near the top of the key's script, which is now in Duncan's private copy of the key, not in this repository; update both when new records turn up.
