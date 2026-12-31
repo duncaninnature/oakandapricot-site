@@ -49,8 +49,34 @@
       line-height: 1.45;
     }
 
-    .about-link { margin: 1.5rem 0 0; font-size: 0.98rem; }
-    .about-link a { color: var(--oak); font-weight: 600; }
+    /* About: an outlined button under the main ones, same width, so it reads as secondary but is easy to find */
+    .about-link { margin: 1.25rem 0 0; display: flex; justify-content: center; }
+    .about-link a {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      width: 100%;
+      max-width: 440px;
+      min-height: 48px;
+      box-sizing: border-box;
+      padding: 0.5rem 1rem;
+      border: 2px solid var(--oak);
+      border-radius: 12px;
+      color: var(--oak);
+      font-size: 1.05rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .about-link a:hover { background: rgba(31, 63, 42, 0.07); }
+    .about-link .go {
+      width: 8px;
+      height: 8px;
+      border-top: 2.5px solid currentColor;
+      border-right: 2.5px solid currentColor;
+      transform: rotate(45deg);
+      opacity: 0.7;
+    }
 
     .pitch a {
       color: var(--oak);
@@ -177,7 +203,7 @@
       <!-- <a href="/another/" class="button" style="--accent:#cfe3c3">…</a> -->
     </div>
 
-    <p class="about-link"><a href="/about/">About Oak &amp; Apricot</a></p>
+    <p class="about-link"><a href="/about/">About Oak &amp; Apricot<span class="go" aria-hidden="true"></span></a></p>
 
   </div>
 </body>
