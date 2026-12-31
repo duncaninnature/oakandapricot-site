@@ -5265,6 +5265,8 @@
   },
   {
    "slug": "rose-of-sharon",
+   "thumbPos": [0.3, 0.5],
+   "photoCredit": {"by": "Oakley413", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Pink_rose_of_sharon_in_Massachusetts_2024-08.jpg"},
    "sci": "Hibiscus syriacus",
    "common": "Rose of Sharon",
    "kingdom": "Plants",
