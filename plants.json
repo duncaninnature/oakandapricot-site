@@ -23573,6 +23573,8 @@
   },
   {
    "slug": "soap-aloe",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Ryan Hodnett", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Soap_Aloe_(Aloe_maculata)_-_Santa_Margalida,_Spain_2022-04-14_(03).jpg"},
    "sci": "Aloe maculata",
    "common": "Soap aloe",
    "kingdom": "Plants",
