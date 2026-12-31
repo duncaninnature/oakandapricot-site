@@ -23,10 +23,10 @@ SHOW_CULTIVARS = True
 # in it to have it out there, and no time for QC). It lives on as a private artifact; /treeid/ redirects to the Species List.
 # While this is off, no species page, Species List card or Wild Edibles profile links to it. "key" stays in plants.json.
 SHOW_TREEID = False
-# About page: taken down on December 31, 2026 while Duncan rewrites it in his own words (he keeps a private draft).
-# While this is off, /about/ redirects to the homepage and the shared footer has no About link. The hand-written pages
-# (homepage, palette, wildflowers, research, sjtrees, ethnobotany) had their About links removed by hand: see README.
-SHOW_ABOUT = False
+# About page: down for a few hours on December 31, 2026 while Duncan rewrote it in his own words, then back up the same day.
+# When this is off, /about/ redirects to the homepage and the shared footer has no About link; the hand-written pages
+# (homepage, palette, wildflowers, research, sjtrees, ethnobotany) carry their own About links: see README.
+SHOW_ABOUT = True
 ABOUT_LINK = '<a href="/about/">About</a> · ' if SHOW_ABOUT else ""
 CVPAGE = {(p["cultivarOf"], p["cultivar"]): p for p in pages if p.get("cultivarOf")}
 E = html.escape
@@ -943,8 +943,8 @@ for p in sorted(pages, key=lambda p: p["common"].lower()):
     .crumb { font-size:0.95rem; }
 """))
 
-# ---- About page: who makes the site (Duncan, December 29, 2026). Down since December 31, 2026 (SHOW_ABOUT): Duncan is rewriting it
-# himself. The text below is the version that came down, kept so the page's layout is ready; replace the wording with his.
+# ---- About page: who makes the site. The wording is Duncan's own (rewritten by him on December 31, 2026, in his private draft doc;
+# the landscape design paragraph and list were drafted with him there). Change the wording only with him.
 (root / "about").mkdir(exist_ok=True)
 ABOUT_STUB = '''<!DOCTYPE html>
 <html lang="en">
@@ -972,36 +972,40 @@ else:
     "About Oak & Apricot and Duncan Keller, who makes it: a local plant guide and garden design for the Santa Clara Valley.",
     """    <p class="crumb"><a href="/">Oak &amp; Apricot</a></p>
     <h1>About</h1>
-    <h2>The oak and the apricot</h2>
-    <p>Two trees tell the story of the Santa Clara Valley. Before the orchards, the valley floor was oak savanna: grassland dotted with great valley oaks. Then came the Valley of Heart's Delight, when stone fruit orchards covered the valley and the apricot became one of its signature crops. Oak &amp; Apricot is named for both, the valley as it was first and the valley as it was farmed.</p>
-    <h2>Who makes it</h2>
+    <h2>The importance of place</h2>
+    <p>Thanks for visiting Oak &amp; Apricot. The name is inspired by two iconic trees associated with the Santa Clara Valley and its surrounding hills.</p>
+    <p class="sub"><strong>Oak</strong> has occupied the region for millions of years. However, only in “recent” times (~10,000 years ago) did the valley oak (<i>Quercus lobata</i>), coast live oak (<i>Quercus agrifolia</i>), and human beings (<i>Homo sapiens</i>) begin to co-exist in the valley. Indigenous peoples formed a reciprocal relationship with these trees, which included collecting acorns as a staple food source and conducting controlled burns of surrounding vegetation that supported tree health.</p>
+    <p class="sub"><strong>Apricot</strong> has no evolutionary roots in the valley, but it represents a revolution in fruit production and preservation. The arrival of foreign populations, innovations in rail transportation, and the ubiquity of excellent topsoil helped drive the conversion of oak savannah to a blanket of orchards covering the valley. Like the closely related cherry, prune, peach, and nectarine, the apricot is characterized by early-season blooms. The stunning spectacle of trees blooming <i>en masse</i> early in the season was the basis for the name, “Valley of Heart’s Delight.”</p>
+    <p class="sub"><strong>Place</strong> is a concept distinct from mere “space.” It looks beyond a position that objects happen to occupy through a succession of chance events. While the “where” is inextricable from Place, the interplay of the human person with lived experience, social interaction, work, memories, land, family history, and more brings to life a complex source of meaning.</p>
+    <p class="sub">Two books have been an important part of my formation on this subject—<i>Belonging: A Culture of Place</i> by bell hooks, and <i>Valley of Heart’s Delight: Environment and Sense of Place in the Santa Clara Valley</i> by Anne Marie Todd.</p>
+    <h2>About Duncan Keller</h2>
     <div class="who">
     <img class="headshot" src="/images/duncan-keller.jpg" alt="Duncan Keller" width="900" height="1200" />
-    <p>Oak &amp; Apricot is made by Duncan Keller. I'm a homegrown Santa Clara County resident, and I've spent my working life around plants in this valley.</p>
-    <p>By day I work as a consulting arborist. Oak &amp; Apricot is my own side venture, separate from that job: a local plant guide, and garden design and planting advice for home gardens. I don't offer arborist services through Oak &amp; Apricot.</p>
+    <p class="sub"><strong>Bio:</strong> I’m a homegrown Santa Clara County resident, and I’ve spent my working life with plants in and around this valley. Those who know me are aware of how fiercely I claim it as home. I feel most grounded when visiting Martial Cottle Park, Santa Teresa County Park, Sierra Azul Open Space Preserve, Los Alamitos Creek Trail, Coyote Creek Trail, and Coyote Valley.</p>
+    <p class="sub">A couple of times a year I take friends and family up the coast on mushroom forays, wandering through stands of redwood, tanoak, and Douglas-fir. At least one trip each year includes someone who has never been out before, and my favorite part is watching the change in the adults, who take on a childlike curiosity and excitement. At home I do some light gardening, lately leaning toward drought-tolerant, low-maintenance natives.</p>
     </div>
-    <h2>Qualifications</h2>
-    <ul>
-      <li>ISA Certified Arborist, WE-15539A</li>
-      <li>ISA Tree Risk Assessment Qualification</li>
-      <li>ISA Certified Urban Forest Professional</li>
-      <li>MS in Environmental Studies, with agricultural research at Martial Cottle Park</li>
-    </ul>
-    <h2>Background</h2>
-    <p>From 2020 to 2025 I worked in fine gardening and at a retail nursery, finishing my master's degree during the first half of that time. In the summer of 2025 I visited more than 1,300 street trees in South San José to study new planting survival and replacement species decisions.</p>
-    <h2>Martial Cottle Park</h2>
-    <p>Martial Cottle Park, a working farm preserved in the middle of San José, is where much of this comes together for me. My graduate research was there, and I've kept coming back as a volunteer:</p>
-    <ul>
+    <p class="sub"><strong>Professional profile:</strong> From 2020 to 2025 I worked in fine gardening and at a retail nursery, finishing my Master of Science degree in Environmental Studies at San José State University during the first half of that time. In the summer of 2025 I visited more than 1,300 street trees in South San José to study how newly planted trees survive and how replacement species are chosen. Now a Certified Arborist (WE-15539A) and Certified Urban Forest Professional with the International Society of Arboriculture (ISA), I serve as Staff Arborist for an amazing firm of consulting arborists. Oak &amp; Apricot is my side venture; <i>I don’t offer arborist services through Oak &amp; Apricot.</i></p>
+    <p class="sub"><strong>Martial Cottle Park:</strong> Martial Cottle Park, a working farm preserved in the middle of San José, is the source of much of my inspiration. My graduate research was there, and I’ve kept coming back as a volunteer:</p>
+    <ul class="sub">
       <li>helping Our City Forest water trees in the arboretum</li>
       <li>maintaining the crop education signs</li>
-      <li>mapping the park's regulatory signs into an inventory for the ranger</li>
+      <li>mapping the park’s regulatory signs into an inventory for the ranger</li>
       <li>inventorying the plants in the pollinator hedgerow and where each one grows</li>
       <li>leading a pollinator walk at a park event</li>
     </ul>
-    <h2>Outside of work</h2>
-    <p>Away from work I like to be outdoors, hiking close to home and studying the local wildlife. A couple of times a year I take friends and family up the coast on mushroom forays, wandering through stands of redwood, tanoak and Douglas fir. At least one trip each year includes someone who has never been out before, and my favorite part is watching the change in the adults, who take on a childlike curiosity and excitement. At home I do some light gardening, lately leaning toward drought-tolerant, low-maintenance natives.</p>
+    <h2>What does Oak &amp; Apricot offer?</h2>
+    <p><strong>1) A local botanical resource:</strong> If you have grown plants, you’re probably well aware that what thrives in one place may die in another. I believe that no single person can become an expert on growing all plants in all places. The many words I read and online videos I watched early on were marginally helpful, but until I began unintentionally killing plants, observing local plant phenology (how plants “behave” throughout the seasons), and speaking with many locals about their own difficulties, I didn’t truly learn. This website is primarily a resource for those who would like to learn about all kinds of local plants in the context of Place, rather than find generic plant information.</p>
+    <p><strong>2) A connection to local landscape design services:</strong></p>
+    <p>A plant palette is a list of plants that suit your spot and each other, and you can build one yourself on the <a href="/palette/">Build a Plant Palette</a> page. If you would like help turning yours into a planting plan, you can send it to me from that page. I design plantings only (no hardscape), and I leave the installation to you or your landscaper. Here is what that work includes:</p>
+    <ul>
+      <li><strong>Assessment:</strong> I visit, measure, and take stock of what is already growing and what the site will allow.</li>
+      <li><strong>Design:</strong> a planting plan drawn to scale, with a picture of how it should look through the seasons, clear enough to hand to a landscaper.</li>
+      <li><strong>Sourcing:</strong> plants chosen from what local nurseries actually carry.</li>
+      <li><strong>Establishment:</strong> guidance on planting, and follow-up through the first few years while the garden settles in.</li>
+      <li><strong>Management:</strong> a care plan written for your garden, so it keeps doing well long after planting day.</li>
+    </ul>
     <h2>Privacy</h2>
-    <p>This site doesn't track you. There are no ads, no analytics, no cookies and no sign-up. The only information I receive is what you choose to email me.</p>
+    <p>This site doesn’t track you. There are no ads, no analytics, no cookies and no sign-up. The only information I receive is what you choose to email me.</p>
     <h2>About AI on this site</h2>
     <p>I actively curate this website, but much of it is possible only with the help of AI. A project of this size would simply be impossible for me without it. I use my own expertise to curate what goes in and to check it for accuracy, but there may be the occasional error.</p>
     <p>The project is still in an early phase: some plants lack photos, and gaps in the information are still being filled and corrected. If anything looks like it needs correcting, please let me know, so this can become, and continue to be, an authoritative local botanical guide.</p>
@@ -1011,6 +1015,8 @@ else:
     .crumb { font-size:0.95rem; }
     .headshot { float:right; width:min(38%, 230px); height:auto; margin:0.2rem 0 0.8rem 1.1rem; border-radius:12px; }
     .who { display:flow-root; }
+    .sub { margin-left:1.2rem; }
+    ul.sub { padding-left:1.4rem; }
     @media (max-width:480px) { .headshot { float:none; display:block; width:min(70%, 260px); margin:0.4rem 0 1rem; } }
 """))
 pt = palp.read_text()
