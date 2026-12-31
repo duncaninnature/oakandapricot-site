@@ -4795,6 +4795,8 @@
   },
   {
    "slug": "bronze-loquat",
+   "thumbPos": [0.5, 0.1],
+   "photoCredit": {"by": "Stickpen", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Eriobotryadeflexa.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Eriobotrya deflexa",
    "common": "Bronze loquat",
    "kingdom": "Plants",
