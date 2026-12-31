@@ -6422,6 +6422,9 @@
   },
   {
    "slug": "panicle-hydrangea",
+   "thumbPos": [0.6, 0.5],
+   "photoCap": "'Limelight'",
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Hydrangea_paniculata_Limelight_kz2.jpg", "changes": "Cropped on the right side, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Hydrangea paniculata",
    "common": "Panicle hydrangea",
    "kingdom": "Plants",
