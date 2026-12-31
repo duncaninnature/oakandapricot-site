@@ -8538,6 +8538,8 @@
   },
   {
    "slug": "african-boxwood",
+   "thumbPos": [0.45, 0.5],
+   "photoCredit": {"by": "A. Barra", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Myrsine_africana.jpg"},
    "sci": "Myrsine africana",
    "common": "African boxwood",
    "kingdom": "Plants",
