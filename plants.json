@@ -4333,6 +4333,8 @@
   },
   {
    "slug": "goldenrain-tree",
+   "thumbPos": [0.35, 0.5],
+   "photoCredit": {"by": "Didier Descouens", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:(MHNT)_Koelreuteria_paniculata_-Leaves_and_inflorescences_-_Palais_Niel.jpg"},
    "sci": "Koelreuteria paniculata",
    "common": "Goldenrain tree",
    "kingdom": "Plants",
