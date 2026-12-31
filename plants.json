@@ -4172,6 +4172,8 @@
   },
   {
    "slug": "queen-palm",
+   "thumbPos": [0.5, 0.25],
+   "photoCredit": {"by": "Forest & Kim Starr", "license": "CC BY 3.0", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Starr_020617-0019_Syagrus_romanzoffiana.jpg"},
    "sci": "Syagrus romanzoffiana",
    "common": "Queen palm",
    "kingdom": "Plants",
