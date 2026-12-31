@@ -995,7 +995,7 @@ else:
     </ul>
     <h2>What does Oak &amp; Apricot offer?</h2>
     <p><strong>1) A local botanical resource:</strong> If you have grown plants, you’re probably well aware that what thrives in one place may die in another. I believe that no single person can become an expert on growing all plants in all places. The many words I read and online videos I watched early on were marginally helpful, but until I began unintentionally killing plants, observing local plant phenology (how plants “behave” throughout the seasons), and speaking with many locals about their own difficulties, I didn’t truly learn. This website is primarily a resource for those who would like to learn about all kinds of local plants in the context of Place, rather than find generic plant information.</p>
-    <p id="design"><strong>2) A connection to local landscape design services:</strong></p>
+    <p><strong>2) A connection to local landscape design services:</strong></p>
     <p>A plant palette is a list of plants that suit your spot and each other, and you can build one yourself on the <a href="/palette/">Build a Plant Palette</a> page. If you would like help turning yours into a planting plan, you can send it to me from that page. I design plantings only (no hardscape), and I leave the installation to you or your landscaper. Here is what that work includes:</p>
     <ul>
       <li><strong>Assessment:</strong> I visit, measure, and take stock of what is already growing and what the site will allow.</li>
@@ -1016,7 +1016,6 @@ else:
     .headshot { float:right; width:min(38%, 230px); height:auto; margin:0.2rem 0 0.8rem 1.1rem; border-radius:12px; }
     .who { display:flow-root; }
     .sub { margin-left:1.2rem; }
-    #design { scroll-margin-top:1rem; }
     ul.sub { padding-left:1.4rem; }
     @media (max-width:480px) { .headshot { float:none; display:block; width:min(70%, 260px); margin:0.4rem 0 1rem; } }
 """))
