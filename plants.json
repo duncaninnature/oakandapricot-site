@@ -2271,6 +2271,8 @@
   },
   {
    "slug": "loquat",
+   "thumbPos": [0.45, 0.4],
+   "photoCredit": {"by": "Ed Uthman", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Loquat_fruit_and_foliage_(Eriobotrya_japonica).jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Eriobotrya japonica",
    "common": "Loquat",
    "kingdom": "Plants",
