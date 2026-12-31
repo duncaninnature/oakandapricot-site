@@ -8142,6 +8142,9 @@
   },
   {
    "slug": "japanese-holly",
+   "thumbPos": [0.5, 0.4],
+   "photoCap": "'Sky Pencil', the narrow, upright form",
+   "photoCredit": {"by": "Derek Ramsey (Ram-Man), location credit to the Chanticleer Garden", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Japanese_Holly_Ilex_crenata_%27Sky_Pencil%27_Plants_2448px.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Ilex crenata",
    "common": "Japanese holly",
    "kingdom": "Plants",
