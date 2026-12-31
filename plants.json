@@ -15820,16 +15820,13 @@
   },
   {
    "slug": "maiden-grass",
-   "thumbPos": [0.5, 0.5],
-   "photoCap": "Evergreen miscanthus (*Miscanthus transmorrisonensis*)",
-   "photoCredit": {"by": "Daderot", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Miscanthus_sinensis_(Miscanthus_transmorrisonensis)_-_San_Francisco_Botanical_Garden_-_DSC09970.JPG"},
-   "sci": "Miscanthus sinensis and M. transmorrisonensis",
+   "sci": "Miscanthus sinensis",
    "common": "Maiden grass",
    "kingdom": "Plants",
    "family": "Grass family (Poaceae)",
    "origin": "planted",
    "originText": "Planted (East Asia)",
-   "summary": "Tall, fountain-shaped clumping grasses with silvery or coppery plumes in fall, in fine-leaved, striped and banded forms. Evergreen miscanthus stays green through winter here.",
+   "summary": "Tall, fountain-shaped clumping grasses with silvery or coppery plumes in fall, in fine-leaved, striped and banded forms.",
    "habit": "grass",
    "nursery": [
     "wt"
@@ -15861,11 +15858,32 @@
     },
     {
      "name": "M. sinensis 'Yaku Jima'"
-    },
-    {
-     "name": "M. transmorrisonensis"
     }
-   ]
+   ],
+   "compare": {
+    "slug": "evergreen-miscanthus",
+    "text": "Maiden grass turns tan and goes dormant in winter. Evergreen miscanthus stays green through winter here, in a lower, wider mound with plumes that arch well above the leaves."
+   }
+  },
+  {
+   "slug": "evergreen-miscanthus",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Daderot", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Miscanthus_sinensis_(Miscanthus_transmorrisonensis)_-_San_Francisco_Botanical_Garden_-_DSC09970.JPG"},
+   "sci": "Miscanthus transmorrisonensis",
+   "common": "Evergreen miscanthus",
+   "kingdom": "Plants",
+   "family": "Grass family (Poaceae)",
+   "origin": "planted",
+   "originText": "Planted (Taiwan)",
+   "summary": "A clumping grass from the mountains of Taiwan that stays green through winter here. It makes a wide, fountain-shaped mound of narrow, glossy leaves, with tan to golden plumes arching well above it from summer on.",
+   "habit": "grass",
+   "nursery": [
+    "wt"
+   ],
+   "compare": {
+    "slug": "maiden-grass",
+    "text": "Evergreen miscanthus stays green through winter here, in a lower, wider mound with plumes that arch well above the leaves. Maiden grass is taller and more upright, comes in striped and banded forms, and turns tan and goes dormant in winter."
+   }
   },
   {
    "slug": "tomato",

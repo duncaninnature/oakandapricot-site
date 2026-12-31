@@ -257,3 +257,7 @@ The plant finder (`findPlants()`) ignores words such as "tree" and "bush", so "l
 The page also hands its answers back after a reload when it runs as a Claude draft (`window.claude.hot`); on the site that code does nothing.
 
 The homepage has one line under the tagline, linking to `/palette/`: "Planning a garden? Build a plant palette, then send it to Duncan for a design." The business cards' QR code points at the homepage, so this line is what routes a nursery referral to the palette. Private working copies: "Build a Plant Palette draft" and "Oak & Apricot homepage draft".
+
+## Evergreen miscanthus split (December 31, 2026)
+
+Duncan sent a borrowed photo for Maiden grass that turned out to be a labeled *Miscanthus transmorrisonensis*, and asked for that plant to have its own page and card. `evergreen-miscanthus` (*M. transmorrisonensis*) is the new page and carries the photo. `maiden-grass` keeps its address and is now *M. sinensis* alone, with its selections, and has no photo yet. Each page has a `"compare"` note pointing at the other. Traits for the new page in `data/palette.json` and `data/whatsthat.json` are first drafts copied from maiden grass and adjusted (evergreen, green leaves only, 4 ft of foliage, 5 ft wide, plumes summer and fall); size is unchecked: sources range from 3 to 8 ft wide.

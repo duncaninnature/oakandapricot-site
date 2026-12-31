@@ -7434,6 +7434,16 @@
 "g":"DJR",
 "wd":4.0
 },
+"evergreen-miscanthus":{
+"t":"g",
+"sun":"fa",
+"w":3,
+"h":4.0,
+"b":"uf",
+"c":"",
+"g":"DJR",
+"wd":5.0
+},
 "tomato":{
 "t":"e",
 "sun":"fa",
