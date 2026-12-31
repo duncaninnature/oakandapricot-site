@@ -1555,6 +1555,8 @@
   },
   {
    "slug": "ginkgo",
+   "thumbPos": [0.5, 0.3],
+   "photoCredit": {"by": "Heidi Meudt", "license": "CC BY 4.0", "licenseUrl": "https://creativecommons.org/licenses/by/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Golden_Ginkgo_biloba_in_Christchurch,_May_2025.jpg", "changes": "Scaled down, and cropped square where it appears as a small image; otherwise unchanged."},
    "sci": "Ginkgo biloba",
    "common": "Ginkgo",
    "kingdom": "Plants",
