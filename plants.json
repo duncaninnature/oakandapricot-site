@@ -2483,6 +2483,9 @@
   },
   {
    "slug": "eastern-redbud",
+   "thumbPos": [0.6, 0.5],
+   "photoCap": "'Forest Pansy', the purple-leaved selection",
+   "photoCredit": {"by": "S.G.S.", "license": "CC0 1.0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Redbud,_Forest-Pansy,_Cercis-canadensis_IMG_7213.jpg"},
    "sci": "Cercis canadensis",
    "common": "Eastern redbud",
    "kingdom": "Plants",
