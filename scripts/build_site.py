@@ -3,7 +3,7 @@
 - /nature/<slug>/   one page per species (entries without "page": false)
 - /nature/          the Species List: photo cards, search and the plain-language key
 - ethnobotany profiles: "Key it out" button and links to species pages
-The Tree ID Field Guide reads plants.json itself when it loads.
+The Tree ID Field Guide is private since December 31, 2026 (SHOW_TREEID): no page links to it.
 Run from anywhere: python3 scripts/build_site.py
 """
 import json, re, html, pathlib, collections, urllib.parse
@@ -19,6 +19,10 @@ listed = [p for p in pages if not p.get("cultivarOf")]
 SHOW_TRADE = False
 # Cultivar names are public again (Duncan, December 29, 2026): people should know the options exist. The nursery lines above stay off.
 SHOW_CULTIVARS = True
+# Tree ID Field Guide ("Identify a Tree"): taken off the public site on December 31, 2026 (Duncan: not confident enough
+# in it to have it out there, and no time for QC). It lives on as a private artifact; /treeid/ redirects to the Species List.
+# While this is off, no species page, Species List card or Wild Edibles profile links to it. "key" stays in plants.json.
+SHOW_TREEID = False
 CVPAGE = {(p["cultivarOf"], p["cultivar"]): p for p in pages if p.get("cultivarOf")}
 E = html.escape
 
@@ -261,7 +265,7 @@ for p in pages:
                           f'<a href="{E(xc["licenseUrl"])}" target="_blank" rel="noopener">{E(xc["license"])}</a>, via {E(xc["via"])}. '
                           f'{E(xc.get("changes", "Cropped square where it appears as a small image; otherwise unchanged."))}</p>')
     cards = []
-    if p.get("key"):
+    if SHOW_TREEID and p.get("key"):
         cards.append(f'<a class="card" href="{keyurl(p["key"])}"><b>Key it out →</b><span>Confirm it in Identify a Tree</span></a>')
     if p.get("sj"):
         cards.append('<a class="card" href="/sjtrees/"><b>San José Street Tree Project →</b><span>Street tree survival and replacement in San José District 10</span></a>')
@@ -450,7 +454,7 @@ for p in rows:
     hay = E((p["common"] + " " + p["sci"] + " " + " ".join(p.get("syn", [])) + " " + p["family"] + " " + " ".join(c["name"] + " " + c.get("trade", "") for c in (p.get("cultivars", []) if SHOW_CULTIVARS else []) + p.get("varieties", []))).lower())
     tell = re.split(r"(?<=[.!?]) ", p["summary"])[0]
     links = ((f'<a href="{ipx}" target="_blank" rel="noopener">More photos ↗</a>' if th else "")
-             + (f'<a href="{keyurl(p["key"])}">Identify a Tree →</a>' if p.get("key") else "")
+             + (f'<a href="{keyurl(p["key"])}">Identify a Tree →</a>' if SHOW_TREEID and p.get("key") else "")
              + (f'<a href="/wildflowers/?sp={slug}">Wildflower key →</a>' if p.get("wf") else ""))
     lis += (f'      <li class="pc" data-k="{slug}" data-o="{p["origin"]}" data-ph="{1 if th else 0}" data-n="{1 if p.get("nursery") else 0}" '
             f'data-e="{1 if p.get("habit") in ("vegetable", "herb") or slug in MG_VEG_EXIST else 0}" data-a="{1 if p.get("habit") == "annual" else 0}" '
@@ -762,7 +766,7 @@ idx_body = f"""    <nav class="crumbs" aria-label="Back">
     <section id="key" aria-label="Narrow the list by what you can see" hidden>
       <p>Answer what you can see, in any order, and skip what you can't. Each answer rules plants out, so a guess can rule out the right one: when in doubt, skip. Two or three sure answers beat ten shaky ones.</p>
       <div id="qs"></div>
-      <p class="aside">These answers are first drafts and have not been checked plant by plant. Many entries stand for a whole group, such as "Ceanothus" or "Viburnums", so expect a shortlist more often than a single answer. For a tree, <a href="/treeid/">Identify a Tree</a> goes further, genus by genus. For a wildflower, the <a href="/wildflowers/">Seasonal Wildflowers</a> key asks about flower shape and petals.</p>
+      <p class="aside">These answers are first drafts and have not been checked plant by plant. Many entries stand for a whole group, such as "Ceanothus" or "Viburnums", so expect a shortlist more often than a single answer.{' For a tree, <a href="/treeid/">Identify a Tree</a> goes further, genus by genus.' if SHOW_TREEID else ''} For a wildflower, the <a href="/wildflowers/">Seasonal Wildflowers</a> key asks about flower shape and petals.</p>
     </section>
     <div class="filter" role="group" aria-label="Filter by origin">
       <button type="button" data-o="all" aria-pressed="true">All</button>
@@ -814,7 +818,7 @@ for f in sorted((root / "ethnobotany").glob("*/index.html")):
     pg, t = f.parent.name, f.read_text()
     t = re.sub(r"\n?    <!-- key-link -->.*?<!-- /key-link -->", "", t, flags=re.S)
     t = re.sub(r"\n*    <!-- nature-link -->.*?<!-- /nature-link -->", "", t, flags=re.S)
-    k = keys.get(pg)
+    k = keys.get(pg) if SHOW_TREEID else None
     if k:
         primary = any(p["eth"].get("primary") for p in plants if p.get("eth", {}).get("page") == pg)
         qs = "g=" + urllib.parse.quote(k[0]["g"]) + (f"&amp;sp={k[0]['sp']}" if len(k) == 1 or primary else "")
