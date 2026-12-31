@@ -7200,6 +7200,9 @@
   },
   {
    "slug": "english-boxwood",
+   "thumbPos": [0.6, 0.5],
+   "photoCap": "'Suffruticosa', the dwarf edging boxwood",
+   "photoCredit": {"by": "David J. Stang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Buxus_sempervirens_Suffruticosa_0zz.jpg"},
    "sci": "Buxus sempervirens",
    "common": "English boxwood",
    "kingdom": "Plants",
