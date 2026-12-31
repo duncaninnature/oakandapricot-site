@@ -18875,9 +18875,9 @@
   },
   {
    "slug": "million-bells",
-   "thumbPos": [0.35, 0.5],
-   "photoCredit": {"by": "S.G.S.", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Calibrachoa_hanging_basket_IMG_0165.jpg"},
-   "photoCredits": {"photo-2.jpg": {"by": "S.G.S.", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Calibrachoa_hanging_basket_IMG_0170.jpg"}},
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "S.G.S.", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Calibrachoa_hanging_basket_IMG_0170.jpg"},
+   "photoCredits": {"photo-2.jpg": {"by": "S.G.S.", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Calibrachoa_hanging_basket_IMG_0165.jpg"}},
    "sci": "Calibrachoa hybrids",
    "common": "Million bells",
    "kingdom": "Plants",
