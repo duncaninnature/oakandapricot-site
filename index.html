@@ -49,6 +49,35 @@
       line-height: 1.45;
     }
 
+    /* Design services: a slim outlined strip joined to the bottom of the palette button */
+    .group { width: 100%; max-width: 440px; display: flex; flex-direction: column; }
+    .group .button { max-width: none; border-radius: 12px 12px 0 0; }
+    .group .under {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      min-height: 40px;
+      box-sizing: border-box;
+      padding: 0.35rem 1rem;
+      border: 2px solid var(--oak);
+      border-top: 0;
+      border-radius: 0 0 12px 12px;
+      color: var(--oak);
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .group .under:hover { background: rgba(31, 63, 42, 0.07); }
+    .group .under .go {
+      width: 7px;
+      height: 7px;
+      border-top: 2.5px solid currentColor;
+      border-right: 2.5px solid currentColor;
+      transform: rotate(45deg);
+      opacity: 0.7;
+    }
+
     /* About: an outlined button under the main ones, same width, so it reads as secondary but is easy to find */
     .about-link { margin: 1.25rem 0 0; display: flex; justify-content: center; }
     .about-link a {
@@ -175,11 +204,14 @@
         <span class="go" aria-hidden="true"></span>
       </a>
 
-      <a href="/palette/" class="button" style="--accent:#d9cdea">
-        <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15.5 15H18a3 3 0 0 0 3-3c0-5-4-9-9-9z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7.2" r="1"/><circle cx="14.5" cy="7.2" r="1"/></svg></span>
-        <span class="label"><b>Build a Plant Palette</b><small>Find plants that fit your spot and your taste</small></span>
-        <span class="go" aria-hidden="true"></span>
-      </a>
+      <div class="group">
+        <a href="/palette/" class="button" style="--accent:#d9cdea">
+          <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18c1.5 0 2-1 2-2s-1-1.5-1-2.5S14 15 15.5 15H18a3 3 0 0 0 3-3c0-5-4-9-9-9z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7.2" r="1"/><circle cx="14.5" cy="7.2" r="1"/></svg></span>
+          <span class="label"><b>Build a Plant Palette</b><small>Find plants that fit your spot and your taste</small></span>
+          <span class="go" aria-hidden="true"></span>
+        </a>
+        <a href="/about/#design" class="under">Planting design services available<span class="go" aria-hidden="true"></span></a>
+      </div>
 
       <a href="/wildflowers/" class="button" style="--accent:#f2bfd3">
         <span class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.9" r="2.4"/><circle cx="15.7" cy="7.6" r="2.4"/><circle cx="14.3" cy="11.9" r="2.4"/><circle cx="9.7" cy="11.9" r="2.4"/><circle cx="8.3" cy="7.6" r="2.4"/><circle cx="12" cy="8.9" r="1.3"/><path d="M12 14.3V22M12 19c1.5-1.8 3.3-2.2 4.8-1.6"/></svg></span>
