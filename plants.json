@@ -23825,6 +23825,8 @@
   },
   {
    "slug": "elephant-bush",
+   "thumbPos": [0.55, 0.4],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Portulacaria_afra_kz01.jpg"},
    "sci": "Portulacaria afra",
    "common": "Elephant bush",
    "kingdom": "Plants",
