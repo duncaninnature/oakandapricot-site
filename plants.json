@@ -2605,9 +2605,9 @@
   },
   {
    "slug": "sweet-bay",
-   "thumbPos": [0.5, 0.75],
-   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Laurus_nobilis_kz02.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
-   "photoCredits": {"photo-2.jpg": {"by": "Agnieszka Kwiecień, Nova", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Laurus_nobilis_Wawrzyn_szlachetny_2019-05-26_02.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small image; otherwise unchanged."}},
+   "thumbPos": [0.5, 0.45],
+   "photoCredit": {"by": "Agnieszka Kwiecień, Nova", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Laurus_nobilis_Wawrzyn_szlachetny_2019-05-26_02.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
+   "photoCredits": {"photo-2.jpg": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Laurus_nobilis_kz02.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small image; otherwise unchanged."}},
    "sci": "Laurus nobilis",
    "common": "Sweet bay",
    "kingdom": "Plants",
