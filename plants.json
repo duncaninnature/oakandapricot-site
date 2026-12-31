@@ -5667,6 +5667,8 @@
   },
   {
    "slug": "star-magnolia",
+   "thumbPos": [0.5, 0.5],
+   "photoCredit": {"by": "Moonik", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Magnolia_stellata_in_the_Jardin_de_Plantes_de_Paris_001.jpg"},
    "sci": "Magnolia stellata",
    "common": "Star magnolia",
    "kingdom": "Plants",
