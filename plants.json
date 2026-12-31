@@ -23723,6 +23723,9 @@
   },
   {
    "slug": "lady-banks-rose",
+   "thumbPos": [0.55, 0.5],
+   "photoCap": "'Alba Plena', the white-flowered form",
+   "photoCredit": {"by": "cultivar413", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:210409_203_SD_Botanic_Gdn_-_Hamilton_Children%27s_Garden,_Rosa_banskiae_%27Alba_Plena%27_White_Lady_Banks_Rose,_no_fragrance,_alas.jpg"},
    "sci": "Rosa banksiae",
    "common": "Lady Banks' rose",
    "kingdom": "Plants",
