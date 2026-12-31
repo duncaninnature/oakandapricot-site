@@ -9228,6 +9228,8 @@
   },
   {
    "slug": "matilija-poppy",
+   "thumbPos": [0.55, 0.5],
+   "photoCredit": {"by": "Don McCulley", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Romneya_coulteri_IMG_2073.jpg", "changes": "Cropped to the plant and scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Romneya coulteri",
    "common": "Matilija poppy",
    "kingdom": "Plants",
