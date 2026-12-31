@@ -8295,6 +8295,8 @@
   },
   {
    "slug": "texas-ranger",
+   "thumbPos": [0.65, 0.5],
+   "photoCredit": {"by": "Forest & Kim Starr", "license": "CC BY 3.0 US", "licenseUrl": "https://creativecommons.org/licenses/by/3.0/us/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Starr-120522-6668-Leucophyllum_frutescens-flowers_and_leaves-Iao_Tropical_Gardens_of_Maui-Maui_(25025826932).jpg"},
    "sci": "Leucophyllum spp.",
    "common": "Texas ranger",
    "kingdom": "Plants",
