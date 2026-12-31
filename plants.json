@@ -2377,6 +2377,8 @@
   },
   {
    "slug": "pineapple-guava",
+   "thumbPos": [0.6, 0.4],
+   "photoCredit": {"by": "Lazaregagnidze", "license": "CC BY-SA 3.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Acca_sellowiana_Pineapple_Guava_%E1%83%A4%E1%83%94%E1%83%98%E1%83%B0%E1%83%9D%E1%83%90.jpg"},
    "sci": "Acca sellowiana",
    "common": "Pineapple guava",
    "kingdom": "Plants",
