@@ -5952,6 +5952,8 @@
   },
   {
    "slug": "pink-flowering-currant",
+   "thumbPos": [0.5, 0.75],
+   "photoCredit": {"by": "Salicyna", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Ribes_sanguineum_var._glutinosum_2019-04-16_0516.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Ribes sanguineum var. glutinosum",
    "common": "Pink-flowering currant",
    "kingdom": "Plants",
