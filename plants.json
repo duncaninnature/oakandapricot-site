@@ -7572,6 +7572,8 @@
   },
   {
    "slug": "red-twig-dogwood",
+   "thumbPos": [0.55, 0.3],
+   "photoCredit": {"by": "U.S. Environmental Protection Agency", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-EPA", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Red_twig_dogwood_(4411826118).jpg"},
    "sci": "Cornus sericea and C. alba",
    "common": "Red-twig dogwood",
    "kingdom": "Plants",
