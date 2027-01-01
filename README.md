@@ -277,3 +277,14 @@ What a species page still shows, unchanged: the names in `"cultivars"` and `"var
 What left the repository on this date: the eleven `"cultivarOf"` entries in `plants.json` (golden feverfew, Kodiak mustard, purple Arctotis, Ebony conebush, Roger's Red grape, Crystal Palace lobelia, Coastal Gem grevillea, Angelina stonecrop, Catherine de la Mare penstemon, golden oregano, Frostproof gardenia), their entries in `data/palette.json`, `data/whatsthat.json`, `data/width_sources.json` and `data/photo_sources.json`, and the `_workspace/cultivars/` folder. The data files under `data/` are served by GitHub Pages, so those records could be fetched by address even though no page showed them. Everything in them was copied into the workspace's plant records first. The six photos were the same files as the species-page photos they stand in for, which stay. Earlier commits still hold the removed records.
 
 Don't add a `"cultivarOf"` entry, a cultivar's own record in any `data/` file, or an AI-generated image to this repository. The code paths for cultivar pages in `scripts/build_site.py` are left in place and do nothing while no entry has `"cultivarOf"`.
+
+## The workspace follows this page (December 31, 2026)
+
+Duncan asked for the private workspace's Plan a Garden tab to be "virtually the same as the web page, but with additional features": a visitor passes over what they built and he takes it from there. Until this date the workspace still ran the December 22 flow with the one-tap ideas. It now runs the same top-to-bottom flow as `palette/index.html` (must-haves, sun, water, spot, one garden-style question, counts, Build; warnings instead of blocks; "Build again" after an answer changes).
+
+The two share one state format: the query string in this page's address (`sun`, `w`, `pl`, `h`, `ev`, `food`, `nat`, `site`, `c`, `sty`, `fl`, `fo`, `ft`, `p`, `k`, `i`, `n`). The workspace reads a palette a visitor emails from this page: he pastes the email or its link and it opens as a new plan. So:
+
+- When the flow, a question or a state key changes here, make the same change in the workspace's `plan.js`, and the other way round. Don't rename or reuse a state key.
+- The email this page writes (`msgText()`) must keep the palette link on one line starting with `https://oakandapricot.com/palette/?`. The workspace finds the palette by that link, and falls back to the "- Name (Scientific name)" lines.
+- The workspace adds things this page must not get: cultivars, varieties and subspecies as their own plants, AI-generated images, the do-not-recommend list, mature widths and the bed planner.
+
