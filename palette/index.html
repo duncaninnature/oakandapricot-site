@@ -82,6 +82,7 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
 .note{color:var(--muted);font-size:.9rem;margin-top:2rem}
 .num{display:inline-flex;align-items:center;justify-content:center;width:1.55em;height:1.55em;border-radius:50%;background:var(--oak);color:#fff;font-size:.85em;font-weight:700;margin-right:.45em;flex:none}
 .qh{margin:0 0 .5rem;font-size:.95rem}
+#hits #morehits{font-weight:700;color:var(--oak);border-style:dashed}
 #look h4{margin:.5rem 0 .35rem;font-size:.95rem;color:var(--muted);font-weight:700}
 #look .opts{margin-bottom:.5rem}
 .fl{display:block;font-size:.82rem;font-weight:700;margin-top:.15rem}
@@ -593,6 +594,7 @@ document.addEventListener("click",e=>{
   const k=e.target.closest("[data-keep]");if(k){const s=k.dataset.keep;st.lock.has(s)?st.lock.delete(s):st.lock.add(s);render();press();return}
   const w=e.target.closest("[data-swap]");if(w){swap(w.dataset.swap);return}
   const h=e.target.closest("[data-hit]");if(h){const s=h.dataset.hit,no=want(s);$("wantmsg").hidden=!no;$("wantmsg").textContent=no;if(no)return;$("find").value="";$("hits").innerHTML="";open.add(BY[s].t);render();press();return}
+  if(e.target.id==="morehits"){allHits=true;showHits();return}
   const lk=e.target.closest("[data-look]");if(lk){setLook(+lk.dataset.look);return}
   const m=e.target.closest("[data-more]");if(m){full.add(m.dataset.more);render()}
 });
@@ -613,15 +615,17 @@ function findPlants(q){
     // order: the name starts with what was typed, or another name is exactly it; then names with a word that starts with it, food plants first; then the rest
     if(ok)out.push([p,via,p.n.toLowerCase().startsWith(W[0])||A.includes(W.join(" "))?0:(" "+p.n.toLowerCase()).includes(" "+W[0])?(p.food?1:2):3]);
   }
-  return out.sort((a,b)=>a[2]-b[2]||a[0].n.localeCompare(b[0].n)).slice(0,10);
+  return out.sort((a,b)=>a[2]-b[2]||a[0].n.localeCompare(b[0].n));
 }
-$("find").addEventListener("input",()=>{
+// The first ten matches show, with a button for the rest ("maple" has 17, and Red maple is the twelfth).
+let allHits=false;
+function showHits(){
   const q=$("find").value.trim().toLowerCase();
-  $("wantmsg").hidden=true;
   if(q.length<2){$("hits").innerHTML="";return}
-  const L=findPlants(q);
-  $("hits").innerHTML=L.length?L.map(([p,via])=>`<button type="button" data-hit="${p.s}">${st.picks.includes(p.s)?"✓ ":""}<b>${esc(p.n)}</b> <i>${esc(p.i)}</i> <small>· ${LNAME[p.t].toLowerCase()}${via?" · includes "+esc(via):""}${p.ct?" · hard to contain":""}${st.picks.includes(p.s)||room(p)?"":" · no room in your palette"}</small></button>`).join(""):'<span class="hint">No garden plant by that name. Plants that are invasive here are left out.</span>';
-});
+  const A=findPlants(q), L=allHits?A:A.slice(0,10);
+  $("hits").innerHTML=A.length?L.map(([p,via])=>`<button type="button" data-hit="${p.s}">${st.picks.includes(p.s)?"✓ ":""}<b>${esc(p.n)}</b> <i>${esc(p.i)}</i> <small>· ${LNAME[p.t].toLowerCase()}${via?" · includes "+esc(via):""}${p.ct?" · hard to contain":""}${st.picks.includes(p.s)||room(p)?"":" · no room in your palette"}</small></button>`).join("")+(A.length>L.length?`<button type="button" id="morehits">Show all ${A.length} matches</button>`:""):'<span class="hint">No garden plant by that name. Plants that are invasive here are left out.</span>';
+}
+$("find").addEventListener("input",()=>{allHits=false;$("wantmsg").hidden=true;showHits()});
 // One-tap starting points: [group, name, note, answers]. Each fills in the answers, then builds.
 // m is the idea's own test: plants that pass are chosen first, and others fill a slot only when none pass. tag is the reason shown.
 const gen=(...a)=>{const S=new Set(a);return p=>S.has(genus(p))};
