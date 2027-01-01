@@ -301,3 +301,10 @@ Four changes Duncan asked for, so that a visitor hands him an idea of the plants
 
 `n` in the address still records each layer's slot count where it differs from `CNT0`. The workspace uses the same `CNT0` as its default so the two read each other's links the same way; links made before this date that have no `n` now read as 2/3/3/2/2 where they meant 1/3/3/1/1 (only the counts for a rebuild change, never the plants). The workspace shows the sender's "My needs and vision" text when a palette is opened from an email, and does not save it.
 
+Later the same evening (Duncan):
+
+- **Remove** in the palette no longer shares the look of a disabled button.
+- **"Nothing here is required"** is said once in the line under the title, and the "(optional)" labels are gone. Sun and water are optional too.
+- **California natives only** is switched off and greyed out, with the reason, while a plant the visitor asked for is not native (`flags()`, and the first line of `render()`). This is the one answer that is blocked and not just flagged.
+- **"Model it on a natural community" is gone from this page**: too technical for most visitors. `comm` is out of `SETS`, so `st.comm` stays empty and a `c` in an old link is ignored. The workspace keeps the question and still reads and writes `c`. The "California wild" garden styles are still offered.
+

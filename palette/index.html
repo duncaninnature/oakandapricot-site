@@ -87,6 +87,7 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
 .fl{display:block;font-size:.82rem;font-weight:700;margin-top:.15rem}
 .fl.bad{color:#8a4b00}.fl.ok{color:#1f6a2c}
 .opts button.flag{border-color:#c98a3a;background:#fdf3e1}
+.opts button:disabled{cursor:default;color:var(--muted);background:transparent;border-style:dashed}
 .opts button[aria-pressed=true] .fl.bad{color:#ffd28a}.opts button[aria-pressed=true] .fl.ok{color:#bfe8c4}
 .opts button.flag[aria-pressed=true]{background:var(--oak);border-color:#c98a3a;box-shadow:0 0 0 2px #c98a3a}
 .wishes .opts button.flag[aria-pressed=true]{background:var(--wish)}.wishes .opts button[aria-pressed=true] .fl.bad{color:#8a4b00}
@@ -198,16 +199,6 @@ ul.pl li.slot .tx b{color:var(--text)}
       <fieldset><legend>Natives</legend>
         <div class="opts" id="tog">
           <button type="button" data-v="nat">California natives only</button>
-        </div></fieldset>
-      <fieldset><legend>Model it on a natural community <small>(shows natives that grow together in the wild)</small></legend>
-        <div class="opts" id="comm">
-          <button type="button" data-v="o">Oak woodland</button>
-          <button type="button" data-v="c">Chaparral</button>
-          <button type="button" data-v="g">Grassland</button>
-          <button type="button" data-v="r">Creekside</button>
-          <button type="button" data-v="w">Redwood and mixed forest</button>
-          <button type="button" data-v="k">Coastal scrub</button>
-          <button type="button" data-v="m">Marsh edge</button>
         </div></fieldset>
       <p class="gapnote" id="n-spot" hidden style="margin-bottom:.9rem"></p>
     </details>
@@ -413,6 +404,10 @@ function flags(){
     if(bad.length){b.classList.add("flag");b.insertAdjacentHTML("beforeend",`<span class="fl bad">⚠ Not ideal for ${esc(names(bad))}</span>`)}
     else if(id==="sun"||id==="water")b.insertAdjacentHTML("beforeend",`<span class="fl ok">✓ Suits ${esc(A.length>1?"your plants":A[0].n)}</span>`);
   });
+  // "California natives only" can't be chosen while a plant the visitor asked for isn't native: it is switched off (render does that) and greyed out, with the reason.
+  const nn=A.filter(p=>p.o!=="n"), nb=$("tog").querySelector('[data-v="nat"]'), was=nb.querySelector(".fl");if(was)was.remove();
+  nb.disabled=!!nn.length;
+  if(nn.length)nb.insertAdjacentHTML("beforeend",`<span class="fl">Not available: ${esc(names(nn))} ${nn.length>1?"aren't California natives":"isn't a California native"}</span>`);
   const note=(el,k,rest)=>{const L=A.map(p=>[p,issues(p).filter(x=>x[0]===k).map(x=>x[1])]).filter(x=>x[1].length);
     $(el).hidden=!L.length;
     if(L.length)$(el).innerHTML="⚠ "+L.map(([p,r])=>`<b>${esc(p.n)}</b> ${esc(list2(r))}`).join("; ")+". "+(L.length>1?"They stay":"It stays")+" in your palette because you asked for "+(L.length>1?"them":"it")+"; "+rest};
@@ -501,6 +496,7 @@ function anchors(){
   $("anch").innerHTML=st.picks.filter(s=>st.lock.has(s)).map(s=>`<span class="chip on">${esc(BY[s].n)}<button type="button" data-rm="${s}" aria-label="Remove ${esc(BY[s].n)}">×</button></span>`).join("");
 }
 function render(){
+  if(st.nat&&musts().some(p=>p.o!=="n"))st.nat=false;
   derive();press();anchors();
   flags();
   const W=wants(), list=PLANTS.filter(fits);
@@ -558,7 +554,9 @@ function panel(list){
   $("gap").innerHTML=gaps.map(([c,n])=>{const ideas=list.filter(p=>p.b.includes(c)&&!st.picks.includes(p.s)).sort(()=>Math.random()-.5).slice(0,3);
     return `<p class="gapnote">Nothing in your palette blooms in ${n.toLowerCase()}.${ideas.length?" Ideas for this spot: "+ideas.map(p=>`<a href="/nature/${p.s}/">${esc(p.n)}</a>`).join(", ")+".":""}</p>`}).join("");
 }
-const SETS=["site","comm",...WG], QK={site:"site",comm:"c",sty:"sty",fl:"fl",fo:"fo",ft:"ft"};
+// "Model it on a natural community" came off this page on December 31, 2026 (Duncan: too technical for most visitors). st.comm stays empty here,
+// and a "c" in an old link is ignored. The workspace still has the question and still reads and writes "c".
+const SETS=["site",...WG], QK={site:"site",sty:"sty",fl:"fl",fo:"fo",ft:"ft"};
 let LQ="";
 function url(){
   const q=new URLSearchParams();
