@@ -145,6 +145,8 @@ Later the same day the eight starters became 54 ideas in seven groups (Styles, C
 
 ## Cultivar pages
 
+Retired: see "The repository stops at species" at the end of this file. No entry in `plants.json` carries `"cultivarOf"` any more, and none should be added. What follows is kept as history.
+
 A cultivar gets its own page once Duncan photographs it (one at a time; no blank pages ahead of photos). Add an entry to `plants.json` with `"cultivarOf"` (the species slug), `"cultivar"` (the name exactly as it appears in the species' `"cultivars"` list) and an optional `"glance"` line, and save the photo as `nature/<slug>/photo.jpg`. The species page then links the name in "Selections sold locally" to the cultivar page. Cultivar pages stay out of the Species List and its counts, where searching the cultivar name finds the species. Give the cultivar its own entries in `data/palette.json` and `data/whatsthat.json` and it appears in Plan a Garden as its own plant. First one: Catherine de la Mare penstemon. Then golden feverfew, purple Arctotis and Ebony conebush. Then Crystal Palace lobelia, Coastal Gem grevillea and Angelina stonecrop.
 
 ## Mature widths (December 22, 2026)
@@ -153,7 +155,7 @@ Every plant in `data/palette.json` now has `"wd"`, its mature width in feet, so 
 
 ## Two projects (December 22, 2026)
 
-Oak & Apricot is now two things. This site is the public guide, Explore Santa Clara County: species pages, keys, Wild Edibles, Seasonal Wildflowers and a simple Plan a Garden. Garden design and plant care tools are a separate, private workspace. Cultivar pages moved to the workspace side: the seven cultivar entries in `plants.json` carry `"page": false`, so the build makes no page for them and leaves them out of Plan a Garden and the Species List key, and their photos sit in `_workspace/cultivars/`, which GitHub Pages does not publish (folders starting with an underscore are skipped). Their data stays in `plants.json`, `data/palette.json` and `data/whatsthat.json` for the workspace to read. The "Cultivar pages" section above describes how they were built and no longer applies to the public site.
+Oak & Apricot is now two things. This site is the public guide, Explore Santa Clara County: species pages, keys, Wild Edibles, Seasonal Wildflowers and a simple Plan a Garden. Garden design and plant care tools are a separate, private workspace. Cultivar pages moved to the workspace side: the seven cultivar entries in `plants.json` carry `"page": false`, so the build makes no page for them and leaves them out of Plan a Garden and the Species List key, and their photos sit in `_workspace/cultivars/`, which GitHub Pages does not publish (folders starting with an underscore are skipped). Their data stays in `plants.json`, `data/palette.json` and `data/whatsthat.json` for the workspace to read. (No longer true from December 31, 2026: see "The repository stops at species".) The "Cultivar pages" section above describes how they were built and no longer applies to the public site.
 
 Later the same day the cultivar name lists ("Selections sold locally") and the "Sold at local nurseries" lines came off the species pages too: `SHOW_TRADE = False` near the top of `scripts/build_site.py` hides both, keeps cultivar names out of the Species List search, and drops them from Plan a Garden's "kinds listed" count. The `"cultivars"` and `"nursery"` data stay in `plants.json`. Vegetable and herb varieties from the UC Master Gardeners are still shown, and the Species List still has its "Only plants listed by local nurseries" filter.
 
@@ -265,3 +267,13 @@ Duncan sent a borrowed photo for Maiden grass that turned out to be a labeled *M
 ## Holly split (December 31, 2026)
 
 The genus-level holly entry was split at Duncan's request, as boxwood was: Japanese holly (`japanese-holly`, *Ilex crenata*, with 'Sky Pencil') and English holly (`english-holly`, *I. aquifolium*) have their own pages, each with a `"compare"` note pointing at the other. `holly` stays at its old address as "Holly hybrids and others" for 'Centennial Dragon', Wilson holly and 'Blue Princess'. English holly was not on the nursery list, so it has no `"nursery"` code. Its summary says it has escaped into Bay Area woods (Cal-IPC rates it Limited); its `"origin"` is still `planted` until Duncan says otherwise. Traits for the two new pages in `data/palette.json` and `data/whatsthat.json` are first drafts copied from the group entry and adjusted (Japanese holly 6 × 3 ft, small toothed spineless leaves, black berries; English holly 20 × 12 ft, spiny leaves); sizes are unchecked.
+
+## The repository stops at species (December 31, 2026)
+
+Duncan's rule: the public site and this repository stop at the species level. Anything below it (cultivars, varieties and subspecies kept as their own plants) is a private layer in his workspace, with fuller profiles he uses for jobs and deliverables, and it is not open access.
+
+What a species page still shows, unchanged: the names in `"cultivars"` and `"varieties"` with their short notes (plain text, never links), and a photo of a named selection standing in on its species page with a caption giving the name.
+
+What left the repository on this date: the eleven `"cultivarOf"` entries in `plants.json` (golden feverfew, Kodiak mustard, purple Arctotis, Ebony conebush, Roger's Red grape, Crystal Palace lobelia, Coastal Gem grevillea, Angelina stonecrop, Catherine de la Mare penstemon, golden oregano, Frostproof gardenia), their entries in `data/palette.json`, `data/whatsthat.json`, `data/width_sources.json` and `data/photo_sources.json`, and the `_workspace/cultivars/` folder. The data files under `data/` are served by GitHub Pages, so those records could be fetched by address even though no page showed them. Everything in them was copied into the workspace's plant records first. The six photos were the same files as the species-page photos they stand in for, which stay. Earlier commits still hold the removed records.
+
+Don't add a `"cultivarOf"` entry, a cultivar's own record in any `data/` file, or an AI-generated image to this repository. The code paths for cultivar pages in `scripts/build_site.py` are left in place and do nothing while no entry has `"cultivarOf"`.
