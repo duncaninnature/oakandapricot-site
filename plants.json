@@ -10632,9 +10632,10 @@
   },
   {
    "slug": "bamboo",
-   "thumbPos": [0.5, 0.6],
-   "photoCap": "*Bambusa multiplex*, a clumping bamboo",
-   "photoCredit": {"by": "Vis M", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Bambusa_multiplex_12.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
+   "thumbPos": [0.5, 0.45],
+   "photoCap": "*Bambusa vulgaris*, a clumping bamboo with yellow, green-striped canes",
+   "photoCredit": {"by": "Ping an Chang", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E7%B5%B2%E7%AB%B9Bambusa_vulgaris_20210428210317_02.jpg"},
+   "photoCredits": {"photo-2.jpg": {"by": "Vis M", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Bambusa_multiplex_12.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small image; otherwise unchanged."}},
    "sci": "Bambusa, Phyllostachys and Otatea",
    "common": "Bamboos",
    "kingdom": "Plants",
