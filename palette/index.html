@@ -97,6 +97,7 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
 ul.pl li.slot{border-top-style:dashed;color:var(--muted);padding:.3rem .4rem}
 ul.pl li.slot .tx{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .7rem}
 ul.pl li.slot .pbtn{margin-top:0}
+ul.pl li.slot .none{color:#7a3d00;font-size:.9rem}
 ul.pl li.slot .pbtn button{min-height:36px}
 ul.pl li.slot .tx b{font-weight:400;color:var(--muted)}
 #picked ul.pl li:first-child{border-top:0}
@@ -553,8 +554,8 @@ function panel(list){
   for(const [k,name] of LAYERS){
     const L=P.filter(p=>p.t===k);
     if(!CNT0[k]){if(L.length)h+=`<h3>${name} <small>named by you</small></h3><ul class="pl" style="padding:0">${L.map(prow).join("")}</ul>`;continue}
-    const open=Math.max(0,st.cnt[k]-L.length), one=ONE1[k];
-    h+=`<h3>${name} <small>${st.cnt[k]?st.cnt[k]+" of "+CNT0[k]+(CNT0[k]>1?" slots":" slot"):"none"}</small></h3><ul class="pl" style="padding:0">${L.map(prow).join("")}${Array.from({length:open},()=>`<li class="slot"><span class="tx"><b>Open ${one} slot</b><span class="pbtn"><button type="button" data-fill="${k}">Pick one for me</button><button type="button" class="rm" data-drop="${k}">Remove slot</button></span></span></li>`).join("")}</ul>${st.cnt[k]<CNT0[k]?`<button type="button" class="act slotadd" data-slot="${k}">Add a ${one} slot back</button>`:""}`;
+    const open=Math.max(0,st.cnt[k]-L.length), one=ONE1[k], left=PLANTS.filter(p=>p.t===k&&fits(p)&&!st.picks.includes(p.s)).length;
+    h+=`<h3>${name} <small>${st.cnt[k]?st.cnt[k]+" of "+CNT0[k]+(CNT0[k]>1?" slots":" slot"):"none"}</small></h3><ul class="pl" style="padding:0">${L.map(prow).join("")}${Array.from({length:open},()=>`<li class="slot"><span class="tx"><b>Open ${one} slot</b>${left?"":`<span class="none">No ${L.length?"other ":""}${one} fits the spot you described. Change an answer above, or remove this slot.</span>`}<span class="pbtn">${left?`<button type="button" data-fill="${k}">Pick one for me</button>`:""}<button type="button" class="rm" data-drop="${k}">Remove slot</button></span></span></li>`).join("")}</ul>${st.cnt[k]<CNT0[k]?`<button type="button" class="act slotadd" data-slot="${k}">Add a ${one} slot back</button>`:""}`;
   }
   $("shuffle").parentElement.hidden=!P.some(p=>!st.lock.has(p.s));
   $("picked").innerHTML=h;
