@@ -5917,6 +5917,8 @@
   },
   {
    "slug": "pacific-wax-myrtle",
+   "thumbPos": [0.5, 0.45],
+   "photoCredit": {"by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/", "via": "Wikimedia Commons", "source": "https://commons.wikimedia.org/wiki/File:Myrica_californica_kz5.jpg", "changes": "Scaled down from the original, and cropped square where it appears as a small card image; otherwise unchanged."},
    "sci": "Morella californica",
    "common": "Pacific wax myrtle",
    "kingdom": "Plants",
