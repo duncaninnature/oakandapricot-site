@@ -135,10 +135,10 @@ ul.pl li.slot .tx b{color:var(--text)}
 <div class="wrap">
   <a class="homebtn" href="/"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M3 11 12 3l9 8"/><path d="M5 10v10h14V10"/></svg>Home</a>
   <h1>Build a Plant Palette</h1>
-  <p class="lede">Answer what you like, skip the rest, then build a plant list.</p>
+  <p class="lede">Nothing here is required. Answer what you like, skip the rest, then build a plant list.</p>
 
   <div class="setup">
-    <fieldset><legend><span class="num">1</span>Plants you already want <small>(optional)</small></legend>
+    <fieldset><legend><span class="num">1</span>Plants you already want</legend>
       <p class="hint qh">Later answers that don't suit them get a warning.</p>
       <input type="search" id="find" placeholder="Type a name: olive, lomandra, sage" autocomplete="off" aria-label="Find a plant to build around">
       <div id="hits" aria-live="polite"></div>
@@ -161,7 +161,7 @@ ul.pl li.slot .tx b{color:var(--text)}
       </div>
       <p class="gapnote" id="n-water" hidden></p></fieldset>
 
-    <details class="sec" id="spot" open><summary><span class="lab"><span class="num">4</span>More about the spot<small>Optional. Each answer here rules plants out</small></span><span class="n" id="spotn" hidden></span></summary>
+    <details class="sec" id="spot" open><summary><span class="lab"><span class="num">4</span>More about the spot<small>Each answer here rules plants out</small></span><span class="n" id="spotn" hidden></span></summary>
       <fieldset><legend>Where will it grow?</legend>
         <div class="opts" id="place">
           <button type="button" data-v="g">In the ground</button>
@@ -212,7 +212,7 @@ ul.pl li.slot .tx b{color:var(--text)}
       <p class="gapnote" id="n-spot" hidden style="margin-bottom:.9rem"></p>
     </details>
 
-    <details class="sec wishes" id="wish" open><summary><span class="lab"><span class="num">5</span>Style, color and features<small>Optional. These steer the palette and never rule a plant out</small></span><span class="n" id="wishn" hidden></span></summary>
+    <details class="sec wishes" id="wish" open><summary><span class="lab"><span class="num">5</span>Style, color and features<small>These steer the palette and never rule a plant out</small></span><span class="n" id="wishn" hidden></span></summary>
       <fieldset><legend>Garden style <small>(pick one, or none)</small></legend><div id="look"></div>
       <p class="gapnote" id="n-look" hidden></p></fieldset>
       <div class="opts" id="sty" hidden></div>
@@ -220,7 +220,7 @@ ul.pl li.slot .tx b{color:var(--text)}
       <fieldset><legend>Foliage color</legend><div class="opts" id="fo"></div></fieldset>
       <fieldset><legend>Features</legend><div class="opts" id="ft"></div></fieldset>
     </details>
-    <fieldset><legend><span class="num">6</span>Anything else about your needs or vision? <small>(optional)</small></legend>
+    <fieldset><legend><span class="num">6</span>Anything else about your needs or vision?</legend>
       <p class="hint qh">How you use the space, what's there now, plants you love or can't stand, a budget or a deadline. It goes in the email with your palette and is not saved on this site.</p>
       <textarea id="note" rows="4" maxlength="600" aria-label="Anything else about your needs or vision" aria-describedby="notecnt"></textarea>
       <p class="hint" id="notecnt" aria-live="polite"></p></fieldset>
