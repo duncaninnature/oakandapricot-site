@@ -94,7 +94,10 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
 .wishes .opts button.flag[aria-pressed=true]{background:var(--wish)}.wishes .opts button[aria-pressed=true] .fl.bad{color:#8a4b00}
 .why.warnwhy{color:#7a3d00;background:var(--warn);border-radius:8px;padding:.25rem .5rem;font-weight:700}
 .pbtn button small{font-weight:400;margin-left:.25rem}
-ul.pl li.slot{border-style:dashed;color:var(--muted)}
+ul.pl li.slot{border-top-style:dashed;color:var(--muted);padding:.3rem .4rem}
+ul.pl li.slot .tx{display:flex;flex-wrap:wrap;align-items:center;gap:.3rem .7rem}
+ul.pl li.slot .pbtn{margin-top:0}
+ul.pl li.slot .pbtn button{min-height:36px}
 ul.pl li.slot .tx b{color:var(--text)}
 .slotadd{margin:.4rem 0 .2rem;min-height:40px;font-size:.9rem}
 #picked h3 small{font-weight:400;color:var(--muted);font-size:.85rem;margin-left:.4rem}
@@ -216,7 +219,7 @@ ul.pl li.slot .tx b{color:var(--text)}
       <p class="hint qh">How you use the space, what's there now, plants you love or can't stand, a budget or a deadline. It goes in the email with your palette and is not saved on this site.</p>
       <textarea id="note" rows="4" maxlength="600" aria-label="Anything else about your needs or vision" aria-describedby="notecnt"></textarea>
       <p class="hint" id="notecnt" aria-live="polite"></p></fieldset>
-    <div class="row"><button type="button" class="act solid" id="build">Build my palette</button><span class="hint" id="buildhint">Your palette appears right below.</span></div>
+    <div class="row"><button type="button" class="act solid" id="build">Build my palette</button><span class="hint" id="buildhint">Fills the open slots in your palette, right below.</span></div>
     <p class="gapnote" id="bnote" hidden aria-live="polite"></p>
   </div>
 
@@ -254,7 +257,7 @@ ul.pl li.slot .tx b{color:var(--text)}
   <details class="sec" id="browse"><summary><span class="lab">Browse all that fit<small>Every plant that suits the spot. Tap + to add one yourself.</small></span></summary>
   <div id="results">
     <p class="tally" id="tally" aria-live="polite"></p>
-    <div class="row" id="resetrow" hidden><button type="button" class="act" id="reset">Reset</button><span class="hint">Clears your answers and your picks.</span></div>
+    <div class="row" id="resetrow" hidden><button type="button" class="act" id="reset">Reset</button><span class="hint">Starts over: clears your answers, your plants and your note.</span></div>
     <div id="layers"></div>
   </div>
   </details>
@@ -298,6 +301,8 @@ const CNT0={t:2,s:3,p:3,g:2,c:2,v:0,b:0,a:0,e:0,h:0}, SLOT=LAYERS.map(x=>x[0]).f
 const st={sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,site:new Set(),comm:new Set(),picks:[],sty:new Set(),fl:new Set(),fo:new Set(),ft:new Set(),
   lock:new Set(),cnt:{...CNT0},auto:{sun:false,water:false},idea:-1,note:""};
 const theme=()=>st.idea>=0&&STARTS[st.idea][3].m||null;
+// gone: plants the visitor removed. Build, Shuffle, Swap and "Pick one for me" don't bring one back while anything else fits; naming it again does.
+const gone=new Set(), notGone=L=>{const G=L.filter(p=>!gone.has(p.s));return G.length?G:L};
 const passed=new Set(), FLOWERY="spcabv", SUNW={f:"full sun",a:"afternoon sun",p:"morning sun or dappled light",s:"shade"}, WATW={1:"little or no summer water",2:"little to occasional water",3:"occasional to regular water",4:"regular water"};
 const COLN={w:"white",y:"yellow",o:"orange",r:"red",p:"pink",v:"purple",b:"blue"};
 const list2=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
@@ -354,7 +359,7 @@ const room=p=>isX(p)?extras().length<XMAX:inLayer(p.t).length<CNT0[p.t]||inLayer
 const fullWhy=p=>isX(p)?"a palette takes "+XMAX+" plants outside the five main types, and yours has them. Remove one to add "+p.n+".":"a palette holds "+CNT0[p.t]+" "+MANY[p.t]+", and you chose all of them. Remove one to add "+p.n+".";
 // Put a plant the visitor chose into the palette and keep it. Returns "" or why it can't go in.
 function want(s){
-  const p=BY[s];
+  const p=BY[s];gone.delete(s);
   if(st.picks.includes(s)){st.lock.add(s);return ""}
   if(!room(p))return p.n+" can't go in: "+fullWhy(p);
   if(isX(p)){st.picks.push(s);st.lock.add(s);return ""}
@@ -368,6 +373,7 @@ function fillOne(k){
   const A=musts(), C=st.picks.map(s=>BY[s]).filter(Boolean);
   let L=PLANTS.filter(p=>p.t===k&&fits(p)&&!st.picks.includes(p.s));
   const T=theme(), L2=T?L.filter(T):L;if(L2.length)L=L2;
+  L=notGone(L);
   if(!L.length){say("No other "+ONE1[k]+" fits the spot. Loosen the spot to see more.");return false}
   let best=null,bs=-1e9;for(const p of L){const v=score(p,C,A);if(v>bs){bs=v;best=p}}
   st.picks.push(best.s);return true;
@@ -456,6 +462,7 @@ function build(){
     for(;need>0;need--){
       let L=pool.filter(p=>p.t===k&&!C.includes(p));
       const T=theme(), L2=T?L.filter(T):L;if(L2.length)L=L2;
+      L=notGone(L);
       if(!L.length){short.push(need+" more "+ONE1[k]+(need>1?(k==="g"?"es":"s"):""));break}
       let best=null,bs=-1e9;for(const p of L){const v=score(p,C,A);if(v>bs){bs=v;best=p}}
       C.push(best);
@@ -477,6 +484,7 @@ function swap(s){
   const T=theme(), L2=T?L.filter(p=>T(p)&&!passed.has(p.s)):[];
   if(L2.length)L=L2;
   else if(L.some(p=>!passed.has(p.s)))L=L.filter(p=>!passed.has(p.s));else L.forEach(p=>passed.delete(p.s));
+  L=notGone(L);
   if(!L.length){say("Nothing else fits that slot. Loosen the spot to see more.");return}
   let best=null,bs=-1e9;for(const p of L){const v=score(p,C,A);if(v>bs){bs=v;best=p}}
   passed.add(s);st.picks[i]=best.s;say(old.n+" swapped for "+best.n+".");render();
@@ -504,7 +512,7 @@ function render(){
   for(const p of PLANTS)p._w=W.length?wishes(p,W):[];
   const hit=list.filter(p=>p._w.length).length, any=list.length<PLANTS.length;
   $("tally").textContent=!list.length?"Nothing fits all of those choices. Loosen one of them.":(any?list.length+" plants fit this spot.":"All "+list.length+" plants are showing. Describe the spot to narrow them.")+(W.length?" "+hit+" have something from your nice-to-have list.":"")+" Tap + to add a plant to your palette.";
-  const used=any||W.length||st.picks.length;
+  const used=any||W.length||st.picks.length||SLOT.some(k=>st.cnt[k]<CNT0[k]);
   $("resetrow").hidden=$("bar").hidden=!used;
   $("barn").textContent=list.length===1?"1 plant fits":list.length+" plants fit";
   let h="";
@@ -533,8 +541,7 @@ function render(){
 }
 function panel(list){
   const P=st.picks.map(s=>BY[s]).filter(Boolean);
-  const less=SLOT.some(k=>st.cnt[k]<CNT0[k]);
-  $("panel").hidden=!P.length&&!less;
+  $("panel").hidden=false;          // the palette is always there: a blank one shows its open slots
   $("barbtn").hidden=!P.length;$("barbtn").textContent="My palette ("+P.length+")";
   $("mine").textContent="My palette ("+P.length+")";
   $("stale").hidden=!(P.length&&built&&built!==sig());
@@ -583,14 +590,14 @@ for(const id of ONE)$(id).addEventListener("click",e=>{const b=e.target.closest(
 $("tog").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st[b.dataset.v]=!st[b.dataset.v];press();render()});
 for(const k of SETS)$(k).addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;st[k].has(b.dataset.v)?st[k].delete(b.dataset.v):st[k].add(b.dataset.v);full.clear();press();render()});
 document.addEventListener("click",e=>{
-  const a=e.target.closest(".add");if(a){if(a.disabled)return;const s=a.dataset.s,i=st.picks.indexOf(s);if(i<0)want(s);else{st.picks.splice(i,1);st.lock.delete(s)}press();render();press();return}
+  const a=e.target.closest(".add");if(a){if(a.disabled)return;const s=a.dataset.s,i=st.picks.indexOf(s);if(i<0)want(s);else{st.picks.splice(i,1);st.lock.delete(s);gone.add(s)}press();render();press();return}
   // Remove in the palette takes the plant and its slot out; the × on a plant under step 1 only takes the plant out.
-  const r=e.target.closest("[data-rm]");if(r){const s=r.dataset.rm,i=st.picks.indexOf(s),p=BY[s];if(i>=0)st.picks.splice(i,1);st.lock.delete(s);
+  const r=e.target.closest("[data-rm]");if(r){const s=r.dataset.rm,i=st.picks.indexOf(s),p=BY[s];if(i>=0)st.picks.splice(i,1);st.lock.delete(s);gone.add(s);
     if(p&&!isX(p)&&r.closest("#picked")){st.cnt[p.t]=Math.max(0,st.cnt[p.t]-1);say(p.n+" removed. The palette now has "+(st.cnt[p.t]||"no")+" "+(st.cnt[p.t]===1?ONE1[p.t]+" slot":ONE1[p.t]+" slots")+".")}
     render();press();return}
   const fi=e.target.closest("[data-fill]");if(fi){fillOne(fi.dataset.fill);render();press();return}
   const dr=e.target.closest("[data-drop]");if(dr){const k=dr.dataset.drop;st.cnt[k]=Math.max(inLayer(k).length,st.cnt[k]-1);render();return}
-  const sl=e.target.closest("[data-slot]");if(sl){const k=sl.dataset.slot;if(st.cnt[k]<CNT0[k]){st.cnt[k]++;fillOne(k)}render();press();return}
+  const sl=e.target.closest("[data-slot]");if(sl){const k=sl.dataset.slot;if(st.cnt[k]<CNT0[k])st.cnt[k]++;render();press();return}
   const k=e.target.closest("[data-keep]");if(k){const s=k.dataset.keep;st.lock.has(s)?st.lock.delete(s):st.lock.add(s);render();press();return}
   const w=e.target.closest("[data-swap]");if(w){swap(w.dataset.swap);return}
   const h=e.target.closest("[data-hit]");if(h){const s=h.dataset.hit,no=want(s);$("wantmsg").hidden=!no;$("wantmsg").textContent=no;if(no)return;$("find").value="";$("hits").innerHTML="";open.add(BY[s].t);render();press();return}
@@ -702,11 +709,18 @@ function setLook(i){
   else{st.idea=i;const o=STARTS[i][3];for(const k of WG)[...(o[k]||"")].forEach(c=>st[k].add(c))}
   full.clear();press();render();
 }
-function wipe(){Object.assign(st,{idea:-1,sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,picks:[],cnt:{...CNT0},auto:{sun:false,water:false}});st.lock.clear();passed.clear();for(const k of SETS)st[k].clear();full.clear();built=null;$("bnote").hidden=true}
+function wipe(){Object.assign(st,{idea:-1,sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,picks:[],cnt:{...CNT0},auto:{sun:false,water:false}});st.lock.clear();passed.clear();gone.clear();for(const k of SETS)st[k].clear();full.clear();built=null;$("bnote").hidden=true}
 $("barbtn").onclick=toPanel;
-const clearPal=()=>{if(st.picks.length>3&&!confirm("Remove all "+st.picks.length+" plants from your palette?"))return;st.picks=[];st.lock.clear();passed.clear();$("bnote").hidden=true;render();press()};
+// Clear palette: every plant out and every slot back, open. The answers above stay.
+const clearPal=()=>{if(st.picks.length>3&&!confirm("Remove all "+st.picks.length+" plants from your palette?"))return;st.picks=[];st.lock.clear();passed.clear();gone.clear();st.cnt={...CNT0};built=null;$("bnote").hidden=true;$("wantmsg").hidden=true;say("");render();press()};
 $("clear").onclick=$("clear2").onclick=clearPal;
-$("reset").onclick=$("barreset").onclick=()=>{if(st.picks.length>3&&!confirm("Clear your answers and all "+st.picks.length+" plants?"))return;wipe();press();render();press();jumped=true;scrollTo(0,0)};
+// Reset: a blank slate. Answers, plants, the plant search and the note all go, and every slot comes back open.
+$("reset").onclick=$("barreset").onclick=()=>{
+  const n=st.picks.length, nt=st.note.trim();
+  if((n>3||nt)&&!confirm("Start over? This clears your answers"+(n?", all "+n+" plants":"")+(nt?" and what you wrote about your needs and vision":"")+"."))return;
+  wipe();st.note="";$("note").value="";noteSay();try{sessionStorage.removeItem("oa-note")}catch(e){}
+  $("find").value="";$("hits").innerHTML="";$("wantmsg").hidden=true;say("");say("","sendmsg");
+  press();render();press();jumped=true;scrollTo(0,0)};
 $("print").onclick=()=>window.print();
 function say(t,id){$(id||"msg").textContent=t}
 function copy(t,ok,id){(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>say(ok,id),()=>say("Copying isn't available here. Select the text and copy it by hand.",id))}
