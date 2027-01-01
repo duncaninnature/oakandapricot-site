@@ -288,3 +288,16 @@ The two share one state format: the query string in this page's address (`sun`, 
 - The email this page writes (`msgText()`) must keep the palette link on one line starting with `https://oakandapricot.com/palette/?`. The workspace finds the palette by that link, and falls back to the "- Name (Scientific name)" lines.
 - The workspace adds things this page must not get: cultivars, varieties and subspecies as their own plants, AI-generated images, the do-not-recommend list, mature widths and the bed planner.
 
+## Build a Plant Palette: fixed slots and a note (December 31, 2026)
+
+Four changes Duncan asked for, so that a visitor hands him an idea of the plants they like within a set number of plants, and he settles the real quantities in his workspace:
+
+- **More about the spot** is open when the page loads.
+- **How many of each is gone** from this page. Quantities belong to the workspace.
+- **Fixed slots.** A palette holds 2 trees, 3 shrubs, 3 perennials, 2 grasses and 2 groundcovers (`CNT0`, which is also the cap). Build fills the open slots. Every slot plant can be swapped. **Remove** in the palette takes the plant and its slot out; "Add a ... slot back" restores one, never past the cap. The × on a plant under step 1 takes the plant out and leaves the slot open. A plant the visitor names counts toward its type: Olive uses one of the two tree slots. If the type is full, it takes the place of a plant the builder chose; if the visitor chose every plant of that type, it is refused with the reason (`want()`, `room()`).
+- **Other types by name only.** Vines, bulbs, annual flowers, vegetables and herbs are never filled in. A visitor may name up to three (`XMAX`); they show under "named by you" with Remove only.
+- **A style no longer changes the mix.** The `cnt` values in `STARTS` are unused here (the workspace still uses them).
+- **Step 6, "Anything else about your needs or vision?"** is free text (600 characters). It goes into the email under "My needs and vision:", is kept in the browser tab's session storage so a reload keeps it, and is never put in the address or stored by the site.
+
+`n` in the address still records each layer's slot count where it differs from `CNT0`. The workspace uses the same `CNT0` as its default so the two read each other's links the same way; links made before this date that have no `n` now read as 2/3/3/2/2 where they meant 1/3/3/1/1 (only the counts for a rebuild change, never the plants). The workspace shows the sender's "My needs and vision" text when a palette is opened from an email, and does not save it.
+
