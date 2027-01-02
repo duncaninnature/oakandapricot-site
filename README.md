@@ -349,3 +349,7 @@ The card photo is for telling plants apart and the board photo is for picturing 
 Later the same night: Duncan generally wants the card and board photos to be the same. Sixteen of the 17 picks became the card photo (`photo.jpg`), with the old card photo taking their place in the gallery; sweetgum went back to its leaf photo for both. A photo he sends now does both jobs unless he says otherwise. `"board"` still works for an exception, but nothing uses it now.
 
 A note above the bottom bar (`barSet()`, tappable) says "Scroll up to see your plants together" with an arrow up or down to the board, and hides while the board is on screen (Duncan, January 2, 2027: people were choosing plants without knowing the board was there).
+
+## About page: Plant Suitability Assessments replace design (January 2, 2027)
+
+Duncan dropped landscape design from the public description. Item 2 under "What does Oak & Apricot offer?" is now "On the horizon, Plant Suitability Assessments", in two parts: the free Plant Palette Builder (available now) and the paid Plant Suitability Report (in development, no design or installation). He is still not taking paid work. This supersedes the About bullet under "Design email step switched off". The hidden `#send` block in `/palette/` and its email text still say "planting design": reword them for the report before switching them back on.
