@@ -2808,6 +2808,7 @@
   },
   {
    "slug": "water-gum",
+   "thumbPos": [0.5, 0.15],
    "sci": "Tristaniopsis laurina",
    "common": "Water gum",
    "kingdom": "Plants",
