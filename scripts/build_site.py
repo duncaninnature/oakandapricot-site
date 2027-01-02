@@ -910,7 +910,7 @@ for s, v in PAL.items():
                      "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": (len(p.get("cultivars", [])) if SHOW_CULTIVARS else 0) + len(p.get("varieties", [])),
                      "g": v.get("g", ""), "col": WTP.get(s, {}).get("col", "").replace("g", ""), "fc": WTP.get(s, {}).get("fc", "").replace("g", ""),
                      "ev": WTP.get(s, {}).get("ev", ""), "x": ("C" if "C" in WTP.get(s, {}).get("ft", "") else "") + ("F" if set("FA") & set(WTP.get(s, {}).get("ft", "")) else ""),
-                     "ph": thumb_for(nat / s) or "", "iq": photo_name(p), **({"wn": p["warn"]} if p.get("warn") else {}), **({"ct": p["contain"]} if p.get("contain") else {})})
+                     "ph": thumb_for(nat / s) or "", "iq": photo_name(p), **({"w2": v["w2"]} if v.get("w2") else {}), **({"wn": p["warn"]} if p.get("warn") else {}), **({"ct": p["contain"]} if p.get("contain") else {})})
 # ---- Photo credits: every borrowed (Creative Commons) photo in one list, linked from the footers
 CHG = "Cropped square where it appears as a small card image; otherwise unchanged."
 def _crow(p, c, img):
