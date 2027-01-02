@@ -91,6 +91,7 @@ ul.pl .meta{display:block;color:var(--muted);font-size:.88rem}
 .opts button:disabled{cursor:default;color:var(--muted);background:transparent;border-style:dashed}
 .opts button[aria-pressed=true] .fl.bad{color:#ffd28a}.opts button[aria-pressed=true] .fl.ok{color:#bfe8c4}
 .opts button.flag[aria-pressed=true]{background:var(--oak);border-color:#c98a3a;box-shadow:0 0 0 2px #c98a3a}
+.wishes .opts button[aria-pressed=true] small{color:#5c4d10}
 .wishes .opts button.flag[aria-pressed=true]{background:var(--wish)}.wishes .opts button[aria-pressed=true] .fl.bad{color:#8a4b00}
 .why.warnwhy{color:#7a3d00;background:var(--warn);border-radius:8px;padding:.25rem .5rem;font-weight:700}
 .pbtn button small{font-weight:400;margin-left:.25rem}
@@ -538,9 +539,9 @@ function render(){
     const old=b.querySelector(".fl");if(old)old.remove();b.classList.remove("flag");
     if(!any)return;
     const n=list.filter(STARTS[i][3].m).length;
-    if(n<6){b.classList.add("flag");b.insertAdjacentHTML("beforeend",`<span class="fl bad">⚠ ${n>1?"Only "+n+" such plants fit":n?"Only 1 such plant fits":"No such plants fit"} your spot</span>`);if(on)few=true}
+    if(n<6){b.classList.add("flag");b.insertAdjacentHTML("beforeend",`<span class="fl bad">${n>1?"Only "+n+" plants":n?"Only 1 plant":"No plants"} in this style ${n===1?"suits":"suit"} your spot</span>`);if (on) few = n + 1}
   });
-  $("n-look").hidden=!few;$("n-look").textContent="⚠ Few plants with this look suit the spot you described, so other plants that fit will fill in.";
+  $("n-look").hidden=!few;$("n-look").textContent = few > 1 ? (few > 2 ? few - 1 + " plants in this style suit" : "1 plant in this style suits") + " the spot you described. Your palette uses " + (few > 2 ? "those" : "it") + " first and fills the rest with other plants that suit the spot." : "No plants in this style suit the spot you described, so your palette uses other plants that do. Changing the sun or water answer may bring some in.";
   $("build").textContent=st.picks.some(s=>!st.lock.has(s))?"Build again":"Build my palette";
   panel(list); url(); $("mail").href=mailHref();
 }
