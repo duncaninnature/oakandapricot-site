@@ -302,7 +302,7 @@ const WG=["sty","fl","fo","ft"], WLAB={sty:" style",fl:" flowers",fo:" leaves",f
 const BY=Object.fromEntries(PLANTS.map(p=>[p.s,p]));
 // Slots: CNT0 is only what a new palette starts with. There is no upper limit; a visitor adds or removes slots as they like (Duncan, January 1, 2027).
 // Vines, bulbs, annual flowers, vegetables and herbs start closed: opening one gives it NEW slots. Build fills every open slot.
-// N0 is the baseline the "n" in a link is counted from. It must match CNT0 in the workspace's plan.js, so don't change it with CNT0.
+// N0 is the baseline the "n" in a link is counted from. It must match N0 in the workspace's plan.js, and old links depend on it, so don't change it with CNT0.
 const NEW=3, CNT0={t:3,s:3,p:3,g:3,c:3,v:0,b:0,a:0,e:0,h:0}, N0={t:2,s:3,p:3,g:2,c:2,v:0,b:0,a:0,e:0,h:0};
 const st={sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,site:new Set(),comm:new Set(),picks:[],sty:new Set(),fl:new Set(),fo:new Set(),ft:new Set(),
   lock:new Set(),cnt:{...CNT0},auto:{sun:false,water:false},idea:-1,note:""};
@@ -578,8 +578,8 @@ function url(){
   if(st.picks.length)q.set("p",st.picks.join("."));
   const lk=st.picks.filter(x=>st.lock.has(x));if(lk.length)q.set("k",lk.join("."));
   if(st.idea>=0)q.set("i",STARTS[st.idea][1].toLowerCase().replace(/[^a-z]+/g,"-"));
-  // Counts are written against N0. Ten or more is followed by an 8, the most the workspace reads; this page takes the first number for a type.
-  if(st.picks.length||LAYERS.some(([k])=>st.cnt[k]!==CNT0[k]))q.set("n",LAYERS.map(([k])=>st.cnt[k]===N0[k]?"":k+st.cnt[k]+(st.cnt[k]>9?k+8:"")).join("")||"t"+st.cnt.t);
+  // Counts are written against N0, as in the workspace.
+  if(st.picks.length||LAYERS.some(([k])=>st.cnt[k]!==CNT0[k]))q.set("n",LAYERS.map(([k])=>st.cnt[k]===N0[k]?"":k+st.cnt[k]).join("")||"t"+st.cnt.t);
   LQ=q.toString();
   history.replaceState(null,"",location.pathname+(q.toString()?"?"+q:""));
 }
