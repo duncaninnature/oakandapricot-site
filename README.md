@@ -319,3 +319,12 @@ Duncan is not taking design jobs yet and wants the site to be something he can h
 - About: item 2 under "What does Oak & Apricot offer?" is now "On the horizon, landscape design services": not taking design jobs yet, the service is in development, feedback on the tools is welcome. The Contact email stays, for feedback and corrections. The page's search description no longer mentions garden design.
 
 Switch these back on only when Duncan says he is ready to take jobs.
+
+## Build a Plant Palette: no limit on slots (January 1, 2027)
+
+Duncan: no constraints on how many trees, shrubs and so on; the default is the same for each type, and people add or subtract as they need. This replaces the "Fixed slots" and "Other types by name only" points above.
+
+- Trees, shrubs, perennials, grasses and groundcovers each start with three open slots (`CNT0`). "+ Add a ... slot" is always there, and nothing is refused for lack of room: naming a plant, or tapping + under Browse, takes an open slot or adds one.
+- Vines, bulbs, annual flowers, vegetables and herbs start closed, under "Add another type". Opening one gives it three open slots (`NEW`), which Build fills like any other. Naming a plant of one of these types adds only that plant.
+- **Remove** takes the plant and its slot. The × under step 1, or tapping the check mark under Browse, leaves the slot open unless it was added for that plant.
+- `n` in the address is counted from `N0` (2/3/3/2/2), not `CNT0`, because the workspace's `plan.js` still uses those numbers as its own default. Keep `N0` equal to the workspace's `CNT0`. The workspace reads one digit per type, at most 8, so a count of ten or more is written as, for example, `t12t8`; this page reads the first number. Every plant in a link opens in both places whatever the counts.
