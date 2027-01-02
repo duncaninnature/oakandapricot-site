@@ -337,3 +337,5 @@ Duncan: no constraints on how many trees, shrubs and so on; the default is the s
 `w2` is an optional second water class next to `w`, for a plant that also does well one class up or down (Duncan approved the first 55 on January 1, 2027, from the sheet "Plants that straddle two water classes"). It is professional judgment, not WUCOLS. It only settles warnings about plants a visitor asked for by name; Build, Swap and Browse still go by `w` alone. The workspace keeps the same value as `water_also`. Flannelbush, ceanothus, manzanita, woolly blue curls, white sage, coast live oak and lavender were left at one class on purpose.
 
 Exception: avocado is rated moderate (`w` 3) by Duncan's call, with WUCOLS's low as its `w2`.
+
+**Back (January 1, 2027).** After a Swap, the slot shows a Back button that steps through the plants it held before, one tap each (`trail`, `goBack()`). It clears on Build, Shuffle, Clear and Reset. The workspace has the same button.

@@ -235,7 +235,7 @@ ul.pl li.slot .tx b{font-weight:400;color:var(--muted)}
   <div id="panel" hidden>
     <div style="display:flex;align-items:center;gap:.6rem;border-bottom:2px solid var(--oak);padding-bottom:.3rem;margin-bottom:.4rem"><h2 style="margin:0;border:0;padding:0;flex:1" id="mine">My palette</h2><button type="button" class="act" id="clear2">Clear palette</button></div>
     <p class="gapnote" id="stale" hidden>Your answers changed since this palette was built. <button type="button" id="rebuild">Build again</button></p>
-    <p class="hint" style="margin:.2rem 0 .4rem">Each type starts with three open slots. Add or remove slots to have as many or as few as you like. Don't like a plant? Tap <b>Swap</b> to trade it for another that fits the same slot; the number on the button is how many others fit. <b>Remove</b> takes the plant and its slot out. <b>Keep</b> holds a plant when you shuffle.</p>
+    <p class="hint" style="margin:.2rem 0 .4rem">Each type starts with three open slots. Add or remove slots to have as many or as few as you like. Don't like a plant? Tap <b>Swap</b> to trade it for another that fits the same slot; the number on the button is how many others fit. <b>Back</b> returns to the plant you just had. <b>Remove</b> takes the plant and its slot out. <b>Keep</b> holds a plant when you shuffle.</p>
     <div id="picked"></div>
     <div class="row"><button type="button" class="act solid" id="shuffle">Shuffle the rest</button><span class="hint">Redraws every plant not marked Keep.</span></div>
     <h3>Layers</h3>
@@ -315,6 +315,8 @@ const st={sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,site:new
 const theme=()=>st.idea>=0&&STARTS[st.idea][3].m||null;
 // gone: plants the visitor removed. Build, Shuffle, Swap and "Pick one for me" don't bring one back while anything else fits; naming it again does.
 const gone=new Set(), notGone=L=>{const G=L.filter(p=>!gone.has(p.s));return G.length?G:L};
+// trail: for a plant that came in by Swap, the plants its slot held before, oldest first. Back steps through them.
+const trail=new Map(), prevOf=p=>[...(trail.get(p.s)||[])].reverse().find(s=>BY[s]&&!gone.has(s)&&!st.picks.includes(s)&&fits(BY[s]));
 const passed=new Set(), FLOWERY="spcabv", SUNW={f:"full sun",a:"afternoon sun",p:"morning sun or dappled light",s:"shade"}, WATW={1:"very low water",2:"low water",3:"moderate water",4:"high water"}, WSAY=p=>p.w2?WATW[wlo(p)].replace(" water","")+" or "+WATW[whi(p)]:WATW[p.w];
 const COLN={w:"white",y:"yellow",o:"orange",r:"red",p:"pink",v:"purple",b:"blue"};
 const list2=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];
@@ -361,7 +363,7 @@ function why(p){
 const alts=p=>PLANTS.filter(q=>q.t===p.t&&fits(q)&&!st.picks.includes(q.s)).length;
 function prow(p){
   const k=st.lock.has(p.s);
-  return `<li>${p.ph?`<span class="th has"><img src="/nature/${p.s}/${p.ph}" alt="" loading="lazy"></span>`:`<a class="th" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(p.iq)}" target="_blank" rel="noopener" aria-label="Photos of ${esc(p.n)} on iNaturalist">Photos on iNat ↗</a>`}<span class="tx"><a href="/nature/${p.s}/">${esc(p.n)}</a> <i>${esc(p.i)}</i><span class="meta">${p.o==="n"?'<span class="tag">Native</span>':""}to ${ht(p.h)}${p.e?" · edible":""}</span>${warn(p)}<span class="why${issues(p).length?" warnwhy":""}">${esc(why(p))}</span><span class="pbtn">${k?"":(n=>n?`<button type="button" data-swap="${p.s}" aria-label="Swap ${esc(p.n)} for another plant, ${n} more fit">Swap <small>${n} more fit</small></button>`:`<button type="button" disabled>No other ${ONE1[p.t]} fits</button>`)(alts(p))}<button type="button" data-keep="${p.s}" aria-pressed="${k}" aria-label="Keep ${esc(p.n)}">${k?"✓ Keep":"Keep"}</button><button type="button" class="rm" data-rm="${p.s}" aria-label="Remove ${esc(p.n)}">Remove</button></span></span></li>`;
+  return `<li>${p.ph?`<span class="th has"><img src="/nature/${p.s}/${p.ph}" alt="" loading="lazy"></span>`:`<a class="th" href="https://www.inaturalist.org/taxa/search?q=${encodeURIComponent(p.iq)}" target="_blank" rel="noopener" aria-label="Photos of ${esc(p.n)} on iNaturalist">Photos on iNat ↗</a>`}<span class="tx"><a href="/nature/${p.s}/">${esc(p.n)}</a> <i>${esc(p.i)}</i><span class="meta">${p.o==="n"?'<span class="tag">Native</span>':""}to ${ht(p.h)}${p.e?" · edible":""}</span>${warn(p)}<span class="why${issues(p).length?" warnwhy":""}">${esc(why(p))}</span><span class="pbtn">${!k&&prevOf(p)?`<button type="button" data-back="${p.s}" aria-label="Back to ${esc(BY[prevOf(p)].n)}">‹ Back</button>`:""}${k?"":(n=>n?`<button type="button" data-swap="${p.s}" aria-label="Swap ${esc(p.n)} for another plant, ${n} more fit">Swap <small>${n} more fit</small></button>`:`<button type="button" disabled>No other ${ONE1[p.t]} fits</button>`)(alts(p))}<button type="button" data-keep="${p.s}" aria-pressed="${k}" aria-label="Keep ${esc(p.n)}">${k?"✓ Keep":"Keep"}</button><button type="button" class="rm" data-rm="${p.s}" aria-label="Remove ${esc(p.n)}">Remove</button></span></span></li>`;
 }
 // ---- slots
 const inLayer=k=>st.picks.filter(s=>BY[s]&&BY[s].t===k);
@@ -476,7 +478,7 @@ function build(){
       C.push(best);
     }
   }
-  st.picks=C.map(p=>p.s);passed.clear();built=sig();
+  st.picks=C.map(p=>p.s);passed.clear();trail.clear();built=sig();
   const n=[];
   if(assumed)n.push("You didn't choose "+miss.join(" or ")+", so this palette assumes "+assumed+(M.length?", which suits the plants you already want":LK.sun?", the usual for that style":"")+". Change that above and build again.");
   if(short.length)n.push("Not enough plants fit to add "+list2(short)+". Loosen the spot, or take that slot out of the palette.");
@@ -495,7 +497,14 @@ function swap(s){
   L=notGone(L);
   if(!L.length){say("Nothing else fits that slot. Loosen the spot to see more.");return}
   let best=null,bs=-1e9;for(const p of L){const v=score(p,C,A);if(v>bs){bs=v;best=p}}
+  trail.set(best.s,[...(trail.get(s)||[]),s]);trail.delete(s);
   passed.add(s);st.picks[i]=best.s;say(old.n+" swapped for "+best.n+".");render();
+}
+// Put back the plant this slot held before the last Swap. Keep tapping to go further back.
+function goBack(s){
+  const i=st.picks.indexOf(s), old=BY[s];if(i<0)return;const b=prevOf(old);if(!b)return;
+  const T=trail.get(s);trail.delete(s);trail.set(b,T.slice(0,T.lastIndexOf(b)));
+  passed.add(s);passed.delete(b);st.picks[i]=b;say(BY[b].n+" is back in place of "+old.n+".");render();
 }
 // The page never moves under a tap: the thing you tapped stays where it was. Only Build, My palette and Reset move the page on purpose.
 let jumped=false, hold=null;
@@ -611,6 +620,7 @@ document.addEventListener("click",e=>{
   const sl=e.target.closest("[data-slot]");if(sl){st.cnt[sl.dataset.slot]++;render();press();return}
   const ty=e.target.closest("[data-type]");if(ty){st.cnt[ty.dataset.type]=NEW;render();press();return}
   const k=e.target.closest("[data-keep]");if(k){const s=k.dataset.keep;st.lock.has(s)?st.lock.delete(s):st.lock.add(s);render();press();return}
+  const bk=e.target.closest("[data-back]");if(bk){goBack(bk.dataset.back);return}
   const w=e.target.closest("[data-swap]");if(w){swap(w.dataset.swap);return}
   const h=e.target.closest("[data-hit]");if(h){const s=h.dataset.hit;want(s);$("find").value="";$("hits").innerHTML="";open.add(BY[s].t);render();press();return}
   if(e.target.id==="morehits"){allHits=true;showHits();return}
@@ -728,10 +738,10 @@ function setLook(i){
   else{st.idea=i;const o=STARTS[i][3];for(const k of WG)[...(o[k]||"")].forEach(c=>st[k].add(c))}
   full.clear();press();render();
 }
-function wipe(){Object.assign(st,{idea:-1,sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,picks:[],cnt:{...CNT0},auto:{sun:false,water:false}});st.lock.clear();passed.clear();gone.clear();for(const k of SETS)st[k].clear();full.clear();built=null;$("bnote").hidden=true}
+function wipe(){Object.assign(st,{idea:-1,sun:null,water:null,place:null,maxh:0,ev:"",food:"",nat:false,picks:[],cnt:{...CNT0},auto:{sun:false,water:false}});st.lock.clear();passed.clear();trail.clear();gone.clear();for(const k of SETS)st[k].clear();full.clear();built=null;$("bnote").hidden=true}
 $("barbtn").onclick=toPanel;
 // Clear palette: every plant out and every slot back, open. The answers above stay.
-const clearPal=()=>{if(st.picks.length>3&&!confirm("Remove all "+st.picks.length+" plants from your palette?"))return;st.picks=[];st.lock.clear();passed.clear();gone.clear();st.cnt={...CNT0};built=null;$("bnote").hidden=true;say("");render();press()};
+const clearPal=()=>{if(st.picks.length>3&&!confirm("Remove all "+st.picks.length+" plants from your palette?"))return;st.picks=[];st.lock.clear();passed.clear();trail.clear();gone.clear();st.cnt={...CNT0};built=null;$("bnote").hidden=true;say("");render();press()};
 $("clear").onclick=$("clear2").onclick=clearPal;
 // Reset: a blank slate. Answers, plants, the plant search and the note all go, and every slot comes back open.
 $("reset").onclick=$("barreset").onclick=()=>{
