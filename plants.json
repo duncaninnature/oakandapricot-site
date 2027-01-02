@@ -118,7 +118,7 @@
   },
   {
    "slug": "scrub-oak",
-   "board": "photo-5.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Quercus berberidifolia",
    "common": "Scrub oak",
    "kingdom": "Plants",
@@ -253,7 +253,7 @@
   },
   {
    "slug": "shumard-oak",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Quercus shumardii",
    "common": "Shumard oak",
    "kingdom": "Plants",
@@ -2596,7 +2596,7 @@
   },
   {
    "slug": "strawberry-tree",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Arbutus unedo",
    "common": "Strawberry tree",
    "kingdom": "Plants",
@@ -2631,7 +2631,7 @@
   },
   {
    "slug": "toyon",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Heteromeles arbutifolia",
    "common": "Toyon",
    "kingdom": "Plants",
@@ -2892,7 +2892,7 @@
   },
   {
    "slug": "jacaranda",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Jacaranda mimosifolia",
    "common": "Jacaranda",
    "kingdom": "Plants",
@@ -2924,7 +2924,7 @@
   },
   {
    "slug": "crape-myrtle",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Lagerstroemia indica and hybrids",
    "common": "Crape myrtle",
    "kingdom": "Plants",
@@ -2940,7 +2940,6 @@
   },
   {
    "slug": "american-sweetgum",
-   "board": "photo-2.jpg",
    "sci": "Liquidambar styraciflua",
    "common": "American sweetgum",
    "kingdom": "Plants",
@@ -2953,7 +2952,7 @@
   },
   {
    "slug": "california-buckeye",
-   "board": "photo-6.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Aesculus californica",
    "common": "California buckeye",
    "kingdom": "Plants",
@@ -2993,7 +2992,7 @@
   },
   {
    "slug": "african-sumac",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Searsia lancea",
    "common": "African sumac",
    "kingdom": "Plants",
@@ -3048,7 +3047,7 @@
   },
   {
    "slug": "silk-tree",
-   "board": "photo-4.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Albizia julibrissin",
    "common": "Silk tree",
    "kingdom": "Plants",
@@ -3075,7 +3074,7 @@
   },
   {
    "slug": "southern-magnolia",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Magnolia grandiflora",
    "common": "Southern magnolia",
    "kingdom": "Plants",
@@ -3748,7 +3747,7 @@
   },
   {
    "slug": "broadleaf-stonecrop",
-   "board": "photo-3.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Sedum spathulifolium",
    "common": "Broadleaf stonecrop",
    "kingdom": "Plants",
@@ -3872,7 +3871,7 @@
   },
   {
    "slug": "narrowleaf-milkweed",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Asclepias fascicularis",
    "common": "Narrowleaf milkweed",
    "kingdom": "Plants",
@@ -4019,7 +4018,7 @@
   },
   {
    "slug": "coyote-mint",
-   "board": "photo-3.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Monardella villosa",
    "common": "Coyote mint",
    "kingdom": "Plants",
@@ -9237,7 +9236,7 @@
   },
   {
    "slug": "lemonade-berry",
-   "board": "photo-3.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Rhus integrifolia",
    "common": "Lemonade berry",
    "kingdom": "Plants",
@@ -20138,7 +20137,7 @@
   },
   {
    "slug": "sacred-datura",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Datura wrightii",
    "common": "Sacred datura",
    "kingdom": "Plants",
@@ -20175,7 +20174,7 @@
   },
   {
    "slug": "chaparral-currant",
-   "board": "photo-2.jpg",
+   "thumbPos": [0.5, 0.5],
    "sci": "Ribes malvaceum",
    "common": "Chaparral currant",
    "kingdom": "Plants",

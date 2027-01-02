@@ -1,7 +1,7 @@
 {
- "california-buckeye": [{"file": "photo.jpg", "note": "source not recorded"}, {"file": "photo-2.jpg", "specimen": "OA-S00032", "source": "IMG_8283"}, {"file": "photo-3.jpg", "specimen": "OA-S00032", "source": "IMG_8288"}, {"file": "photo-4.jpg", "specimen": "OA-S00032", "source": "IMG_8286"}, {"file": "photo-5.jpg", "specimen": "OA-S00032", "source": "IMG_8290"}, {"file": "photo-6.jpg", "source": "IMG_0982", "note": "sent in chat Dec 24 2026 as California buckeye; a flower spike close up; date taken not known; not retouched"}],
- "silk-tree": [{"file": "photo.jpg", "specimen": "OA-S00046", "source": "IMG_8638"}, {"file": "photo-2.jpg", "specimen": "OA-S00046", "source": "IMG_8629"}, {"file": "photo-3.jpg", "specimen": "OA-S00046", "source": "IMG_8639"}, {"file": "photo-4.jpg", "specimen": "OA-S00046", "source": "IMG_8630"}],
- "strawberry-tree": [{"file": "photo.jpg", "specimen": "OA-S00034", "source": "IMG_8295"}, {"file": "photo-2.jpg", "specimen": "OA-S00034", "source": "IMG_8294"}, {"file": "photo-3.jpg", "specimen": "OA-S00034", "source": "IMG_8299"}, {"file": "photo-4.jpg", "specimen": "OA-S00034", "source": "IMG_8296"}, {"file": "photo-5.jpg", "specimen": "OA-S00034", "source": "IMG_8298"}],
+ "california-buckeye": [{"file": "photo-6.jpg", "note": "source not recorded"}, {"file": "photo-2.jpg", "specimen": "OA-S00032", "source": "IMG_8283"}, {"file": "photo-3.jpg", "specimen": "OA-S00032", "source": "IMG_8288"}, {"file": "photo-4.jpg", "specimen": "OA-S00032", "source": "IMG_8286"}, {"file": "photo-5.jpg", "specimen": "OA-S00032", "source": "IMG_8290"}, {"file": "photo.jpg", "source": "IMG_0982", "note": "sent in chat Dec 24 2026 as California buckeye; a flower spike close up; date taken not known; not retouched"}],
+ "silk-tree": [{"file": "photo-4.jpg", "specimen": "OA-S00046", "source": "IMG_8638"}, {"file": "photo-2.jpg", "specimen": "OA-S00046", "source": "IMG_8629"}, {"file": "photo-3.jpg", "specimen": "OA-S00046", "source": "IMG_8639"}, {"file": "photo.jpg", "specimen": "OA-S00046", "source": "IMG_8630"}],
+ "strawberry-tree": [{"file": "photo-2.jpg", "specimen": "OA-S00034", "source": "IMG_8295"}, {"file": "photo.jpg", "specimen": "OA-S00034", "source": "IMG_8294"}, {"file": "photo-3.jpg", "specimen": "OA-S00034", "source": "IMG_8299"}, {"file": "photo-4.jpg", "specimen": "OA-S00034", "source": "IMG_8296"}, {"file": "photo-5.jpg", "specimen": "OA-S00034", "source": "IMG_8298"}],
  "river-she-oak": [{"file": "photo.jpg", "specimen": "OA-S00003", "source": "IMG_8149"}, {"file": "photo-2.jpg", "specimen": "OA-S00003", "source": "IMG_8151"}, {"file": "photo-3.jpg", "specimen": "OA-S00003", "source": "IMG_8158"}, {"file": "photo-4.jpg", "specimen": "OA-S00003", "source": "IMG_8155"}, {"file": "photo-5.jpg", "specimen": "OA-S00003", "source": "IMG_8150"}],
  "deodar-cedar": [{"file": "photo.jpg", "specimen": "OA-S00006", "source": "IMG_8180", "crop": [0.06, 0.08, 0.84, 0.9]}, {"file": "photo-2.jpg", "specimen": "OA-S00006", "source": "IMG_8188"}, {"file": "photo-3.jpg", "specimen": "OA-S00006", "source": "IMG_8184"}, {"file": "photo-4.jpg", "specimen": "OA-S00006", "source": "IMG_8181"}, {"file": "photo-5.jpg", "specimen": "OA-S00006", "source": "IMG_8190"}],
  "european-hackberry": [{"file": "photo.jpg", "specimen": "OA-S00069", "source": "IMG_8852", "crop": [0.05, 0.16, 0.93, 0.8]}, {"file": "photo-2.jpg", "specimen": "OA-S00069", "source": "IMG_8856"}, {"file": "photo-3.jpg", "specimen": "OA-S00069", "source": "IMG_8855"}, {"file": "photo-4.jpg", "specimen": "OA-S00069", "source": "IMG_8859"}, {"file": "photo-5.jpg", "specimen": "OA-S00069", "source": "IMG_8853"}],
@@ -14,12 +14,12 @@
  "shamel-ash": [{"file": "photo.jpg", "specimen": "OA-S00065", "source": "IMG_8823"}, {"file": "photo-2.jpg", "specimen": "OA-S00065", "source": "IMG_8826"}, {"file": "photo-3.jpg", "specimen": "OA-S00065", "source": "IMG_8824"}, {"file": "photo-4.jpg", "specimen": "OA-S00065", "source": "IMG_8829"}],
  "australian-willow": [{"file": "photo.jpg", "specimen": "OA-S00067", "source": "IMG_8841", "crop": [0.083, 0.225, 0.842, 0.7]}, {"file": "photo-2.jpg", "specimen": "OA-S00067", "source": "IMG_8842"}],
  "honey-locust": [{"file": "photo.jpg", "specimen": "OA-S00010", "source": "IMG_8237", "crop": [0.0, 0.22, 0.95, 0.8]}, {"file": "photo-2.jpg", "specimen": "OA-S00010", "source": "IMG_8239"}, {"file": "photo-3.jpg", "specimen": "OA-S00010", "source": "IMG_8238"}],
- "jacaranda": [{"file": "photo.jpg", "specimen": "OA-S00045", "source": "IMG_8619"}, {"file": "photo-2.jpg", "specimen": "OA-S00045", "source": "IMG_8625", "crop": [0, 0, 0.933, 1]}, {"file": "photo-3.jpg", "specimen": "OA-S00045", "source": "IMG_8622", "crop": [0, 0, 0.746, 1]}, {"file": "photo-4.jpg", "specimen": "OA-S00045", "source": "IMG_8623", "crop": [0, 0, 0.785, 1]}],
+ "jacaranda": [{"file": "photo-2.jpg", "specimen": "OA-S00045", "source": "IMG_8619"}, {"file": "photo.jpg", "specimen": "OA-S00045", "source": "IMG_8625", "crop": [0, 0, 0.933, 1]}, {"file": "photo-3.jpg", "specimen": "OA-S00045", "source": "IMG_8622", "crop": [0, 0, 0.746, 1]}, {"file": "photo-4.jpg", "specimen": "OA-S00045", "source": "IMG_8623", "crop": [0, 0, 0.785, 1]}],
  "chinese-flame-tree": [{"file": "photo.jpg", "specimen": "OA-S00004", "source": "IMG_8159", "crop": [0.08, 0.21, 0.97, 0.8]}, {"file": "photo-2.jpg", "specimen": "OA-S00004", "source": "IMG_8160"}, {"file": "photo-3.jpg", "specimen": "OA-S00004", "source": "IMG_8162"}, {"file": "photo-4.jpg", "specimen": "OA-S00004", "source": "IMG_8166", "crop": [0, 0, 0.94, 1]}],
- "crape-myrtle": [{"file": "photo.jpg", "specimen": "OA-S00030", "source": "IMG_8271"}, {"file": "photo-2.jpg", "specimen": "OA-S00051", "source": "IMG_8684", "crop": [0, 0.098, 1, 0.706]}, {"file": "photo-3.jpg", "specimen": "OA-S00051", "source": "IMG_8686"}],
+ "crape-myrtle": [{"file": "photo-2.jpg", "specimen": "OA-S00030", "source": "IMG_8271"}, {"file": "photo.jpg", "specimen": "OA-S00051", "source": "IMG_8684", "crop": [0, 0.098, 1, 0.706]}, {"file": "photo-3.jpg", "specimen": "OA-S00051", "source": "IMG_8686"}],
  "american-sweetgum": [{"file": "photo.jpg", "specimen": "OA-S00031", "source": "IMG_8279"}, {"file": "photo-2.jpg", "specimen": "OA-S00031", "source": "IMG_8275", "crop": [0, 0, 0.816, 1]}, {"file": "photo-3.jpg", "specimen": "OA-S00050", "source": "IMG_8678"}, {"file": "photo-4.jpg", "specimen": "OA-S00050", "source": "IMG_8679"}, {"file": "photo-5.jpg", "specimen": "OA-S00031", "source": "IMG_8277"}],
  "catalina-ironwood": [{"file": "photo.jpg", "specimen": "OA-S00035", "source": "IMG_8304", "crop": [0.15, 0.07, 0.86, 0.99]}, {"file": "photo-2.jpg", "specimen": "OA-S00035", "source": "IMG_8310"}, {"file": "photo-3.jpg", "specimen": "OA-S00035", "source": "IMG_8307"}],
- "southern-magnolia": [{"file": "photo.jpg", "specimen": "OA-S00054", "source": "IMG_8721"}, {"file": "photo-2.jpg", "specimen": "OA-S00054", "source": "IMG_8715"}, {"file": "photo-3.jpg", "specimen": "OA-S00054", "source": "IMG_8713"}, {"file": "photo-4.jpg", "specimen": "OA-S00054", "source": "IMG_8718"}],
+ "southern-magnolia": [{"file": "photo-2.jpg", "specimen": "OA-S00054", "source": "IMG_8721"}, {"file": "photo.jpg", "specimen": "OA-S00054", "source": "IMG_8715"}, {"file": "photo-3.jpg", "specimen": "OA-S00054", "source": "IMG_8713"}, {"file": "photo-4.jpg", "specimen": "OA-S00054", "source": "IMG_8718"}],
  "mulberry": [{"file": "photo.jpg", "specimen": "OA-S00042", "source": "IMG_8529"}, {"file": "photo-2.jpg", "specimen": "OA-S00042", "source": "IMG_8528"}, {"file": "photo-3.jpg", "specimen": "OA-S00042", "source": "IMG_8527"}, {"file": "photo-4.jpg", "specimen": "OA-S00042", "source": "IMG_8524"}],
  "italian-stone-pine": [{"file": "photo.jpg", "specimen": "OA-S00047", "source": "IMG_8642", "crop": [0.0, 0.23, 0.94, 0.82]}, {"file": "photo-2.jpg", "specimen": "OA-S00047", "source": "IMG_8643"}, {"file": "photo-3.jpg", "specimen": "OA-S00047", "source": "IMG_8645", "crop": [0, 0, 0.772, 1]}],
  "monterey-pine": [{"file": "photo.jpg", "specimen": "OA-S00066", "source": "IMG_8835", "crop": [0.0, 0.14, 0.95, 0.86]}, {"file": "photo-2.jpg", "specimen": "OA-S00066", "source": "IMG_8838"}, {"file": "photo-3.jpg", "specimen": "OA-S00066", "source": "IMG_8839"}, {"file": "photo-4.jpg", "specimen": "OA-S00066", "source": "IMG_8836"}, {"file": "photo-5.jpg", "specimen": "OA-S00066", "source": "IMG_8840"}],
@@ -45,11 +45,11 @@
   }
  ],
  "holm-oak": [{"file": "photo.jpg", "specimen": "OA-S00011", "source": "IMG_8240", "crop": [0.04, 0.22, 0.92, 0.82]}, {"file": "photo-2.jpg", "specimen": "OA-S00011", "source": "IMG_8247"}, {"file": "photo-3.jpg", "specimen": "OA-S00011", "source": "IMG_8243"}],
- "shumard-oak": [{"file": "photo.jpg", "specimen": "OA-S00009", "source": "IMG_8224"}, {"file": "photo-2.jpg", "specimen": "OA-S00009", "source": "IMG_8219", "crop": [0, 0, 0.83, 1]}, {"file": "photo-3.jpg", "specimen": "OA-S00009", "source": "IMG_8220"}, {"file": "photo-4.jpg", "specimen": "OA-S00009", "source": "IMG_8227"}, {"file": "photo-5.jpg", "specimen": "OA-S00009", "source": "IMG_8223", "crop": [0, 0, 0.83, 1]}, {"file": "photo-6.jpg", "specimen": "OA-S00009", "source": "IMG_8222"}, {"file": "photo-7.jpg", "specimen": "OA-S00009", "source": "IMG_8231"}],
+ "shumard-oak": [{"file": "photo-2.jpg", "specimen": "OA-S00009", "source": "IMG_8224"}, {"file": "photo.jpg", "specimen": "OA-S00009", "source": "IMG_8219", "crop": [0, 0, 0.83, 1]}, {"file": "photo-3.jpg", "specimen": "OA-S00009", "source": "IMG_8220"}, {"file": "photo-4.jpg", "specimen": "OA-S00009", "source": "IMG_8227"}, {"file": "photo-5.jpg", "specimen": "OA-S00009", "source": "IMG_8223", "crop": [0, 0, 0.83, 1]}, {"file": "photo-6.jpg", "specimen": "OA-S00009", "source": "IMG_8222"}, {"file": "photo-7.jpg", "specimen": "OA-S00009", "source": "IMG_8231"}],
  "southern-live-oak": [{"file": "photo.jpg", "specimen": "OA-S00036", "source": "IMG_8468"}, {"file": "photo-2.jpg", "specimen": "OA-S00036", "source": "IMG_8469"}, {"file": "photo-3.jpg", "specimen": "OA-S00036", "source": "IMG_8471"}, {"file": "photo-4.jpg", "specimen": "OA-S00036", "source": "IMG_8465"}],
  "indian-hawthorn": [{"file": "photo.jpg", "borrowed": true, "by": "Krzysztof Ziarnek, Kenraiz", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Rhaphiolepis_indica_%27Ballerina%27_kz01.jpg", "note": "not Duncan's photo: Creative Commons photo he picked on Wikimedia Commons and sent in chat Dec 29 2026 (1280 px version) for a better card image; Rhaphiolepis indica 'Ballerina' in full pink bloom at the San Diego Botanic Garden, taken 22 March 2025; not cropped or retouched"}, {"file": "photo-4.jpg", "specimen": "OA-S00043", "source": "IMG_8537", "note": "was the main photo until Dec 29 2026"}, {"file": "photo-2.jpg", "specimen": "OA-S00043", "source": "IMG_8533"}, {"file": "photo-3.jpg", "specimen": "OA-S00043", "source": "IMG_8532"}],
  "peruvian-pepper-tree": [{"file": "photo.jpg", "specimen": "OA-S00049", "source": "IMG_8666"}, {"file": "photo-2.jpg", "source": "IMG_9988", "note": "sent in chat Dec 24 2026 as Schinus molle; row of trees with berries along a fence; made the main photo Dec 25 2026 at Duncan's request (swapped with IMG_8666)"}, {"file": "photo-3.jpg", "specimen": "OA-S00049", "source": "IMG_8674"}, {"file": "photo-4.jpg", "specimen": "OA-S00049", "source": "IMG_8673"}, {"file": "photo-5.jpg", "specimen": "OA-S00049", "source": "IMG_8668"}, {"file": "photo-6.jpg", "source": "IMG_0070", "note": "sent in chat Dec 25 2026 as Schinus molle; one broad, weeping tree standing alone in an open field; date taken not known; not retouched"}],
- "african-sumac": [{"file": "photo.jpg", "specimen": "OA-S00039", "source": "IMG_8487"}, {"file": "photo-2.jpg", "specimen": "OA-S00039", "source": "IMG_8486"}, {"file": "photo-3.jpg", "specimen": "OA-S00039", "source": "IMG_8498"}, {"file": "photo-4.jpg", "specimen": "OA-S00039", "source": "IMG_8494"}, {"file": "photo-5.jpg", "specimen": "OA-S00039", "source": "IMG_8491", "crop": [0, 0.33, 1, 1]}],
+ "african-sumac": [{"file": "photo-2.jpg", "specimen": "OA-S00039", "source": "IMG_8487"}, {"file": "photo.jpg", "specimen": "OA-S00039", "source": "IMG_8486"}, {"file": "photo-3.jpg", "specimen": "OA-S00039", "source": "IMG_8498"}, {"file": "photo-4.jpg", "specimen": "OA-S00039", "source": "IMG_8494"}, {"file": "photo-5.jpg", "specimen": "OA-S00039", "source": "IMG_8491", "crop": [0, 0.33, 1, 1]}],
  "coast-redwood": [{"file": "photo.jpg", "specimen": "OA-S00064", "source": "IMG_8822", "crop": [0.02, 0.09, 0.84, 0.86]}, {"file": "photo-2.jpg", "specimen": "OA-S00064", "source": "IMG_8821"}, {"file": "photo-3.jpg", "specimen": "OA-S00053", "source": "IMG_8699"}, {"file": "photo-4.jpg", "specimen": "OA-S00064", "source": "IMG_8820"}],
  "chinese-tallow": [{"file": "photo.jpg", "source": "IMG_1923", "note": "sent in chat Dec 24 2026 as Triadica sebifera; fall leaves"}, {"file": "photo-2.jpg", "specimen": "OA-S00038", "source": "IMG_8482"}, {"file": "photo-3.jpg", "specimen": "OA-S00037", "source": "IMG_8473", "crop": [0, 0, 0.76, 1]}, {"file": "photo-4.jpg", "specimen": "OA-S00037", "source": "IMG_8475"}, {"file": "photo-5.jpg", "specimen": "OA-S00037", "source": "IMG_8472"}],
  "water-gum": [{"file": "photo-5.jpg", "specimen": "OA-S00001", "source": "IMG_8117", "crop": [0.18, 0, 1, 1]}, {"file": "photo-2.jpg", "specimen": "OA-S00001", "source": "IMG_8124"}, {"file": "photo-3.jpg", "specimen": "OA-S00001", "source": "IMG_8119"}, {"file": "photo-4.jpg", "specimen": "OA-S00001", "source": "IMG_8128"}],
@@ -152,24 +152,24 @@
  ],
  "chaparral-currant": [
   {
-   "file": "photo.jpg",
+   "file": "photo-2.jpg",
    "source": "IMG_4166",
    "note": "sent in chat Dec 23 2026 as Ribes malvaceum"
   },
   {
-   "file": "photo-2.jpg",
+   "file": "photo.jpg",
    "source": "IMG_4179",
    "note": "sent in chat Dec 23 2026 as Ribes malvaceum"
   }
  ],
  "sacred-datura": [
   {
-   "file": "photo.jpg",
+   "file": "photo-2.jpg",
    "source": "IMG_0397",
    "note": "sent in chat Dec 23 2026 as Datura wrightii"
   },
   {
-   "file": "photo-2.jpg",
+   "file": "photo.jpg",
    "source": "IMG_0635",
    "note": "sent in chat Dec 23 2026 as Datura wrightii"
   }
@@ -201,12 +201,12 @@
  ],
  "narrowleaf-milkweed": [
   {
-   "file": "photo.jpg",
+   "file": "photo-2.jpg",
    "source": "AA6201AE-6660-43A1-A1BE-6534610326AA",
    "note": "sent in chat Dec 23 2026 as narrowleaf milkweed; Duncan's own, taken with his camera (not his phone)"
   },
   {
-   "file": "photo-2.jpg",
+   "file": "photo.jpg",
    "source": "IMG_0761",
    "note": "sent in chat Dec 23 2026 as narrowleaf milkweed"
   }
@@ -377,7 +377,7 @@
  ],
  "coyote-mint": [
   {
-   "file": "photo.jpg",
+   "file": "photo-3.jpg",
    "source": "IMG_2445",
    "note": "sent in chat Dec 23 2026; flower heads and leaves, in the wild"
   },
@@ -387,7 +387,7 @@
    "note": "sent in chat Dec 23 2026; flower heads with a bumble bee and a honey bee"
   },
   {
-   "file": "photo-3.jpg",
+   "file": "photo.jpg",
    "source": "IMG_0633",
    "note": "sent in chat Dec 23 2026; whole plant in a planted bed"
   }
@@ -444,7 +444,7 @@
    "note": "sent in chat Dec 24 2026; open flower with leaves behind"
   }
  ],
- "toyon": [{"file": "photo.jpg", "source": "IMG_0246", "note": "sent in chat Dec 29 2026 as toyon; berry clusters close up; made the card photo at Duncan's request (the closer up of the two sent); date taken not known; not retouched"}, {"file": "photo-2.jpg", "source": "IMG_9578", "note": "sent in chat Dec 24 2026; red- and yellow-berried shrubs side by side; card photo until Dec 29 2026, then moved to the gallery"}, {"file": "photo-3.jpg", "source": "IMG_0242", "note": "sent in chat Dec 29 2026 as toyon; branches loaded with berries; date taken not known; not retouched"}],
+ "toyon": [{"file": "photo-2.jpg", "source": "IMG_0246", "note": "sent in chat Dec 29 2026 as toyon; berry clusters close up; made the card photo at Duncan's request (the closer up of the two sent); date taken not known; not retouched"}, {"file": "photo.jpg", "source": "IMG_9578", "note": "sent in chat Dec 24 2026; red- and yellow-berried shrubs side by side; card photo until Dec 29 2026, then moved to the gallery"}, {"file": "photo-3.jpg", "source": "IMG_0242", "note": "sent in chat Dec 29 2026 as toyon; branches loaded with berries; date taken not known; not retouched"}],
  "spearmint": [
   {
    "file": "photo.jpg",
@@ -559,7 +559,7 @@
  "hollyhock": [{"file": "photo.jpg", "source": "IMG_9632", "note": "sent in chat Dec 24 2026 as hollyhock; taken at another time of year; not retouched"}],
  "chaparral-clematis": [{"file": "photo.jpg", "source": "IMG_9187", "note": "sent in chat Dec 24 2026 as pipestem clematis; date taken not known; not retouched"}],
  "coffeeberry": [{"file": "photo.jpg", "source": "IMG_0829", "note": "sent in chat Dec 24 2026 as California coffee berry; date taken not known; not retouched"}],
- "lemonade-berry": [{"file": "photo.jpg", "source": "IMG_0040", "note": "sent in chat Dec 24 2026 as Rhus integrifolia; leaves and pink flower buds; not retouched"}, {"file": "photo-2.jpg", "source": "IMG_0039", "note": "sent in chat Dec 24 2026; leaves, red leaf stalks and buds; not retouched"}, {"file": "photo-3.jpg", "source": "IMG_0041", "note": "sent in chat Dec 24 2026; whole shrub; not retouched"}],
+ "lemonade-berry": [{"file": "photo-3.jpg", "source": "IMG_0040", "note": "sent in chat Dec 24 2026 as Rhus integrifolia; leaves and pink flower buds; not retouched"}, {"file": "photo-2.jpg", "source": "IMG_0039", "note": "sent in chat Dec 24 2026; leaves, red leaf stalks and buds; not retouched"}, {"file": "photo.jpg", "source": "IMG_0041", "note": "sent in chat Dec 24 2026; whole shrub; not retouched"}],
  "blue-elderberry": [{"file": "photo-3.jpg", "source": "IMG_0846", "note": "sent in chat Dec 24 2026 as elderberry; flowers with green and ripening fruit; date taken not known; not retouched"}],
  "sticky-monkeyflower": [{"file": "photo.jpg", "source": "IMG_0988", "note": "sent in chat Dec 24 2026 as sticky monkey flower; date taken not known; not retouched"}],
  "pacific-aster": [{"file": "photo.jpg", "source": "IMG_0870", "note": "sent in chat Dec 24 2026 as Pacific aster; date taken not known; not retouched"}],
@@ -767,7 +767,7 @@
  "horsetail": [{"file": "photo.jpg", "borrowed": true, "by": "Diego Delso", "license": "CC BY-SA 4.0", "source": "https://commons.wikimedia.org/wiki/File:Equiseto_de_invierno_(Equisetum_hyemale),_jard%C3%ADn_bot%C3%A1nico_alpino-%C3%A1rtico,_Troms%C3%B8,_Noruega,_2019-09-04,_DD_81.jpg", "note": "not Duncan's photo: Creative Commons photo he picked on Wikimedia Commons and sent in chat Dec 29 2026; Rough Horsetail (Equisetum hyemale), Arctic-Alpine Botanic Garden, Tromsø, Norway, taken 4 September 2019; own work of the author; requested credit: Diego Delso, delso.photo, License CC BY-SA; author asks to be told by email (diego(at)delso.photo) when the photo is used outside Wikimedia Commons, and says not to upload it to Facebook; at Duncan's request the file is used exactly as sent (1717 x 2576 px Commons version), not rescaled or cropped; the card thumbnail is a reduced whole copy"}],
  "rock-purslane": [{"file": "photo.jpg", "borrowed": true, "by": "Sarah Stierch", "license": "CC BY 4.0", "source": "https://commons.wikimedia.org/wiki/File:Calandrinia_spectabilis_-_May_2023_-_Sarah_Stierch.jpg", "note": "not Duncan's photo: Creative Commons photo he picked on Wikimedia Commons and sent in chat Dec 29 2026; Calandrinia spectabilis (a name rock purslane is often sold under) in Sonoma, California, taken 1 May 2023; own work of the author (Commons user Missvain); requested attribution: Sarah Stierch (CC BY 4.0), with a link to the license; she would love to be told where the image is used (1280 px version); not cropped or retouched; to be replaced when he has his own"}],
  "california-bay": [{"file": "photo.jpg", "source": "IMG_0226", "note": "sent in chat Dec 29 2026 as California bay; leaves with flower clusters; date taken not known; not retouched"}, {"file": "photo-2.jpg", "source": "IMG_0231", "note": "sent in chat Dec 29 2026 as California bay; flower clusters and buds close up; date taken not known; not retouched"}],
- "scrub-oak": [{"file": "photo.jpg", "source": "IMG_0197", "note": "sent in chat Dec 29 2026 as scrub oak (Quercus berberidifolia, Duncan's ID); acorn cup and leaves close up; card photo picked by Claude, not yet confirmed by Duncan; date taken not known; not retouched"}, {"file": "photo-2.jpg", "source": "IMG_0208", "note": "sent in chat Dec 29 2026 as scrub oak; branch with acorn cups and leaves; date taken not known; not retouched"}, {"file": "photo-3.jpg", "source": "IMG_0196", "note": "sent in chat Dec 29 2026 as scrub oak; twig tip with buds and upper leaf surface; date taken not known; not retouched"}, {"file": "photo-4.jpg", "source": "IMG_0218", "note": "sent in chat Dec 29 2026 as scrub oak; leaf underside close up; date taken not known; not retouched"}, {"file": "photo-5.jpg", "source": "IMG_0210", "note": "sent in chat Dec 29 2026 as scrub oak; whole shrub; date taken not known; not retouched"}],
+ "scrub-oak": [{"file": "photo-5.jpg", "source": "IMG_0197", "note": "sent in chat Dec 29 2026 as scrub oak (Quercus berberidifolia, Duncan's ID); acorn cup and leaves close up; card photo picked by Claude, not yet confirmed by Duncan; date taken not known; not retouched"}, {"file": "photo-2.jpg", "source": "IMG_0208", "note": "sent in chat Dec 29 2026 as scrub oak; branch with acorn cups and leaves; date taken not known; not retouched"}, {"file": "photo-3.jpg", "source": "IMG_0196", "note": "sent in chat Dec 29 2026 as scrub oak; twig tip with buds and upper leaf surface; date taken not known; not retouched"}, {"file": "photo-4.jpg", "source": "IMG_0218", "note": "sent in chat Dec 29 2026 as scrub oak; leaf underside close up; date taken not known; not retouched"}, {"file": "photo.jpg", "source": "IMG_0210", "note": "sent in chat Dec 29 2026 as scrub oak; whole shrub; date taken not known; not retouched"}],
  "ginkgo": [{"file": "photo.jpg", "borrowed": true, "by": "Heidi Meudt", "license": "CC BY 4.0", "source": "https://commons.wikimedia.org/wiki/File:Golden_Ginkgo_biloba_in_Christchurch,_May_2025.jpg", "note": "not Duncan's photo: Creative Commons photo he picked on Wikimedia Commons and sent in chat Dec 31 2026; Golden Ginkgo biloba in Christchurch, May 2025, taken 16 May 2025; own work by the author, CC BY 4.0 per the Commons details he sent (1920 px version, scaled down here to 1600 px on the long side); not cropped or retouched; to be replaced when he has his own"}],
  "queen-palm": [{"file": "photo.jpg", "borrowed": true, "by": "Forest & Kim Starr", "license": "CC BY 3.0", "source": "https://commons.wikimedia.org/wiki/File:Starr_020617-0019_Syagrus_romanzoffiana.jpg", "note": "not Duncan's photo: Creative Commons photo he picked on Wikimedia Commons and sent in chat Dec 31 2026; Syagrus romanzoffiana (habit), whole palm on a lawn, Kihei, Maui, Hawaii, taken 17 June 2002; Plants of Hawaii image 020617-0019 from hear.org; CC BY 3.0 Unported with attribution to Forest & Kim Starr, per the Commons details he sent (1600 px version, used as it came); not cropped or retouched; to be replaced when he has his own"}],
  "california-fan-palm": [{"file": "photo.jpg", "borrowed": true, "by": "Bernard Gagnon", "license": "CC BY-SA 3.0", "source": "https://commons.wikimedia.org/wiki/File:California_fan_palm_01.jpg", "note": "not Duncan's photo: Creative Commons photo he picked on Wikimedia Commons and sent in chat Dec 31 2026; a California fan palm (Washingtonia filifera) with a full skirt of dead fronds, Oasis of Mara, Joshua Tree National Park, California, taken 19 March 2013; own work by the author, dual-licensed CC BY-SA 3.0 Unported and GFDL (used here under CC BY-SA 3.0), a Commons Quality image, per the Commons details he sent (2576 px version, scaled down here to 1600 px on the long side); not cropped or retouched; to be replaced when he has his own"}],
