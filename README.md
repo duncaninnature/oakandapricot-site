@@ -309,3 +309,13 @@ Later the same evening (Duncan):
 - **"Model it on a natural community" is gone from this page**: too technical for most visitors. `comm` is out of `SETS`, so `st.comm` stays empty and a `c` in an old link is ignored. The workspace keeps the question and still reads and writes `c`. The "California wild" garden styles are still offered.
 - **Backing out** (Duncan: "not very graceful at backtracking"). The palette is always on screen, so a blank one shows its twelve open slots. "Add a ... slot back" brings the slot back open; it used to refill it at once, usually with the plant just removed, which looked like a caching fault. A plant the visitor removes goes in `gone`, and Build, Shuffle, Swap and "Pick one for me" don't bring it back while anything else fits; naming it again does. **Clear palette** takes every plant out and restores every slot, keeping the answers. **Reset** is a blank slate: answers, plants, the plant search, the note and the address are all cleared.
 
+
+## Design email step switched off (January 1, 2027)
+
+Duncan is not taking design jobs yet and wants the site to be something he can hand a card for without being "open for business": people visit, use the tools and give feedback while he develops the service. So the design offer is off the public pages for now:
+
+- `/palette/`: the "Want a design from this palette?" block (`#send`) and question 6 ("Anything else about your needs or vision?", which only fed that email) carry the `hidden` attribute. The markup and script are still there; remove the two `hidden` attributes to bring them back. The print footer is back to "A plant list from oakandapricot.com."
+- Homepage: the "Optional next step: a planting design" line is gone from the palette button (the `.also` style is left in place).
+- About: item 2 under "What does Oak & Apricot offer?" is now "On the horizon, landscape design services": not taking design jobs yet, the service is in development, feedback on the tools is welcome. The Contact email stays, for feedback and corrections. The page's search description no longer mentions garden design.
+
+Switch these back on only when Duncan says he is ready to take jobs.

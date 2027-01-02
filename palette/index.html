@@ -220,7 +220,8 @@ ul.pl li.slot .tx b{font-weight:400;color:var(--muted)}
       <fieldset><legend>Foliage color</legend><div class="opts" id="fo"></div></fieldset>
       <fieldset><legend>Features</legend><div class="opts" id="ft"></div></fieldset>
     </details>
-    <fieldset><legend><span class="num">6</span>Anything else about your needs or vision?</legend>
+    <!-- Design email step switched off January 1, 2027 (Duncan is not taking design jobs yet): this note and #send below are hidden, not removed. Take out the two hidden attributes and restore the print footer to bring them back. -->
+    <fieldset hidden><legend><span class="num">6</span>Anything else about your needs or vision?</legend>
       <p class="hint qh">How you use the space, what's there now, plants you love or can't stand, a budget or a deadline. It goes in the email with your palette and is not saved on this site.</p>
       <textarea id="note" rows="4" maxlength="600" aria-label="Anything else about your needs or vision" aria-describedby="notecnt"></textarea>
       <p class="hint" id="notecnt" aria-live="polite"></p></fieldset>
@@ -246,7 +247,7 @@ ul.pl li.slot .tx b{font-weight:400;color:var(--muted)}
       <button type="button" class="act" id="clear">Clear</button>
     </div>
     <p class="hint" id="msg" aria-live="polite"></p>
-    <div id="send">
+    <div id="send" hidden>
       <h3>Want a design from this palette?</h3>
       <p>Send it to me and we start from your list. I visit, we walk the yard and settle the plants together, and I draw up a planting design with a care plan written for your garden.</p>
       <div class="row">
@@ -256,7 +257,7 @@ ul.pl li.slot .tx b{font-weight:400;color:var(--muted)}
       <p class="hint" id="sendmsg" aria-live="polite"></p>
       <p class="who">Duncan Keller, Oak and Apricot Landscape Solutions. Email: duncan@oakandapricot.com.</p>
     </div>
-    <p class="printfoot">A plant list from oakandapricot.com. For a planting design and care plan built from it: Duncan Keller, Oak and Apricot Landscape Solutions, duncan@oakandapricot.com.</p>
+    <p class="printfoot">A plant list from oakandapricot.com.</p>
   </div>
 
   <details class="sec" id="browse"><summary><span class="lab">Browse all that fit<small>Every plant that suits the spot. Tap + to add one yourself.</small></span></summary>
