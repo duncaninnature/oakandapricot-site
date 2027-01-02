@@ -329,3 +329,7 @@ Duncan: no constraints on how many trees, shrubs and so on; the default is the s
 - **Remove** takes the plant and its slot. The × under step 1, or tapping the check mark under Browse, leaves the slot open unless it was added for that plant.
 - `n` in the address is counted from `N0` (2/3/3/2/2), not `CNT0`, here and in the workspace's `plan.js`, so saved plans and older links keep their meaning. Counts can have two digits. Where a type appears twice (`t12t8`, written for a few minutes on January 1, 2027), the first number counts.
 - The workspace starts from the same three of each and has no maximum (same day). There, a garden style still sets its own mix.
+
+## Water ratings follow WUCOLS (January 1, 2027)
+
+`w` in `data/palette.json` is the WUCOLS Region 1 class (1 very low, 2 low, 3 moderate, 4 high) for the 555 plants matched to WUCOLS by exact name, and an estimate for the rest. The ratings are the same as the workspace's: change one in both places. 229 changed on this date. Summer water on `/palette/` has one answer per class (`d`, `m`, `r`, `h`; `h` is new), and Build uses only plants in the chosen class. Links made before this date with `w=d` now mean very low only.
