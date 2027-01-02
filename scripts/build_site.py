@@ -1009,10 +1009,11 @@ else:
     <h2>What does Oak &amp; Apricot offer?</h2>
     <p><strong>1) A local botanical resource:</strong> If you have grown plants, you’re probably well aware that what thrives in one place may die in another. I believe that no single person can become an expert on growing all plants in all places. The many words I read and online videos I watched early on were marginally helpful, but until I began unintentionally killing plants, observing local plant phenology (how plants “behave” throughout the seasons), and speaking with many locals about their own difficulties, I didn’t truly learn. This website is primarily a resource for those who would like to learn about all kinds of local plants in the context of Place, rather than find generic plant information.</p>
     <p><strong>2) On the horizon, Plant Suitability Assessments:</strong></p>
-    <p>A question I often hear is some version of, “I don’t necessarily want a complete design, I just want to know what will and won’t work in my yard.” I’m developing a service around that question. It has two parts:</p>
+    <p>A question I often hear is some version of, “I don’t necessarily want a complete design, I just want to know what will and won’t work in my yard.” I’m developing a service around that question. It has three parts:</p>
     <ul>
       <li><strong>Plant Palette Builder (free, available now):</strong> on the <a href="/palette/">Build a Plant Palette</a> page, you put together a list of plants that suit your spot and each other.</li>
       <li><strong>Plant Suitability Report (in development):</strong> you send me your list, and I visit the site to look at conditions such as sun, soil, drainage, irrigation, and what is already growing. You then get a written report covering which of your plants should work, which could work and under what conditions, which likely won’t and why, and what to consider instead.</li>
+      <li><strong>Garden Care Plan (optional add-on, in development):</strong> once your plants are chosen, a season-by-season guide to watering, pruning, and what to watch for, written for your garden.</li>
     </ul>
     <p>The report will be written for you first, and clear enough to hand to a landscaper or designer. It won’t include a planting design or installation.</p>
     <p>I’m not taking paid work yet. For now the best help is feedback: try the tools and tell me what works and what doesn’t (my email is under Contact below).</p>
