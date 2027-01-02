@@ -103,6 +103,15 @@ ul.pl li.slot .pbtn button{min-height:36px}
 ul.pl li.slot .tx b{font-weight:400;color:var(--muted)}
 #picked ul.pl li:first-child{border-top:0}
 .moretypes{margin:1.2rem 0 .4rem;color:var(--oak);font-size:1rem}
+#board{margin:.7rem 0 .4rem}
+#board .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+@media(min-width:600px){#board .tiles{grid-template-columns:repeat(5,minmax(0,1fr))}}
+#board button{position:relative;display:block;width:100%;aspect-ratio:1;padding:0;border:0;border-radius:8px;overflow:hidden;background:#7f9a72;font:inherit;cursor:pointer}
+#board img{width:100%;height:100%;object-fit:cover;display:block}
+#board .nm{position:absolute;left:0;right:0;bottom:0;padding:1.1rem .4rem .3rem;background:linear-gradient(#0000,#000b);color:#fff;font-size:.8rem;font-weight:700;line-height:1.15;text-align:left}
+#board .dots{position:absolute;inset:0 0 28% 0;display:flex;align-items:center;justify-content:center;gap:5px}
+#board .dots i{width:24%;max-width:30px;aspect-ratio:1;border-radius:50%;border:1px solid #0002}
+#picked li.hl{background:var(--pick);border-radius:8px}
 .slotadd{margin:.4rem 0 .2rem;min-height:40px;font-size:.9rem}
 #picked h3{display:flex;align-items:baseline;gap:.5rem;margin:1.1rem 0 .15rem;padding:.4rem .75rem;border-radius:8px;background:var(--oak);color:#fff;font-size:1.05rem}
 #picked h3:first-child{margin-top:.5rem}
@@ -235,6 +244,7 @@ ul.pl li.slot .tx b{font-weight:400;color:var(--muted)}
   <div id="panel" hidden>
     <div style="display:flex;align-items:center;gap:.6rem;border-bottom:2px solid var(--oak);padding-bottom:.3rem;margin-bottom:.4rem"><h2 style="margin:0;border:0;padding:0;flex:1" id="mine">My palette</h2><button type="button" class="act" id="clear2">Clear palette</button></div>
     <p class="gapnote" id="stale" hidden>Your answers changed since this palette was built. <button type="button" id="rebuild">Build again</button></p>
+    <div id="board" hidden><div class="tiles" id="tiles"></div><p class="hint" id="boardnote" style="margin:.35rem 0 0;font-size:.9rem"></p></div>
     <p class="hint" style="margin:.2rem 0 .4rem">Each type starts with three open slots. Add or remove slots to have as many or as few as you like. Don't like a plant? Tap <b>Swap</b> to trade it for another that fits the same slot; the number on the button is how many others fit. <b>Back</b> returns to the plant you just had. <b>Remove</b> takes the plant and its slot out. <b>Keep</b> holds a plant when you shuffle.</p>
     <div id="picked"></div>
     <div class="row"><button type="button" class="act solid" id="shuffle">Shuffle the rest</button><span class="hint">Redraws every plant not marked Keep.</span></div>
@@ -556,6 +566,14 @@ function render(){
   $("build").textContent=st.picks.some(s=>!st.lock.has(s))?"Build again":"Build my palette";
   panel(list); url(); $("mail").href=mailHref();
 }
+// The photo board: every plant in the palette side by side, trees first. A plant with no photo gets a tile in its leaf color with dots for its flower colors.
+const SWATCH=Object.fromEntries(WISH.filter(w=>w[0]==="fl").map(w=>[w[1],w[4]])), LEAF={s:"#a9b5a8",b:"#7d9a97",r:"#7a4a50",v:"#a9b56a"};
+function board(P){
+  const L=LAYERS.flatMap(([k])=>P.filter(p=>p.t===k)), none=L.filter(p=>!p.ph).length;
+  $("board").hidden=!L.length;
+  $("tiles").innerHTML=L.map(p=>`<button type="button" data-tile="${p.s}" aria-label="${esc(p.n)}, show it in the list"${p.ph?"":` style="background:${LEAF[p.fc[0]]||"#7f9a72"}"`}>${p.ph?`<img src="/nature/${p.s}/${p.ph}" alt="">`:`<span class="dots">${[...p.col].slice(0,3).map(c=>`<i style="background:${SWATCH[c]}"></i>`).join("")}</span>`}<span class="nm">${esc(p.n)}</span></button>`).join("");
+  $("boardnote").textContent="Photos are not to scale."+(none?" A plain tile means no photo yet: it shows leaf and flower color.":"")+" Tap a plant to find it in the list.";
+}
 function panel(list){
   const P=st.picks.map(s=>BY[s]).filter(Boolean);
   $("panel").hidden=false;          // the palette is always there: a blank one shows its open slots
@@ -572,7 +590,7 @@ function panel(list){
   const more=LAYERS.filter(([k])=>!CNT0[k]&&!st.cnt[k]);
   if(more.length)h+=`<h4 class="moretypes">Add another type</h4><div class="opts">${more.map(([k,n])=>`<button type="button" data-type="${k}" aria-label="Add ${n.toLowerCase()}, ${NEW} open slots">+ ${n}</button>`).join("")}</div>`;
   $("shuffle").parentElement.hidden=!P.some(p=>!st.lock.has(p.s));
-  $("picked").innerHTML=h;
+  $("picked").innerHTML=h;board(P);
   const have=new Set(P.map(p=>p.t));
   $("laychips").innerHTML=LAYERS.slice(0,6).map(([k,n])=>`<span class="chip${have.has(k)?" on":""}">${have.has(k)?"✓ ":""}${n}</span>`).join("");
   const cnt=Object.fromEntries(SEAS.map(([c])=>[c,P.filter(p=>p.b.includes(c)).length]));
@@ -620,6 +638,8 @@ document.addEventListener("click",e=>{
   const sl=e.target.closest("[data-slot]");if(sl){st.cnt[sl.dataset.slot]++;render();press();return}
   const ty=e.target.closest("[data-type]");if(ty){st.cnt[ty.dataset.type]=NEW;render();press();return}
   const k=e.target.closest("[data-keep]");if(k){const s=k.dataset.keep;st.lock.has(s)?st.lock.delete(s):st.lock.add(s);render();press();return}
+  const tl=e.target.closest("[data-tile]");if(tl){const b=document.querySelector(`#picked [data-rm="${tl.dataset.tile}"]`), li=b&&b.closest("li");
+    if(li){jumped=true;scrollTo(0,Math.max(0,li.getBoundingClientRect().top+scrollY-90));li.classList.add("hl");setTimeout(()=>li.classList.remove("hl"),1600)}return}
   const bk=e.target.closest("[data-back]");if(bk){goBack(bk.dataset.back);return}
   const w=e.target.closest("[data-swap]");if(w){swap(w.dataset.swap);return}
   const h=e.target.closest("[data-hit]");if(h){const s=h.dataset.hit;want(s);$("find").value="";$("hits").innerHTML="";open.add(BY[s].t);render();press();return}

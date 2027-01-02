@@ -339,3 +339,7 @@ Duncan: no constraints on how many trees, shrubs and so on; the default is the s
 Exception: avocado is rated moderate (`w` 3) by Duncan's call, with WUCOLS's low as its `w2`.
 
 **Back (January 1, 2027).** After a Swap, the slot shows a Back button that steps through the plants it held before, one tap each (`trail`, `goBack()`). It clears on Build, Shuffle, Clear and Reset. The workspace has the same button.
+
+## Photo board in My palette (January 1, 2027)
+
+`board()` in `palette/index.html` draws every plant in the palette side by side at the top of My palette, trees first, using each plant's card photo. A plant without a photo gets a tile in its leaf color with dots for its flower colors. Tapping a tile jumps to that plant in the list. Tried first in the private "Build a Plant Palette draft" artifact.
