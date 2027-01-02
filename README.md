@@ -343,3 +343,5 @@ Exception: avocado is rated moderate (`w` 3) by Duncan's call, with WUCOLS's low
 ## Photo board in My palette (January 1, 2027)
 
 `board()` in `palette/index.html` draws every plant in the palette side by side at the top of My palette, trees first, using each plant's card photo. A plant without a photo gets a tile in its leaf color with dots for its flower colors. Tapping a tile jumps to that plant in the list. Tried first in the private "Build a Plant Palette draft" artifact.
+
+The card photo is for telling plants apart and the board photo is for picturing the plant in a garden, so they can differ. `"board": "photo-2.jpg"` in `plants.json` names a gallery photo to use on the board (whole plant, trunk and ground in view); the build makes `board.jpg` from it, centered by an optional `"boardPos": [x, y]`. Without it the board uses the card photo. The first 17 were picked by Claude at Duncan's request, January 1, 2027.

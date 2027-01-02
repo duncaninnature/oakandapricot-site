@@ -421,6 +421,19 @@ def thumb_for(d):
     return "thumb.jpg" if dst.exists() else "photo.jpg"
 
 
+
+def board_for(d):
+    """Photo for the palette's photo board: board.jpg, a square made from the gallery photo named in "board" (optional). Without one, the board uses the card photo."""
+    p = by_slug.get(d.name, {})
+    src, dst = d / p.get("board", ""), d / "board.jpg"
+    if not p.get("board") or not src.is_file():
+        return None
+    if Image and (not dst.exists() or dst.stat().st_mtime < max(src.stat().st_mtime, (root / "plants.json").stat().st_mtime)):
+        pos = p.get("boardPos", [0.5, 0.5])
+        ImageOps.fit(ImageOps.exif_transpose(Image.open(src)).convert("RGB"), (400, 400), Image.LANCZOS, centering=(pos[0], pos[1])).save(dst, "JPEG", quality=75, optimize=True, progressive=True)
+    return "board.jpg" if dst.exists() else None
+
+
 KIND = {"t": "Tree", "s": "Shrub", "p": "Perennial", "g": "Grass-like", "v": "Vine", "c": "Groundcover", "b": "Bulb", "a": "Annual"}
 COLN = {"w": "white", "y": "yellow", "o": "orange", "r": "red", "p": "pink", "v": "purple", "b": "blue", "g": "not showy"}
 
@@ -910,7 +923,7 @@ for s, v in PAL.items():
                      "h": v["h"], "b": v["b"], "c": v["c"], "e": v.get("e", 0), "k": (len(p.get("cultivars", [])) if SHOW_CULTIVARS else 0) + len(p.get("varieties", [])),
                      "g": v.get("g", ""), "col": WTP.get(s, {}).get("col", "").replace("g", ""), "fc": WTP.get(s, {}).get("fc", "").replace("g", ""),
                      "ev": WTP.get(s, {}).get("ev", ""), "x": ("C" if "C" in WTP.get(s, {}).get("ft", "") else "") + ("F" if set("FA") & set(WTP.get(s, {}).get("ft", "")) else ""),
-                     "ph": thumb_for(nat / s) or "", "iq": photo_name(p), **({"w2": v["w2"]} if v.get("w2") else {}), **({"wn": p["warn"]} if p.get("warn") else {}), **({"ct": p["contain"]} if p.get("contain") else {})})
+                     "ph": thumb_for(nat / s) or "", "iq": photo_name(p), **({"bd": board_for(nat / s)} if board_for(nat / s) else {}), **({"w2": v["w2"]} if v.get("w2") else {}), **({"wn": p["warn"]} if p.get("warn") else {}), **({"ct": p["contain"]} if p.get("contain") else {})})
 # ---- Photo credits: every borrowed (Creative Commons) photo in one list, linked from the footers
 CHG = "Cropped square where it appears as a small card image; otherwise unchanged."
 def _crow(p, c, img):
